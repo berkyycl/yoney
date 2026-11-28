@@ -1,0 +1,41 @@
+{
+  "baslik_tr": "Kod tabanlı AI illüstrasyonları, özel görüntü modellerinden daha faydalı",
+  "ozet_tr": "2026'nın ikinci yarısında çıkan yeni nesil LLM'ler, görsel tasarımda kod üretimi sayesinde düzenlenebilir SVG ve diğer dosya formatlarıyla daha esnek çözümler sunuyor. Bu yaklaşım, metin‑girdi‑görüntü modellerinin sınırlı katman kontrolü ve tipografi tutarsızlıklarını aşarak tasarım, oyun varlıkları ve veri görselleştirmelerinde tercih edilebilir bir alternatif oluşturuyor.",
+  "detayli_icerik_tr": "Simon Willison, son dönemde piyasaya sürülen LLM'lerin (Gemini 4 Neon, Claude Opus 5.5, GPT-6 Astra) görsel akıl yürütme ve yaratıcı tasarım yeteneklerinin, geleneksel bitmap‑tabanlı görüntü modellerine göre daha kullanışlı olduğunu savunuyor. Özellikle SVG poster gibi vektör tabanlı çıktılar, kod aracılığıyla üretildiğinde metin, renk ve şekil gibi öğeler doğrudan düzenlenebilir; bu da tasarım sürecinde tekrarlayan düzeltmeleri zahmetsiz hâle getiriyor.\n\nWillison, Gemini 4 Neon ile bir Kakapo koruma projesi posterini SVG olarak üretirken, AI Studio'nun SVG render etmeme sorunu nedeniyle birkaç iterasyon gerektiğini, ancak sonuçta tüm öğelerin (metin, ağaç meyveleri, hayvan detayları) düzenlenebilir olduğunu belirtiyor. Üretilen SVG, Inkscape, Adobe Illustrator veya Boxy SVG gibi araçlarla kolayca değiştirilebiliyor ve bu esneklik, bitmap modellerin sunduğu sabit görüntülerden çok daha büyük bir avantaj sağlıyor.\n\nKod‑tabanlı görsel üretiminin bir diğer artısı, bir kodlama ajanı ortamına bağlanmış modellerin dosya sistemi üzerinde doğrudan dosya (PNG, PDF, HTML/CSS, Blender scriptleri, WebGPU shaderları vb.) oluşturabilmesi. Bu sayede oyun geliştirme gibi alanlarda 3D modeller, dokular ve sprite'lar kodla üretilebiliyor; değişiklikler ise yeni kod satırları eklenerek hızlıca uygulanabiliyor. Willison, bu yaklaşımın oyun varlıkları üretimindeki patlamanın temel nedenlerinden biri olduğunu vurguluyor.\n\nGeleneksel görüntü modelleri (Stable Diffusion, DALL‑E, Midjourney) hâlâ fotogerçekçi görüntülerde güçlü kalırken, kod‑tabanlı yöntemler açıklayıcı diyagramlar, düzenlenebilir poster tasarımları, UI bileşenleri ve oyun varlıkları gibi kullanım senaryolarında daha üstün bir deneyim sunuyor. Ideogram 4.0 gibi yeni araçların JSON‑tabanlı kutu‑çerçeve kontrolü vaat etmesi, kod‑tabanlı yaklaşımların eksiklerini kapatıyor ve bu alandaki rekabeti artırıyor.",
+  "onemli_maddeler": [
+    "Kod‑tabanlı AI illüstrasyonları, SVG gibi vektör formatlarında tam düzenlenebilirlik sağlar.",
+    "Gemini 4 Neon, Claude Opus 5.5 ve GPT-6 Astra gibi yeni LLM'ler, tasarım ve oyun varlıklarını kod yazarak üretebiliyor.",
+    "Geleneksel bitmap modelleri (Stable Diffusion, DALL‑E, Midjourney) hâlâ fotogerçekçi görüntülerde üstün, ancak katman kontrolü ve tipografi tutarlılığı konusunda sınırlı.",
+    "Ideogram 4.0 gibi yeni sistemler, JSON‑tabanlı kutu‑çerçeve kontrolüyle kod‑tabanlı görsellerin eksiklerini gidermeyi hedefliyor."
+  ],
+  "kategori": "diger",
+  "onem": 3,
+  "onem_gerekce": "Yazı, kod tabanlı görsel üretiminin tasarım ve oyun geliştirme gibi alanlarda sunduğu esneklik ve düzenlenebilirlik avantajlarını vurguluyor, ancak sektörel bir ürün duyurusu ya da ölçüm verisi içermediği için orta seviyede bir öneme sahip.",
+  "etiketler": [
+    "AI",
+    "LLM",
+    "SVG",
+    "tasarım",
+    "kod‑tabanlı illüstrasyon"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Neon",
+    "Claude Opus 5.5",
+    "GPT-6 Astra",
+    "Nano Banana",
+    "ChatGPT Images",
+    "Stable Diffusion",
+    "DALL-E",
+    "Midjourney",
+    "Ideogram 4.0"
+  ],
+  "yorum_tr": "Kod‑tabanlı görsel üretim, tasarımcılar ve oyun geliştiricileri için düzenlenebilir ve tekrarlanabilir bir iş akışı sunarak mevcut bitmap modellerine kıyasla yeni bir değer önerisi getiriyor. Ancak fotogerçekçilik gerektiren senaryolarda hâlâ geleneksel görüntü modelleri tercih edilecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "source": "Simon Willison",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-28T17:45:40.000Z",
+  "slug": "code-driven-ai-illustrations-are-more-useful-than-images-fro"
+}
