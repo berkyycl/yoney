@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "Anthropic, Claude'un Bellek Sistemine Yeni Kontroller Ekliyor",
+  "ozet_tr": "Anthropic, Claude ve Claude Code gibi uygulamalara yönelik bellek erişim izinlerini detaylandıran bir güncelleme hazırlıyor. Kullanıcılar, uygulama bazlı okuma‑yazma izinleri ve tek tıkla dışa aktarım butonu sayesinde kişisel bağlamlarını daha güvenli ve yönetilebilir bir şekilde kontrol edebilecek.",
+  "detayli_icerik_tr": "Anthropic, Claude'un bellek altyapısına bir dizi iyileştirme getirmeyi planladığını duyurdu. Yeni gizli bir arayüz, ayarlar menüsünden uygulama‑spesifik bellek izinleri tanımlamaya olanak tanıyor; şu an için yalnızca Claude Code listeleniyor ve kullanıcılar bu uygulamanın erişim seviyesini, örneğin sadece okuma izni gibi, belirleyebiliyor. Bu sayede, Claude üzerinden yürütülen özel sohbetler ile Claude Code'un kod geliştirme bağlamı birbirinden ayrılarak veri sızıntısı riski azaltılıyor.\n\nEk olarak, Anthropic bir bellek dışa aktarım butonu üzerinde çalışıyor. Kullanıcılar, belleklerini ZIP arşivi içinde ayrı ayrı Markdown dosyaları olarak tek tıkla indirebilecek. Şu anki manuel kopyalama ya da hesap veri dışa aktarımlarıyla benzer işlevsellik sunulsa da, bu yeni buton süreci büyük ölçüde basitleştiriyor ve veri taşınabilirliğini artırıyor. Bellek özelliği artık ücretsiz plan kullanıcıları için de aktif hâle getirildi.\n\nİçe aktarma süreci de iyileştirildi; kaydedilen bellek dosyaları, Claude'a doğrudan yüklenebilecek. Bu, kullanıcıların geçmiş bağlamlarını farklı oturumlar arasında sorunsuz bir şekilde taşımasını sağlıyor. Anthropic, bu özelliklerin kesin bir çıkış tarihini açıklamasa da, geliştirme aşamasında oldukları ve yakında kullanılabilir hâle gelmeleri bekleniyor.\n\nŞirket, bu adımları, Claude ekosistemini daha bütünleşik bir ürün yelpazesi hâline getirirken, kullanıcıların kişisel bağlamlarına dair kontrol ve şeffaflığı artırma stratejisinin bir parçası olarak konumlandırıyor. Gelecekte Duet, proaktif asistan ve üçüncü taraf araçların da benzer izin mekanizmalarına dahil edilmesi olası görülüyor.",
+  "onemli_maddeler": [
+    "Claude Settings menüsünde uygulama‑bazlı bellek izinleri (okuma‑yazma, sadece okuma) tanımlanabilecek.",
+    "Bellek dışa aktarım butonu sayesinde tüm bellek tek tıkla ZIP/Markdown formatında indirilebilecek.",
+    "Bellek özelliği ücretsiz plan kullanıcıları için aktif hâle getirildi ve içe aktarım süreci kolaylaştırıldı.",
+    "Şu an sadece Claude Code destekleniyor; Duet ve üçüncü taraf araçların ileride eklenmesi planlanıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Claude'un bellek yönetimindeki bu güncellemeler, veri gizliliği ve kullanıcı kontrolü açısından sektörde önemli bir adım oluşturuyor; özellikle kurumsal ve bireysel kullanıcıların güvenli bir şekilde bağlam paylaşımı yapabilmesi, yapay zeka asistanlarının benimsenmesini hızlandırabilir.",
+  "etiketler": [
+    "Claude",
+    "Bellek",
+    "Gizlilik",
+    "Anthropic",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "Claude",
+    "Claude Code",
+    "Claude Duet"
+  ],
+  "yorum_tr": "Bellek izinleri ve tek tıkla dışa aktarım, kullanıcıların veri üzerindeki hakimiyetini artırarak Claude'un güvenilir bir asistan olarak konumunu güçlendirecek. Geliştiriciler ise daha kontrollü bir ortamda entegrasyon yapabilecek, bu da ekosistemin büyümesini destekleyecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/11/New-session-Claude-11-29-2026_09_39_PM.jpg",
+  "url": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T17:37:19.000Z",
+  "slug": "anthropic-prepares-new-memory-controls-for-claude"
+}

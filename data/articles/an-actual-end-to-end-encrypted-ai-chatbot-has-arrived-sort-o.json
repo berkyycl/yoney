@@ -1,0 +1,48 @@
+{
+  "baslik_tr": "Tam Homomorfik Şifreleme ile End-to-End Şifreli AI Chatbot: Bel-0 Araştırma Önizlemesi",
+  "ozet_tr": "Belfort Labs, tamamen homomorfik şifreleme (FHE) kullanan ilk büyük dil modelini (LLM) tanıttı: Bel-0. Model, kullanıcı sorgularını şifreli hâlde işleyip şifreli yanıt üretebiliyor, ancak bu işlem maliyet ve hız açısından hâlâ çok yüksek. Şirket, bu prototipi üç gün boyunca herkese açık deneme imkanıyla sunarak gizlilik odaklı AI’nın geleceğine bir adım attığını iddia ediyor.",
+  "detayli_icerik_tr": "Belfort Labs, KU Leuven Üniversitesi'nden doğan bir girişim olarak, \"Bel-0\" adlı araştırma önizlemesini yayınladı. Bu prototip, tam homomorfik şifreleme (FHE) sayesinde verileri şifreli hâlde tutarak, bulut sunucularının ne soruyu ne de yanıtı okuyamamasını sağlıyor. Şifreli sorgu alıp şifreli yanıt üretebilme yeteneği, AI hizmetlerinin gizlilik endişelerini kökten değiştirebilecek bir teknik sihir numarası olarak nitelendiriliyor.\n\nAncak FHE'nin işlem yükü çok yüksek. Bel-0, geleneksel bulut‑tabanlı LLM'lere kıyasla yaklaşık 70 kat daha yavaş çalışıyor; yanıt hızı saniyede iki kelime iken tipik bir model 140 kelimeye kadar çıkabiliyor. Aynı zamanda çalıştırma maliyeti de 600 kat daha yüksek. Model, şu anda 8 milyar parametreye sahip; bu, en yeni frontier modellerin yüzlerce milyar ya da trilyon parametresine göre çok daha sınırlı bir kapasite anlamına geliyor.\n\nPrototipin başka sınırlamaları da var. Kullanıcı bağlamını hatırlamıyor, her soruya bağımsız yanıt veriyor ve demo sürümünde şifreleme anahtarları tek bir ortak anahtar üzerinden yönetiliyor; bu da gerçek bir uçtan uca şifreleme garantisi sunmuyor. Testlerde model, örneğin Brooklyn'deki bir lokasyon için öğle yemeği önerisi sorulduğunda New York'taki tüm restoranları listeleyerek hatalı sonuçlar üretiyor.\n\nBelfort, bu ilk adımı gelecekteki iyileştirmeler için bir temel olarak görüyor. Meta'nın açık ağırlıklı Llama 3.1 modelini FHE’ye daha uygun hâle getirmek, özel çipler geliştirmek ve operasyonel maliyetleri düşürmek gibi planları var. Şirket, 2029 yılına kadar bulut‑tabanlı, tam şifreli bir AI hizmetinin yerel GPU kurulumlarından daha ekonomik olacağını öngörüyor. Uzmanlar, şu anki pratikte TEEn (Trusted Execution Environment) tabanlı çözümlerin daha kullanılabilir olduğunu kabul ederken, FHE'nin uzun vadeli gizlilik stratejileri için kritik bir üçüncü yol olduğunu vurguluyor.",
+  "onemli_maddeler": [
+    "Bel-0, tam homomorfik şifreleme (FHE) kullanarak şifreli sorgu ve yanıt üretebilen ilk LLM prototipi.",
+    "Model, geleneksel LLM'lere göre 70 kat yavaş (saniyede 2 kelime) ve çalıştırma maliyeti 600 kat daha yüksek.",
+    "Şu anki demo sürümünde tek bir ortak anahtar kullanılıyor; gerçek uçtan uca şifreleme garantisi yok.",
+    "8 milyar parametreli model, en yeni frontier modellerin çok altında bir kapasiteye sahip ve bağlam takibi yapamıyor.",
+    "Belfort, Llama 3.1 uyarlaması ve özel çip geliştirme ile 2029’da pratik bir çözüm hedefliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Tam homomorfik şifreleme ile çalışan bir LLM'nin ortaya çıkması, AI gizliliği alanında yeni bir teknik yön açıyor; ancak mevcut performans ve maliyet sınırlamaları nedeniyle henüz geniş çaplı kullanım için hazır değil.",
+  "etiketler": [
+    "gizlilik",
+    "tam homomorfik şifreleme",
+    "LLM",
+    "AI güvenliği",
+    "Belfort Labs"
+  ],
+  "anilan_modeller": [
+    "Bel-0",
+    "Llama 3.1",
+    "Claude",
+    "ChatGPT",
+    "Gemini"
+  ],
+  "yorum_tr": "Bel-0, gizlilik odaklı AI çözümlerine yeni bir perspektif getiriyor; geliştiriciler için FHE'nin potansiyelini araştırma fırsatı, kullanıcılar için ise veri sızıntısı riskine karşı uzun vadeli bir güvence vaat ediyor. Ancak şu anki yavaşlık ve maliyet, pratik bir alternatif olabilmesi için önemli mühendislik iyileştirmeleri gerektiriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Bel-0",
+      "benchmark": "kelime üretim hızı",
+      "skor": 2,
+      "birim": "kelime/s",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "kelime üretim hızı",
+      "kaynak_metinden_alinti": "spitting out answers at a rate of about two words a second compared to a typical LLM's roughly 140 words per second"
+    }
+  ],
+  "gorsel_url": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
+  "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T08:00:00.000Z",
+  "slug": "an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-o"
+}

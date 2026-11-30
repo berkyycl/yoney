@@ -1,0 +1,72 @@
+{
+  "baslik_tr": "Mistral, Clipstral adlı Açık Ağırlıklı Çok Modelli Gömme Modelini Yayınladı",
+  "ozet_tr": "Mistral, 1.24 milyar parametreli Clipstral (Mistral Multimodal Embed) modelini açık ağırlıklarla yayınladı. Görüntü, video ve çok dilli metni ortak 1.024‑boyutlu bir gömme uzayına yerleştirerek, 4 Milyar parametreye kadar olan açık‑ağırlıklı modeller arasında en yüksek görüntü ve video retrieval performansını sunuyor.",
+  "detayli_icerik_tr": "Mistral, yeni Clipstral modelini Hugging Face üzerinden Apache 2.0 lisansı altında açık ağırlıklarla sundu. Model, 1,24 Milyar parametreyi 409 M'lik bir vision transformer, 50 M'lik bir spatio‑temporal video kodlayıcı ve 783 M'lik bir metin kodlayıcı arasında dağıtarak, görüntü, video ve çok dilli metni tek bir 1.024‑boyutlu gömme uzayına yerleştiriyor. Görüntüler yerel çözünürlük ve en‑boy oranı korunarak işleniyor, video klipleri 16 kare üzerinden değerlendirilirken, metinler 131 k'lık çok dilli bir tokenizere dayanıyor.\n\nClipstral, özellikle yüksek çözünürlükte doğruluk kaybı yaşayan, metin uzunluğunu 32‑77 tokenle sınırlı tutan ve yalnızca İngilizce destekleyen mevcut açık kodlu kodlayıcıların eksiklerini kapatmayı hedefliyor. Model, 224 pikselden 1.036 piksele kadar çözünürlüklerde tutarlı performans sergiliyor ve XM3600 çok dilli benchmark'ında 59,7 % R@1 skoruyla 4 M parametreye kadar olan tüm modelleri geride bırakıyor. İngilizce dışındaki 35 dildeki performansı ise İngilizce ile neredeyse eşit (59,7 % vs 57,8 %).\n\nMistral, Clipstral'ı 14 açık‑ağırlıklı kodlayıcıyla 37 farklı benchmarkta karşılaştırdı; hiçbir daha küçük model her iki ölçekte de (hız ve skor) üstün çıkamadı. Büyük modeller arasında sadece Qwen3‑VL‑Embedding ve PE‑Core‑G belirli kategorilerde öne çıktı. Tek bir NVIDIA H200 GPU üzerinde yapılan gecikme testlerinde Clipstral, hem hız hem de doğruluk açısından rakiplerinden geride kalmadı. Ortalama görüntü retrieval skoru 80,2 % R@1, uzun metin retrieval skoru ise 71,2 % R@1 olarak raporlandı.\n\nModel, büyük fotoğraf ve video kütüphanelerine sahip geliştiriciler ve şirketler için tasarlandı. Metin‑görüntü, metin‑video arama, sıfır‑şot sınıflandırma ve veri seti temizliği gibi senaryolarda en yakın komşu aramalarıyla çalışıyor. Clipstral, tek bir NVIDIA H100 veya H200 GPU üzerinde çalıştırılabildiği için şirket içi veri merkezlerinde veya VPC'lerde, verinin dışarı çıkamadığı ortamlarda da kullanılabiliyor. Ayrıca Mistral Forge hizmetiyle, müşterilerin kendi alanlarına özgü veri ve terminolojiye göre modelin ince ayarları yapılabiliyor.",
+  "onemli_maddeler": [
+    "1,24 M parametreli açık‑ağırlıklı model, görüntü, video ve çok dilli metni ortak 1.024‑boyutlu gömme uzayına yerleştiriyor.",
+    "XM3600 benchmark'ında 59,7 % R@1 skoruyla 4 M parametreye kadar olan tüm açık‑ağırlıklı modelleri geride bırakıyor.",
+    "Tek NVIDIA H200 GPU üzerinde çalıştırılabiliyor; hem hız hem de doğruluk açısından rakiplerinden üstün.",
+    "Mistral Forge ile müşteriye özel domain‑spesifik ince ayar hizmeti sunuluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık ağırlıklı çok modelli gömme modeli, görüntü ve video retrieval alanında en yüksek performansı sunarak araştırma ve endüstri uygulamalarını genişletiyor.",
+  "etiketler": [
+    "multimodal",
+    "embedding",
+    "open-source",
+    "retrieval",
+    "Mistral"
+  ],
+  "anilan_modeller": [
+    "Clipstral",
+    "Qwen3-VL-Embedding",
+    "PE-Core-G"
+  ],
+  "yorum_tr": "Clipstral, açık‑ağırlıklı topluluğa yüksek doğruluklu çok modelli gömme yeteneği getirerek, özellikle veri gizliliği ve yerel işleme gerektiren şirketler için değerli bir araç haline geliyor. Geliştiriciler, tek GPU ile ölçeklenebilir retrieval çözümleri oluşturabilecek ve Mistral Forge sayesinde alan‑spesifik özelleştirmeler yapabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Clipstral",
+      "benchmark": "XM3600",
+      "skor": 59.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "R@1",
+      "kaynak_metinden_alinti": "On the XM3600 benchmark, with captions in 36 languages, it reaches 59.7 R@1, ahead of every model with up to 4B parameters"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "XM3600 (English)",
+      "skor": 57.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "R@1",
+      "kaynak_metinden_alinti": "its score in the 35 non-English languages matches English (59.7 vs 57.8)"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Image Retrieval",
+      "skor": 80.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "mean R@1",
+      "kaynak_metinden_alinti": "Image retrieval: 80.2 mean R@1, best up to 4B."
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Long-text Retrieval",
+      "skor": 71.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "R@1",
+      "kaynak_metinden_alinti": "Long-text retrieval: 71.2 R@1, best up to 4B."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/11/banner-35.webp",
+  "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T18:29:31.000Z",
+  "slug": "mistral-releases-clipstral-open-multimodal-embedding-model"
+}

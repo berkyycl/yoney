@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "Granite Docling V2: Açık Kaynak Görüntü‑Dil Modelleriyle Uçtan Uca Belge Dönüşümü",
+  "ozet_tr": "IBM Docling ekibi, Granite Docling V2 adıyla iki yeni, kompakt vision‑language modeli (2 B ve 500 M) duyurdu. Modeller, bir sayfayı tek adımda tam yapılandırılmış bir belgeye dönüştürerek tablo, formül, resim ve metin gibi tüm öğelerin konum ve okuma sırasını koruyor. Açık kaynak lisansı ve yüksek doğruluk‑hız dengesi, büyük belge koleksiyonlarının otomatik işlenmesini yeniden şekillendiriyor.",
+  "detayli_icerik_tr": "IBM, SmolDocling ve Granite Docling 258M modellerinin üzerine Granite Docling V2'yi tanıttı. Yeni seride iki model bulunuyor: 2 B parametreli model, on belge dönüşüm benchmark'ında en yüksek doğruluğu sağlarken, 500 M model ise aynı benchmark'larda benzer doğruluk seviyesini koruyup tek bir GPU'da 18.49 sayfa/saniye hızla çalışıyor. Bu sayede yoğun sayfalar, küçük punto ve karmaşık tablolar gibi zorlu içerikler bile hızlı bir şekilde işlenebiliyor.\n\nGranite Docling V2, DocLang adlı açık belge formatını kullanıyor. Bu format, başlık, paragraf, tablo, formül ve görsel gibi her öğenin tipini, sayfadaki konumunu ve okuma sırasını saklayarak çıktının Markdown, HTML veya JSON gibi farklı temsillere dönüştürülmesini kolaylaştırıyor. Kullanıcılar sadece ihtiyaç duydukları kısmı (örneğin sadece tablolar) talep edebiliyor, bu da veri çekme ve RAG (Retrieval‑Augmented Generation) senaryolarında verimliliği artırıyor.\n\nModeller Apache 2.0 lisansı altında yayınlanıyor ve Hugging Face Transformers, vLLM, MLX‑VLM (Apple silicon) ve Docling entegrasyonlarıyla çalışıyor. IBM watsonx platformunda Docling for IBM watsonx ve Docling for IBM watsonx Software üzerinden erişilebilen Flash sürümleri, aynı doğruluğu daha da yüksek hızlarla sunuyor. Geliştiriciler, Granite Docling V2 Playground ve Docling Benchmark Explorer aracılığıyla modelleri test edebiliyor ve teknik raporlarından mimari detayları inceleyebiliyor.\n\nBu duyuru, belge işleme pazarında kapalı ve yüksek maliyetli çözümlere alternatif sunarak, özellikle büyük ölçekli arşivleme, finansal rapor analizi ve akademik yayın tarama gibi alanlarda açık kaynak tabanlı, ölçeklenebilir bir altyapı sağlıyor.",
+  "onemli_maddeler": [
+    "Granite Docling V2, 2 B ve 500 M olmak üzere iki açık kaynak model sunuyor; 2 B model en yüksek doğruluğu, 500 M model ise 18.49 sayfa/saniye hızla yüksek verimliliği sağlıyor.",
+    "DocLang formatı sayesinde belge öğeleri (başlık, tablo, formül vb.) tip ve konum bilgileriyle korunarak Markdown, HTML ve JSON gibi çıktılara kolayca dönüştürülebiliyor.",
+    "Modeller Apache 2.0 lisansı altında, Hugging Face Transformers, vLLM ve MLX‑VLM gibi modern servis katmanlarıyla entegre edilerek IBM watsonx platformunda da kullanılabiliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "IBM, iki yeni açık kaynak modelle belge dönüşümünde doğruluk‑hız dengesini yeniden tanımlıyor; bu, büyük ölçekli belge işleme, RAG ve yapay zeka ajanları için kritik bir altyapı sağlıyor.",
+  "etiketler": [
+    "vision-language",
+    "document-conversion",
+    "open-source",
+    "IBM",
+    "Hugging Face"
+  ],
+  "anilan_modeller": [
+    "Granite Docling V2 2B",
+    "Granite Docling V2 500M"
+  ],
+  "yorum_tr": "Granite Docling V2, yüksek doğruluk ve düşük gecikme gerektiren kurumsal belge iş akışlarını açık kaynakla buluşturarak geliştiricilerin ve işletmelerin maliyetlerini düşürürken entegrasyon esnekliğini artırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Granite Docling V2 500M",
+      "benchmark": "Throughput (pages per second)",
+      "skor": 18.49,
+      "birim": "pages/s",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "single GPU",
+      "kaynak_metinden_alinti": "It looks more closely only at pages that need it, such as dense pages and small print, so it stays fast on everything else. ... 500M model ... at 18.49 pages per second on a single GPU."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T15:10:01.000Z",
+  "slug": "granite-docling-v2-compact-vision-language-models-for-end-to"
+}

@@ -1,0 +1,37 @@
+{
+  "baslik_tr": "Anthropic'in Lattice Tabanlı Şifreleme Araştırması Post‑Kuantum Tehdidi Oluşturabilir",
+  "ozet_tr": "Anthropic'in yeni araştırması, kuantum bilgisayarların hâlâ geliştirilme aşamasında olduğu bir senaryoda, lattice tabanlı şifreleme algoritmalarını hedef alıyor. Bu bulgu, mevcut şifreleme sistemlerini hemen tehlikeye atmasa da, gelecekteki post‑kuantum geçiş planlarını yeniden gözden geçirmemiz gerektiğini gösteriyor.",
+  "detayli_icerik_tr": "Anthropic'in son araştırması, kriptograflar arasında büyük bir merak uyandırdı. Şirketin çalışması, özellikle lattice tabanlı kriptografi sistemlerine odaklanıyor; bu sistemler, kuantum bilgisayarların olası saldırılarına karşı dayanıklı olması beklenen post‑kuantum alternatifleri olarak görülüyor. Araştırmanın detayları hâlâ tam olarak açıklanmasa da, elde edilen bulguların, mevcut şifreleme yol haritasını post‑kuantum senaryosunda yeniden şekillendirebileceği belirtiliyor.\n\nBu gelişme, RSA ya da elliptic curve cryptography (ECC) gibi hâlihazırda yaygın kullanılan şifreleme protokollerine doğrudan bir tehdit oluşturmadığı için, günlük kullanıcıların (ör. Signal mesajları, banka hesapları, kripto cüzdanları) güvenliğini anında etkilemiyor. Ancak, ML‑KEM ve ML‑DSA gibi lattice tabanlı anahtar değişim ve dijital imza mekanizmaları, potansiyel bir kuantum saldırısına karşı savunmasız kalabilir. Uzmanlar, bu tür bir saldırının gerçekleşebilmesi için hâlâ işlevsel bir kuantum bilgisayarın var olması gerektiğini vurguluyor.\n\nKuantum bilgisayarların pratik şifre kırma yeteneğine ulaşması hâlâ belirsiz bir zaman dilimini işaret ediyor; Global Risk Institute'ın 2024 anketine göre, 2035 yılına kadar bu tür bir \"Q‑Day\"in gerçekleşme olasılığı %33 civarında. Bu belirsizlik, bazı güvenlik uzmanlarını \"şimdi toplama, ileride çözme\" stratejileri geliştirmeye itiyor. Anthropic'in bulguları, bu stratejilerin temel varsayımlarını sorgulatarak, post‑kuantum kriptografinin dayanıklılığı üzerine yeni bir uyarı niteliği taşıyor.\n\nAraştırma sonuçları, kriptografların mevcut lattice tabanlı şifreleme çözümlerine alternatif planlar (Plan B, Plan C) geliştirmesini hızlandırabilir. HQC, SPHINCS+ gibi diğer post‑kuantum algoritmalarının da değerlendirilmesi ve standartlaştırma süreçlerinin hızlandırılması bekleniyor. Sonuç olarak, AI'nin matematiksel problemleri çözmedeki başarısı, kriptografi topluluğunu daha esnek ve çok yönlü bir güvenlik yaklaşımına yönlendirebilir.",
+  "onemli_maddeler": [
+    "Anthropic'in araştırması, lattice tabanlı şifreleme sistemlerine (ML‑KEM, ML‑DSA) yönelik potansiyel bir post‑kuantum saldırı senaryosu ortaya koyuyor.",
+    "Araştırma, mevcut RSA ve ECC gibi güncel şifreleme protokollerine doğrudan bir tehdit oluşturmasa da, kuantum bilgisayarların gelecekteki etkileri için şifreleme yol haritasını yeniden değerlendirmeyi zorunlu kılıyor.",
+    "Uzmanlar, kuantum bilgisayarların pratik şifre kırma yeteneğine ulaşmasının 2035 öncesi olasılığının %33 olduğunu belirtiyor; bu da \"harvest now, decrypt later\" stratejilerini tetikleyebilir."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Araştırma, post‑kuantum şifreleme standartlarının güvenliği üzerine yeni bir risk sinyali veriyor ve kriptografi topluluğunun gelecekteki savunma stratejilerini şekillendirebilir.",
+  "etiketler": [
+    "post-quantum",
+    "kriptografi",
+    "AI",
+    "Anthropic",
+    "lattice-cryptography"
+  ],
+  "anilan_modeller": [
+    "ML-KEM",
+    "ML-DSA",
+    "RSA",
+    "ECC",
+    "HQC",
+    "SPHINCS+"
+  ],
+  "yorum_tr": "Bu bulgu, geliştiricileri post‑kuantum geçiş planlarını hızlandırmaya ve alternatif algoritmalara yönelmeye teşvik ederken, kullanıcıların mevcut şifreleme güvenliğinden hemen etkilenmeyeceğini gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
+  "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T18:02:03.000Z",
+  "slug": "relax-anthropic-probably-didn-t-break-encryption-but-it-coul"
+}

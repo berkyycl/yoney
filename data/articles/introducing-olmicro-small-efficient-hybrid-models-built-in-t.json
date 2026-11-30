@@ -1,0 +1,83 @@
+{
+  "baslik_tr": "Olmicro'ı Tanıtıyoruz: Açık Kaynakta Küçük ve Verimli Hibrit Modeller",
+  "ozet_tr": "Allen Institute for AI, 275 M'den 2,7 B parametreye kadar beş farklı boyutta Olmicro model ailesini tamamen açık kaynak olarak yayınladı. Hibrit mimarisi sayesinde 64 K token uzunluğunda bağlamları çok düşük bellek tüketimiyle işleyebilen bu modeller, sınırlı donanımda uzun metinlerle çalışmak isteyen araştırmacılar için yeni bir test ortamı sunuyor.",
+  "detayli_icerik_tr": "Allen Institute for AI (AI2), 30 Kasım 2026 tarihinde Olmicro adlı yeni bir model serisini duyurdu. 275 M, 450 M, 810 M, 1,4 B ve 2,7 B parametreli beş model, aynı üç aşamalı eğitim tarifesiyle eğitildi; toplamda 423 Milyar ile 5,07 Trilyon token arasında değişen veri miktarı kullanıldı. En küçük model bir sekiz‑GPU NVIDIA B300 düğümünde bir gün, en büyük 2,7 B modeli ise 16 düğümde bir hafta içinde tamamlandı. Tüm modeller 64 K token bağlam uzunluğunu destekliyor ve hibrit mimarileri, %80 oranında tekrarlayan Gated DeltaNet katmanlarıyla %20 tam‑dikkat katmanlarını birleştirerek uzun bağlamlarda bellek ihtiyacını önemli ölçüde azaltıyor.\n\nOlmicro'nun hibrit yapısı, sadece beşte bir katmanda büyüyen KV önbelleği gerektirdiği için 65 536 token bağlamda 2,7 B model yalnızca 1,55 GiB bellek tüketiyor; bu, aynı boyuttaki tam‑dikkat modellerinin yaklaşık beşte biri. Ayrıca konumsal kodlamalar (RoPE gibi) kullanılmadığından, bağlam uzunluğunu uzatmak mimaride değişiklik yapmayı gerektirmiyor. Bu tasarım, uzun belgelerle çalışmayı dizüstü bilgisayarlar ve tüketici GPU'ları üzerinde mümkün kılıyor.\n\nPerformans açısından Olmicro, OlmoBaseEval benchmark'inde benzer boyuttaki açık modellerle rekabet ediyor. 2,7 B modeli beş görev kümesinde ortalama 56,5 puan alırken, aynı boyuttaki SmolLM3 3B 56,7 puan elde etmiş. Özellikle jeneratif soru‑cevap (QA) kümesinde 68,6 puanla SmolLM3 3B ve Qwen2.5 3B'yi geride bırakıyor. Uzun‑bağlam görevlerinde HELMET ve RULER testlerinde de çoğu rakibini geçiyor.\n\nOlmicro aynı zamanda düşük maliyetli post‑training deneyleri için de güçlü bir temel sunuyor. RL tabanlı doğrudan eğitimle MATH‑500 doğruluk oranı %77,3'e yükseltilirken, AIME 2026 yarışmasında pass@1 oranı %14,5'e çıktı (RL öncesi %1,5). SFT (denetimli ince ayar) ile aynı model %35 AIME 2026 başarısı elde etti. Bu iyileştirmeler, modellerin sadece birkaç yüz GPU‑saatlik bir işlemle matematiksel akıl yürütme yeteneklerini iki katına çıkarabildiğini gösteriyor.",
+  "onemli_maddeler": [
+    "Olmicro, 275 M‑2,7 B parametre aralığında beş açık kaynak model sunarak araştırmacıların düşük bütçeli deneyler yapmasını sağlıyor.",
+    "Hybrid mimari sayesinde 64 K token bağlamı sadece 1,55 GiB bellekle işleyebiliyor, bu da uzun belgelerle çalışmayı tüketici donanımına getiriyor.",
+    "OlmoBaseEval benchmark'inde Olmicro 2,7 B modeli, benzer boyuttaki modellerle eşdeğer puanlar alırken eğitim token sayısı yarı yarıya az.",
+    "RL ve SFT ile sadece birkaç yüz GPU‑saatlik ek eğitimle matematiksel akıl yürütme performansı %77,3 ve %35 gibi yüksek oranlara ulaşıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Olmicro, açık kaynaklı, uzun‑bağlamlı ve düşük bellek tüketimli modelleriyle akademik ve bağımsız geliştiricilerin büyük ölçekli altyapıya ihtiyaç duymadan ileri araştırma yapmasını mümkün kılıyor; bu da AI araştırma ekosisteminde önemli bir erişim ve inovasyon fırsatı yaratıyor.",
+  "etiketler": [
+    "Olmicro",
+    "Hybrid Model",
+    "Long Context",
+    "Open Source",
+    "AI Research"
+  ],
+  "anilan_modeller": [
+    "Olmicro 275M",
+    "Olmicro 450M",
+    "Olmicro 810M",
+    "Olmicro 1.4B",
+    "Olmicro 2.7B"
+  ],
+  "yorum_tr": "Olmicro, sınırlı donanımda uzun‑bağlamlı görevler ve post‑training araştırmaları için pratik bir platform sunarak hem akademik hem de endüstri topluluklarının model geliştirme süreçlerini hızlandırabilir. Açık veri ve kod paylaşımı, şeffaflık ve tekrarlanabilirlik açısından sektöre olumlu bir ivme kazandırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Olmicro 2.7B",
+      "benchmark": "OlmoBaseEval (genel ortalama)",
+      "skor": 56.5,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Olmicro 2.7B averages 56.5 across OlmoBaseEval’s five task clusters, roughly matching SmolLM3 3B at 56.7 while using less than half the training tokens."
+    },
+    {
+      "model": "Olmicro 2.7B",
+      "benchmark": "OlmoBaseEval – Generative QA cluster",
+      "skor": 68.6,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Olmicro 2.7B scores 68.6, compared with 67.8 for SmolLM3 3B and 64.5 for Qwen2.5 3B."
+    },
+    {
+      "model": "Olmicro 2.7B",
+      "benchmark": "MATH-500 (RL sonrası)",
+      "skor": 77.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "400 training steps",
+      "kaynak_metinden_alinti": "Olmicro 2.7B improved from 37.4% to 77.3% on MATH-500."
+    },
+    {
+      "model": "Olmicro 2.7B",
+      "benchmark": "AIME 2026 pass@1 (RL sonrası)",
+      "skor": 14.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "400 training steps",
+      "kaynak_metinden_alinti": "its pass@1 accuracy on the challenging competition problems in AIME 2026 rose from 1.5% to 14.5%."
+    },
+    {
+      "model": "Olmicro 2.7B",
+      "benchmark": "AIME 2026 pass@1 (SFT sonrası)",
+      "skor": 35,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "supervised fine‑tuning on Dolci 3 Think SFT",
+      "kaynak_metinden_alinti": "Following fine‑tuning, Olmicro 2.7B scores 35% on AIME 2026, approaching the performance of the larger Qwen3.5 4B (38.9%)."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T16:17:39.000Z",
+  "slug": "introducing-olmicro-small-efficient-hybrid-models-built-in-t"
+}

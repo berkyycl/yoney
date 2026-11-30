@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Anthropic, Claude ile Kuantum-Dirençli Şifreleme Üzerinde Potansiyel Bir Açığı Belirledi",
+  "ozet_tr": "Anthropic araştırmacıları, Claude yapay zekâ modelini kullanarak gelecekteki kuantum bilgisayarlara dayanıklı olduğu iddia edilen lattice‑tabanlı şifreleme algoritmalarında bir zayıflık keşfetti. Bu bulgu, ML‑KEM, Falcon ve ML‑DSA gibi post‑quantum standartlarını uzun vadeli güvenlik planlaması açısından yeniden gözden geçirmeye zorlayabilir.",
+  "detayli_icerik_tr": "Kriptografi uzmanı Nadim Kobeissi, Anthropic'in Claude modelini yönlendirerek elde ettiği kriptanaliz sonucunu bu hafta yayınlayacağını duyurdu. Kobeissi, elde edilen bulgunun RSA gibi klasik şifreleme yöntemlerini etkilemediğini ve Bitcoin ya da Ethereum gibi büyük kripto para birimlerini doğrudan tehdit etmediğini belirtti; ancak uzun vadeli kriptografik dayanıklılık açısından önemli olduğunu vurguladı.\n\nAnthropic mühendislerinden Steve Weis, Cryptography Incident Review Group (CIRG) adlı bağımsız bir panelin varlığını paylaştı. CIRG, Stanford, MIT ve Johns Hopkins gibi kurumların temsilcilerinden oluşan 21 uzmandan oluşuyor ve bir kriptografik kırılma durumunda nasıl açıklama yapılacağı, etkilenen taraflarla iletişim ve sistemlerin dayanıklılığının nasıl artırılacağı konularında rehberlik sağlıyor. Grup, henüz resmi bir açıklama yayınlamamış olsa da, yakın gelecekte bir bildiri bekleniyor.\n\nBilgisayar bilimcisi Scott Aaronson da blogunda, AI laboratuvarlarının yakında teorik kriptanaliz alanında bir \"büyük atılım\" duyuracağına dair bilgi sahibi olduğunu belirtti. Aaronson, bu atılımın mevcut sistemleri anında tehlikeye atmayacağını, ancak daha kapsamlı kırılmaların ortaya çıkması durumunda ciddi riskler doğurabileceğini uyardı. Ayrıca, VP ≠ VNP kanıtının P vs. NP probleminin çözümüne doğru bir adım olduğunu da hatırlattı.\n\nBu gelişmeler, post‑quantum şifreleme standartlarının hâlâ tam anlamıyla kanıtlanmadığını ve AI destekli kriptanaliz araçlarının bu alandaki araştırma hızını artırdığını gösteriyor. Uzmanlar, mevcut şifreleme protokollerinin güvenliğini korumak için daha sıkı denetim ve sürekli güncellemeler yapılması gerektiğini vurguluyor.",
+  "onemli_maddeler": [
+    "Anthropic, Claude modelini kullanarak ML‑KEM, Falcon ve ML‑DSA gibi post‑quantum şifreleme algoritmalarında potansiyel bir zayıflık buldu.",
+    "Bulgu, RSA ve mevcut kripto para birimlerini doğrudan etkilemese de uzun vadeli güvenlik planlamasını etkileyebilir.",
+    "Cryptography Incident Review Group (CIRG) gibi bağımsız uzman panelleri, olası kırılmaların duyurulması ve sistemlerin dayanıklılığının artırılması için rehberlik sağlıyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Post‑quantum şifreleme standartları geleceğin güvenli iletişimini temellendiriyor; AI tarafından keşfedilen bir zayıflık, bu standartların yeniden değerlendirilmesini ve daha sıkı güvenlik önlemlerini zorunlu kılabilir.",
+  "etiketler": [
+    "cryptography",
+    "post-quantum",
+    "Claude",
+    "Anthropic",
+    "AI security"
+  ],
+  "anilan_modeller": [
+    "Claude"
+  ],
+  "yorum_tr": "AI destekli kriptanaliz, post‑quantum şifreleme algoritmalarının güvenlik değerlendirmesini hızlandırarak sektörde proaktif bir yaklaşım gerektirecek. Geliştiriciler, yeni bulgulara göre protokollerini güncellerken, kullanıcılar da uzun vadeli veri güvenliği konusunda daha temkinli davranmalı.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+  "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T19:10:31.000Z",
+  "slug": "anthropic-reportedly-used-claude-to-find-a-potential-flaw-in"
+}

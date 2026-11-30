@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "AI’nın Şifreleme Üzerindeki Potansiyel Tehdidi: RSA ve Post‑Kuantum Güvenliğine Yakın Bir Çözüm Mü?",
+  "ozet_tr": "MIT Technology Review, önde gelen yapay zeka laboratuvarları Anthropic ve OpenAI’nin faktörleme problemlerinde çığır açabilecek bir algoritma geliştirdiği iddialarını ele alıyor. Eğer doğruysa, bu gelişme RSA gibi yaygın şifreleme protokollerini sarsabilir ve veri güvenliği, jeopolitik dengeler ve siber savunma stratejileri üzerinde derin etkiler yaratabilir.",
+  "detayli_icerik_tr": "Geçtiğimiz hafta, bilgisayar bilimcisi Scott Aaronson, Anthropic ve OpenAI’nin kriptanalizle ilgili \"bombshell\" bir bulguya sahip olabileceğini \"neredeyse kesin\" olarak duyurdu. Bu iddia, büyük sayıların asal çarpanlarına ayrılması problemini, mevcut en iyi algoritmalarla evrenin yaşı kadar uzun sürecek bir işlemden, polinomiyal zaman içinde çözebilecek bir yöntemle değiştirebilecek bir gelişmeye işaret ediyor. RSA şifrelemesinin temelini oluşturan bu zor problem, eğer çözülebilirse, kamu anahtarı üzerinden şifrelenen mesajların güvenliği ortadan kalkar.\n\nMevcut durumda, 617 basamaklı RSA anahtarlarını kırmak, klasik bilgisayarlarla evrenin yaşı kadar bir sürede mümkün. Ancak, Shor algoritması gibi kuantum tabanlı çözümler hâlâ yeterli donanıma sahip değil. AI'nin bu alanda bir algoritma keşfetmesi, kuantum bilgisayarların gelmesini beklemeden RSA'yı geçersiz kılabilir. Bunun yanı sıra, eliptik eğri kriptografisi ve lattice‑tabanlı post‑kuantum şifreleme sistemlerinin de benzer bir risk altında olabileceği spekülasyonları mevcut.\n\nRöportajda, Anthropic mühendisi Steve Weis'in Claude modelini kullanarak 270 basamaklık bir sayıyı faktörlediği, ancak yeni bir algoritma bulmadığı, sadece hesaplama kapasitesini koordine ettiği belirtiliyor. Google DeepMind araştırmacılarının da insan gözetiminde çalışan AI ajanlarının 1.024‑bit RSA sistemlerinde iki zayıflık bulduğu rapor edilmişti. Bu örnekler, önde gelen laboratuvarların kriptanaliz üzerine ciddi kaynak ayırdığını gösteriyor.\n\nŞu an için somut bir kanıt yok; iddialar hâlâ söylenti aşamasında. AI'nin teorik olarak faktörleme problemini polinomiyal zamana indirgeyen bir algoritma geliştirmesi, pratikte süper bilgisayarlar üzerinde bile binlerce yıl sürebilir. Ayrıca, günümüz internet trafiğinin büyük bir kısmı zaten post‑kuantum anahtar değişimi protokollerine geçiş yaptı ve iMessage, WhatsApp gibi büyük mesajlaşma platformları RSA kullanmıyor. Yine de, eğer bu algoritma gerçekse ve kamuoyuna açıklanırsa, devlet destekli siber saldırıların ve eski şifreli verilerin aniden açığa çıkması gibi senaryolar gündeme gelebilir.",
+  "onemli_maddeler": [
+    "Anthropic ve OpenAI'nin faktörleme problemlerinde çığır açabilecek bir algoritma geliştirdiği iddiası, RSA şifrelemesini doğrudan tehdit ediyor.",
+    "Claude modeli, 270 basamaklık bir sayıyı faktörlemek için hesaplama kapasitesini koordine etmede kullanıldı; yeni bir algoritma bulunmadı ancak AI'nin matematiksel araştırmalardaki rolü artıyor.",
+    "AI'nin polinomiyal zamanlı faktörleme başarısı, kuantum bilgisayarların gelmesini beklemeden post‑kuantum şifreleme sistemlerini de zorlayabilir."
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "AI laboratuvarlarının faktörleme üzerine olası yeni algoritma söylentileri, RSA gibi yaygın şifreleme standartlarını tehdit edebileceği için sektörde büyük ilgi uyandırdı.",
+  "etiketler": [
+    "AI",
+    "şifreleme",
+    "RSA",
+    "kriptanaliz",
+    "post‑kuantum"
+  ],
+  "anilan_modeller": [
+    "Claude"
+  ],
+  "yorum_tr": "Eğer AI gerçekten faktörleme problemini polinomiyal zamanda çözebilecek bir yöntem ortaya koyarsa, şifreleme altyapısının yeniden tasarlanması kaçınılmaz olacak; ancak şu anki kanıt eksikliği, panik yerine temkinli bir izleme yaklaşımını gerektiriyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "source": "MIT Technology Review AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T16:40:30.000Z",
+  "slug": "here-s-what-you-need-to-know-about-ai-s-potential-threat-to"
+}

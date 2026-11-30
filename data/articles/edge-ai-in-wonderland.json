@@ -1,0 +1,64 @@
+{
+  "baslik_tr": "Arm Edge AI Wonderland: Gerçek Zamanlı Çeviri ve TTS Modelleri Cihazda Çalışıyor",
+  "ozet_tr": "Arm AI Portal, açık kaynak modelleriyle cihazda çalışan gerçek zamanlı çeviri ve metin‑konuşma (TTS) deneyimlerini mümkün kılıyor. Qwen3‑TTS 0.6B ve Phonon‑31M gibi modeller, tek bir Arm CPU çekirdeği üzerinde yüzlerce milisaniyelik gecikmeyle çalışıyor ve internet bağlantısı olmadan da akıllı asistan, çeviri ve sesli okuma gibi hizmetler sunuyor.",
+  "detayli_icerik_tr": "Arm Create Shenzhen etkinliğinde Gian Marco Iodice, edge AI’nın güncel durumunu ve Arm AI Portal üzerinden erişilebilen ön‑optimize modelleri tanıttı. Özellikle Qwen3‑TTS 0.6B Base ve Custom Voice modelleri, 10 farklı dilde doğal ses üretimi sağlarken, tek bir Arm CPU çekirdeği ve SME2 (Scalable Matrix Extension 2) desteğiyle Samsung Galaxy S26’da sadece 240 ms gecikme ile gerçek zamanlı çalışıyor.\n\nPhonon‑31M, 31 M parametreli tek‑dil TTS modeli olarak daha hafif bir alternatif sunuyor. Raspberry Pi 5 üzerinde tek çekirdek kullanılarak 128 ms gecikme elde edilmesi, cihazın gerçek zamanlıdan 2,5 kat daha hızlı ses üretmesine olanak tanıyor. Bu performans, ses sentezinin sadece bir parçası; makale, aynı zamanda çok‑aşamalı bir canlı çeviri uygulamasının mimarisini de açıklıyor. Silero VAD, Parakeet TDT 0.6B, Hy‑MT2 1.8B ve son olarak TTS aşaması birleştirilerek, internet bağlantısı gerektirmeyen, otomatik dil algılamalı ve 33 dile çeviri yapabilen bir sistem ortaya kondu.\n\nHy‑MT2 1.8B modeli, 2‑bit kuantizasyon sayesinde sadece 600 MB bellek tüketiyor ve 33 dili destekliyor. Bu, modelin hafifliği ve yüksek doğruluğu sayesinde, akıllı telefonlar, Raspberry Pi gibi düşük kaynaklı cihazlarda bile sorunsuz çalışmasını sağlıyor. Modelin başarısı, kuantizasyonun ağırlık depolama ihtiyacını %16’ya düşürmesiyle mümkün oldu.\n\nArm AI Portal, bu ve benzeri yüzlerce modeli tek bir platformda sunarak geliştiricilerin nesneleri algılamadan (YOLO26n) derinlik tahminine (Depth Anything v3, ZipDepth) ve hatta görüntü oluşturma (FLUX.2 Klein 4B) gibi görevleri birleştirmesine imkan tanıyor. Bu ekosistem, cihazda çalışan asistanlar, akıllı kapı zilleri, robotik sistemler ve offline e‑kitap okuyucular gibi yeni nesil uygulamaların temelini oluşturuyor.",
+  "onemli_maddeler": [
+    "Qwen3‑TTS 0.6B Custom Voice modeli, Samsung Galaxy S26'da tek çekirdek SME2 ile 240 ms gecikme ile gerçek zamanlı ses sentezi sağlıyor.",
+    "Phonon‑31M modeli, Raspberry Pi 5'te tek çekirdek kullanarak 128 ms gecikme ve gerçek zamanlıdan 2,5 kat daha hızlı konuşma üretimi sunuyor.",
+    "Hy‑MT2 1.8B modeli, 2‑bit kuantizasyon sayesinde 600 MB bellekle 33 dili destekleyerek offline çeviri için yüksek doğruluk sağlıyor."
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "Edge AI’nın cihazda yüksek performanslı çalışması, internet bağımlılığını azaltarak yeni nesil offline uygulamaların geliştirilmesini mümkün kılıyor; bu da hem geliştiriciler hem de son kullanıcılar için büyük bir dönüşüm anlamına geliyor.",
+  "etiketler": [
+    "edge AI",
+    "tTS",
+    "gerçek zamanlı çeviri",
+    "Arm",
+    "açık kaynak"
+  ],
+  "anilan_modeller": [
+    "Qwen3-TTS 0.6B Base",
+    "Qwen3-TTS 0.6B Custom Voice",
+    "Phonon-31M",
+    "Silero VAD",
+    "Parakeet TDT 0.6B",
+    "Hy-MT2 1.8B",
+    "YOLO26n",
+    "Depth Anything v3",
+    "ZipDepth",
+    "Nemotron-3 Diarization",
+    "Gemma 4 E2B",
+    "NeuDecide",
+    "FLUX.2 Klein 4B",
+    "Mobile SAM"
+  ],
+  "yorum_tr": "Bu gelişme, edge AI’nın olgunlaşmasıyla birlikte geliştiricilerin internet bağlantısına bağımlı olmadan zengin ses ve çeviri deneyimleri sunmasını sağlıyor. Cihazda çalışan hafif modeller, hem maliyetleri düşürür hem de veri gizliliği açısından avantaj sağlıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen3-TTS 0.6B Custom Voice",
+      "benchmark": "Latency",
+      "skor": 240,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "Samsung Galaxy S26, single Arm CPU core with SME2 acceleration",
+      "kaynak_metinden_alinti": "Qwen3‑TTS 0.6B Custom Voice demonstrates just how far on-device speech synthesis has come, generating expressive speech in real time on premium smartphones like the Samsung Galaxy S26, with a latency of around 240 ms using just a single Arm CPU core with Arm Scalable Matrix Extension 2 (SME2) acceleration."
+    },
+    {
+      "model": "Phonon-31M",
+      "benchmark": "Latency",
+      "skor": 128,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "Raspberry Pi 5, single Arm CPU core",
+      "kaynak_metinden_alinti": "With just 31 million parameters, this incredibly compact, single-language model brings natural speech synthesis to even more resource-constrained devices. For example, on a Raspberry Pi 5, it achieves a latency of approximately 128 ms using a single Arm CPU core, generating speech 2.5× faster than real time."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T11:16:32.000Z",
+  "slug": "edge-ai-in-wonderland"
+}

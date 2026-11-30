@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "AutoFA: Hedefe Yönelik AI İyileştirme İçin Açık Kaynak Araç",
+  "ozet_tr": "NVIDIA, model hatalarını yalnızca toplu skorlarla değil, nedenlerini de ortaya koyan AutoFA adlı açık kaynaklı bir hata analiz kitini duyurdu. Otomatik sınıflandırma ve alt‑yukarı keşif mekanizmalarıyla, modellerin başarısızlıklarını sistematik olarak tanımlayıp izleyebilen bu araç, geliştirme döngülerine doğrudan eyleme geçirilebilir içgörüler sunuyor.",
+  "detayli_icerik_tr": "AutoFA, değerlendirme çalıştırmalarını iki farklı bakış açısıyla inceliyor. Üst‑aşağı bir taksonomi sınıflandırması, önceden tanımlanmış hata modlarını model, harness ya da görev hatası olarak etiketliyor ve kanıtlayıcı izleriyle destekliyor. İkinci aşama ise alt‑yukarı keşif; bir kodlama ajanı izleri analiz ederek yeni hata modlarını tanımlıyor, bunları yeniden kullanılabilir Python dedektörleri olarak kodluyor ve LLM‑tabanlı sınıflandırıcılarla doğruluyor.\n\nBu iki yaklaşım, dört görsel benchmark (BabyVision, ChartMuseum, CharXiv, ChartQA Pro) üzerindeki 4.110 başarısız deneme üzerinde test edildi. Ölçütler arasında kesinlik (precision), kapsama (coverage) ve uyum (adherence) yer alıyor. AutoFA, bu ölçütlerin geometrik ortalamasında BabyVision'da %0.91, ChartQA Pro'da %0.63 gibi rakamlarla baz hat (baseline) modelinin %0.61 ve %0.59 puanlarını geride bıraktı. Toplamda ise iki yöntem %0.75 ortalama puanla eşitlenirken, AutoFA daha yüksek uyum (%0.88) ve daha az yanlış sınıflandırma sağladı.\n\nAutoFA'nın taksonomi sürüm 1'i, önceki geniş kategorileri 13 yeni, daha ince detaylı hata moduna bölerek BabyVision'da %89'luk gözlem hatasını %43 layout, %31 nesne, %11 miktar gibi alt gruplara ayırdı. CharXiv'de ise en yaygın hata miktar (quantity) üzerine odaklanmayı gösterdi ve benchmark'in %11'inde hatalı referans cevapları tespit edildi. Bu sayede geliştiriciler, modelin eksik olduğu spesifik alanlara (ör. abstain öğrenimi, veri çeşitliliği) yönelik hedefli müdahaleler planlayabiliyor.\n\nAraç, kod olarak saklanan dedektörlerin yeniden kullanılabilir olmasını ve farklı model checkpoint'lerinde aynı testlerin tekrarlanabilmesini sağlıyor. Kullanıcılar, CLI üzerinden önceki kütüphaneleri devam ettirebilir, GitHub üzerinden yeni hata modu önerileri sunabilir ve topluluk katkısıyla taksonominin sürekli genişlemesini destekleyebilir. NVIDIA, gelecekte veri ve ödül sinyallerine bağlam, harness‑özel hatalar ve yetenek‑seviye analizleri gibi ek özellikler eklemeyi planlıyor.",
+  "onemli_maddeler": [
+    "AutoFA, model hatalarını sadece skorla değil, nedenleriyle de sınıflandıran açık kaynaklı bir hata analiz aracıdır.",
+    "Taksonomi sürüm 1, 13 yeni hata modunu ekleyerek gözlem hatalarını daha ince alt gruplara ayırdı ve benchmark hatalarını doğrudan ortaya koydu.",
+    "AutoFA, dört benchmarkta baz hat yöntemine kıyasla daha yüksek uyum (%0.88) ve benzer ya da daha iyi geometrik ortalama puanlar elde etti."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Model başarısızlıklarını neden‑bazlı analiz edebilen bir araç, AI geliştirme süreçlerinde hataların hızlı tespiti ve giderilmesini sağlayarak araştırma ve ürün geliştirme maliyetlerini düşürür; bu da sektördeki birçok ekip için kritik bir iyileştirme anlamına gelir.",
+  "etiketler": [
+    "failure analysis",
+    "AutoFA",
+    "NVIDIA",
+    "benchmark",
+    "AI evaluation"
+  ],
+  "anilan_modeller": [
+    "Nemotron 3.5 Super VL",
+    "GLM-5.3",
+    "Kimi K3",
+    "Qwen 3.8"
+  ],
+  "yorum_tr": "AutoFA, model hatalarının kök nedenlerine odaklanarak geliştirme döngülerini hızlandıracak ve topluluk katkısıyla taksonominin sürekli evrimleşmesini sağlayacak; bu da AI araştırma ve ürün ekipleri için daha hedefli iyileştirme stratejileri anlamına geliyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Nemotron 3.5 Super VL",
+      "benchmark": "BabyVision",
+      "skor": 0.91,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "geometric mean of precision, coverage, adherence",
+      "kaynak_metinden_alinti": "AutoFA leads on every benchmark, from 0.91 against 0.61 on BabyVision"
+    },
+    {
+      "model": "Nemotron 3.5 Super VL",
+      "benchmark": "ChartQA Pro",
+      "skor": 0.63,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "geometric mean of precision, coverage, adherence",
+      "kaynak_metinden_alinti": "AutoFA leads on every benchmark, from ... 0.63 against 0.59 on ChartQA Pro"
+    },
+    {
+      "model": "Nemotron 3.5 Super VL",
+      "benchmark": "Pooled four benchmarks",
+      "skor": 0.75,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "geometric mean of precision, coverage, adherence",
+      "kaynak_metinden_alinti": "a single combined run over the same 4,110 failed attempts. there the two tie on the geometric mean (0.75)"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T13:56:10.000Z",
+  "slug": "autofa-towards-targeted-ai-improvement"
+}

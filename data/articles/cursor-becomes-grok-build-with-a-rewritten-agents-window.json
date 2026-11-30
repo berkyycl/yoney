@@ -1,0 +1,36 @@
+{
+  "baslik_tr": "Cursor, Grok Build olarak yeniden markalaştı ve Agents Window tamamen yeniden yazıldı",
+  "ozet_tr": "SpaceXSI, Cursor'ı Grok Build adı altında birleştirerek tüm AI kodlama ürünlerini tek bir marka altında topladı. Yeni Grok Build masaüstü uygulaması, yeniden yazılmış Agents Window sayesinde 3‑10 kat daha hızlı ve daha az bellek tüketiyor. Yenilikler arasında çoklu ajan desteği, SDK, bulut ve yerel çalıştırma seçenekleri ve geniş model entegrasyonları bulunuyor.",
+  "detayli_icerik_tr": "SpaceXSI, Ağustos ayında Cursor'ı satın almasının ardından ürün ailesini Grok Build adı altında birleştirdi. Cursor masaüstü uygulaması artık Grok Build masaüstü uygulaması olarak yeniden adlandırıldı ve mevcut Grok Build TUI, bu yeni platformun terminal bileşeni olarak hizmet vermeye devam ediyor. IDE, ajan oturumları ve üçüncü taraf modelleri aynı şekilde çalışmaya devam ederken, marka değişikliği kullanıcı deneyimini etkilemeyecek şekilde tasarlandı.\n\nEn büyük teknik değişiklik, Agents Window'un sıfırdan yeniden yazılmasıdır. Yeni pencere, önceki sürüme kıyasla 3 kat daha duyarlı, 3‑10 kat daha hızlı yükleniyor ve bellek tüketimi önemli ölçüde azaldı. Ağır işlemler ayrı işçi iş parçacıklarına taşındı ve pencere artık VS Code iç yapısına bağlı değil; bu sayede aynı anda onlarca hatta yüzlerce ajanı paralel yönetebiliyor. Web tabanlı Grok Build da aynı altyapıyı kullanıyor ve yeni Agents Window açık beta aşamasında, önümüzdeki haftalarda daha geniş bir kullanıcı kitlesine sunulacak.\n\nYeni özellikler arasında çok oyunculu Projects, paylaşımlı bağlamda ajanlarla ortak çalışma, ve URL üzerinden dağıtılabilen Apps yer alıyor. Geliştiriciler, Agents SDK sayesinde kendi ajanlarını ve uygulamalarını Grok Build üzerine inşa edebiliyor; bu ajanlar yerel makinelerde ya da bulut VM'lerinde çalıştırılabiliyor ve SSH üzerinden laptop kapalıyken bile devam edebiliyor. TUI, Anthropic, Google ve açık kaynak model sağlayıcılarından gelen modelleri destekliyor, kod modu ve yüzlerce paralel ajanı yöneten iş akışları sunuyor. Bellek özelliği ajanların geçmiş oturumlardan öğrenmesini ve bilgiyi taşımasını sağlarken, doğrudan ajan‑ajan mesajlaşması da mümkün.\n\nUzaktan kontrol özelliği, geliştiricilerin Grok Build mobil uygulaması üzerinden laptop oturumlarını yönlendirmesine izin veriyor; komutlar hâlâ yerel olarak çalışıyor. /import-claude komutu Claude Code ayarlarını, izinleri, ortam değişkenlerini ve sunucu bağlantılarını getirirken, /resume-claude ve /resume-codex komutları önceki oturumları devam ettiriyor. Şirket, tüm ürünlerini Grok markası altında toplama stratejisini sürdürerek, 2027'de 10 GW üzerindeki hesaplama kapasitesini ve uzay tabanlı Starmind uydusunu devreye almayı planlıyor; bu altyapının daha akıllı modeller ve daha yetenekli ajanlar için temel oluşturması bekleniyor.",
+  "onemli_maddeler": [
+    "Cursor, Grok Build adı altında yeniden markalaştı",
+    "Agents Window tamamen yeniden yazılarak 3‑10 kat daha hızlı ve daha az bellek tüketiyor",
+    "Çoklu ajan yönetimi, SDK ve bulut/yerel çalışma seçenekleri eklendi",
+    "Yeni Projects ve Apps özellikleriyle ekip içi işbirliği ve dağıtım kolaylaştı"
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Ürün adı değişikliği ve büyük performans iyileştirmeleri, AI kodlama ekosisteminde rekabeti etkileyerek geliştiricilerin tercihlerini şekillendirebilir; aynı zamanda yeni SDK ve çoklu ajan desteği, platformun genişletilebilirliğini artırıyor.",
+  "etiketler": [
+    "Grok Build",
+    "Cursor",
+    "AI coding",
+    "Agents Window",
+    "SpaceXSI"
+  ],
+  "anilan_modeller": [
+    "Claude",
+    "GPT",
+    "Gemini",
+    "Anthropic"
+  ],
+  "yorum_tr": "Grok Build'in bu kapsamlı güncellemesi, geliştiricilere daha hızlı ve ölçeklenebilir bir kodlama ortamı sunarak üretkenliği artırabilir. SDK ve çoklu ajan desteği, ekosistemin üçüncü taraf entegrasyonlarını ve özelleştirmesini teşvik edecektir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/11/banner-36.webp",
+  "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T21:18:58.000Z",
+  "slug": "cursor-becomes-grok-build-with-a-rewritten-agents-window"
+}

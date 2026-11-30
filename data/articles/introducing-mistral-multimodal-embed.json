@@ -1,0 +1,93 @@
+{
+  "baslik_tr": "Mistral Multimodal Embed (Clipstral) 1.2B Parametreli Açık Ağırlıklı Çok Modelli Gömme Modeli Yayınlandı",
+  "ozet_tr": "Mistral AI, 1,2 milyar parametreli açık ağırlıklı Clipstral modelini duyurdu. Görüntü, video ve çok dilli metni tek bir gömme uzayına taşıyan model, sıfır‑shot geri getirme ve sınıflandırma görevlerinde 4 B parametreye kadar çıkan rakiplerini geride bıraktı. Ağırlıklar ve kodlar Hugging Face üzerinden Apache 2.0 lisansı ile sunuluyor.",
+  "detayli_icerik_tr": "Mistral Multimodal Embed, ya da Clipstral, 1,24 B parametreli bir mimariye sahip: 409 M'lik bir vision transformer, 50 M'lik bir spatio‑temporal video kodlayıcı ve 783 M'lik bir metin kodlayıcı. Model, görüntü ve video kliplerini orijinal çözünürlük ve en‑boy oranı ile işlerken, metin girdileri için uzunluk sınırı koymuyor ve 36 dili kapsayan çok dilli bir kodlayıcı sunuyor. Bu tasarım, gerçek dünya veri setlerinde yüksek çözünürlük, farklı en‑boy oranları ve uzun açıklamalarla karşılaşıldığında bile doğruluk kaybı yaşamadan çalışmasını sağlıyor.\n\nClipstral, 14 açık‑ağırlıklı kodlayıcıyı 37 farklı benchmarkta (görüntü/video geri getirme, sınıflandırma, uzun‑bağlam ve çok‑dilli geri getirme) karşılaştırdı. Ortalama R@1 (recall@1) ve top‑1 doğruluk açısından, 4 B parametreye kadar çıkan modellerden daha yüksek puanlar elde etti. Örneğin, genel‑amaçlı talimatlarla yapılan görüntü geri getirmede %80,2 R@1, görüntü sınıflandırmasında %79,2 top‑1, video geri getirmede %64,0 R@1 ve video sınıflandırmasında %57,0 top‑1 puanları aldı. Uzun‑bağlam geri getirme testlerinde %71,2 R@1, XM3600 çok‑dilli görüntü‑metin geri getirme benchmarkunda ise %59,7 R@1 elde etti.\n\nPerformansın yanı sıra Clipstral, tek bir NVIDIA H200 GPU üzerinde bfloat16 ve torch.compile ile 448 px giriş boyutunda hem hız hem de doğruluk açısından Pareto öncüsü konumda. Modelin batch‑1 kodlama gecikmesi, aynı anda daha yüksek puanlar alan tek model olarak öne çıkıyor. Açık‑ağırlıklı olması, araştırmacıların ve geliştiricilerin modeli kendi altyapılarına entegre etmelerini, özelleştirmelerini ve gerçek zamanlı arama, sınıflandırma ve veri kümesi kürasyonu gibi uygulamalarda düşük gecikmeli bir şekilde kullanmalarını mümkün kılıyor.\n\nMistral, model ağırlıklarını ve inference kodunu Hugging Face üzerinden Apache 2.0 lisansı ile yayınlayarak topluluğa tam erişim sağladı. Bu adım, özellikle açık‑ağırlıklı çok‑modelli gömme çözümlerinin eksikliğini gideriyor ve araştırmacıların, start‑upların ve büyük teknoloji firmalarının daha verimli multimodal arama sistemleri geliştirmesine olanak tanıyor.",
+  "onemli_maddeler": [
+    "1,2 B parametreli açık‑ağırlıklı model, görüntü, video ve çok dilli metni tek bir gömme uzayına birleştiriyor.",
+    "Yerel çözünürlükte ve sınırsız metin uzunluğunda yüksek doğruluk sağlarken, 36 dili kapsayan çok‑dilli kodlayıcı sunuyor.",
+    "37 benchmarkta 4 B parametreye kadar çıkan modelleri geride bırakarak en yüksek R@1 ve top‑1 puanlarını elde etti.",
+    "Hugging Face üzerinden Apache 2.0 lisansı ile ağırlıklar ve inference kodu açıkça sunuldu.",
+    "NVIDIA H200 GPU üzerinde bfloat16 ve torch.compile ile hem hız hem de doğruluk açısından Pareto öncüsü konumda."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık‑ağırlıklı, çok‑modelli bir gömme modeli olarak Clipstral, sıfır‑shot geri getirme ve sınıflandırma görevlerinde daha büyük kapalı modelleri geride bırakarak sektörde yeni bir performans standardı belirliyor ve araştırma‑geliştirme ekosistemine geniş erişim sağlıyor.",
+  "etiketler": [
+    "multimodal",
+    "embedding",
+    "retrieval",
+    "open-weight",
+    "Mistral AI"
+  ],
+  "anilan_modeller": [
+    "Qwen3-VL-Embedding",
+    "MetaCLIP",
+    "PE-Core-G",
+    "EmbeddingGemma",
+    "SigLIP2-g"
+  ],
+  "yorum_tr": "Clipstral, açık‑ağırlıklı çok‑modelli gömme alanında bir dönüm noktası olarak, geliştiricilerin yüksek doğruluklu arama ve sınıflandırma sistemlerini düşük maliyetle inşa etmelerini mümkün kılıyor. Özellikle uzun‑bağlam ve çok‑dilli senaryolarda sağladığı üstün performans, global ölçekli veri yönetimi ve içerik keşfi uygulamalarını hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Clipstral",
+      "benchmark": "Image Retrieval (General-purpose instructions) – mean R@1",
+      "skor": 80.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "General-purpose instructions",
+      "kaynak_metinden_alinti": "General-purpose instructions 80.2% for Clipstral"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Image Classification – top-1 accuracy",
+      "skor": 79.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Image classification ... Clipstral · 1.24B ... 79.2%"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Video Retrieval – mean R@1",
+      "skor": 64,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Video retrieval ... Clipstral · 1.24B ... 64.0%"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Video Classification – top-1 accuracy",
+      "skor": 57,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Video classification ... Clipstral · 1.24B ... 57.0%"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Long-context Retrieval – mean R@1",
+      "skor": 71.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Long-context retrieval Mean R@1 ... Clipstral · 1.24B ... 71.2%"
+    },
+    {
+      "model": "Clipstral",
+      "benchmark": "Multilingual Retrieval XM3600 – mean R@1",
+      "skor": 59.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "XM3600",
+      "kaynak_metinden_alinti": "XM3600 image–text retrieval · R@1 (%), mean of both directions ... Clipstral · 1.24B ... 59.7"
+    }
+  ],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/Social%20-%20Clipstral.png",
+  "url": "https://mistral.ai/news/mistral-multimodal-embed",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T12:00:18.000Z",
+  "slug": "introducing-mistral-multimodal-embed"
+}

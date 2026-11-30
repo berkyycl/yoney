@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Google Antigravity’da Yeni Ajan Özellikleri: Orchestrator, /swarm ve Remote Agents",
+  "ozet_tr": "Google Antigravity, Gemini 4 ailesinin Neon, Carbon ve Hydrogen modellerini dinamik olarak yöneten Orchestrator, paralel görevleri koordine eden /swarm ve bulut tabanlı Remote Agents gibi yeni ajan özellikleriyle geliştirildi. Bu yenilikler, uzun vadeli kodlama, test ve dağıtım süreçlerini tek bir ortamda otomatikleştirerek geliştiricilerin görev seviyesinde düşünmesini sağlıyor.",
+  "detayli_icerik_tr": "Google Antigravity ekibi, Gemini 4 Neon, Carbon ve Hydrogen modellerini bir araya getiren yeni ajan tabanlı özellikleri duyurdu. Orchestrator, bir görev içinde Carbon'un mimari planlamasını ve doğrulamasını, Hydrogen'ın hızlı kod üretimini ve test çalıştırmalarını dinamik olarak değiştirerek, tek bir oturumda model geçişi yapıyor. Terminal‑Bench 4.0 testlerinde Orchestrator, Carbon'un başarı oranına yakın bir performans sergilerken görevleri %19 daha hızlı tamamladı ve %24 daha az kota kullandı.\n\n/swarm ise izole çalışma alanlarında paralel ajanları koordine ederek büyük ölçekli kod tabanı geçişlerini çakışmasız yürütüyor. Verifier ajanları kod değişikliklerini test edip farkları sorgularken, Carbon mimari liderliği üstleniyor, daha hızlı modeller rutin düzenlemeleri yapıyor. Remote Agents ise bulut sanal makinelerinde bağımsız olarak çalışarak geliştiricilerin uzun süren refaktörleme veya özellik ekleme görevlerini laptoplarından ayrılarak izlemelerine olanak tanıyor.\n\nYeni Plugin Marketplace, 50'den fazla geliştirici aracı, bulut hizmeti ve MCP sunucusuyla entegrasyon sağlayarak ajanların bağlamı doğrudan çekmesini mümkün kılıyor. Bu ortamda kod tabanlarının ajanlar için test edilebilir ve yeniden düzenlenebilir olması kritik; hızlı, deterministik testler, temiz derleyici ve lint sinyalleri, izole test ortamları ve yeniden kullanılabilir beceriler, ajanların kendi kendine doğrulama yapmasını büyük ölçüde artırıyor. Google içindeki 100.000'den fazla geliştiricinin günlük kullanımından elde edilen geri bildirimler, Swarm UI, Orchestrator'un çift yönlü yeniden planlaması ve Hydrogen'ın düşünme seviyesi ayarları gibi özelliklerin şekillenmesinde belirleyici oldu.\n\nVarun Mohan, bu araçların geliştiricileri tekrarlayan boilerplate işlerinden kurtararak yaratıcı tasarım, mimari kararlar ve ürün yargısına daha fazla odaklanmalarını sağlayacağını vurguluyor. Ajan‑ilk yaklaşımla, fikir ile üretime geçiş süresi kısalıyor ve daha karmaşık, üretim‑hazır sistemler inşa etme kapasitesi artıyor.",
+  "onemli_maddeler": [
+    "Orchestrator, Carbon ve Hydrogen modelleri arasında dinamik geçiş yaparak görevleri %19 daha hızlı ve %24 daha az kota tüketerek tamamlıyor.",
+    "/swarm, paralel ajanları izole çalışma alanlarında koordine ederek büyük ölçekli kod tabanı değişikliklerinde çakışmayı önlüyor.",
+    "Remote Agents, bulut VM'lerinde bağımsız çalışarak uzun süren refaktörleme ve özellik geliştirme süreçlerini asenkron izlemeye imkan tanıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Google Antigravity’ye eklenen çok‑modelli orkestrasyon ve paralel ajan özellikleri, yazılım geliştirme süreçlerini otomatikleştirerek büyük ölçekli kod tabanlarında verimliliği artırıyor ve sektördeki AI‑destekli geliştirme araçlarının sınırlarını genişletiyor.",
+  "etiketler": [
+    "Google Antigravity",
+    "Gemini 4",
+    "AI agents",
+    "software engineering",
+    "devtools"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Neon",
+    "Gemini 4 Carbon",
+    "Gemini 4 Hydrogen"
+  ],
+  "yorum_tr": "Bu güncellemeler, geliştiricilerin uzun vadeli ve karmaşık görevleri insan müdahalesi olmadan yürütmesini mümkün kılarak üretkenliği artırırken, kod kalitesini korumak için test ve doğrulama altyapısının da güçlenmesini gerektiriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Orchestrator (Google Antigravity)",
+      "benchmark": "Terminal-Bench 4.0",
+      "skor": 19,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "speed improvement",
+      "kaynak_metinden_alinti": "On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T17:00:00.000Z",
+  "slug": "how-agents-are-reshaping-software-engineering"
+}
