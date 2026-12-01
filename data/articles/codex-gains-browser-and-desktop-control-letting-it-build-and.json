@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI Codex, tarayıcı ve masaüstü kontrolü kazanarak web uygulamalarını otonom şekilde oluşturup test edebiliyor",
+  "ozet_tr": "OpenAI, kodlama ajanı Codex'e tarayıcı ve masaüstü erişimi eklediğini duyurdu. Bu sayede Codex, bulut ortamında web uygulamalarını sıfırdan inşa edip gerçek zamanlı test edebiliyor ve görevler, cihaz kapalıyken bile çalışmaya devam ediyor.",
+  "detayli_icerik_tr": "OpenAI, Codex Cloud içinde çalışan Codex kodlama ajanına tarayıcı ve masaüstü kontrolü sağladı. Kullanıcılar, bir sanal makinede çalışan görevlerin laptoplarını kapattıktan sonra bile devam etmesini izleyebiliyor, gerçek zamanlı olarak kodun nasıl çalıştığını görebiliyor ve tamamlanan web uygulamasını özel bir ön izleme bağlantısı üzerinden test edebiliyor. Ayrıca, geliştiriciler SSH aracılığıyla doğrudan VM'e bağlanarak daha derin bir inceleme yapabiliyor.\n\nCodex'in yeni yetenekleri bir demo videosunda sergilendi; ajan, 2D bir dövüş oyunu oluşturdu ve bu oyunu mobil formatta tarayıcıda çalıştırdı. Bir diğer senaryo ise destek taleplerinde kullanılması; müşteri tarafından sağlanan yapı ve yeniden üretim adımlarıyla Codex, hatayı tarayıcı ve masaüstü ortamında teşhis ederek çözüm öneriyor. Pro ve Business aboneleri, bir kod deposu olmadan da standart bir ortamı web ya da masaüstü uygulaması üzerinden hızlıca başlatabiliyor.\n\nBu özellikler, DevDay etkinliğinde tanıtılan yeniden kullanılabilir bulut ortamlarının bir uzantısı olarak geldi. O zamandan beri Codex Cloud, GitLab ve GitHub Enterprise Cloud depolarını, Tailscale üzerinden iç veri tabanlarına erişimi ve OIDC ile kısa ömürlü kimlik bilgilerini destekleyecek şekilde genişletildi. Ancak, tarayıcı ve masaüstü erişimi her bulut görevinde sunulmuyor; belirli güvenlik ve kaynak kısıtlamaları kapsamında seçilen görevlerde aktif.\n\nYerel makinelerde Codex'in bilgisayar kullanımını desteklediği Nisan ayından bu yana, OpenAI bu yetenekleri bulut ortamına taşıyarak geliştiricilerin daha bağımsız ve otomatik test süreçleri yürütmesini hedefliyor. Bu adım, kodlama asistanlarının sadece kod üretmekle kalmayıp, tam bir geliştirme ve test döngüsünü yönetebilecek seviyeye gelmesinin işareti olarak görülüyor.",
+  "onemli_maddeler": [
+    "Codex artık tarayıcı ve masaüstü kontrolüne sahip, böylece web uygulamalarını otomatik olarak oluşturup test edebiliyor.",
+    "Görevler, kullanıcı cihazı kapalıyken bile OpenAI sanal makinesinde çalışmaya devam ediyor ve gerçek zamanlı izlenebiliyor.",
+    "Pro ve Business müşterileri, kod deposu olmadan da standart bir geliştirme ortamı başlatabiliyor.",
+    "Codex Cloud, GitLab, GitHub Enterprise Cloud, Tailscale ve OIDC entegrasyonlarıyla kapsamını genişletti."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Codex'in tarayıcı ve masaüstü kontrolü kazanması, kodlama asistanlarının geliştirme ve test süreçlerini tam otomasyona taşıyarak üretkenliği artırması bakımından kritik bir güncellemedir.",
+  "etiketler": [
+    "Codex",
+    "OpenAI",
+    "bulut",
+    "otomasyon",
+    "yazılım geliştirme"
+  ],
+  "anilan_modeller": [
+    "Codex"
+  ],
+  "yorum_tr": "Bu güncelleme, geliştiricilerin kod üretiminden test aşamasına kadar tek bir AI ajanı üzerinden geçiş yapabilmesini sağlayarak iş akışlarını sadeleştiriyor ve hata ayıklama sürecini hızlandırıyor. Ancak, tarayıcı ve masaüstü erişiminin sınırlı görevlerde sunulması, güvenlik ve kaynak yönetimi açısından dikkatli bir denge gerektirecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
+  "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T12:28:12.000Z",
+  "slug": "codex-gains-browser-and-desktop-control-letting-it-build-and"
+}

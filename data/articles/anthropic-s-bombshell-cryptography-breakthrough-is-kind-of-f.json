@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Anthropic, Lattice Kriptografisinde Yeni Bir Algoritma Geliştirdi",
+  "ozet_tr": "Anthropic, post‑kuantum kriptografinin temelini oluşturan ML‑KEM ve ML‑DSA standartlarını hedef alan bir algoritma geliştirdiğini duyurdu. Algoritma, çok büyük anahtar boyutları için mevcut en iyi saldırı yöntemlerinden daha hızlı sonuçlar veriyor, ancak hâlâ pratik bir tehdit oluşturmadığı vurgulandı.",
+  "detayli_icerik_tr": "Anthropic, yüksek boyutlu ızgara (lattice) yapılarının içinde saklanan gizli anahtarları hedef alan yeni bir kriptanaliz algoritması ortaya koydu. Bu algoritma, iki NIST onaylı post‑kuantum standartı olan ML‑KEM ve ML‑DSA’nın temel matematiksel problemlerini, özellikle çok büyük anahtar uzunlukları için, daha önce bilinen yöntemlerden daha hızlı çözebiliyor. Şirket, bu sonucun günümüzün RSA ya da elliptic‑curve tabanlı sistemlerine doğrudan bir risk oluşturmadığını, ancak yapılandırılmış ızgaraların uzun vadeli güvenilirliği konusunda bir uyarı niteliği taşıdığını belirtti.\n\nBu bulgu, yeni bir Kriptografi Olay İnceleme Grubu (CIRG) tarafından da değerlendirildi. Grup, Anthropic'in algoritmasının mevcut en iyi saldırıların çok ötesinde bir ölçeğe sahip olduğunu, ancak bu ölçeğin galaktik düzeyde olduğunu ve büyük ölçekli kuantum bilgisayarları gerektirdiğini ifade etti. Kuantum bilgisayarların hâlâ basit algoritmaları çalıştırma aşamasında olduğu göz önüne alındığında, bu gelişmenin yakın vadede gerçek bir güvenlik açığı yaratmadığı vurgulandı.\n\nPost‑kuantum kriptografi topluluğu ise bu gelişmeyi iki yönlü bir fırsat olarak görüyor. Bir yandan, AI destekli kriptanalizin ne kadar hızlı ilerleyebileceğinin bir göstergesi; diğer yandan, mevcut standartların hâlâ geçerli olduğunu ve geçiş sürecinin hızlandırılması gerektiğini hatırlatıyor. PQShield kurucusu Ali El Kaafarani, \"Bu araştırma teorik açıdan önemli, fakat pratikte mevcut NIST standartlarını tehlikeye atmaz\" diyerek, organizasyonların post‑kuantum geçişine ara vermemesi gerektiğini savundu.\n\nSonuç olarak, Anthropic'in bulgusu, kriptografi alanında AI'nın potansiyelini ortaya koyarken, aynı zamanda güvenlik uzmanlarını yapılandırılmış ızgara temelli sistemlerin uzun vadeli dayanıklılığını yeniden gözden geçirmeye itiyor. Ancak şu anki teknoloji seviyesinde, bu saldırının gerçekleşmesi için gereken kuantum kaynakları evrenin enerjisini aşacak düzeyde, bu da endişeyi pratikten uzak tutuyor.",
+  "onemli_maddeler": [
+    "Anthropic, ML‑KEM ve ML‑DSA standartlarını hedef alan yeni bir lattice‑tabanlı saldırı algoritması geliştirdi.",
+    "Algoritma, çok büyük anahtar boyutları için mevcut en iyi yöntemlerden daha hızlı çalışıyor, ancak hâlâ galaktik ölçekli kuantum bilgisayarlar gerektiriyor.",
+    "CIRG, bu saldırının pratikte uygulanabilir olmadığını, ancak gelecekte iyileştirmelerle riskin artabileceğini belirtti."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Post‑kuantum kriptografi standartlarını etkileyebilecek teorik bir ilerleme, ancak pratikte hâlâ çok uzak bir tehdit oluşturuyor.",
+  "etiketler": [
+    "lattice cryptography",
+    "post-quantum",
+    "Anthropic",
+    "quantum computing",
+    "AI security"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Bu bulgu, AI destekli kriptanalizin sınırlarını genişletirken, mevcut post‑kuantum geçiş planlarını hızlandırma ihtiyacını da pekiştiriyor. Geliştiriciler, yeni algoritmanın teorik etkilerini izlerken, kullanıcılar hâlâ RSA ve ECC gibi klasik sistemlerin kuantum riskine odaklanmalı.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "source": "MIT Technology Review AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T10:25:16.000Z",
+  "slug": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f"
+}

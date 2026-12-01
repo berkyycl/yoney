@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI, Anthropic'in Modeli Tarafından Bulunan Lattice Şifreleme Açığına Uyarıyor: İnternet 'Erime' Riski",
+  "ozet_tr": "Anthropic'in henüz yayınlanmamış Claude modelleri, yapılandırılmış lattice kriptografisinde 14 yıllık bir matematik problemini çözerek yeni bir saldırı yöntemi ortaya koydu. OpenAI, bu tür AI destekli şifre kırma araştırmalarının internetin temel güvenliğini tehlikeye atabileceği uyarısında bulunarak iç politikalarını sıkılaştırdı.",
+  "detayli_icerik_tr": "Anthropic, iç geliştirme sürecinde kullandığı henüz yayınlanmamış Claude modelleriyle, yapılandırılmış lattice kriptografisinin temel varsayımlarını sarsan bir saldırı tekniği keşfetti. Şirket, dört ilgili araştırma makalesini GitHub üzerinden paylaştı ve bu yöntemle 14 yıllık bir matematik problemini teorik olarak daha hızlı çözebildiklerini belirtti. Ancak saldırının pratikte etkili olabilmesi için hâlâ var olmayan büyük ölçekli bir kuantum bilgisayarına ve çok büyük anahtar boyutlarına ihtiyaç duyuluyor; bu yüzden mevcut internet hizmetleri için acil bir tehdit oluşturmadığı vurgulandı.\n\nOpenAI ise bu gelişmeyi yakından izleyerek, araştırma şefi Mark Chen'in Kasım ayı içinde çalışanlara lattice problemlerine AI modelleriyle müdahale etmeyi durdurma talimatı verdiğini duyurdu. Chen, potansiyel bir şifreleme kırılmasının \"internetin erimesine\" yol açabileceğini ve bu riskin yazılım hatalarından daha ciddi olabileceğini belirtti. Şirket, AI tabanlı kriptografi araştırmalarını \"gerektiğinde bilinen\" (need‑to‑know) bir çerçeveye alarak, savunma tarafının potansiyel açıkları önceden öğrenmesini sağlamak istiyor.\n\nBu bulgu, NIST'in yeni post‑kuantum standartları olan ML‑KEM ve ML‑DSA gibi yapılandırılmış lattice tabanlı şifreleme algoritmalarının uzun vadeli güvenilirliğine dair endişeleri artırıyor. Anthropic ve bağımsız Cryptography Incident Review Group (CIRG), mevcut standartların hâlâ geçerli olduğunu ve gecikmenin eski, daha kırılgan yöntemlere yöneltilmesi riskini artırdığını vurguluyor. Uzmanlar, bu tür teorik atakların ardından hibrit tasarımların ve modüler kriptografi altyapılarının geliştirilmesinin önemine dikkat çekiyor.\n\nÖte yandan, Anthropic'in diğer üç yayınladığı makale, yapılandırılmamış lattice yaklaşımlarının güvenliğini pekiştiriyor ve bu yöntemlerin daha yavaş ama daha dar bir saldırı yüzeyi sunduğunu gösteriyor. Bu durum, kriptografi topluluğunun hem yapılandırılmış hem de yapılandırılmamış lattice çözümlerini bir arada kullanarak esnek ve güncellenebilir güvenlik sistemleri inşa etme yönündeki çabalarını destekliyor.",
+  "onemli_maddeler": [
+    "Anthropic'in Claude modelleri, yapılandırılmış lattice kriptografisinde 14 yıllık bir problemi teorik olarak daha hızlı çözebilen yeni bir saldırı yöntemi buldu.",
+    "Saldırı, mevcut anahtar boyutlarında ve hâlihazırda var olmayan büyük kuantum bilgisayarlarıyla çalışmadığı için pratikte bir tehdit oluşturmuyor.",
+    "OpenAI, AI destekli şifre kırma araştırmalarının internet güvenliğini tehlikeye atabileceği uyarısıyla iç politikalarını sıkılaştırdı."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "AI modellerinin kriptografi üzerindeki potansiyel etkisi, post‑kuantum güvenlik standartlarını doğrudan etkileyebileceği için sektörde kritik bir gelişme olarak değerlendiriliyor.",
+  "etiketler": [
+    "kafes kriptografi",
+    "post-kuantum",
+    "AI güvenliği",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "Claude (unreleased)",
+    "Claude Mythos"
+  ],
+  "yorum_tr": "Bu bulgu, AI'nın kriptografik araştırmalarda hem fırsat hem de risk yaratabileceğini gösteriyor; geliştiricilerin güvenlik protokollerini daha esnek ve modüler tasarlamaları kaçınılmaz hâle geliyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_unintended_actions.png",
+  "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T10:37:11.000Z",
+  "slug": "openai-warns-an-ai-encryption-breakthrough-could-melt-the-in"
+}

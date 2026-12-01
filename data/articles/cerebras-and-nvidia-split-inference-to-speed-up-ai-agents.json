@@ -1,0 +1,38 @@
+{
+  "baslik_tr": "Cerebras ve NVIDIA, AI ajanları için çıkarım sürecini ikiye bölerek hızlandırıyor",
+  "ozet_tr": "Cerebras ve NVIDIA, çok yıllı bir stratejik iş birliği kapsamında NVIDIA’nın Dynamo çıkarım yazılımı ve GB300 NVL72 GPU raflarını, Cerebras’ın Wafer Scale Engine tabanlı CS-3 sistemleriyle birleştirerek AI ajanları için iki aşamalı bir çıkarım mimarisi tanıttı. Bu çözüm, prompt işleme ve token üretimini ayrı donanımlara dağıtarak yanıt süresini kısaltmayı ve megavat başına verimliliği artırmayı hedefliyor.",
+  "detayli_icerik_tr": "Cerebras ve NVIDIA, Washington D.C.'deki GTC etkinliğinde çok yıllı bir stratejik iş birliğini duyurdu. İş birliği, NVIDIA’nın hızlandırılmış hesaplama platformu ve açık kaynak Dynamo çıkarım çerçevesi ile Cerebras’ın Wafer Scale Engine (WSE) tabanlı CS-3 sistemlerini birleştirerek AI ajanlarının çıkarım sürecini iki aşamaya bölüyor.\n\nİlk çözümde, NVIDIA GB300 NVL72 rafları prompt işleme (prefill) aşamasını üstlenirken, Cerebras CS-3 sistemleri token üretimi (decode) aşamasını yürütüyor. Dynamo, bu iki aşamayı senkronize ederek KV önbellek transferlerini, önbellek katmanlamasını ve istek zamanlamasını cache‑aware bir şekilde yönetiyor. Bu mimari, token başına ultra hızlı yanıt ve megavat başına daha yüksek throughput sağlayarak ajanların çok adımlı görevleri daha çabuk tamamlamasını mümkün kılıyor.\n\nReferans tasarım, veri merkezi operatörlerinin NVIDIA GPU'ları ve Cerebras sistemlerini tek bir kümede birleştirmesine olanak tanıyor. KVPortal, NVIDIA GPU'ları üzerinde çalışarak RoCE üzerinden uzaktan doğrudan bellek erişimi (RDMA) ile KV önbelleklerini hızlı bir şekilde aktarıyor. Operatörler, talep değiştikçe GPU'ları prompt işleme ya da diğer iş yüklerine yönlendirebiliyor, böylece esnek bir kaynak yönetimi sağlanıyor.\n\nÇözüm, bu yıl Cerebras Cloud üzerinden kullanılabilir olacak ve müşterilerin kendi veri merkezlerinde de dağıtımları başlamış durumda. 2027 yol haritası, NVIDIA Vera Rubin NVL72 raflarıyla CS-4 ve CS-5 sistemlerini kapsayacak şekilde genişletiliyor; ayrıca NVLink Fusion platformu ve açık NVIDIA MGX rack‑scale mimarisiyle WSE'nin entegrasyonu, dikkat‑FFN ayrıştırması gibi yeni disaggregasyon yöntemleri araştırılıyor.\n\nCerebras’ın kurucu ortağı ve CTO’su Sean Lie, ajanların daha fazla bağlam taşıması ve token üretiminin artması nedeniyle bu tür ayrık çözümlerin ölçeklenebilir hız kazandırdığını vurgularken, NVIDIA’nın hiperskala ve HPC başkan yardımcısı Ian Buck, uzun bağlamlı ve düşük gecikmeli çıkarım ihtiyacının artan ajan hizmetleri için kritik olduğunu belirtti.",
+  "onemli_maddeler": [
+    "NVIDIA GB300 NVL72 rafları prompt işleme, Cerebras CS-3 sistemleri token üretimini üstleniyor.",
+    "Dynamo açık kaynak çerçevesi, cache‑aware yönlendirme ve istek zamanlamasını koordine ediyor.",
+    "KVPortal, RoCE üzerinden RDMA ile KV önbelleklerini hızlıca aktararak milisaniye altı gecikme sağlıyor.",
+    "Çözüm yıl sonuna kadar Cerebras Cloud’da hizmete girecek; 2027 yol haritası Vera Rubin NVL72, CS‑4 ve CS‑5’i kapsıyor.",
+    "Disaggregated inference, bilimsel keşif, ilaç geliştirme, finans, perakende ve yazılım geliştirme gibi çok çeşitli sektörlerde AI ajanlarını hızlandıracak."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "AI ajanlarının düşük gecikmeli ve yüksek verimli çıkarım ihtiyacı, hem bulut hem de yerinde veri merkezi ortamlarında yeni donanım‑yazılım entegrasyonları gerektirdiği için sektörde önemli bir gelişme olarak değerlendiriliyor.",
+  "etiketler": [
+    "Cerebras",
+    "NVIDIA",
+    "AI inference",
+    "Dynamo",
+    "Wafer Scale Engine"
+  ],
+  "anilan_modeller": [
+    "GB300 NVL72",
+    "CS-3",
+    "Vera Rubin NVL72",
+    "CS-4",
+    "CS-5"
+  ],
+  "yorum_tr": "Bu iş birliği, AI ajanlarının yanıt süresini düşürerek çok adımlı görevlerde verimliliği artırırken, veri merkezi operatörlerine hem GPU hem de wafer‑scale kaynaklarını tek bir ortamda yönetme esnekliği sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner.webp",
+  "url": "https://www.testingcatalog.com/cerebras-and-nvidia-split-inference-to-speed-up-ai-agents/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T13:44:25.000Z",
+  "slug": "cerebras-and-nvidia-split-inference-to-speed-up-ai-agents"
+}

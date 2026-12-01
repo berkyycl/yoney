@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Anthropic, AI'sinin güncel şifreleme standartlarını kırmadığını açıkladı",
+  "ozet_tr": "Anthropic, son günlerde yayımlanan teorik çalışmalarda AI'nın RSA‑2048 gibi mevcut şifreleme protokollerini kırmadığını belirtti. Şirket, ortaya çıkan söylentileri \"pratik, gerçek‑dünya etkileri\" olmadığını vurgulayarak çürüttü ve post‑kuantum kriptografi üzerine odaklandığını açıkladı.",
+  "detayli_icerik_tr": "Anthropic yazılım mühendisi Steve Weis, X platformunda \"Cryptography Incident Review Group\" (CIRG) adlı bir grup kriptografların web sitesine yönlendiren bir mesaj paylaştı. Bu grup, Stanford, MIT ve IBM Research gibi kurumların temsilcilerinden oluşuyor ve modern şifreleme yöntemlerindeki olası kırılmaları değerlendirmekle görevlendirildi. İlk başta, AI laboratuvarlarının RSA‑2048 gibi temel algoritmaları kırdığına dair spekülasyonlar ortaya çıktı.\n\nCIRG, 16 Kasım'da Anthropic'in grup üyelerine \"post‑quantum\" kriptografiyle ilgili bazı matematiksel sonuçlar gösterdiğini, ancak bu sonuçların mevcut NIST standartlarını tehlikeye atacak seviyede olmadığını duyurdu. Şirket, mevcut şifreleme sistemlerinin güvenliğini korumak için post‑kuantum kriptografi geçişine hız verilmesi gerektiğini vurguladı ve AI laboratuvarlarının kriptografik sistemleri stres test etmesi, şeffaf raporlaması gerektiğini belirtti.\n\nBu gelişme, kuantum bilgisayarların gelecekte kriptografik algoritmaları tehdit edebileceği konusundaki endişeleri yeniden gündeme getirdi. MIT kriptografi profesörü Vinod Vaikuntanathan, kriptografinin mevcut güvenlik varsayımlarının insan denemelerine dayandığını ve güçlü AI modellerinin bu denemeleri yapması gerektiğini savundu. Ancak, Anthropic'in yayınladığı dört makale, RSA‑2048 gibi mevcut şifreleme protokollerine doğrudan bir kırılma olmadığını, sadece modül ızgara tabanlı kuantum algoritmalarının güvenliğinin beklenenden daha düşük olabileceğini gösterdi.\n\nBu bağlamda, Coinbase'in CSO'su Jeff Lunglhofer, söz konusu araştırmanın \"pratik bir uygulaması olmadığını\" ve sadece modül ızgara tabanlı kuantum algoritmalarının güvenliğinin yeniden değerlendirilmesi gerektiğini belirtti. Dolayısıyla, sektörde acil bir alarm yerine, uzun vadeli kriptografi stratejilerinin gözden geçirilmesi ve AI destekli güvenlik testlerinin artırılması gerektiği mesajı verildi.",
+  "onemli_maddeler": [
+    "Anthropic, AI'nın mevcut RSA‑2048 gibi şifreleme standartlarını kırmadığını resmi olarak açıkladı.",
+    "Şirket, post‑kuantum kriptografi üzerine odaklandığını ve mevcut NIST standartlarının hâlâ geçerli olduğunu vurguladı.",
+    "AI laboratuvarlarının kriptografik sistemleri stres test etmesi ve şeffaf raporlaması gerektiği konusunda sektörel bir çağrı yapıldı."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "AI laboratuvarlarının kriptografi üzerindeki potansiyel etkileri ve post‑kuantum geçişi, siber güvenlik alanında kritik bir tartışma konusudur.",
+  "etiketler": [
+    "cryptography",
+    "post-quantum",
+    "AI safety",
+    "Anthropic",
+    "NIST"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Bu açıklama, AI'nın mevcut şifreleme altyapısını anında tehdit etmediğini gösterirken, uzun vadeli post‑kuantum güvenliğine yönelimin hızlandırılması gerektiğini işaret ediyor. Geliştiriciler, AI destekli güvenlik testlerini artırarak kriptografik protokollerin dayanıklılığını kanıtlamalı.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-11-30T23:06:28.000Z",
+  "slug": "anthropic-says-its-ai-hasn-t-broken-current-encryption-stand"
+}

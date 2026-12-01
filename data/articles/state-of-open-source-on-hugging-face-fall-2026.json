@@ -1,0 +1,95 @@
+{
+  "baslik_tr": "Hugging Face Açık Kaynak Durumu: 2026 Sonbaharı",
+  "ozet_tr": "Hugging Face, 2026 sonbahar raporunda açık kaynak AI ekosisteminin çığır açan bir büyüme gösterdiğini duyurdu. Üç milyondan fazla halka açık model, bir milyon veri seti ve 1,5 milyon Space ile hub, Çin merkezli modellerin hızlı benimsenmesi ve batıdaki yeni girişimlerin artan popülaritesiyle şekilleniyor. Açık modeller, kodlama ve ajan değerlendirmelerinde sadece birkaç ay geride kalarak, maliyet açısından da tescilli sistemlerin yaklaşık onda birini sunuyor.",
+  "detayli_icerik_tr": "Hugging Face'in son raporu, açık kaynak AI ekosisteminin önceki analizlere göre daha sık güncellenmesi gerektiğini vurguluyor. Hub artık 3 milyondan fazla halka açık model, 1 milyon veri seti ve 1,5 milyon Space barındırıyor; bu yıl içinde yaklaşık iki milyon yeni depo oluşturulmuş. Model beğeni sayıları rekor seviyelere ulaşmış; Qwen 3.8‑27B sadece bir ayda 13.000 beğeni toplarken üç ay içinde 18.000'i aşmış ve bu, tarihteki en hızlı benimsenme oranı olarak kayıtlara geçiyor.\n\nÇin merkezli laboratuvarların (Qwen, Kimi, DeepSeek) modelleri en çok beğenilenler arasında yer alırken, batıdan Thinking Machines, Mistral, Meta, NVIDIA ve Reflection gibi isimler de sonbaharda güçlü bir çıkış yapmış. Bu modeller, hem beğeni hem de indirme sayılarıyla hızlı bir ivme kazanmış; örneğin NVIDIA'nın Nemotron 3.5 Lightning modeli 2,44 milyon toplam indirme ile lider konumda. Açık modellerin maliyet avantajı da belirgin: GLM‑5.2, Design Arena değerlendirmesinde çıktı token fiyatını 4,40 $ /M token olarak sunarken, tescilli Claude Fable 5'in fiyatı 50 $ /M token.\n\nPerformans açısından açık modeller, kodlama ve ajan görevlerinde tescilli sistemlere çok yakın bir seviyeye ulaşmış. Kimi K3, GPQA Diamond testinde %93,5 puan alarak GPT‑5.5 ile eşleşmiş ve Terminal‑Bench 2.1'de %88,3 puanla Claude Fable 5'in %88,0 puanına yakın bir sonuç göstermiş. DeepSWE Eylül lider tablosunda GLM‑5.3 ve Kimi K3 %69 görev tamamlama oranına ulaşırken, lider modeller %74 oranındaydı; aynı zamanda GLM‑5.3 görev başına ortalama 3,99 $ maliyetle Fable 5'in 13,41 $ maliyetinin %70'ini tasarruf etmiş.\n\nVeri setleri de benzer bir patlama yaşıyor; Mayıs 2026'da hub 1,1 milyon veri setine ulaşmış ve indirme sayısı 3,8 milyarın üzerine çıkmış. Robotik veri setleri bir yılda 15 kat artarak görev kategorileri arasında ikinci sıraya yükselmiş. En hızlı büyüyen veri modalitesi ise coğrafi (geospatial) veri setleri, bir önceki yıla göre %1900 artış göstermiş. Ayrıca, ulusal egemenlik projeleri (Fransa Mistral, Güney Kore, İsviçre Apertus) açık modellerin hem indirme hem de türev geliştirme açısından öne çıkmasını sağlıyor; Mistral 7B‑Instruct‑v0.3 en çok fine‑tune edilen temel model olarak öne çıkıyor.\n\nSon olarak, açık kaynak araçları ve ajanlar da hub üzerindeki aktiviteyi artırıyor. Eylül ayında yeni repoların %14'ü ajan‑etiketli istemciler tarafından oluşturulmuş ve Spaces sayısı iki katına çıkarak 6.500'e ulaşmış. Bu durum, Hugging Face'in Model Context Protocol (MCP) ve Skills altyapısının, geliştiricilerin ve otomatik ajanların topluluk kaynaklarını daha verimli kullanmasını sağladığını gösteriyor.",
+  "onemli_maddeler": [
+    "Qwen 3.8‑27B, ilk ayda 13.000 beğeni, üç ayda 18.000 beğeni alarak en hızlı model benimsenmesini sağladı.",
+    "Hub, 3 milyon model, 1 milyon veri seti ve 1,5 milyon Space barındırıyor; yıl içinde yaklaşık iki milyon yeni depo oluşturuldu.",
+    "Açık modeller, Kimi K3'ün GPQA Diamond %93,5 ve Terminal‑Bench 2.1 %88,3 puanlarıyla tescilli sistemlere sadece 2‑5 ay farkla yaklaştı.",
+    "Robotik veri setleri bir yılda 15 kat artarak görev kategorileri arasında 2. sıraya yükseldi; coğrafi veri setleri %1900 büyüme gösterdi.",
+    "Sovereign AI projeleri (Fransa, Güney Kore, İsviçre) açık modellerin indirme ve türev geliştirme oranlarını artırarak dijital egemenlik tartışmalarını şekillendiriyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Rapor, açık kaynak AI modellerinin hem ölçek hem de performans açısından tescilli sistemlere yaklaşmasını ve maliyet avantajını ortaya koyarak sektördeki rekabet dinamiklerini yeniden tanımlıyor; bu da geliştiriciler ve işletmeler için stratejik kararları etkileyen kritik bir gelişme.",
+  "etiketler": [
+    "open-source",
+    "AI models",
+    "benchmark",
+    "Hugging Face",
+    "sovereign AI"
+  ],
+  "anilan_modeller": [
+    "Qwen 3.8-27B",
+    "Kimi K3",
+    "GLM-5.3",
+    "DeepSeek V4.1 Flash 1017",
+    "Mistral 7B-Instruct-v0.3",
+    "Thinking Machines Inkling-2-Mini",
+    "NVIDIA Nemotron 3.5 Lightning"
+  ],
+  "yorum_tr": "Açık kaynak modellerin performans ve maliyet açısından tescilli sistemlere yaklaşması, geliştiricilerin ve işletmelerin daha ucuz ve şeffaf çözümlere yönelmesini hızlandıracak. Aynı zamanda egemenlik odaklı projeler, ulusal AI stratejilerinin açık kaynak ekosistemi içinde şekillenmesine öncülük ediyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Kimi K3",
+      "benchmark": "GPQA Diamond",
+      "skor": 93.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Kimi K3, the model scores 93.5% on GPQA Diamond, matching GPT-5.5..."
+    },
+    {
+      "model": "Kimi K3",
+      "benchmark": "Terminal-Bench 2.1",
+      "skor": 88.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On Terminal-Bench 2.1, it reaches 88.3%, alongside Claude Fable 5 at 88.0%..."
+    },
+    {
+      "model": "GLM-5.3",
+      "benchmark": "DeepSWE September leaderboard",
+      "skor": 69,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "same mini-swe-agent harness",
+      "kaynak_metinden_alinti": "GLM-5.3 and Kimi K3 both resolve 69% of tasks, compared with Fable 5’s 70%..."
+    },
+    {
+      "model": "GLM-5.3",
+      "benchmark": "Cost per task",
+      "skor": 3.99,
+      "birim": "$ per task",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "GLM-5.3 averages $3.99 per task against Fable 5’s $13.41..."
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "benchmark": "Terminal-Bench-Science",
+      "skor": 13,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "DeepSeek V4.1 Flash 1017 led models with downloadable weights at 13% on Terminal-Bench-Science..."
+    },
+    {
+      "model": "Kimi K3.1",
+      "benchmark": "BioMysteryBench",
+      "skor": 80.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Kimi K3.1 scores 80.6% compared to Claude Opus 5.5’s 89.3% on BioMysteryBench..."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-11-30T22:15:02.000Z",
+  "slug": "state-of-open-source-on-hugging-face-fall-2026"
+}
