@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Anthropic'in Kriptografi Araştırması: RSA Tehlikesi Değil, Post‑Kuantum Lattice Zafiyeti",
+  "ozet_tr": "Anthropic, 2048‑bit RSA’nın kırıldığına dair söylentileri çürütürken, iç modelleri post‑kuantum kriptografinin temelini oluşturan yapılandırılmış kafes (structured lattice) algoritmalarına teorik bir zafiyet bulduğunu açıkladı. Çalışma, mevcut sistemlere pratik bir tehdit oluşturmasa da gelecekteki kuantum bilgisayarların bu şifreleme yöntemlerini nasıl hedef alabileceğine dair önemli bir uyarı niteliğinde.",
+  "detayli_icerik_tr": "Geçtiğimiz hafta, Anthropic'in iç modellerinin 2048‑bit RSA şifrelemesini kırdığı iddiaları internet güvenliği topluluğunda büyük bir panik yarattı. Ancak şirket, bu iddiaları çürüten ve yerine dört yeni kriptografi makalesi yayınlayan bir duyuru yaptı. Makalelerde, Anthropic'in modellerinin yapılandırılmış kafes (structured lattice) tabanlı post‑kuantum kriptografi algoritmalarını teorik olarak saldırıya uğratabilecek bir prosedür keşfettiği, fakat bu prosedürün mevcut teknolojiyle uygulanabilir olmadığı vurgulandı.\n\nBu prosedür, kuantum bilgisayarların çok büyük ölçeklerde çalışması gerektiği varsayımına dayanıyor; gerek gereken kuantum bit sayısı, gerek enerji tüketimi, hatta galaksilerdeki atom sayısını aşan bir seviyede. Michigan Üniversitesi'nden bilgisayar bilimleri profesörü Christopher Peikert, bu tür bir kuantum bilgisayarın “galaktik” bir enerji maliyeti gerektireceğini ve şu anki sistemlerin çok uzakta olduğunu belirtti. Dolayısıyla, yapılandırılmış kafes tabanlı şifreleme yöntemlerinin güvenliği, beklenenden biraz daha düşük olabilir, ancak bu durum hâlâ pratik bir tehdit oluşturmaz.\n\nKriptografi topluluğu, yıllardır post‑kuantum şifreleme standartlarını geliştirmek için NIST gibi kurumların öncülüğünde çalışıyor. Bu yeni bulgu, araştırmacıların bu standartları gözden geçirmesi ve uzun vadeli güvenlik analizlerini derinleştirmesi gerektiğini hatırlatıyor. Coinbase'in CSO'su Jeff Lunglhofer, bulguların mevcut blokzincir ve kripto para sistemlerine etkisinin olmadığını, ancak uzun vadeli güvenlik değerlendirmelerinde dikkate alınması gerektiğini vurguladı.\n\nAnthropic'in bu araştırması aynı zamanda yapay zeka laboratuvarlarının kriptografi alanındaki bilgi birikimi üzerindeki artan etkisine de ışık tutuyor. Uzmanlar, AI modellerinin yeni matematiksel bulgular üretme kapasitesinin, akademik ve endüstriyel araştırmaların yönünü değiştirebileceği konusunda uyarıyor. Bu bağlamda, şeffaflık ve bağımsız inceleme çağrıları artıyor.",
+  "onemli_maddeler": [
+    "Anthropic, 2048‑bit RSA’nın kırıldığına dair söylentileri çürütüp, post‑kuantum yapılandırılmış kafes şifrelemelerinde teorik bir zafiyet bulduğunu duyurdu.",
+    "Keşfedilen prosedür, mevcut teknolojiyle uygulanabilir olmaktan çok uzakta; kuantum bilgisayarının galaksiler ölçeğinde enerji ve qubit gerektirmesi gerekiyor.",
+    "Uzmanlar, bu bulgunun mevcut kriptografi sistemlerine pratik bir tehdit oluşturmadığını, ancak uzun vadeli güvenlik araştırmalarının yönünü etkileyebileceğini belirtiyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 3,
+  "onem_gerekce": "Araştırma, kriptografi topluluğu için teorik bir uyarı niteliğinde ancak şu anki sistemlere doğrudan bir risk oluşturmadığı için etkisi sınırlı.",
+  "etiketler": [
+    "kriptografi",
+    "post-kuantum",
+    "Anthropic",
+    "RSA",
+    "kuantum bilgisayar"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Anthropic'in bulgusu, post‑kuantum şifreleme standartlarının güvenliğini yeniden gözden geçirme ihtiyacını hatırlatıyor, ancak mevcut altyapıya acil bir müdahale gerektirmiyor. Geliştiriciler ve güvenlik uzmanları, uzun vadeli araştırma ve şeffaflık çabalarını artırmalı.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T21:07:43.000Z",
+  "slug": "anthropic-seemed-poised-to-end-privacy-then-its-research-dro"
+}

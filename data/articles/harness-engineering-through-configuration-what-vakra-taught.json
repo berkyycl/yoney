@@ -1,0 +1,72 @@
+{
+  "baslik_tr": "Yapılandırma ile Mühendislik: VAKRA'dan CUGA'ya Öğrenilenler",
+  "ozet_tr": "IBM Research ekibi, açık ağırlıklı GPT-OSS-120B modelini değiştirmeden CUGA ajanının harness'ını yeniden yapılandırarak VAKRA benchmark'ında önemli performans artışları elde etti. Yeni konfigürasyonlar sayesinde çok adımlı (multihop) görevlerde başarı oranı %19'dan %52.8'e yükseldi ve araç seçimi görevlerinde %12'den %67.9'a çıktı.",
+  "detayli_icerik_tr": "CUGA, açık‑ağırlıklı modellerle çalışan işletmeler için tasarlanmış bir genel‑amaç ajanıdır ve modelin kendisi yerine \"harness\" adı verilen kontrol katmanının iyileştirilmesiyle performans kazanımları sağlanabilir. IBM Research, bu yaklaşımı VAKRA benchmark'ı üzerinden test etti; VAKRA, ajanları dört yetenek (BI API'leri, araç seçimi, çok adımlı görevler ve politika‑uyumlu çok adımlı görevler) üzerinden değerlendiriyor.\n\nİlk denemelerde CUGA, aynı GPT-OSS-120B modelini kullanan bir LangGraph ReAct ajanına kıyasla araç seçimi (%12 vs %50.5) ve çok adımlı görevlerde (%19 vs %25.1) düşük başarı gösterdi. Analizler, başarısızlıkların modelden değil, harness'den kaynaklandığını ortaya koydu. Bu doğrultuda üç yeni konfigürasyon noktası geliştirildi: (1) Yerel fonksiyon çağrısı (function calling) – her adımda gerçek bir araç çağrısı yapıp sonucu inceleyen bir yürütme modu, (2) Kısa‑listeleyici (shortlister) – araç kataloğunu modelin seçimine sunmadan önce benzerlik aramasıyla daraltan bir ön adım, ve (3) Son‑cevap boru hattı (final‑answer pipeline) – çıktının formatını zorunlu kılan, temizleme ve yeniden deneme kapıları içeren bir adım.\n\nBu ayarlar, CUGA'nın VAKRA üzerindeki performansını belirgin şekilde artırdı. Çok adımlı görevlerde başarı oranı %19'dan %52.8'e (%45'lik kazancın %45'i fonksiyon çağrısından), araç seçimi %12'den %67.9'a (%30'u kısa‑listeleyiciden) ve politika‑uyumlu çok adımlı görevlerde %16'dan %33.4'e (%20'si son‑cevap boru hattından) yükseldi. Sonuçta CUGA, aynı modelle çalışan ReAct ajanını tüm dört yetenekte geride bıraktı ve özellikle çok adımlı, politika‑kısıtlı senaryolarda frontier model GPT‑5.5'ten daha iyi bir skor elde etti.\n\nBu iyileştirmeler tamamen açık kaynak kod ve konfigürasyon dosyaları (settings.toml) üzerinden sunuldu; VAKRA'ya özgü entegrasyon ise ayrı bir adaptörde tutuldu. Böylece yeni bir benchmark ya da iş akışı için sadece görev analizi, araç bağlamı ve konfigürasyon ayarları yapılması yeterli olacak, yeni bir harness geliştirmeye gerek kalmayacak. IBM, bu yaklaşımı CUGA'nın regresyon testleriyle birleştirerek gelecekteki güncellemelerin performans gerilemesi riskini önlemeyi hedefliyor.",
+  "onemli_maddeler": [
+    "Native function calling modu, çok adımlı görevlerde başarıyı %45 artırdı.",
+    "Embedding tabanlı shortlister, araç seçimi hatalarını azaltarak %30 oranında kazanç sağladı.",
+    "Final‑answer pipeline, çıktının tutarlılığını garantileyerek %20 ek performans getirdi.",
+    "CUGA, aynı modelle çalışan ReAct ajanını tüm VAKRA yeteneklerinde geride bıraktı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Açık‑ağırlıklı modellerle çalışan işletmeler için harness iyileştirmeleri, maliyet ve gizlilik avantajı sunan modellerin performansını önemli ölçüde artırarak sektörel benimsenmeyi hızlandırıyor.",
+  "etiketler": [
+    "CUGA",
+    "VAKRA",
+    "AI agent",
+    "tool selection",
+    "enterprise automation"
+  ],
+  "anilan_modeller": [
+    "GPT-OSS-120B",
+    "GPT-5.5",
+    "LangGraph ReAct"
+  ],
+  "yorum_tr": "Bu güncellemeler, açık‑ağırlıklı modellerin sınırlı yeteneklerini harness konfigürasyonuyle kapatabileceğini gösteriyor; geliştiriciler aynı modeli farklı iş akışları için yeniden yapılandırarak maliyet etkin çözümler elde edebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-OSS-120B",
+      "benchmark": "VAKRA Capability 1 (BI APIs)",
+      "skor": 47.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "single run",
+      "kaynak_metinden_alinti": "CUGA, now 47.2% on BI APIs"
+    },
+    {
+      "model": "GPT-OSS-120B",
+      "benchmark": "VAKRA Capability 2 (Tool Selection)",
+      "skor": 67.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "single run",
+      "kaynak_metinden_alinti": "CUGA, now 67.9% on Tool Selection"
+    },
+    {
+      "model": "GPT-OSS-120B",
+      "benchmark": "VAKRA Capability 3 (Multihop)",
+      "skor": 52.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "single run",
+      "kaynak_metinden_alinti": "CUGA, now 52.8% on Multihop tasks"
+    },
+    {
+      "model": "GPT-OSS-120B",
+      "benchmark": "VAKRA Capability 4 (Multihop with policy)",
+      "skor": 33.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "single run",
+      "kaynak_metinden_alinti": "CUGA, now 33.4% on Multihop, many sources, with policy"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-01T15:50:26.000Z",
+  "slug": "harness-engineering-through-configuration-what-vakra-taught"
+}

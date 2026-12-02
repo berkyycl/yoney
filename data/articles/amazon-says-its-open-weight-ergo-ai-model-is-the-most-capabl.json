@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "Amazon, Açık Ağırlıklı Ergo Modelini En Yetkin Olarak Tanıttı",
+  "ozet_tr": "Amazon, 1,1 trilyon parametreli açık ağırlıklı Ergo modelini duyurarak kodlama ve çok adımlı ajan görevlerinde en yetkin seçenek olduğunu iddia etti. Şirket, modelin hem maliyet hem de hız açısından rakip Çin modelleri ve kapalı sistemlerden daha avantajlı olduğunu vurguluyor.",
+  "detayli_icerik_tr": "Amazon, Re:Invent etkinliğinde yeni açık ağırlıklı yapay zeka modeli Ergo'yu tanıttı. 1,1 trilyon parametreye sahip model, karmaşık kodlama ve çok adımlı ajan görevlerini yerine getirebilecek şekilde tasarlandı ve Çin merkezli Moonshot AI'nin Kimi modeliyle kıyaslandığında ya en iyi ya da ikinci en iyi açık‑ağırlıklı model konumunda yer alıyor. Amazon'un kendi iç benchmark sonuçları, Ergo'nun açık‑ağırlıklı modeller arasında en yetkin seçenek olduğunu gösteriyor.\n\nErgo, özellikle kod üretiminde maliyet ve hız açısından dikkat çekiyor. Şirket, bir kodlama benchmark'ında Ergo'nun Kimi K3.1 Pro'ya göre %10 daha ucuz çalıştığını ve Claude Opus 5.5'in maliyetinin sadece onda biri kadar olduğunu belirtti. Ayrıca Ergo, Kimi'den 1,5 kat, Claude Opus 5.5'ten ise 3,5 kat daha hızlı çalışıyor. Model, 2.200 çıktı tokeni/saniye hızına ulaşarak standart hızın 5,5 katı performans sergiliyor.\n\nErgo'nun mimarisi, uzmanlık alt‑ağlarına yönlendirme yapan bir mixture‑of‑experts (MoE) yapısına dayanıyor; çalışırken yalnızca 55 milyar parametresi aktif hâle getiriliyor. Bu sayede hem enerji verimliliği artıyor hem de özel donanım gereksinimleri optimize ediliyor. Amazon, modeli kendi özel silikon çipleri Trainium 3SR ile çalıştırıyor; bu çift çipli sistem, hem eğitim hem de çıktı üretiminde yüksek verim sağlıyor.\n\nModelin piyasaya çıkışı, ABD'nin kapalı yapay zeka modellerine bağımlılığını azaltma ve Çin menşeli açık‑ağırlıklı çözümlere karşı bir denge kurma çabalarının bir parçası olarak görülüyor. Amazon, müşterilerin veri kilitlenmesi ve maliyet endişelerini gidermek için daha kontrol edilebilir, özelleştirilebilir bir alternatif sunmayı hedefliyor. Şirket, Ergo'nun kötü niyetli kullanımını otomatik olarak engelleyecek güvenlik önlemleriyle donatıldığını da vurguladı.",
+  "onemli_maddeler": [
+    "Ergo, 1,1 trilyon parametreyle en büyük açık‑ağırlıklı modellerden biri.",
+    "Kodlama benchmark'ında Kimi'ye göre %10 daha ucuz, Claude Opus 5.5'in maliyetinin %10'u.",
+    "Ergo, Kimi'den 1,5 kat, Claude Opus 5.5'ten 3,5 kat daha hızlı çalışıyor.",
+    "Model, 2.200 token/saniye çıkış hızıyla standart hızın 5,5 katı performans sunuyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Amazon'un 1,1 trilyon parametreli açık‑ağırlıklı Ergo modeli, kodlama ve ajan görevlerinde rekabetçi performans göstererek ABD pazarında kapalı modellerin hakimiyetine alternatif sunması sektörde büyük etki yaratıyor.",
+  "etiketler": [
+    "Amazon",
+    "Ergo",
+    "open-weight",
+    "AI",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Ergo",
+    "Kimi",
+    "Claude Opus 5.5"
+  ],
+  "yorum_tr": "Ergo'nun piyasaya sürülmesi, açık‑ağırlıklı modellerin performans ve maliyet açısından kapalı sistemlere yaklaşmasını sağlayarak geliştiricilere ve kurumsal kullanıcılara daha fazla esneklik ve kontrol sunacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Ergo",
+      "benchmark": "cost efficiency (coding benchmark) vs Kimi K3.1 Pro",
+      "skor": 10,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "cost reduction",
+      "kaynak_metinden_alinti": "Ergo is 10 percent cheaper to run than Kimi K3.1 Pro"
+    },
+    {
+      "model": "Ergo",
+      "benchmark": "speed factor vs Kimi",
+      "skor": 1.5,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "speed factor",
+      "kaynak_metinden_alinti": "Ergo is 1.5 times faster than Kimi"
+    },
+    {
+      "model": "Ergo",
+      "benchmark": "speed factor vs Claude Opus 5.5",
+      "skor": 3.5,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "speed factor",
+      "kaynak_metinden_alinti": "Ergo is 3.5 times faster than Opus"
+    }
+  ],
+  "gorsel_url": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
+  "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T17:35:16.000Z",
+  "slug": "amazon-says-its-open-weight-ergo-ai-model-is-the-most-capabl"
+}

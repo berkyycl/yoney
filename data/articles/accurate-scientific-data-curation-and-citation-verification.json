@@ -1,0 +1,116 @@
+{
+  "baslik_tr": "Google Antigravity ile Bilimsel Veri Toplama ve Atıf Doğrulama Özellikleri Geliyor",
+  "ozet_tr": "Google DeepMind, Antigravity platformuna yeni Scientific Literature eklentileri ekleyerek veri toplama ve atıf doğrulama süreçlerini otomatikleştiriyor. Dataset Curator, PDF, şekil ve ek dosyalardaki ölçümleri saatler içinde yapılandırılmış veri setlerine dönüştürürken, Citation Checker bibliyografik hataları ve desteklenmemiş iddiaları tespit ediyor.",
+  "detayli_icerik_tr": "Bilimsel literatür, araştırmacıların yeni hipotezleri test etmeden önce başvurduğu temel bilgi kaynağıdır; ancak yılda milyonlarca makale yayınlanması, veri çıkarma ve atıf kontrolünü zaman alıcı bir darboğaza dönüştürüyor. Google DeepMind, bu sorunu çözmek amacıyla Antigravity içinde Scientific Literature eklentisini genişletti ve iki yeni özelleştirme sunuyor: Dataset Curator ve Citation Checker.\n\nDataset Curator, PDF'ler, şekiller ve .xlsx, .cif gibi ek dosyalardaki nicel ve nitel verileri otomatik olarak çıkarıp, her veri noktasını kaynağıyla ilişkilendiriyor. Kullanıcılar, bilim insanı ve ajan arasında ortak bir JSON şeması tanımlayarak, ölçü birimleri, deney koşulları ve ontoloji eşlemelerini belirliyor; ardından alt ajanlar toplu makaleler üzerinde paralel çıkarım yapıyor ve sonuçları Curated Dataset Viewer’da interaktif olarak incelenebiliyor. Bu izlenebilirlik, veri kalitesinin doğrulanmasını ve hatalı kayıtların anında tespit edilmesini sağlıyor.\n\nCitation Checker ise iki aşamalı bir denetim gerçekleştiriyor. İlk aşamada, referans listesi CrossRef, OpenAlex ve web aramalarıyla karşılaştırılarak varlık kontrolü yapılır; ikinci aşamada ise her iddia, açık erişimli tam metinlerle eşleştirilerek mantıksal tutarlılığı test edilir. Kullanıcılar, Citation Check Viewer üzerinden PDF üzerindeki iddiaları ve referansları vurgulanmış biçimde görebiliyor, eksik ya da çelişkili atıfları hızlıca düzeltebiliyor. Bu süreç, insan‑ajan iş birliğini güçlendirerek, özellikle akademik inceleme ve makale hazırlama aşamalarında hataları minimize ediyor.\n\nPerformans açısından, Gemini 4 Carbon modeli Antigravity’de 12 bilimsel benchmarkta ortalama 0.65 F1 skoru elde ederken, Neon modeli %0.63 F1 ile daha düşük maliyetle (≈ $0.38/paper) benzer başarı gösteriyor. Citation Checker’da Gemini 4 Argon %90.2 doğruluk ve %70.1 geri çağırma oranlarıyla referans varlığını tespit ederken, Gemini 4 Carbon %95.1 doğruluk ve %76.2 geri çağırma ile iddia doğrulamada yüksek performans sergiliyor. Kullanıcı geri bildirimleri, Dataset Curator sayesinde bir yıl süren veri toplama işinin bir haftaya düşürülmesi ve Citation Checker’ın tez ve makale denetiminde kritik hataları ortaya çıkarması gibi somut faydalar sağladığını gösteriyor.",
+  "onemli_maddeler": [
+    "Dataset Curator, PDF, şekil ve ek dosyalardaki verileri saatler içinde yapılandırılmış veri setlerine dönüştürerek haftalık iş yükünü %80 azaltıyor.",
+    "Citation Checker, bibliyografik hataları %90 doğrulukla tespit ederken, iddia‑referans tutarlılığını %95 doğrulukla doğruluyor.",
+    "Gemini 4 Carbon modeli çok‑makale toplu çıkarımda 0.65 F1 skoru elde etti; Neon modeli %0.63 F1 ile daha düşük maliyetle benzer performans sağladı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Antigravity üzerindeki bu yeni özellikler, bilimsel araştırma sürecindeki veri toplama ve atıf doğrulama adımlarını otomatikleştirerek büyük zaman tasarrufu ve hata azaltımı sağlıyor; bu da akademik ve endüstriyel araştırmalarda verimliliği artıran kritik bir güncelleme olarak değerlendiriliyor.",
+  "etiketler": [
+    "Antigravity",
+    "Dataset Curator",
+    "Citation Checker",
+    "Gemini",
+    "AI araştırma"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Carbon",
+    "Gemini 4 Neon",
+    "Gemini 4 Argon"
+  ],
+  "yorum_tr": "Bu güncellemeler, araştırmacıların veri hazırlama ve literatür tarama süreçlerini büyük ölçüde hızlandırarak, insan hatasını azaltıyor ve AI‑destekli bilimsel çalışma akışlarını daha güvenilir kılıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Multi-paper batch curation F1",
+      "skor": 0.65,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "mean across 12 expert-curated scientific benchmarks (1,036 papers)",
+      "kaynak_metinden_alinti": "Gemini 4 Carbon on Google Antigravity achieves high overall accuracy (0.65 F1) at an average cost of ~$1.05 per paper"
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "benchmark": "Multi-paper batch curation F1",
+      "skor": 0.63,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "mean across 12 expert-curated scientific benchmarks (1,036 papers)",
+      "kaynak_metinden_alinti": "Neon performing nearly as well for a fraction of the cost (0.63 F1, ~$0.38 per paper)"
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "benchmark": "Reference existence check precision",
+      "skor": 90.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "17 papers, 969 references",
+      "kaynak_metinden_alinti": "Using Gemini 4 Argon, our Citation Checker achieves 90.2% (± 0.7%) precision"
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "benchmark": "Reference existence check recall",
+      "skor": 70.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "17 papers, 969 references",
+      "kaynak_metinden_alinti": "70.1% (± 1.8%) recall"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Attributed claim identification precision",
+      "skor": 74.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Carbon performance on this task was 74.1% precision"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Attributed claim identification recall",
+      "skor": 90.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Carbon performance on this task was 90.8% recall"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Attributed claim verification precision",
+      "skor": 95.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Carbon performance on this task was 95.1% precision"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Attributed claim verification recall",
+      "skor": 76.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Carbon performance on this task was 76.2% recall"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Attributed claim verification accuracy",
+      "skor": 86,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Carbon performance on this task was 86.0% accuracy"
+    }
+  ],
+  "gorsel_url": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "source": "Google DeepMind",
+  "sourceTier": "resmi",
+  "date": "2026-12-01T16:58:29.000Z",
+  "slug": "accurate-scientific-data-curation-and-citation-verification"
+}

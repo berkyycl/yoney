@@ -1,0 +1,74 @@
+{
+  "baslik_tr": "DR Tulu 2: Açık Derin Araştırma Ajanı ve Simüle Çevre Çerçevesi DR-Anything",
+  "ozet_tr": "AllenAI, 4 milyar parametreli DR‑Tulu2‑4B modelini ve simüle edilmiş arama ortamları oluşturan DR‑Anything çerçevesini açık kaynak olarak yayınladı. Model, 10 zorlu benchmarkun 9'unda en yüksek ortalama doğruluk puanını elde ederek açık DR ajanları arasında yeni bir performans çıtasını belirledi. Simülasyon tabanlı eğitim, web arama API maliyetlerini %99,6 oranında düşürürken, gerçek webdeki performansla neredeyse aynı sonuçları sağladı.",
+  "detayli_icerik_tr": "AllenAI, \"Beyond the Model\" etkinliği kapsamında DR Tulu 2'yi duyurdu. 4 B parametreli bu derin araştırma (DR) ajanı, DR‑Anything adlı çerçeve sayesinde tamamen yerel, simüle edilmiş arama ortamlarında eğitildi. Çerçeve, bir belge koleksiyonu ve birkaç tohum sorudan yola çıkarak eğitim soruları, derecelendirme kriterleri ve BM25 tabanlı bir arama motoru içeren bir ortam oluşturuyor; bu sayede dış web API'lerine bağımlılık ortadan kalkıyor.\n\nSimülasyon ortamları, Genel Web, Finans ve Bilim gibi farklı alanlarda tasarlandı. DR‑Tulu2‑4B, bu ortamları sırasıyla kullanarak RL (reinforcement learning) ile eğitildi ve her aşamada araç çağrısı sayısı 150'ye kadar, bağlam penceresi 128 000 tokena çıkarıldı. Sonuçta model, 10 benchmarkun 9'unda ortalama %49,3 doğrulukla en yüksek puanı alırken, 120 B parametreli Nemotron 3 Super ve Tongyi DeepResearch gibi çok daha büyük kapalı modelleri geride bıraktı.\n\nSimülasyonun gerçek web üzerindeki performansa etkisi de ölçüldü. 200 güncelleme sonrası DR‑Tulu2‑4B, BrowseComp (37,3 % vs 34,4 %), FinSearchComp (53,5 % vs 49,1 %) ve FrontierScience‑Research (23,7 % vs 22,7 %) benchmarklarında canlı web eğitimli modellere göre daha yüksek puanlar elde etti. Simülasyon ortamı oluşturma maliyeti sadece 17,52 $ iken, canlı web aramaları 4 548 $'a ulaştı; ayrıca ortalama arama süresi 0,8 saniyeye düşürüldü.\n\nAraştırmacılar, DR‑Anything ile kendi alanlarına özgü veri setleri ve sorular tanımlayarak benzer simüle ortamlar oluşturabilir ve DR‑Tulu2‑4B'yi bu ortamda yeniden eğitebilir. Bu, özellikle finansal raporlar, bilimsel literatür ve uzun vadeli araştırma görevleri gibi özel kullanım senaryolarında özelleştirilmiş DR ajanları geliştirmeyi mümkün kılıyor.",
+  "onemli_maddeler": [
+    "DR‑Tulu2‑4B, 4 B parametreyle açık DR ajanları arasında 10 benchmarktan 9'unda en yüksek ortalama %49,3 doğruluk puanını elde etti.",
+    "DR‑Anything çerçevesi, dış web API'lerine bağımlılığı ortadan kaldırarak eğitim maliyetini $5.000'dan $17,52'ye düşürdü ve arama süresini 186 saniyeden 0,8 saniyeye indirdi.",
+    "Simülasyon ortamında eğitilen model, canlı web eğitimli modellere göre BrowseComp, FinSearchComp ve FrontierScience‑Research benchmarklarında %3‑4 daha yüksek performans gösterdi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık kaynaklı bir derin araştırma ajanının yeni nesil performansıyla piyasadaki en büyük kapalı modelleri geride bırakması, araştırma maliyetlerini dramatik şekilde azaltması ve özelleştirilebilir simüle ortamları sunması sektörde büyük bir etki yaratmaktadır.",
+  "etiketler": [
+    "deep research",
+    "open source",
+    "simülasyon",
+    "reinforcement learning",
+    "AI agents"
+  ],
+  "anilan_modeller": [
+    "DR-Tulu2-4B",
+    "Tongyi DeepResearch",
+    "Nemotron 3 Super 120B-A12B",
+    "Qwen3.5-4B",
+    "Qwen3.5-397B-A17B",
+    "GPT-6.1 Sol"
+  ],
+  "yorum_tr": "DR‑Tulu2, açık DR ajanları için yeni bir performans standardı belirlerken, DR‑Anything çerçevesi araştırmacılara maliyet etkin ve özelleştirilebilir eğitim ortamları sunuyor; bu da hem akademik hem de endüstriyel uygulamalarda daha hızlı yenilik yapılmasını sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "DR-Tulu2-4B",
+      "benchmark": "BrowseComp",
+      "skor": 37.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "simulation",
+      "kaynak_metinden_alinti": "After 200 updates, agents trained in simulation scored higher on BrowseComp (37.3 vs. 34.4)"
+    },
+    {
+      "model": "DR-Tulu2-4B",
+      "benchmark": "FinSearchComp",
+      "skor": 53.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "simulation",
+      "kaynak_metinden_alinti": "After 200 updates, agents trained in simulation scored higher on ... FinSearchComp (53.5 vs. 49.1)"
+    },
+    {
+      "model": "DR-Tulu2-4B",
+      "benchmark": "FrontierScience-Research",
+      "skor": 23.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "simulation",
+      "kaynak_metinden_alinti": "After 200 updates, agents trained in simulation scored higher on ... FrontierScience-Research (23.7 vs. 22.7)"
+    },
+    {
+      "model": "DR-Tulu2-4B",
+      "benchmark": "Ortalama (10 benchmark)",
+      "skor": 49.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "DR‑Tulu2‑4B achieves an average of 49.3, improving on the starting model by between 5.7 and 28.2 points on every benchmark."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+  "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-01T15:56:55.000Z",
+  "slug": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in"
+}

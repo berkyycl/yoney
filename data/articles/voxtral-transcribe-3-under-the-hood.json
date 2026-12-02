@@ -1,0 +1,72 @@
+{
+  "baslik_tr": "Mistral AI, Voxtral Transcribe 3 ve Realtime 3 modellerini tanıttı: 53 dilde SOTA ses tanıma",
+  "ozet_tr": "Mistral, yeni nesil ses tanıma ailesi Voxtral Transcribe 3 ve Voxtral Transcribe Realtime 3'ü duyurdu. Small ve Mini sürümleri, 53 dili kapsayan çok dilli destek, bağlam‑biasing ve gerçek‑zamanlı konuşma algılama yetenekleriyle hem doğruluk hem de maliyet açısından sektörde yeni bir çıta koyuyor.",
+  "detayli_icerik_tr": "Mistral, Voxtral Transcribe 3 ailesinin mimarisini detaylandırarak, çift yönlü ses kodlayıcı, MLP adaptörü ve dil modelleme dekoderinden oluşan bir yapı kullandığını açıkladı. Small sürümü Mistral Small 4, Mini sürümü ise Ministral 3B üzerine inşa edildi; bu sayede Mini model 60 dakikalık ses dosyalarını dakikada 0,003 $ maliyetle işleyebiliyor. Realtime 3 ise causal ses kodlayıcı, SwiGLU, RMSNorm ve GQA gibi modern bileşenleri birleştirerek gecikme sinyali için Ada‑RMS Norm koşullandırması ve bağımsız bir Semantic VAD başlığı sunuyor.\n\nTokenizasyon sürecinde, ses kodlayıcıdan gelen ses gömme vektörleri 12,5 Hz çerçeve hızına düşürülerek dil dekoderine besleniyor. Özel tokenler (<cxt_bias>, <timestamp>, <speaker> vb.) sayesinde API üzerinden diyafon, zaman damgası ve konuşmacı kimliği gibi bilgiler kontrol edilebiliyor; ayrıca dil zorlaması ve bağlam‑biasing gibi özellikler de aynı tokenlerle etkinleştirilebiliyor.\n\nEğitim dört aşamadan oluşuyor: geniş ses veri setiyle ön‑eğitim, YaRN ile iki katına çıkarılan uzun bağlam, yüksek kaliteli örneklerde öğrenme oranı soğutması ve son aşamada offline DPO ile modelin hedeflenen hataları düzeltiliyor. Bu süreç, modelin düşük‑kaynak Asya ve Hint dilleri de dahil olmak üzere 53 dili desteklemesini sağladı.\n\nPerformans açısından Voxtral Small Transcribe 3, FLEURS benchmark'ında 45 ortak dilde ortalama %4,0 Word Error Rate (WER) elde ederek Whisper large‑v3, GPT Transcribe ve Scribe v2 gibi rakipleri geride bıraktı; Mini sürüm ise %4,5 WER ile üçüncü sırada yer aldı. Diyafon değerlendirmesinde ise klasik DER metriğinin sınırlamaları vurgulandı; Voxtral Small Transcribe 3'ün ham DER skoru AMI‑IHM veri setinde %31,1 iken, iki saniyelik boşluk birleştirme kuralı uygulandığında %24,9'a düştü. Bu sonuçlar, metin‑bazlı cpWER gibi daha anlamlı ölçütlerin gerekliliğini ortaya koyuyor.",
+  "onemli_maddeler": [
+    "53 dilde çok dilli destek, 22 AB resmi dili ve düşük kaynak Asya‑Hint dillerini kapsıyor.",
+    "Voxtral Small Transcribe 3, FLEURS benchmark'ında %4,0 ortalama WER ile state‑of‑the‑art performans sergiliyor.",
+    "Diyafon değerlendirmesinde yeni cpWER metriği önerilirken, DER üzerindeki basit bir segment birleştirme kuralı %7,2 iyileşme sağladı.",
+    "Mini model, dakikada $0,003 maliyetle 60 dakikalık sesleri işleyebiliyor ve bağlam‑biasing özelliğiyle alan‑özel kelime hatırlama oranını artırıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Yeni modeller, çok dilli ses tanıma ve diyafon alanında hem doğruluk hem de maliyet açısından sektördeki mevcut çözümleri geride bırakarak geniş bir kullanıcı kitlesine ulaşma potansiyeline sahip.",
+  "etiketler": [
+    "speech recognition",
+    "multilingual",
+    "diarization",
+    "benchmark",
+    "Mistral AI"
+  ],
+  "anilan_modeller": [
+    "Voxtral Transcribe 3 Small",
+    "Voxtral Transcribe 3 Mini",
+    "Voxtral Transcribe Realtime 3"
+  ],
+  "yorum_tr": "Voxtral Transcribe 3 ailesi, yüksek doğruluk, düşük işlem maliyeti ve geniş dil kapsama alanıyla geliştiricilerin çok dilli uygulamalarını hızlandıracak; aynı zamanda diyafon ölçütlerinin yeniden tanımlanması, sektörde daha güvenilir değerlendirme standartlarının oluşmasına öncülük edecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Voxtral Transcribe 3 Small",
+      "benchmark": "FLEURS macro-average WER (forced)",
+      "skor": 4,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "macro-average",
+      "kaynak_metinden_alinti": "Voxtral Small Transcribe 3 achieves state-of-the-art results on 20 languages... Macro-average WER over the intersection of 45 languages ... Voxtral Small Transcribe 3 4.0%"
+    },
+    {
+      "model": "Voxtral Transcribe 3 Mini",
+      "benchmark": "FLEURS macro-average WER (forced)",
+      "skor": 4.5,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "macro-average",
+      "kaynak_metinden_alinti": "Voxtral Mini Transcribe 3 is third, behind only Small Transcribe 3 and Microsoft AI Transcribe 2... Voxtral Mini Transcribe 3 4.5%"
+    },
+    {
+      "model": "Voxtral Transcribe 3 Small",
+      "benchmark": "DER (AMI-IHM) raw",
+      "skor": 31.1,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "raw",
+      "kaynak_metinden_alinti": "Raw DER for Voxtral Small Transcribe 3 on AMI-IHM: 31.1%"
+    },
+    {
+      "model": "Voxtral Transcribe 3 Small",
+      "benchmark": "DER (AMI-IHM) merged (max_gap=2.0)",
+      "skor": 24.9,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "merged",
+      "kaynak_metinden_alinti": "Merged (max_gap=2.0) DER for Voxtral Small Transcribe 3 on AMI-IHM: 24.9%"
+    }
+  ],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-01T12:00:23.000Z",
+  "slug": "voxtral-transcribe-3-under-the-hood"
+}

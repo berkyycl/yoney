@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Anthropic'in Şifreleme Makalesi Gerçekten Ne Anlama Geliyor?",
+  "ozet_tr": "Anthropic'in yapay zeka destekli araştırma makalesi, MLWE tabanlı post‑kuantum şifreleme algoritmalarına yönelik teorik bir saldırıyı ortaya koydu. Ancak saldırı, astronomik boyutlardaki hesaplama gereksinimleri nedeniyle pratikte hiçbir tehlike oluşturmadı.",
+  "detayli_icerik_tr": "Geçtiğimiz hafta güvenlik camiası, Anthropic'in yapay zeka modelleriyle hazırlanmış bir araştırma makalesinin, günümüzün en yaygın kriptografi sistemlerini çökertmek üzere pratik bir yöntem sunduğu iddialarıyla çalkalandı. Makale yayımlandığında ise, iddiaların aksine, yalnızca modüler öğrenme hataları (MLWE) üzerine kurulu post‑kuantum kriptografi standartlarından ML‑KEM ve ML‑DSA'ya yönelik son derece teorik bir saldırıyı tanımlıyordu.\n\nML‑KEM‑512 gibi en zayıf parametre seti üzerinde denenen saldırı, 210.400'den fazla boyuta sahip ara matematiksel problemler üretiyor; bu, evrendeki atom sayısına kıyasla astronomik bir büyüklük. Benzer şekilde, ML‑DSA'ya yönelik saldırı 21.000 kuantum işlem gerektiriyor ki bu da hâlen pratik bir tehdit oluşturmayacak kadar düşük bir sayı. Uzmanlar, sınırsız zaman ve hesaplama gücü olsa bile, bu saldırının evrenin ömründen daha uzun süreceğini belirtiyor.\n\nAraştırmanın asıl önemi, MLWE'nin “sertliğinin” (hardness) beklenenden daha düşük olabileceğini ortaya koyması. Anthropic modelleri, kuantum bilgisayarlar kullanılarak MLWE problemlerini \"yarı‑polinomsal\" sürede çözebilecek bir algoritma keşfetti. Bu, geleneksel olarak sadece üstel sürede çözülebileceği düşünülen problemler için yeni bir sınıf oluşturuyor ve anahtar uzunlukları arttıkça saldırı maliyetinin iki katına çıkma eğiliminin durduğunu gösteriyor.\n\nKriptograflar, bu bulguların yapılandırılmış (structured) kafes tabanlı şifreleme algoritmalarının güvenlik marjını azalttığını, ancak yapılandırılmamış (unstructured) kafeslerin hâlâ sağlam olduğunu vurguluyor. Uzmanlar, bu tür akademik keşiflerin, NIST'in post‑kuantum standartları üzerindeki değerlendirmelerini yeniden gözden geçirmesine yol açabileceğini, fakat mevcut ML‑KEM ve ML‑DSA kullanımının acil bir risk oluşturmadığını belirtiyor.",
+  "onemli_maddeler": [
+    "Makale, MLWE tabanlı şifreleme algoritmalarına yönelik teorik bir yarı‑polinomsal kuantum saldırısı tanımlıyor, ancak pratikte uygulanabilir değil.",
+    "Saldırının gerektirdiği boyut ve kuantum işlem sayısı, evrendeki atom sayısına kıyasla astronomik seviyelerde, bu da gerçek dünyada bir tehdit oluşturmadığını gösteriyor.",
+    "Bulgu, yapılandırılmış kafes şifrelemelerinin (ML‑KEM, ML‑DSA) güvenlik marjını azaltırken, yapılandırılmamış kafeslerin güvenliğini pekiştiriyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Post‑kuantum kriptografinin temel varsayımlarını sorgulayan bir akademik bulgu, uzun vadeli güvenlik standartlarını etkileyebilir ancak hemen bir uygulama riski yaratmaz.",
+  "etiketler": [
+    "post-quantum cryptography",
+    "MLWE",
+    "Anthropic",
+    "quantum computing",
+    "encryption"
+  ],
+  "anilan_modeller": [
+    "Anthropic modelleri (Claude)"
+  ],
+  "yorum_tr": "Araştırma, yapay zekanın kriptografik analizde yeni bir araç olabileceğini gösteriyor; geliştiriciler algoritma tasarımlarını yeniden gözden geçirirken, kullanıcılar mevcut PQC geçişlerini ertelememeli.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "source": "Ars Technica AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T19:17:08.000Z",
+  "slug": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-pape"
+}

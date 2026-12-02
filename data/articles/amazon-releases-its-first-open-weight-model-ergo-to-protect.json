@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Amazon, kurumsal veri güvenliğini artırmak için ilk açık ağırlıklı modeli Ergo'yu duyurdu",
+  "ozet_tr": "Amazon, 1,1 trilyon parametreli açık ağırlıklı yapay zeka modeli Ergo'yu tanıttı. Model, uzun vadeli görevlerde yüksek hız sunarak hem maliyet hem de veri gizliliği açısından kurumsal müşterilere yeni bir seçenek sağlıyor.",
+  "detayli_icerik_tr": "Amazon, Salı günü 1,1 trilyon parametreli yeni açık ağırlıklı model Ergo'yu duyurdu. Uzun vadeli (long‑horizon) görevler için tasarlanan Ergo, özellikle AI ajanlarıyla çalışmak üzere optimize edildi ve SGLang ile vLLM gibi popüler açık‑ağırlıklı model çalıştırma araçları üzerinden şirket içi altyapıya indirilebilir ya da hizmet verilebilir.\n\nErgo, Amazon'un kendi çipleri ve AI sistemleriyle sıkı bir entegrasyon içinde geliştirildi. AWS Bedrock üzerinden Amazon'un ev yapımı Trainium3 çipiyle çalıştırıldığında 400'den fazla çıktı token'ı saniyede üretebiliyor. Turbo modda ise bu hız beş katına çıkarak 2.200 token/saniye seviyesine ulaşıyor. Bu performans iddiası, modelin hem ajan tabanlı görevlerde hem de maliyet‑verimlilik açısından rekabetçi bir alternatif olmasını hedefliyor.\n\nModel, kodlama görevlerine hazır bir şekilde sunulsa da, açık ağırlıklı yapısı sayesinde işletmeler kendi veri ve bağlamlarını koruyarak (\"context exhaust\" olarak adlandırılan) özel uzun vadeli görevler için yeniden eğitebilir. Amazon, bu yaklaşımı ABD yapımı bir model sunarak, büyük bulut sağlayıcılarının veri gizliliği konusundaki güven eksikliğine yanıt vermek olarak konumlandırdı. Microsoft'un da benzer bir strateji izlediği belirtiliyor.\n\nErgo'nun geliştirilmesi, Amazon Senior Vice President Peter DeSantis'in AGI, çip ve kuantum bilişim ekiplerini birleştiren yeni bir birim kurmasıyla başladı. Model ve donanım ekipleri haftada bir kez birbirlerinin ofislerine giderek iş birliği yaptı; bu süreçte model mimarisinin mevcut çiplerle uyumsuz olduğu keşfedildi ve Ergo, bu uyumsuzluğu giderecek şekilde tasarlandı. Amazon, yüksek performanslı açık‑ağırlıklı modeli sayesinde hem kendi maliyetlerini düşürmeyi hem de bu tasarrufu müşterilerine yansıtmayı amaçlıyor.",
+  "onemli_maddeler": [
+    "Ergo, 1,1 trilyon parametreli ilk Amazon açık‑ağırlıklı modeli ve uzun‑horizon görevler için tasarlandı.",
+    "AWS Bedrock üzerinden Trainium3 çipiyle çalıştırıldığında normal modda 400+ token/s, turbo modda 2.200+ token/s hız elde ediliyor.",
+    "Model, SGLang ve vLLM gibi araçlarla şirket içi altyapıya indirilebilir; veri ve prompt gizliliği (context exhaust) koruması sağlıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Amazon'un 1,1 trilyon parametreli açık‑ağırlıklı modeli, kurumsal AI güvenliği ve maliyet optimizasyonu açısından sektörde büyük bir dönüşüm yaratma potansiyeline sahip.",
+  "etiketler": [
+    "Amazon",
+    "AWS",
+    "Ergo",
+    "Açık Ağırlıklı Model",
+    "Kurumsal AI"
+  ],
+  "anilan_modeller": [
+    "Ergo",
+    "Claude",
+    "GPT"
+  ],
+  "yorum_tr": "Ergo'nun piyasaya sürülmesi, büyük bulut sağlayıcılarının kapalı modellerine alternatif sunarak veri gizliliği ve maliyet konularında kurumsal müşterilere daha fazla kontrol imkanı tanıyacak. Performans vaatleri, özellikle yüksek hacimli ajan tabanlı uygulamalarda rekabeti artırabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Ergo",
+      "benchmark": "output tokens per second",
+      "skor": 400,
+      "birim": "tokens/s",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "AWS Bedrock on Trainium3 chip",
+      "kaynak_metinden_alinti": "Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip."
+    }
+  ],
+  "gorsel_url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "source": "TechCrunch AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T17:45:00.000Z",
+  "slug": "amazon-releases-its-first-open-weight-model-ergo-to-protect"
+}

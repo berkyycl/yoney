@@ -1,0 +1,36 @@
+{
+  "baslik_tr": "Mistral, 1.24 Milyar Parametreli Açık Çok Modelli Gömme Modeli Clipstral'ı Tanıttı",
+  "ozet_tr": "Fransız yapay zeka şirketi Mistral, 1.24 milyar parametreli ilk açık çok modelli gömme modeli Clipstran'ı (iç kod adı Clipstral) duyurdu. Model, görüntü, video ve metni ortak bir vektör uzayına yerleştirerek arama sorgularını metin, fotoğraf ya da video klip olarak kabul ediyor ve yalnızca bir Nvidia H100/H200 üzerinde çalışabiliyor.",
+  "detayli_icerik_tr": "Mistral Multimodal Embed, dahili adı Clipstral, Vision Transformer, video kodlayıcı ve metin modelini birleştirerek toplam 1.24 milyar parametreye ulaşıyor. Model, görüntü ve videoları orijinal çözünürlük ve en‑boy oranında işlerken, metin uzunluğu konusunda da sınırsız bir esneklik sunuyor. Bu sayede bir arama sorgusu cümle, fotoğraf ya da kısa bir video klip olabilir ve sonuçlar üç formatta da geri dönebilir.\n\nMistral, Clipstral'ı 14 açık model üzerinden 37 testte karşılaştırdı. Geri getirme (retrieval) görevlerinde yalnızca sekiz milyar parametreli Qwen3‑VL‑Embedding modelinden daha yüksek bir skor elde etti. Ayrıca model, 35 ek dilde İngilizce performansına eşdeğer sonuçlar gösterdi ve metin‑görsel‑video eşleştirmelerinde çok dilli bir yaklaşım sundu.\n\nAğırlık dosyaları, kod ve teknik rapor Apache 2.0 lisansı altında Hugging Face platformunda yayınlandı, bu da topluluk tarafından özgürce indirilebilip özelleştirilebileceği anlamına geliyor. Mistral, modelin tek bir Nvidia H100 ya da H200 GPU'su üzerinde çalıştırılabildiğini belirterek, self‑host çözümlerinin pratik olduğunu vurguladı. Şirket ayrıca Mistral Forge aracılığıyla, modelin bireysel şirket verileriyle ince ayar yapılabilmesini sağlıyor.\n\nBu duyuru, Mistral'ın daha önce sadece API üzerinden sunduğu gömme modellerine (örneğin Mayıs 2025'te yayınlanan Codestral Embed) bir yenilik getiriyor. Google'ın Mart 2024'te tanıttığı Gemini Embedding 2 ve Ekim 2024'te açık hale getirdiği EmbeddingGemma 2 gibi rakiplerine kıyasla, Clipstral hem açık kaynak hem de çok modelli yapısıyla sektörde dikkat çekiyor.",
+  "onemli_maddeler": [
+    "Clipstral, 1.24 B parametreyle tek bir Nvidia H100/H200 GPU'sunda çalışabilen ilk açık çok modelli gömme modeli.",
+    "37 testte 14 açık model karşısında sadece 8 B parametreli Qwen3‑VL‑Embedding'den daha iyi performans gösterdi.",
+    "Model, görüntü, video ve metni ortak bir vektör uzayına yerleştirerek çok dilli arama ve eşleştirme yetenekleri sunuyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Mistral'ın ilk açık ve çok modelli gömme modeli, sadece 1.24 B parametreyle büyük kapasiteli sistemlerle rekabet ediyor; bu, açık kaynak topluluğu ve self‑host çözümleri için kritik bir adım.",
+  "etiketler": [
+    "multimodal",
+    "embedding",
+    "open-source",
+    "Mistral",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "Clipstral",
+    "Qwen3-VL-Embedding",
+    "Codestral Embed",
+    "Gemini Embedding 2",
+    "EmbeddingGemma 2"
+  ],
+  "yorum_tr": "Clipstral, düşük maliyetli donanımda yüksek performans sunarak açık kaynak gömme modellerinin erişilebilirliğini artırıyor; geliştiriciler ve işletmeler, kendi veri setleriyle özelleştirerek çok modelli arama çözümleri oluşturabilecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+  "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T21:12:55.000Z",
+  "slug": "mistral-releases-its-first-open-multimodal-embedding-model-a"
+}

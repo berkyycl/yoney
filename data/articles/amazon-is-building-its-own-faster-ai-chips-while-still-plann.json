@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "Amazon, kendi daha hızlı AI çipini tanıttı; 2028'e kadar 2 milyon Nvidia GPU eklemeyi planlıyor",
+  "ozet_tr": "Amazon Web Services, re:Invent 2026 konferansında Trainium3SR adlı iki çipli yeni bir inference sistemini duyurdu. Yeni sistem, mevcut Trainium3 çipiyle birlikte SRAM tabanlı bir hızlandırıcıyı birleştirerek token üretim hızını 400'ün üzerinden 2.200 token/s'ye çıkarıyor. Aynı zamanda AWS, 2028 sonuna kadar ek 2 milyon Nvidia GPU kurmayı hedeflediğini açıkladı.",
+  "detayli_icerik_tr": "AWS, Las Vegas'ta düzenlenen re:Invent 2026 etkinliğinde Trainium3SR adlı yeni bir AI çip çiftliğini tanıttı. Sistem, mevcut Trainium3 çipinin ön‑dolgu (prefill) aşamasını üstlenmesi ve yeni SRAM çipinin her bir tokenı tek tek üretirken model ağırlıklarını çok daha hızlı bir bellekten okuması üzerine kurulu. SRAM'in geleneksel bellekten çok daha düşük gecikme süresi sunması sayesinde, Amazon, token başına ortalama 2.200 token/s üretim hızına ulaşabildiğini iddia ediyor; bu oran, Trainium3'ün 400 token/s üzerindeki performansının beş katından fazla.\n\nYeni çip mimarisi, tek bir SDK üzerinden kontrol edilebilen iki ayrı çipin yüksek hızlı bir ağ üzerinden birbirine bağlanmasıyla çalışıyor. Bu yapı, dil modellerinin yanıt üretim sürecindeki iki temel aşamayı (prefill ve decoding) donanım seviyesinde ayrıştırarak hem gecikmeyi azaltıyor hem de enerji verimliliğini artırıyor. Amazon, bu teknolojiyi ilk olarak \"Ergo Turbo\" adıyla sınırlı bir ön izleme programında sunacak ve ilerleyen aylarda kapasiteyi genişletecek.\n\nErgo, 1,1 trilyon parametreli açık ağırlıklı bir model olarak tanıtıldı ve özellikle kod üretimi ve karmaşık iş görevleri için optimize edildi. AWS, model ağırlıklarını ücretsiz olarak sunarak, müşterilerin bu modeli AWS altyapısında çalıştırmalarını ve aynı zamanda platform üzerinden gelir elde etmelerini hedefliyor. Amazon, bu stratejiyi, Microsoft ve diğer bulut sağlayıcılarıyla rekabet içinde daha hızlı ve daha uygun maliyetli AI hizmetleri sunma hamlesi olarak konumlandırdı.\n\nÖzel çip yatırımlarına rağmen, AWS Nvidia GPU'larından tamamen vazgeçmiyor. CEO Matt Garman, müşterilerin GPU talebinin hâlâ güçlü olduğunu vurgulayarak, 2028 sonuna kadar ek 2 milyon Nvidia GPU kurma planını duyurdu. Şirket, bu yeni GPU'ların hangi nesil olacağını açıklamasa da, yeni UltraServer örnekleri ve Nvidia'nın Vera Rubin mimarisi üzerine inşa edilen hizmetlerin de duyurulduğu belirtildi.",
+  "onemli_maddeler": [
+    "Trainium3SR, token üretim hızını 400'ün üzerinden 2.200 token/s'ye çıkararak AI yanıt süresini büyük ölçüde azaltıyor.",
+    "AWS, 2028 sonuna kadar ek 2 milyon Nvidia GPU kurarak dünyanın en büyük GPU filosunu genişletmeyi planlıyor.",
+    "Amazon Ergo, 1,1 trilyon parametreli açık ağırlıklı model olarak kodlama ve karmaşık iş görevlerinde kullanılacak.",
+    "Yeni SRAM tabanlı çip, prefill ve decoding aşamalarını donanım seviyesinde ayırarak enerji verimliliği ve gecikme süresinde iyileşme sağlıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 5,
+  "onem_gerekce": "AWS'nin hem kendi çip teknolojisini hem de Nvidia GPU altyapısını aynı anda genişletmesi, bulut AI pazarında rekabet dinamiklerini ve maliyet yapılarını köklü şekilde etkileyebilir.",
+  "etiketler": [
+    "AWS",
+    "AI çipleri",
+    "GPU",
+    "Trainium",
+    "Ergo"
+  ],
+  "anilan_modeller": [
+    "Ergo",
+    "Trainium3",
+    "Trainium3SR"
+  ],
+  "yorum_tr": "AWS'nin çip ve GPU stratejilerini paralel yürütmesi, müşterilere hem hız hem de ölçek avantajı sunarak bulut AI hizmetlerinde yeni bir rekabet standardı oluşturabilir. Geliştiriciler, daha düşük gecikmeli yanıtlar ve geniş GPU erişimi sayesinde daha karmaşık uygulamalar geliştirme fırsatı bulacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Trainium3",
+      "benchmark": "tokens per second",
+      "skor": 400,
+      "birim": "tokens/s",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Ergo modelinde",
+      "kaynak_metinden_alinti": "Amazon says Ergo generates more than 400 tokens per second on Trainium3."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg",
+  "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-02T12:41:00.000Z",
+  "slug": "amazon-is-building-its-own-faster-ai-chips-while-still-plann"
+}
