@@ -1,0 +1,70 @@
+{
+  "baslik_tr": "VisionPsy2: 850M ve 490M Parametreli Yeni Nesil Edge VLM'ler",
+  "ozet_tr": "Tether AI Research, 850M ve 490M parametreli VisionPsy2 serisini tanıttı. Bu modeller, 4B altındaki tüm VLM'ler arasında en yüksek ortalama puanı alarak, mobil ve gömülü cihazlarda yüksek kalite ve düşük gecikme vaat ediyor.",
+  "detayli_icerik_tr": "Tether AI Research, 3 Aralık 2026 tarihinde VisionPsy2 ailesini duyurdu. VisionPsy2-850M ve VisionPsy2-490M, özellikle kenar (edge) cihazlarda çalışmak üzere tasarlanmış, post‑training ve failure‑analysis tabanlı bir pipeline ile geliştirilmiş iki yeni çok modelli modeldir. 850M parametreli model, 26 farklı çok modelli benchmark'ta ortalama 69,30 puan elde ederek 4B altındaki tüm VLM'ler arasında bir numara oldu; 490M model ise %88 performansını korurken %23 daha hızlı yanıt veriyor.\n\nBu iki model, derinlik, MLP genişliği ve kelime dağarcığı budaması gibi teknik sıkıştırma yöntemleriyle oluşturulmuş. VisionPsy2-490M, Qwen3.5-0.8B'nin %44'ü kadar parametre azaltılarak elde edildi ve hâlâ orijinal modelden (60,98 vs 59,70) daha yüksek bir skor gösteriyor. Her iki model de çoklu görüntü ve çok‑turlu diyalog yetenekleriyle önceki VisionPsy‑Nano serisine göre ortalama 9‑17 puanlık bir artış sağladı.\n\nBenchmark sonuçları, özellikle belge anlama (DocVQA %95,55, ChartQA %81,20) ve bilimsel akıl yürütme (ScienceQA %88,89, MathVista %68,70) alanlarında büyük bir üstünlük gösteriyor. Görsel algı (MME Perception %79,69, POPE %88,07 F1) ve talimat takibi (MM‑IFEval %58,35) gibi kritik görevlerde de daha büyük modellerle rekabet edebiliyor. Model ağırlıkları Apache 2.0 lisansı altında açık kaynak olarak sunuluyor; safetensors ve GGUF formatlarıyla Transformers, vLLM, llama.cpp ve QVAC SDK üzerinden doğrudan cihazda çalıştırılabiliyor.\n\nVisionPsy2'nin temel vizyonu, görsel zekânın kullanıcı cihazında, buluta veri gönderilmeden gerçekleşmesi. Bu, gizlilik, gecikme ve enerji tüketimi konularında kritik bir adım olarak görülüyor. Telefon, giyilebilir cihaz ve robot gibi platformlarda gerçek zamanlı görsel analiz, ekran okuma ve otomatik eylem tetikleme gibi senaryolar için yeni bir temel oluşturuyor.",
+  "onemli_maddeler": [
+    "VisionPsy2-850M, 26 benchmark'ta ortalama 69,30 puan alarak 4B altındaki tüm VLM'ler arasında bir numara oldu.",
+    "VisionPsy2-490M, %88 performans kaybı olmadan %23 daha hızlı yanıt veriyor ve 0,8B modelden daha yüksek puan elde ediyor.",
+    "Model ağırlıkları Apache 2.0 lisansı altında açık kaynak; GGUF ve safetensors formatlarıyla cihazda doğrudan çalıştırılabiliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Sub‑1B parametreli VLM'lerin kenar cihazlarda yüksek kalite ve düşük gecikme ile çalışabilmesi, mobil AI ekosisteminde yeni bir performans eşiği belirliyor.",
+  "etiketler": [
+    "VLM",
+    "edge AI",
+    "multimodal",
+    "model compression",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "VisionPsy2-850M",
+    "VisionPsy2-490M"
+  ],
+  "yorum_tr": "VisionPsy2, kenar cihazlarda görsel‑dil işleme kapasitesini önemli ölçüde artırarak geliştiricilere daha düşük maliyetli ve gizlilik odaklı çözümler sunuyor. Kullanıcılar ise daha hızlı ve enerji verimli AI deneyimlerinden faydalanabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "VisionPsy2-850M",
+      "benchmark": "Overall Normalized Average (26 benchmarks)",
+      "skor": 69.3,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "VisionPsy2-850M averages 69.30 across 26 multimodal benchmarks"
+    },
+    {
+      "model": "VisionPsy2-490M",
+      "benchmark": "Overall Normalized Average (26 benchmarks)",
+      "skor": 60.98,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "VisionPsy2-490M ... scores higher than the original (60.98 vs 59.70)"
+    },
+    {
+      "model": "VisionPsy2-850M",
+      "benchmark": "DocVQA",
+      "skor": 95.55,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "DocVQA (95.55%): DocVQA reaches 95.55% accuracy"
+    },
+    {
+      "model": "VisionPsy2-850M",
+      "benchmark": "ChartQA",
+      "skor": 81.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "ChartQA (81.20%): ChartQA scores 81.20%"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-03T05:01:31.000Z",
+  "slug": "visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms"
+}

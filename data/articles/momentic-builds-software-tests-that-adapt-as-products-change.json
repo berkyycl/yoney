@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Momentic, GPT-6.2 Sol ve GPT-6 Luna ile kendini yenileyen yazılım testleri geliştiriyor",
+  "ozet_tr": "Momentic, OpenAI'nin GPT-6.2 Sol ve GPT-6 Luna modellerini kullanarak, ürün değişikliklerine otomatik uyum sağlayan test süitleri ve Mo adındaki AI QA mühendisini hayata geçirdi. Bu sistem, test bakımı yükünü ortadan kaldırırken, QA Bench benchmark'ında insan etiketli hataların 4,6 katını tespit ederek rakip çözümlerden çok daha etkili olduğunu gösterdi.",
+  "detayli_icerik_tr": "Momentic, geleneksel script tabanlı test araçlarının kırılganlığına çözüm olarak, mühendislerin sadece istenen davranışı doğal dilde tanımlamasına izin veren, niyet tabanlı doğrulama yaklaşımını benimsedi. GPT-6.2 Sol ve GPT-6 Luna modelleri, tarayıcı otomasyonu ve hata tanıma süreçlerini yönlendirerek, test senaryolarını otomatik olarak oluşturup, ürün arayüzündeki değişikliklere anında uyum sağlıyor. Bu sayede kod değişiklikleri sırasında testlerin elle güncellenmesi ihtiyacı ortadan kalkıyor.\n\nMomentic'in AI QA mühendisi Mo, web, mobil ve masaüstü uygulamaları gerçek kullanıcı davranışı gibi test ediyor ve bulduğu hataları yeniden üretilebilir adımlarla, ağ ve konsol loglarıyla ve video kayıtlarıyla raporluyor. Kullanıcılar bir URL ya da mobil build gönderip, beklenen akışları tanımladığında, Mo bu talimatları GPT-6.2 Sol ile test senaryolarına dönüştürüp, GPT-6 Luna ile paralel olarak çalıştırıyor. Bulunan hatalar, kod geliştirme sürecinde Codex'e yönlendirilebiliyor ve düzeltme sonrası Mo tarafından tekrar test edilebiliyor.\n\nMomentic, Mo'nun performansını ölçmek için QA Bench adlı halka açık bir benchmark oluşturdu. Dört popüler açık kaynak uygulama üzerinde aynı görev tanımı ve zaman sınırlamasıyla test yapan ajanlar, insan etiketli hatalarla karşılaştırıldı. Mo, Claude Code'un en iyi konfigürasyonuna kıyasla 4,6 kat daha fazla hatayı tespit etti. Bu sonuç, AI destekli test otomasyonunun geleneksel çözümlere göre ne kadar üstün olabileceğini gösteriyor.\n\nSistemin mimarisi, Locator, Assertion gibi tek görevli ajanlardan evrilerek iki düzineden fazla alt ajanı kapsıyor; görsel anlama, fonksiyonel doğruluk değerlendirmesi, öğe konumlandırma ve video akışı yorumlama gibi uzmanlaşmış görevler Mo'nun bir oturum içinde sorunsuz çalışmasını sağlıyor. AI Action V3, Failure Categorization ve Autohealing ajanları, test akışlarını planlama, hataları sınıflandırma ve beklenen UI değişikliklerine otomatik iyileştirme yapma yetenekleriyle, mühendislerin test bakımına harcadığı zamanı büyük ölçüde azaltıyor.",
+  "onemli_maddeler": [
+    "GPT-6.2 Sol ve GPT-6 Luna modelleriyle kendini yenileyen test süitleri oluşturuldu.",
+    "Mo adlı AI QA mühendisi, hataları yeniden üretilebilir adımlarla raporlayarak geliştirme sürecini hızlandırıyor.",
+    "QA Bench benchmark'ında Mo, Claude Code'un en iyi ayarına göre 4,6 kat daha fazla hatayı tespit etti.",
+    "İki düzineden fazla özel alt ajan, test planlamasından otomatik iyileştirmeye kadar tam bir ekosistem sağlıyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "GPT-6 tabanlı modellerin gerçek dünya yazılım test süreçlerine entegrasyonu, test bakım maliyetlerini azaltırken kaliteyi artırması bakımından sektörel bir dönüm noktasıdır.",
+  "etiketler": [
+    "yazılım testi",
+    "AI otomasyon",
+    "GPT-6",
+    "Momentic",
+    "QA benchmark"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Sol",
+    "GPT-6 Luna"
+  ],
+  "yorum_tr": "Momentic'in yaklaşımı, AI destekli test otomasyonunun sadece test üretiminde değil, aynı zamanda test bakımı ve hata tespitinde de kritik bir avantaj sağlayabileceğini gösteriyor; bu da geliştiricilerin daha hızlı ve güvenli sürümler çıkarmasını mümkün kılıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.2 Sol",
+      "benchmark": "QA Bench",
+      "skor": 4.6,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "aynı görev tanımı ve zaman sınırlaması, kaynak koduna erişim yok",
+      "kaynak_metinden_alinti": "Mo ended up finding 4.6x as many labeled bugs as Claude Code’s best setup."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T00:00:00.000Z",
+  "slug": "momentic-builds-software-tests-that-adapt-as-products-change"
+}

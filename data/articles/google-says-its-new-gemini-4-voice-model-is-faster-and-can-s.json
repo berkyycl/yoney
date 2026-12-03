@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Google, yeni Gemini 4 Live ses modelinin üç kat daha hızlı olduğunu ve konuşmadan önce yanıt verebildiğini duyurdu",
+  "ozet_tr": "Google, Gemini 4 Live adlı yeni ses modelini tanıttı. Model, önceki nesilden üç kat daha hızlı yanıt veriyor ve \"proaktif video\" özelliği sayesinde canlı kamera akışını analiz edip kullanıcıyı anında uyarabiliyor.",
+  "detayli_icerik_tr": "Google, Gemini 4 Live adlı ses AI modelinin yeni sürümünü piyasaya sürdü. Şirket, bu modelin önceki nesilden üç kat daha hızlı yanıt verdiğini ve özellikle basit isteklerde anında, daha karmaşık sorularda ise arka planda çalışarak sohbetin doğal akışını koruduğunu belirtti.\n\nYeni \"proaktif video\" seçeneği, geliştiricilerin Gemini 4 Live'ı bir kamera ya da ekran akışıyla beslemesine olanak tanıyor. Model, görüntüdeki değişiklikleri algılayıp kullanıcıyı anında bilgilendiriyor. Bu özellik, görme engelli ve düşük görme yetisine sahip bireyler için hizmet veren Aira platformu tarafından test ediliyor; Aira, ortamı tanımlamak ve çerçeveye giren nesneleri tanımlamak için Gemini 4 Live'ı kullanıyor.\n\nGemini 4 Live, Google AI Studio ve Gemini Live API üzerinden erişilebilir hâle getirildi ve geliştiricilere gerçek zamanlı asistanlar oluşturma imkanı sunuyor. Model, 2.000'den fazla ön ayarlı ses seçeneği ve ABD, Birleşik Krallık, Hindistan, Endonezya, Güney Kore ve Brezilya gibi bölgelerden yerel aksanları destekliyor. Ayrıca, geliştiriciler isteğe bağlı olarak modelin düşünme seviyesini ayarlayarak yanıt süresini kısaltabiliyor ya da daha karmaşık sorular için daha fazla işlem süresi tanıyabiliyor.\n\nGoogle, Gemini 4 Live Translate sürümünde de iyileştirmeler yaptı; çeviri gecikmesi üç saniyenin üzerinden iki saniyeye düşürüldü. Bu güncellemeler, 10 Aralık'ta tanıtılacak akıllı gözlüklerle entegre edilerek, kullanıcıların baktıkları nesneleri tanıma, yönlendirme ve anlık çeviri gibi işlevleri yerine getirmesine olanak tanıyacak. Tüm ses çıktıları, AI tarafından üretildiğini gösteren bir SynthID filigranı taşıyor.",
+  "onemli_maddeler": [
+    "Gemini 4 Live, önceki nesilden üç kat daha hızlı yanıt veriyor.",
+    "\"Proaktif video\" özelliği sayesinde canlı kamera akışı analiz edilerek anlık uyarılar sağlanıyor.",
+    "Aira, görme engelliler için Gemini 4 Live'ın proaktif video yeteneğini test ediyor.",
+    "Çeviri gecikmesi 3+ saniyeden 2 saniyeye düşürüldü; Gemini 4 Live Translate yeni sürümü yakında Google Translate uygulamasına geliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Model, yanıt hızında ve gerçek zamanlı görsel analiz yeteneğinde büyük iyileştirmeler sunarak hem geliştiricilere hem de son kullanıcılara yeni etkileşim senaryoları sağlıyor; bu da Google'ın AI ekosistemindeki rekabet gücünü artırıyor.",
+  "etiketler": [
+    "Gemini 4 Live",
+    "ses AI",
+    "proaktif video",
+    "gerçek zamanlı asistan",
+    "Google AI"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Live",
+    "Gemini 4 Live Translate"
+  ],
+  "yorum_tr": "Bu güncelleme, sesli asistanların yanıt süresini ve görsel farkındalığını artırarak daha akıcı ve bağlamsal etkileşimler sunmasını mümkün kılıyor. Geliştiriciler, düşük gecikmeli yanıtlar ve anlık görsel uyarılar sayesinde yeni nesil uygulamalar yaratabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Live Translate",
+      "benchmark": "translation latency",
+      "skor": 2,
+      "birim": "s",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "model reduces translation wait times from over three seconds to two seconds, according to Google."
+    }
+  ],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-02T19:01:43.000Z",
+  "slug": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-s"
+}

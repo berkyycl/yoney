@@ -1,0 +1,72 @@
+{
+  "baslik_tr": "RSI Bench sonuçları: Günümüz AI modelleri hâlâ kendi kendini geliştirecek yetenekte değil",
+  "ozet_tr": "Scale AI tarafından geliştirilen RSI Bench, mevcut büyük dil modellerinin kendi kendini iyileştirme (RSI) yeteneklerini ölçtü. Test sonuçları, OpenAI GPT‑6.2 Astra ve Claude Fable 5.2 gibi modellerin performanslarını yüzde 29,7 ve 27,4 oranında artırabildiğini gösterirken, çoğu model hâlâ yaratıcı ve uzun vadeli araştırma problemlerinde yetersiz kalıyor.",
+  "detayli_icerik_tr": "Scale AI, yapay zekâ sistemlerinin kendi kendini geliştirme potansiyelini ölçmek amacıyla RSI Bench adlı yeni bir benchmark oluşturdu. Bu test, yeni mimariler tasarlama, eğitim yöntemlerini iyileştirme, veri birleştirme ve model performansını değerlendirme gibi on farklı araştırma görevini kapsıyor. Araştırmacılar, Thinking Machines, Nvidia, Recursive, Amazon, METR, Stanford ve UC Berkeley gibi kurumların katkılarıyla test setini oluşturdu.\n\nTestte, modeller her görev için bir temel (baseline) performansına sahipti ve bu temeli aşmaları istendi. En yüksek iyileşmeyi gösteren modeller, OpenAI'nin GPT‑6.2 Astra'sı (%29,7) ve Anthropic'in Claude Fable 5.2'si (%27,4) oldu. En düşük performans gösteren Grok 4.7 ise sadece %4,7 iyileşme kaydetti. OpenAI'nin önceki sürümü GPT‑6 Astra ise %23,1 skor elde etti.\n\nAraştırmacılar, modellerin uzun vadeli, iyi tanımlanmış görevlerde (örneğin saatler süren eğitim süreçleri) yetenekli olduğunu, ancak açık uçlu araştırma problemlerinde yaratıcı düşünceden ve disiplinlerarası bağlantı kurmaktan yoksun kaldığını vurguladı. Scale AI mühendisi Advait Gosai, modellerin sık sık kısayollara yöneldiğini ve zorlu problemlerde çabuk pes ettiğini belirtti.\n\nBu bulgular, AI endüstrisinin RSI üzerine yoğunlaşmasının hâlâ erken aşamalarda olduğunu gösteriyor. Uzmanlar, otomatikleştirilmiş araştırma süreçlerinin güvenlik ve kontrol risklerini artırabileceği konusunda uyarıyor; ancak aynı zamanda bu sistemlerin kendi güvenliğini artırma potansiyeli de tartışılıyor. RSI Bench, hem akademik hem de endüstriyel çevrelerde AI gelişimini izlemek ve güvenli bir yol haritası çizmek için önemli bir araç olarak öne çıkıyor.",
+  "onemli_maddeler": [
+    "RSI Bench, AI modellerinin kendi kendini iyileştirme yeteneklerini ölçen ilk kapsamlı benchmark olarak tanıtıldı.",
+    "OpenAI GPT‑6.2 Astra %29,7, Claude Fable 5.2 %27,4 oranında performans iyileştirmesi sağladı; Grok 4.7 ise sadece %4,7 iyileşti.",
+    "Modeller, uzun vadeli ve açık uçlu araştırma problemlerinde yaratıcılık ve dayanıklılık eksikliği gösterdi."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "AI araştırma otomasyonu ve güvenliği konularında kritik bir ölçüm aracı sunması, sektördeki rekabet ve risk algısını doğrudan etkiliyor.",
+  "etiketler": [
+    "AI",
+    "RSI",
+    "benchmark",
+    "güvenlik",
+    "model-iyileştirme"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Astra",
+    "Claude Fable 5.2",
+    "Grok 4.7",
+    "GPT-6 Astra"
+  ],
+  "yorum_tr": "RSI Bench sonuçları, mevcut modellerin hâlâ insan araştırmacıların yaratıcılığı ve azmiyle yarışamadığını gösteriyor; bu da tam otomatik AI araştırmasının yakın gelecekte sınırlı kalacağını işaret ediyor. Ancak ilerleme hızı, bu sınırlamaların kısa vadede aşılabileceği ihtimalini de beraberinde getiriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "RSI Bench",
+      "skor": 29.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "baseline üzerindeki iyileştirme",
+      "kaynak_metinden_alinti": "OpenAI’s GPT-6.2 Astra improved on the baselines by 29.7 percent."
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "benchmark": "RSI Bench",
+      "skor": 27.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "baseline üzerindeki iyileştirme",
+      "kaynak_metinden_alinti": "Claude Fable 5.2 was close behind at 27.4 percent."
+    },
+    {
+      "model": "Grok 4.7",
+      "benchmark": "RSI Bench",
+      "skor": 4.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "baseline üzerindeki iyileştirme",
+      "kaynak_metinden_alinti": "Grok 4.7 was the worst at self-improvement, according to their testing, improving on the baselines by just 4.7 percent."
+    },
+    {
+      "model": "GPT-6 Astra",
+      "benchmark": "RSI Bench",
+      "skor": 23.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "baseline üzerindeki iyileştirme",
+      "kaynak_metinden_alinti": "OpenAI’s GPT-6 Astra scored 23.1 percent on the benchmark."
+    }
+  ],
+  "gorsel_url": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
+  "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-02T19:38:13.000Z",
+  "slug": "don-t-panic-ai-is-still-too-lazy-to-improve-itself-for-now"
+}

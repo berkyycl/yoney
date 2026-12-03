@@ -1,0 +1,55 @@
+{
+  "baslik_tr": "Keyrings ve TextOrca: Çeşitliliği Koruyan, Bozulmasız Su İşareti ve Güçlü Algılayıcı, Spekülatif Çözümleme ile Sunuldu",
+  "ozet_tr": "Mistral AI, LLM'lerde bozulma olmadan çalışan bir su işareti yöntemi Keyrings ve bu işareti tespit eden TextOrca algılayıcısını tanıttı. Gumbel‑max örnekleme ve gizli PRF anahtarları sayesinde token dağılımları değişmeden kalıyor, aynı zamanda birden çok gizli anahtar halkası çeşitliliği koruyor. Sistem, spekülatif çözümleme ortamında da çalışarak %0,1 yanlış pozitif oranında %91‑%95 tespit başarısı sağlıyor.",
+  "detayli_icerik_tr": "Mistral AI, yeni su işareti yöntemi Keyrings'i duyurdu. Yöntem, her token seçiminde Gumbel‑max tekniğini gizli bir PRF anahtarıyla birleştirerek modelin orijinal olasılık dağılımını bozmadan rastgelelik yerine belirli bir pseudorastgelelik getiriyor. Bu sayede su işareti, insan okuyucular için tamamen şeffaf kalıyor ve modelin performansını etkilemiyor.\n\nKeyrings, L adet gizli anahtar halkası (keyring) ve her halkada m adet içerik anahtarı barındırıyor. İstek geldiğinde rastgele bir halkaya çekilerek farklı Gumbel gürültüsü üretiliyor; bu da aynı prompta verilen yanıtların çeşitliliğini koruyor. İsteğe bağlı olarak Gaussian‑copula karışımıyla (ρ=0,95) özel gürültü eklenerek aynı halkaya çekilen isteklerde bile farklı sonuçlar elde edilebiliyor.\n\nTextOrca, bu su işaretini tespit etmek için kapalı‑form, muhafazakar p‑değeri hesaplayan bir algılayıcı sunuyor. Her token için PRF tarafından üretilen uniform değerin -log(1‑U) dönüşümüyle elde edilen skorlar ağırlıklı toplama alınarak bir istatistik oluşturuluyor ve bu istatistiğin kuyruk dağılımı üzerinden kesin bir p‑değeri elde ediliyor. Bu yaklaşım, mevcut TextSeal gibi yöntemlerin kalibre edilmiş eşiklerine ihtiyaç duymadan daha yüksek tespit gücü sağlıyor.\n\nMüşteri tarafı testlerinde, 256 token uzunluğunda ML4 modeli çıktılarında %0,1 FPR hedefiyle Keyrings ve Keyrings+Copula %91‑%95 tespit oranı yakaladı; bu oran SynthID‑Text, textGrain ve TextSeal‑2 gibi rakip yöntemlerin önünde. Aynı testlerde çeşitlilik kaybı (ΔSelf‑BLEU) çok düşük seviyelerde kaldı ve spekülatif çözümleme ile entegrasyon, yanıt kabul oranı ve hız üzerinde hiçbir olumsuz etki göstermedi. Tüm teorik garantiler Lean 4 + Mathlib ile makine‑kontrolü kanıtlandı.",
+  "onemli_maddeler": [
+    "Distorsiyonsuz su işareti: Gumbel‑max örnekleme ve gizli PRF anahtarlarıyla model dağılımı bozulmadan su işareti ekleniyor.",
+    "Keyrings yapısı: Birden çok gizli anahtar halkası sayesinde aynı prompta verilen yanıtların çeşitliliği korunuyor.",
+    "TextOrca algılayıcı: Kapalı‑form, muhafazakar p‑değeriyle kalibreye ihtiyaç duymadan daha yüksek tespit gücü sağlıyor.",
+    "Spekülatif çözümleme uyumluluğu: Su işareti ve algılayıcı, draft‑model tabanlı hızlandırmalara entegre edilebiliyor.",
+    "Yüksek tespit başarısı: %0,1 yanlış pozitif oranında %91‑%95 tespit oranı elde edildi."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Su işareti teknolojisinin kalite ve çeşitlilik kaybı olmadan uygulanması, LLM güvenliği ve tespit mekanizmaları açısından kritik bir ilerleme sunuyor; aynı zamanda spekülatif çözümleme gibi modern servis mimarileriyle uyumlu olması sektörde geniş çaplı etkiler yaratabilir.",
+  "etiketler": [
+    "watermark",
+    "LLM",
+    "gumbel-max",
+    "speculative decoding",
+    "detector"
+  ],
+  "anilan_modeller": [
+    "ML4",
+    "Qwen3.6-27B",
+    "Qwen3.5-9B"
+  ],
+  "yorum_tr": "Keyrings ve TextOrca, su işareti uygulamalarında kaliteyi korurken tespit gücünü artırdığı için geliştiricilere daha güvenli dağıtım imkanı sunar; kullanıcılar ise model çıktılarının orijinalliğini doğrulamak için daha güvenilir bir araç elde eder.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "ML4",
+      "benchmark": "Detection TPR at 0.1% FPR",
+      "skor": 93,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "256-token outputs, speculative decoding",
+      "kaynak_metinden_alinti": "Keyrings and Keyrings + Copula detect 91–95% of watermarked responses at 0.1% FPR"
+    },
+    {
+      "model": "Qwen3.6-27B",
+      "benchmark": "Detection TPR at 0.1% FPR",
+      "skor": 92,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "256-token outputs",
+      "kaynak_metinden_alinti": "Keyrings and Keyrings + Copula detect 91–95% of watermarked responses, ahead of comparable SynthID-Text, textGrain, and TextSeal-2"
+    }
+  ],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T10:46:44.000Z",
+  "slug": "keyrings-and-textorca-a-diversity-preserving-distortion-free"
+}

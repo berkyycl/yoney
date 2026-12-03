@@ -1,0 +1,120 @@
+{
+  "baslik_tr": "Hugging Face Hub Üzerinde Tamamen Çalışan Agent Değerlendirmeleri ve PLE Benchmark Sonuçları",
+  "ozet_tr": "Hugging Face, ajanların uzun süren ve gerçekçi görevlerde tamamen Hub altyapısı üzerinden değerlendirilmesini sağlayan yeni bir benchmark akışı sundu. Altı açık model, Google'ın Physical‑Engineering's Last Exam (PLE) sınavında iki farklı harness (Terminus‑2 ve Codex) ile test edildi ve maliyet‑verimlilik analizleri paylaşıldı.",
+  "detayli_icerik_tr": "Hugging Face, ajan değerlendirmelerini yerel makineler ya da karmaşık Docker ortamları gerektirmeden, tamamen Hub üzerindeki sunucusuz CPU ve GPU iş yükleriyle yürütülmesini mümkün kıldı. Bu yeni akışta, görevler kapalı bir veri kümesi olarak sunuluyor, modeller Inference Provider aracılığıyla servis ediliyor ve Harbor çerçevesi her deneme için ayrı bir sandbox ortamı oluşturuyor. Sonuçlar, özel bir veri kümesine oturum izleri (trace) olarak kaydediliyor ve kullanıcılar laptoplarını kapatıp işi arka planda çalıştırabiliyor.\n\nYazıda, bu altyapının üç temel adaptörü detaylandırıldı: (1) HF Jobs sandbox'ları içinde Harbor ortamının çalıştırılması, (2) büyük Docker imajlarının kaniko ile CPU‑performans işlerinde derlenip Hub container registry'ye gönderilmesi ve (3) modellerin sandbox dışından güvenli bir relay üzerinden erişilmesi. Bu adaptörler sayesinde, hem ağ politikaları hem de kimlik bilgileri güvenli bir şekilde izole edildi.\n\nAltı açık model (Hy4, Inkling‑2‑Small, Inkling‑2‑Mini, GLM‑5.3‑Flash, GLM‑5.3 ve Hy4‑flash) iki farklı harness ile PLE'nin 29 görevinde üç deneme üzerinden değerlendirildi. Sonuçlar, harness seçiminin model performansını büyük ölçüde etkilediğini gösterdi; örneğin GLM‑5.3‑Flash Terminus‑2 ile 0.273 puan alırken Codex ile sadece 0.152 puan elde etti. Hy4, Terminus‑2 ile 0.349 puanla en yüksek skoru topladı.\n\nMaliyet açısından, bir tam çalıştırma $7 ile $220 arasında değişiyor; GLM‑5.3‑Flash için Terminus‑2 harness'ı $51‑60, Codex harness'ı $47‑49 tutuyor. En büyük harcama kalemi modelin token başına maliyeti, ancak sandbox'lar neredeyse ücretsiz. Bu sayede araştırmacılar ve geliştiriciler, uzun süren ajan görevlerini düşük maliyetle ölçeklendirebilecek.",
+  "onemli_maddeler": [
+    "Hub üzerindeki sandbox ve Inference Provider entegrasyonu sayesinde ajan değerlendirmeleri tamamen bulutta, yerel donanım gerektirmeden yapılabiliyor.",
+    "Aynı model iki farklı harness ile test edildi; harness seçimi performans üzerinde %200'e varan farklar yaratabiliyor.",
+    "Tam bir çalıştırmanın maliyeti $7‑$220 arasında değişiyor; en büyük maliyet kalemi modelin token başına ücretleri.",
+    "12 karmaşık 'world' görevinin Docker imajları kaniko ile CPU‑performans işlerinde derlenerek özel container registry'ye yüklendi."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Hub tabanlı tam ölçekli ajan benchmark'ı, AI araştırma ve geliştirme süreçlerini büyük ölçüde basitleştirerek maliyet ve altyapı engellerini ortadan kaldırıyor; sektörde geniş çaplı benimsenme potansiyeli taşıyor.",
+  "etiketler": [
+    "agent evaluation",
+    "Hugging Face Hub",
+    "PLE benchmark",
+    "AI agents",
+    "cost analysis"
+  ],
+  "anilan_modeller": [
+    "Hy4",
+    "Inkling-2-Small",
+    "Inkling-2-Mini",
+    "GLM-5.3-Flash",
+    "GLM-5.3",
+    "Hy4-flash"
+  ],
+  "yorum_tr": "Bu gelişme, geliştiricilerin ajanlarını büyük ölçekli, gerçek dünya senaryolarında test etmelerini kolaylaştırarak prototip aşamasından üretime geçişi hızlandırıyor; aynı zamanda harness tasarımının performans üzerindeki kritik rolünü ortaya koyuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Hy4",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.349,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "terminus-2",
+      "kaynak_metinden_alinti": "Hy4 deepinfra terminus-2 0.349"
+    },
+    {
+      "model": "Inkling-2-Small",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.278,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Codex",
+      "kaynak_metinden_alinti": "Inkling-2-Small primeintellect Codex 0.278"
+    },
+    {
+      "model": "Inkling-2-Small",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.231,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "terminus-2",
+      "kaynak_metinden_alinti": "Inkling-2-Small primeintellect Codex 0.278  terminus-2 0.231"
+    },
+    {
+      "model": "GLM-5.3-Flash",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.273,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "terminus-2",
+      "kaynak_metinden_alinti": "GLM-5.3-Flash fireworks-ai terminus-2 0.273"
+    },
+    {
+      "model": "GLM-5.3-Flash",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.152,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Codex",
+      "kaynak_metinden_alinti": "GLM-5.3-Flash fireworks-ai Codex 0.152"
+    },
+    {
+      "model": "GLM-5.3",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.266,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "terminus-2",
+      "kaynak_metinden_alinti": "GLM-5.3 deepinfra terminus-2 0.266"
+    },
+    {
+      "model": "Inkling-2-Mini",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.212,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Codex",
+      "kaynak_metinden_alinti": "Inkling-2-Mini primeintellect Codex 0.212"
+    },
+    {
+      "model": "Inkling-2-Mini",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.157,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "terminus-2",
+      "kaynak_metinden_alinti": "Inkling-2-Mini primeintellect terminus-2 0.157"
+    },
+    {
+      "model": "Hy4-flash",
+      "benchmark": "Physical-Engineering's Last Exam (PLE)",
+      "skor": 0.172,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "terminus-2",
+      "kaynak_metinden_alinti": "Hy4-flash deepinfra terminus-2 0.172"
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
+  "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-11-28T00:00:00.000Z",
+  "slug": "evaluating-agents-entirely-on-the-hub"
+}

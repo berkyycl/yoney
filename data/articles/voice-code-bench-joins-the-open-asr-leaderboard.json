@@ -1,0 +1,53 @@
+{
+  "baslik_tr": "Voice Code Bench, Open ASR Lider Tablosu'na Katıldı",
+  "ozet_tr": "Besimple tarafından geliştirilen Voice Code Bench, kritik token eşleşmesini ölçen yeni bir ASR benchmark'ı olarak Hugging Face'in Open ASR Leaderboard'ına eklendi. Benchmark, 300 iş ortamı kaydı ve 1.482 anotasyonlu değerle modellerin sadece kelime hatasını değil, değer doğruluğunu da değerlendirmeyi sağlıyor.",
+  "detayli_icerik_tr": "Besimple, sesli asistanların e-posta, kimlik numarası ya da dosya yolu gibi kritik bilgileri doğru transkribe edip etmediğini ölçmek amacıyla Voice Code Bench'i oluşturdu ve bu benchmark'i Hugging Face'in Open ASR Leaderboard'ının İngilizce kısa‑form sonuçlarına dahil etti. Benchmark, 300 insan tarafından kaydedilmiş İngilizce iş ortamı klibi ve içinde komut satırı bayrakları, dosya yolları, telefon numaraları gibi 1.482 anotasyonlu değeri barındırıyor.\n\nOpen ASR Leaderboard artık sadece Word Error Rate (WER) ölçümünü değil, aynı zamanda \"Critical Token Entity Match\" (Kritik Token Varlık Eşleşmesi) metriğini de raporlıyor. Bu sayede bir transkriptin, bir iş akışının ihtiyaç duyduğu tam değerleri ne kadar doğru koruduğu doğrudan görülebiliyor. Whisper large‑v3 ve NVIDIA Parakeet TDT 0.6B v3 modelleri, yaklaşık %10 WER elde ederken, Entity Match skorları sırasıyla %87.31 ve %78.81 olarak belirlendi; aynı kelime hatasına sahip iki model arasında %8.5'lük bir fark ortaya çıktı.\n\nEntity Match skoru, açık ağırlıklı Qwen3.8‑27B modelinin sabit bir checkpoint'i kullanılarak değerlendiriliyor. Bir değer, transkriptten doğru bir şekilde çıkarılabildiğinde (örneğin \"--dry-run\" ya da açıkça yazılmış bir biçimde) puan alıyor. Kullanılan model ağırlıkları, veri seti revizyonu ve puanlama kodu tamamen açık kaynak olduğundan, topluluk değerlendirme rubriğini inceleyebilir, yeniden çalıştırabilir ya da iyileştirme önerisinde bulunabilir.\n\nSesli uygulamaların doğru değerleri yakalaması, hatalı komutların iş akışlarını bozmasını önlemek açısından kritik. Geliştiriciler, Open ASR Leaderboard'da İngilizce kısa‑form sonuçları \"Voice Code Bench Entity Match\" sütununa göre sıralayarak, değer doğruluğu konusunda en iyi performansı gösteren modelleri hızlıca belirleyebilirler.",
+  "onemli_maddeler": [
+    "Voice Code Bench, kritik token eşleşmesini ölçen yeni bir ASR benchmark'ı olarak Open ASR Leaderboard'a eklendi.",
+    "Benchmark, 300 iş ortamı kaydı ve 1.482 anotasyonlu değer içeriyor; komut satırı bayrakları, dosya yolları ve telefon numaraları gibi öğeler bulunuyor.",
+    "Whisper large‑v3 ve NVIDIA Parakeet TDT 0.6B v3 modelleri %10 WER elde ederken, Entity Match skorları %87.31 ve %78.81 olarak farklılık gösterdi."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Voice Code Bench, ASR sistemlerinin sadece kelime hatasını değil, kritik değer tanıma başarısını da ölçerek değerlendirme standartlarını genişletiyor; bu, sesli asistan ve otomasyon uygulamaları için önemli bir gelişme.",
+  "etiketler": [
+    "ASR",
+    "Voice Code Bench",
+    "Open ASR Leaderboard",
+    "Entity Match",
+    "Benchmark"
+  ],
+  "anilan_modeller": [
+    "Whisper large-v3",
+    "NVIDIA Parakeet TDT 0.6B v3",
+    "Qwen3.8-27B"
+  ],
+  "yorum_tr": "Bu benchmark, sesli arayüzlerin iş akışlarını kesintiye uğratmadan kritik bilgileri doğru yakalamasını sağlamak için geliştiricilere yeni bir ölçüt sunuyor. Model sağlayıcıları, Entity Match skorlarını iyileştirerek rekabet avantajı elde edebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Whisper large-v3",
+      "benchmark": "Open ASR Leaderboard - Voice Code Bench",
+      "skor": 87.31,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Entity Match",
+      "kaynak_metinden_alinti": "Their Entity Match scores were 87.31% and 78.81%, respectively."
+    },
+    {
+      "model": "NVIDIA Parakeet TDT 0.6B v3",
+      "benchmark": "Open ASR Leaderboard - Voice Code Bench",
+      "skor": 78.81,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Entity Match",
+      "kaynak_metinden_alinti": "Their Entity Match scores were 87.31% and 78.81%, respectively."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T00:00:00.000Z",
+  "slug": "voice-code-bench-joins-the-open-asr-leaderboard"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Mistral AI, Transformer Tabanlı 'Crashtral' Modeliyle Araç Çarpışma Fiziklerini Saniyeler İçinde Hesaplıyor",
+  "ozet_tr": "Mistral AI, büyük dil modellerinin mimarisini araç çarpışma fiziğine uyarlayan 'Crashtral' adlı bir fizik temelli model duyurdu. Model, ön çarpışma deformasyonlarını milisaniyeler içinde tahmin ederek geleneksel sonlu eleman analizlerinin saatler süren sürecine alternatif sunuyor. Ağırlıklar ise Ocak 2027'de Hugging Face üzerinden açık erişime açılacak.",
+  "detayli_icerik_tr": "Mistral AI, yeni fizik temelli modeli Crashtral (Mistral Crash Dynamics) ile otomotiv geliştirme sürecindeki çarpışma testlerini hızlandırmayı hedefliyor. Model, dil modellerinde kullanılan transformer mimarisini benimseyerek, milyonlarca düğümden oluşan dijital araç ağlarını birkaç bin tokena dönüştüren hiyerarşik bir süreçle çalışıyor. Bu tokenlar, kaynak, eklemler ve motor tutucuları gibi kritik bileşenleri temsil ederek, milimetre seviyesinde deformasyon ve malzeme gerilimini beş milisaniyelik aralıklarla hesaplıyor.\n\nMistral, modelin eğitimi için 40.000 tam araç simülasyonu ve sekiz farklı araç tasarımı kullandı; model boyutları 29 milyon ile 1,5 milyar parametre arasında değişiyor. Ölçekleme yasaları, dil modellerinde gözlemlenenle paralel bir şekilde, daha büyük veri ve model boyutlarının hata oranlarını düşürdüğünü gösterdi. En büyük 1,5 M parametreli sürüm, aynı hesaplama bütçesiyle eğitilmiş tek araç modellerini geride bıraktı.\n\nModelin adaptasyon yeteneği de dikkat çekiyor. Tanıdık olmayan bir kamyon tasarımı için sadece 44 simülasyonla yeterli performansa ulaşırken, tek‑araç bazlı bir modelin aynı seviyeye ulaşması 108 simülasyona ihtiyaç duyuyordu. Ayrıca, eğitim verisinden beş kat daha ince bir ağ yapısı kullanıldığında, sıfırdan eğitilen bir modele kıyasla 18 kat daha az simülasyonla sonuç alınabildi.\n\nŞu an için Crashtral, seçkin ortaklarla erken erişim aşamasında; Stellantis modeli kendi referans verileriyle test ederken, Tata Consultancy Services endüstriyel iş akışları için değerlendirme yapıyor. Tek bir Nvidia H200 GPU, 30 milyon düğüm içeren ağları işleyebiliyor, bu da çoğu seri üretim aracını kapsıyor. Mistral, 2027 Ocak ayında model ağırlıklarını Hugging Face üzerinden açık hale getirmeyi ve gelecekte yan ve arka çarpışma senaryolarını da kapsayacak yeni sürümler geliştirmeyi planlıyor.",
+  "onemli_maddeler": [
+    "Crashtral, ön çarpışma deformasyonlarını saniyeler içinde tahmin ederek geleneksel FEA simülasyonlarının saatler süren süresine kıyasla büyük zaman tasarrufu sağlıyor.",
+    "Model, 1,5 M parametreli en büyük versiyonunda aynı bütçeyle eğitilmiş tek‑araç modellerini geride bırakarak ölçekleme yasalarının fizik AI’da da geçerli olduğunu gösterdi.",
+    "Stellantis ve Tata Consultancy Services gibi büyük otomotiv ve danışmanlık firmaları, modeli erken aşamada test ederek gerçek dünya uygulamalarına entegrasyon sürecini başlattı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Araç çarpışma simülasyonları otomotiv geliştirmede kritik bir aşama olup, maliyet ve zaman açısından büyük bir darboğaz oluşturur; Crashtral bu süreci saniyelere indirerek sektörde devrim yaratma potansiyeline sahiptir.",
+  "etiketler": [
+    "otomotiv",
+    "fizik AI",
+    "transformer",
+    "Mistral AI",
+    "simülasyon"
+  ],
+  "anilan_modeller": [
+    "Crashtral",
+    "Mistral Crash Dynamics"
+  ],
+  "yorum_tr": "Crashtral, otomotiv mühendisliğinde tasarım iterasyonlarını hızlandırarak maliyetleri düşürürken, geliştiricilere daha fazla deneme yapma imkânı tanıyacak. Açık ağırlıkların yayınlanması, akademik ve endüstriyel araştırmalarda yeni bir benchmark oluşturabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+  "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-03T14:00:08.000Z",
+  "slug": "mistral-ai-applies-language-model-architecture-to-vehicle-cr"
+}

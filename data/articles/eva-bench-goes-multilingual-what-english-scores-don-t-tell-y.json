@@ -1,0 +1,74 @@
+{
+  "baslik_tr": "EVA-Bench Çok Dilli Uzantısı: İngilizce Skorları Gerçek Performansı Göstermez",
+  "ozet_tr": "Hugging Face, EVA-Bench'in çok dilli versiyonu EVA-Multilingual'i duyurdu. 213 kurumsal senaryoyu 9 dilde test eden yeni benchmark, sesli asistanların dil‑spesifik hatalarını ortaya koyarak İngilizce‑odaklı değerlendirmelerin sınırlı olduğunu kanıtlıyor.",
+  "detayli_icerik_tr": "Hugging Face, kurumsal sesli asistanların yalnızca İngilizce ortamda değerlendirilmesinin gerçek dünyadaki çok dilli kullanım senaryolarını yansıtmadığını vurgulayarak EVA-Bench'in çok dilli uzantısı EVA-Multilingual'i yayınladı. Bu yeni sürüm, orijinal 213 senaryoyu İngilizce, Fransızca, İspanyolca, İtalyanca, Almanca, Hollandaca, Japonca, Korece ve Hintçe dillerinde aynı iş akışları ve politikalar çerçevesinde sunuyor. Senaryolar, yerel isimler, telefon numaraları ve selamlamalar gibi öğelerle tamamen lokalize edildi; ayrıca LLM yargıçları için dil‑özel rehberler geliştirildi.\n\nEVA-Multilingual, iki ana metrik seti üzerinden puanlama yapıyor: doğruluk (EVA-A) ve konuşma deneyimi (EVA-X). Doğruluk, görev tamamlama, sadakat ve ses doğruluğunu birleştirirken, deneyim konuşma akışı, özlü anlatım ve dönüşümlü konuşmayı ölçüyor. Dil‑spesifik zorluklar arasında harf‑rakam homofonları, cinsiyet uyumu, hitap biçimi ve kod‑karışımı (code‑switching) gibi sorunlar bulunuyor. Bu sorunlar, örneğin Japonca’da \"Q\" ve \"9\"un aynı şekilde telaffuz edilmesi ya da Hintçe’de İngilizce ürün adlarının yerel alfabeyle yazılması gibi durumları içeriyor.\n\nAltı farklı sesli asistan sistemi (Grok Voice 3.0, Gemini 3.8 Live, Gemini 3.8 Live Extended Thinking (Low), GPT Realtime 2.1, Cartesia Managed Agents ve ElevenAgents) 9 dilde test edildi. Sonuçlar, tüm sistemlerin İngilizce dışındaki dillerde performansının düşüş gösterdiğini ortaya koydu. Ortalama olarak EVA-A pass@1 skoru İngilizce’ye göre 17 puan, EVA-X ise 11 puan geriledi. Özellikle Japonca ve Korece’de doğruluk puanları sırasıyla 35 ve 26 puan düşerken, Almanca sadece 6 puan geriledi. Deneyim puanları ise Korece ve Hintçe’de belirgin bir düşüş yaşadı.\n\nİlginç bir bulgu, İngilizce sıralamasının diğer dillerde geçerli olmadığı. İngilizce’de en yüksek doğruluğa sahip olan Cartesia Managed Agents (%86) ve ElevenAgents (%79), Japonca’da sırasıyla %32 ve %26’ya geriledi ve Gemini 3.8 Live Extended Thinking (Low) (%50) tarafından geride bırakıldı. Korece’de ise Cartesia Managed Agents deneyim puanı %96'dan %35'e düştü. Sistemlerin bazı dillerde (Japonca, Korece) özellikle konuşma ilerlemesi, sadakat ve görev tamamlama gibi metriklerde daha büyük kayıplar yaşadığı, ses doğruluğu ve özlü anlatımın ise daha az etkilendiği gözlemlendi.\n\nEVA-Multilingual, hâlâ sınırlı bir dil seti (tonal diller ve sağ‑sol okuma dilleri eksik) ve sentetik konuşmacılarla yapılan simülasyonlar gibi kısıtlamalar taşısa da, ek diller eklemek için açık kaynak araçlar sunuyor. Geliştiriciler, yerel konuşmacıların incelemesiyle veri ve yargıç rehberlerini iyileştirerek daha geniş bir çok dilli değerlendirme ekosistemi oluşturabilir.",
+  "onemli_maddeler": [
+    "EVA-Multilingual, 9 dilde 213 senaryoyu aynı iş akışlarıyla test ederek İngilizce dışı performansı ölçüyor.",
+    "Tüm sistemler İngilizce dışındaki dillerde puan kaybı yaşadı; Japonca ve Korece en büyük düşüşleri gösterdi.",
+    "İngilizce sıralamaları diğer dillerde geçerli değil; örneğin Cartesia Managed Agents Japonca’da %86'dan %32'ye düştü."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Çok dilli sesli asistan performansının sistematik olarak ölçülmesi, sektördeki model geliştirme ve değerlendirme yaklaşımlarını yeniden şekillendirecek kritik bir adım.",
+  "etiketler": [
+    "EVA-Bench",
+    "çok dilli",
+    "sesli asistan",
+    "benchmark",
+    "LLM"
+  ],
+  "anilan_modeller": [
+    "Grok Voice 3.0",
+    "Gemini 3.8 Live",
+    "Gemini 3.8 Live Extended Thinking (Low)",
+    "GPT Realtime 2.1",
+    "Cartesia Managed Agents (Ink-2 + GPT-5.5 + Sonic 3.6)",
+    "ElevenAgents (Scribe v2 Realtime + GPT-6.2-sol + Eleven Flash v2.5)"
+  ],
+  "yorum_tr": "Bu çok dilli benchmark, geliştiricilerin yalnızca İngilizce performansa odaklanmasının yetersiz olduğunu gösteriyor; dil‑spesifik hatalar, gerçek dünya kullanımında müşteri memnuniyetini doğrudan etkileyebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Cartesia Managed Agents",
+      "benchmark": "EVA-A pass@1 (Japanese)",
+      "skor": 0.32,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Japanese language",
+      "kaynak_metinden_alinti": "In Japanese, the two systems with the highest English accuracy, Cartesia Managed Agents (0.86) and ElevenAgents (0.79), fall to 0.32 and 0.26"
+    },
+    {
+      "model": "ElevenAgents",
+      "benchmark": "EVA-A pass@1 (Japanese)",
+      "skor": 0.26,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Japanese language",
+      "kaynak_metinden_alinti": "In Japanese, the two systems with the highest English accuracy, Cartesia Managed Agents (0.86) and ElevenAgents (0.79), fall to 0.32 and 0.26"
+    },
+    {
+      "model": "Gemini 3.8 Live Extended Thinking (Low)",
+      "benchmark": "EVA-A pass@1 (Japanese)",
+      "skor": 0.5,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Japanese language",
+      "kaynak_metinden_alinti": "Gemini 3.8 Live Extended Thinking (Low) at 0.50"
+    },
+    {
+      "model": "Cartesia Managed Agents",
+      "benchmark": "EVA-X pass@1 (Korean)",
+      "skor": 0.35,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Korean language",
+      "kaynak_metinden_alinti": "Cartesia Managed Agents falls from second to last on experience, from 0.96 to 0.35"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T15:06:47.000Z",
+  "slug": "eva-bench-goes-multilingual-what-english-scores-don-t-tell-y"
+}

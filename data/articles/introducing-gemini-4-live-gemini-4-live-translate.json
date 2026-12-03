@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "Google DeepMind, Gemini 4 Live ve Gemini 4 Live Translate'ı Tanıttı",
+  "ozet_tr": "Google DeepMind, gerçek zamanlı ses ve çeviri deneyimini kökten iyileştiren Gemini 4 Live ve Gemini 4 Live Translate modellerini duyurdu. Yeni modeller, ses gecikmesini üç kat azaltarak 0,39 saniyeye düşürüyor, 70'ten fazla dilde çeviri süresini yarıya indiriyor ve 2.000'den fazla ifade zengin ses seçeneği sunuyor.",
+  "detayli_icerik_tr": "Google DeepMind, Gemini 4 Live ve Gemini 4 Live Translate'ı tanıtarak sesli etkileşimlerde ve canlı çevirilerde yeni bir performans seviyesine ulaştığını açıkladı. Gemini 4 Live, önceki nesil Gemini 3.8 Live'a kıyasla ilk ses yanıt süresini %300'den fazla azaltarak 0,39 saniyeye çekiyor ve geliştiricilere görev karmaşıklığına göre ayarlanabilen \"thinking level\" özelliği sunuyor. Bu sayede basit sorulara anında yanıt verilirken, çok adımlı araç çağrıları gerektiren karmaşık isteklerde yüksek düşünme seviyesi devreye girerek akıcı ve doğru sonuçlar sağlanıyor.\n\nGemini 4 Live Translate ise 70'ten fazla dilde canlı konuşma çevirisini neredeyse ikiye kadar hızlandırıyor; çeviri başlangıç gecikmesi üç saniyeden iki saniyenin altına düşüyor. Model, çeviri doğruluğunu artırırken otomatik yankı azaltma özelliği sayesinde hoparlör ve akıllı gözlük gibi cihazlarda sesin kendini tekrar etmesini engelliyor. Çeviri kalitesini ölçen S2S AutoMQM, ses doğallığını ölçen UTMOSv2 ve ses benzerliğini ölçen WavLM Similarity gibi metriklerde rekabetçi sonuçlar elde edildi.\n\nGeliştiriciler için 2.000'den fazla hazır ses kütüphanesi, özel ses çoğaltma imkanı ve Google AI Studio üzerinden proaktif video entegrasyonu sunuluyor. Proaktif video, canlı kamera akışını analiz ederek sahne değişikliklerini algılayıp anında sesli geri bildirim sağlıyor; bu özellik Aira gibi görme engelliler için yardımcı uygulamalarda test ediliyor. Model, OmniInteract ve ProactiveVideoQA gibi endüstri benchmark'larında en yüksek puanları alarak gerçek zamanlı video‑ses etkileşiminde lider konumda.\n\nYeni modeller, Gemini uygulaması, Google Search Live, Google Translate, Google Meet ve 10 Aralık'ta piyasaya çıkacak akıllı gözlük gibi ürünlerde aşamalı olarak kullanılmaya başlanacak. İşletmeler için API üzerinden erişim, Tier‑3 projelere özel ses çoğaltma ve güvenlik önlemleri (SynthID su işareti) de sunuluyor.",
+  "onemli_maddeler": [
+    "Gemini 4 Live, ilk ses yanıt süresini 0,39 saniyeye (3x daha hızlı) düşürür ve ayarlanabilir \"thinking level\" ile çok adımlı görevlerde yüksek doğruluk sağlar.",
+    "Gemini 4 Live Translate, 70+ dilde çeviri gecikmesini %50'ye kadar azaltarak 2 saniyenin altına çeker ve yankı azaltma özelliğiyle daha temiz ses çıkışı sunar.",
+    "2.000'den fazla hazır ses, özel ses çoğaltma ve proaktif video desteği geliştiricilere sunuluyor; model OmniInteract ve ProactiveVideoQA benchmark'larında lider performans gösteriyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gerçek zamanlı ses ve çeviri alanında latency ve kalite dengesini yeniden tanımlayan iki yeni model, hem tüketici ürünlerinde (akıllı gözlük, Google Translate) hem de geliştirici ekosisteminde (API, AI Studio) geniş etki yaratacak.",
+  "etiketler": [
+    "AI",
+    "ses",
+    "çevrimici çeviri",
+    "Gemini",
+    "Google"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Live",
+    "Gemini 4 Live Translate"
+  ],
+  "yorum_tr": "Bu güncelleme, sesli asistanların hızı ve akıl yürütme yeteneğini birleştirerek müşteri hizmetlerinden çok dilli toplantılara kadar birçok senaryoda kesintisiz deneyim sunacak; geliştiriciler de düşük gecikmeli, yüksek kaliteli ses ve çeviri çözümlerini ürünlerine entegre edebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Live",
+      "benchmark": "Tau Voice v2",
+      "skor": 79.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Live reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live)"
+    },
+    {
+      "model": "Gemini 4 Live Translate",
+      "benchmark": "Start Offset",
+      "skor": 0.39,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Live cuts initial latency down to 0.39 seconds (from over a second in our previous generation)"
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+  "source": "Google DeepMind",
+  "sourceTier": "resmi",
+  "date": "2026-11-18T21:35:43.000Z",
+  "slug": "introducing-gemini-4-live-gemini-4-live-translate"
+}

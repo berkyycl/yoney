@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "AWS, Anthropic Claude'ı İlk Kez Yerinde Çalıştırılabilir Hale Getiriyor",
+  "ozet_tr": "Amazon Web Services, Anthropic ile ortaklaşa Claude yapay zeka modelini müşterilerin kendi veri merkezlerinde çalıştırabilmesi için AI Factories ve Bedrock hizmetleri üzerinden sunacağını duyurdu. Yeni on‑premise çözüm, Nitro v7 donanımı sayesinde veri izolasyonu sağlayarak model sağlayıcılarının istemci verilerine erişimini engelliyor.",
+  "detayli_icerik_tr": "Amazon Web Services ve yakın iş ortağı Anthropic, AWS re:Invent konferansında, Claude modelinin kurumsal müşterilerin kendi veri merkezlerinde ilk kez çalıştırılabileceğini açıkladı. Bu hizmet, AWS’nin AI Factories platformu ve Bedrock AI yönetim servisi aracılığıyla sunulacak. AI Factories, daha önce \"private cloud\" olarak adlandırılan, müşterinin veri merkezi içinde tam yönetilen bir AWS AI altyapısı sağlıyor; içinde AWS’nin kendi ürettiği Trainium çipleri ve/veya Nvidia GPU’ları, ağ, depolama ve veri tabanı hizmetleri bulunuyor.\n\nMüşteriler, enerji ve alan gibi fiziksel kaynakları sağlarken, altyapının kurulumu, bakım ve güncellemeleri Amazon tarafından yönetilecek. Böylece en güvenli ve hassas veri ortamlarına sahip kuruluşlar, AWS bulut hizmetlerinden faydalanırken fiziksel altyapıyı paylaşmak zorunda kalmayacak. Claude modeli, AI Factories ve Bedrock üzerinden erişilebilir hâle gelecek.\n\nAyrıca AWS ve Anthropic, \"Claude Managed Agents for Amazon Bedrock\" adını verdikleri yeni bir hizmeti de tanıttı. Bu hizmet, kurumların kendi AWS altyapılarında Claude tabanlı ajanları çalıştırmasına olanak tanıyor. Sistem, Amazon’un yeni Nitro v7 donanımını kullanıyor; bu donanım, iş yüklerini izole ederek istemci verilerinin (prompt, çıktı, dosya yüklemeleri) model sağlayıcıları ya da AWS tarafından görülmesini engelliyor. Bu sayede hem Amazon hem de Anthropic, veri \"exhaust\" olarak adlandırılan içeriği toplama ve yeni modelleri eğitmek için kullanma hakkına sahip olmayacak.\n\nBu adım, Anthropic’in kapalı, tescilli bir model olarak kalması yerine, açık ağırlıklı (open‑weight) modellerin benimsenmesi trendine yanıt niteliğinde. Claude artık, daha önce erişilemeyen büyük, düzenlemeye tabi kuruluşların veri merkezlerine yerleşebilecek ve bu sayede güvenlik, gizlilik ve veri egemenliği konularında yeni bir seçenek sunacak.",
+  "onemli_maddeler": [
+    "Claude modeli, AWS AI Factories ve Bedrock üzerinden müşterilerin veri merkezlerinde çalıştırılabilecek.",
+    "Nitro v7 donanımı, veri izolasyonu sağlayarak model sağlayıcılarının istemci verilerine erişimini engelliyor.",
+    "Claude Managed Agents for Amazon Bedrock, kurumların kendi altyapılarında Claude tabanlı ajanları yönetmesine imkan tanıyor.",
+    "AI Factories, Trainium çipleri ve Nvidia GPU’ları dahil olmak üzere tam yönetilen bir AI altyapısı sunuyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Claude’ın on‑premise olarak sunulması, büyük kurumsal müşterilerin veri gizliliği ve güvenliği kaygılarını giderecek, AI hizmetlerinin benimsenmesini hızlandıracak kritik bir güncellemedir.",
+  "etiketler": [
+    "AWS",
+    "Anthropic",
+    "Claude",
+    "AI Factories",
+    "Enterprise"
+  ],
+  "anilan_modeller": [
+    "Claude"
+  ],
+  "yorum_tr": "Claude’ın veri merkezlerine taşınması, özellikle regülasyon ve veri egemenliği konularında hassas olan büyük işletmeler için önemli bir adım; geliştiriciler daha fazla entegrasyon fırsatı bulurken, kullanıcılar da veri güvenliğini artırılmış bir ortamda yapay zekâdan faydalanabilecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "source": "TechCrunch AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-02T14:00:00.000Z",
+  "slug": "aws-is-making-anthropic-claude-available-on-premises-for-the-2"
+}

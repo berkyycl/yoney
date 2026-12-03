@@ -1,0 +1,61 @@
+{
+  "baslik_tr": "Google Gemini 4 Live ve Gemini 4 Live Translate ile gerçek zamanlı ses ve çeviri deneyimi 3 kat hızlılaştı",
+  "ozet_tr": "Google, Gemini 4 Live ve Gemini 4 Live Translate modellerini duyurarak gerçek zamanlı sesli etkileşim ve konuşma çevirisinde latansı üç kat azaltıp 70'ten fazla dilde çeviri hızını yarı yarıya düşürdü. 2.000'den fazla önceden ayarlanmış ses ve özelleştirilebilir ses taklitleri geliştiricilere sunulurken, proaktif video özelliği görsel bağlamda anlık yanıtlar verebiliyor.",
+  "detayli_icerik_tr": "Google Gemini ekibi, Gemini 4 Live modelini tanıtarak sesli asistanların hız ve akıl yürütme arasındaki dengeyi yeniden tanımladığını belirtti. Model, önceki nesil Gemini 3.8 Live'a kıyasla ilk ses yanıt süresini 0,39 saniyeye (1 saniyenin üzerindeydi) düşürerek latansı %300 oranında azaltıyor ve geliştiricilerin görev karmaşıklığına göre \"thinking level\" ayarlamasına izin veriyor. Yüksek düşünme seviyesinde model, 79,6% Tau Voice v2 skoru elde ederek çok adımlı araç çağrılarını paralel yürütürken kullanıcıya anında geri bildirim sağlıyor.\n\nGemini 4 Live Translate ise canlı konuşma çevirisinde devrim yaratıyor. 70'ten fazla dilde çeviri başlatma süresini üç saniyeden iki saniyeye indirerek konuşma akışını koruyor ve çeviri doğruluğunu artırıyor. Model, UTMOSv2, WavLM Similarity ve WavLM Consistency gibi ölçütlerle ses kalitesini değerlendiriyor; sonuçlar, en düşük başlangıç gecikmesiyle birlikte neredeyse en yüksek çeviri kalitesini sunuyor. Ayrıca yankı azaltma özelliği, kulaklık ve akıllı gözlük gibi cihazlarda sesin kendini tekrar etmesini engelliyor.\n\nGeliştiriciler, Google AI Studio ve Gemini Live API üzerinden 2.000'den fazla üretim hazır ses kütüphanesine erişebilecek; Tier 3 projeler için özel ses taklitleri de mevcut. Proaktif video yeteneği, canlı kamera akışını analiz edip sahne değiştiğinde otomatik olarak sesli açıklama yapabiliyor; bu özellik Aira gibi görme engelli kullanıcıları destekleyen uygulamalarda test ediliyor. Model, OmniInteract ve ProactiveVideoQA gibi yayınlanmış benchmarklarda en yüksek puanları alarak akış tabanlı sistemlerde lider konumda.\n\nBu yenilikler, Gemini uygulaması, Google Search Live, Google Translate, Google Meet ve 10 Aralık'ta piyasaya çıkacak akıllı gözlük gibi ürünlerde kademeli olarak kullanılmaya başlanacak. Kullanıcılar, sesli sohbetlerde ve çok dilli toplantılarda daha doğal, hızlı ve doğru bir deneyim elde ederken, işletmeler düşük gecikmeli çeviri ve sesli asistan entegrasyonlarıyla verimliliği artırabilecek.",
+  "onemli_maddeler": [
+    "Gemini 4 Live, ilk ses yanıt süresini 0,39 saniyeye düşürerek latansı %300 azaltıyor.",
+    "Gemini 4 Live Translate, 70+ dilde çeviri başlangıç gecikmesini %50 azaltıp 2 saniyenin altına getiriyor.",
+    "2.000'den fazla önceden ayarlanmış ses ve özelleştirilebilir ses taklitleri geliştiricilere sunuluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gerçek zamanlı ses ve çeviri performansındaki büyük iyileştirmeler, hem tüketici hem de kurumsal uygulamalarda AI ses asistanlarının kullanılabilirliğini ve ölçeklenebilirliğini artırarak sektörde kritik bir dönüşüm yaratıyor.",
+  "etiketler": [
+    "gerçek-zamanlı ses",
+    "konuşma çevirisi",
+    "Google Gemini",
+    "akıllı gözlük",
+    "AI ses asistanları"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Live",
+    "Gemini 4 Live Translate"
+  ],
+  "yorum_tr": "Bu güncellemeler, düşük gecikmeli ve yüksek doğruluklu sesli etkileşimleri mümkün kılarak geliştiricilerin daha karmaşık görevleri gerçek zamanlı olarak otomatikleştirmesine olanak tanıyor; aynı zamanda çok dilli iletişimi akıcı hâle getirerek küresel iş birliğini ve kullanıcı deneyimini güçlendiriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Live",
+      "benchmark": "Tau Voice v2",
+      "skor": 79.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live)"
+    },
+    {
+      "model": "Gemini 4 Live",
+      "benchmark": "Initial audio latency",
+      "skor": 0.39,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation)"
+    },
+    {
+      "model": "Gemini 4 Live Translate",
+      "benchmark": "Start Offset (initial translation latency)",
+      "skor": 2,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "under 2 seconds",
+      "kaynak_metinden_alinti": "By reducing wait times from over three seconds to under two seconds, it allows listeners to easily stay in step with the speaker."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T17:00:00.000Z",
+  "slug": "introducing-gemini-4-live-and-gemini-4-live-translate"
+}

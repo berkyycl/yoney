@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Ön Uç Zekâya Olan Talep Artıyor",
+  "ozet_tr": "OpenAI Economic Research’in yeni raporu, işletme kullanıcılarının büyük akıl yürütme modellerine yöneliminin son yedi ay içinde üç katına çıktığını gösteriyor. Teknik departmanlar bu modelleri diğer bölümlere göre daha sık kullanıyor ve GDPval benchmarkındaki performans artışı, kullanım artışıyla %0.34 korelasyon gösteriyor.",
+  "detayli_icerik_tr": "OpenAI, Aralık 2026’da yayımladığı \"The demand for frontier intelligence\" raporunda, büyük akıl yürütme modellerine (GPT‑5.5‑Thinking, GPT‑5.6, GPT‑6‑Astra gibi) olan talebin iş dünyasında hızla yükseldiğini ortaya koydu. Nisan‑Kasım 2026 döneminde, aktif iş kullanıcı başına haftalık frontier‑model istekleri 3,5 kat artarken, genel model istekleri sadece 1,4 kat artış gösterdi.\n\nRapor, kullanım farklılıklarını sektör ve departman bazında inceledi. Mühendislik, BT ve araştırma gibi teknik alanlarda çalışanlar, idari ve satış birimlerine kıyasla frontier‑modellere daha fazla başvurdu. Örneğin, bir araştırma departmanındaki ortalama kullanıcı, frontier‑modellere gönderdiği mesaj sayısını genel ortalamanın 1,18 katı kadar artırdı.\n\nPerformans ölçütü olarak kullanılan GDPval benchmarkı, GPT‑5.6’nın GPT‑5.5’e göre çeşitli görevlerdeki iyileşmelerini ortaya koydu. İyileşme oranı yüksek olan departmanlar (örneğin mühendislik) frontier‑model kullanım payında daha hızlı bir büyüme sergiledi; incelenen 19 departman arasında bu iki değişken arasındaki korelasyon %0,34 olarak belirlendi. Bu bulgu, benchmark sonuçlarının kullanım eğilimlerini öngörmede bir araç olabileceğini, ancak tek başına yeterli olmadığını gösteriyor.\n\nSonuç olarak, OpenAI’nin araştırması, işletmelerin daha yetkin AI modellerine yöneliminin artmakta olduğunu ve teknik ekiplerin bu modelleri iş akışlarına entegre etme hızının, model performansındaki kayda değer gelişmelerle paralel olduğunu vurguluyor. Şirketler, model yeteneklerindeki ilerlemeleri yakından izleyerek, iş süreçlerinde yeni verimlilik fırsatları yaratabilirler.",
+  "onemli_maddeler": [
+    "İş kullanıcıları frontier modellerine gönderdiği istek sayısını 3,5 kat artırdı.",
+    "Teknik departmanlar (mühendislik, BT, araştırma) bu modelleri diğer bölümlere göre daha yoğun kullandı.",
+    "GDPval benchmarkındaki performans artışı, model kullanımındaki büyümeyle %0,34 korelasyon gösterdi."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "İş dünyasındaki AI kullanım dinamiklerini ve model performansının talep üzerindeki etkisini ortaya koyması, hem geliştiriciler hem de işletmeler için stratejik kararlar alınmasına ışık tutması bakımından yüksek öneme sahiptir.",
+  "etiketler": [
+    "AI",
+    "İş Zekâsı",
+    "Model Kullanımı",
+    "GDPval",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-5.5-Thinking",
+    "GPT-5.6",
+    "GPT-6-Astra"
+  ],
+  "yorum_tr": "Bu bulgular, daha yetkin modellerin iş süreçlerine entegrasyonunun hızlandığını ve teknik ekiplerin yeni AI yeteneklerinden en çok faydalandığını gösteriyor. Şirketler, model performansındaki gelişmeleri yakından izleyerek, rekabet avantajı elde etmek için kullanım senaryolarını genişletebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-5.6",
+      "benchmark": "GDPval",
+      "skor": 0.34,
+      "birim": "correlation",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T20:00:00.000Z",
+  "slug": "the-demand-for-frontier-intelligence"
+}

@@ -1,0 +1,81 @@
+{
+  "baslik_tr": "Mistral Crash Dynamics (Crashtral): Araç Çarpışma Simülasyonunda Milimetre Hassasiyetinde Saniyeler İçinde Tahmin",
+  "ozet_tr": "Mistral AI, mühendislik tasarımının en zorlu problemlerinden biri olan araç çarpışma simülasyonları için ilk fizik temelli foundation modeli Crashtral'ı tanıttı. 40.000 tam araç çarpışma simülasyonu üzerine eğitilen model, milimetre ölçeğinde doğrulukla çarpışma deformasyonlarını saniyeler içinde tahmin edebiliyor ve farklı araç tiplerine genelleyebiliyor.",
+  "detayli_icerik_tr": "Mistral AI, Crash Dynamics (Crashtral) adlı yeni fizik temelli foundation modelini duyurdu. 40.000 tam araç çarpışma simülasyonu ve sekiz farklı araç tasarımıyla eğitilen model, 1.5 milyar parametreli en büyük versiyonunda milimetre ölçeğinde doğruluk sağlarken, tahmin süresini saatler yerine saniyelere indiriyor. Bu sayede mühendisler, yüksek doğruluklu son simülasyon ve fiziksel prototip aşamasına geçmeden önce tasarım uzayını çok daha geniş bir şekilde keşfedebilecek.\n\nModel, araç geometrisini binlerce tokena dönüştüren bir transformer mimarisi kullanıyor. Araç ağları, komşu elemanlar ve parçalar hâlinde hiyerarşik tokenlara ayrılıyor; kaynak, eklem ve kaynak tokenları aracılığıyla parçalar arası etkileşimler öğreniliyor. Hareket, eleman ve düğüm çözücüleri, her bir parçanın ve elemanın hareketini, gerilmesini ve yer değiştirmesini tahmin ediyor. Bu yapı, 20 milyon üzerindeki düğüm içeren üretim ölçeğindeki araç ağlarını bile verimli bir şekilde işleyebiliyor.\n\nBenchmark sonuçları, Crashtral'ın aynı hesaplama bütçesine sahip sekiz ayrı uzman modeline kıyasla daha düşük hata oranları elde ettiğini gösteriyor. 1.5 milyar parametreli versiyon, yer değiştirme hatasını %2.7, plastik gerinim hatasını %4.8 oranında azaltıyor ve OLC, tepe yavaşlama ve hız değişimi gibi kritik güvenlik metriklerinde sırasıyla %14, %23 ve %19 daha düşük hata sağlıyor. Ayrıca, yeni bir araç ya da daha ince bir mesh için gereken eğitim verisi, sıfırdan eğitilen modellere göre 18 kat daha az.\n\nMüşteriler ve ortaklar, modelin açık ağırlıklarını Ocak 2027'de Hugging Face üzerinden alabilecek ve Mistral Forge aracılığıyla kendi veri setleriyle ince ayar yapabilecek. Bu, otomotiv ve havacılık gibi sektörlerde tasarım sürecini hızlandırarak pazara giriş süresini kısaltma ve rekabet avantajı elde etme potansiyeli taşıyor.",
+  "onemli_maddeler": [
+    "Crashtral, 40.000 tam araç çarpışma simülasyonu ve 8 farklı araç tasarımıyla eğitildi; 1.5 B parametreli en büyük versiyonu milimetre ölçeğinde doğruluk sağlıyor.",
+    "Model, araç ağını tokenlara dönüştüren transformer mimarisi sayesinde saniyeler içinde çarpışma deformasyonlarını tahmin ediyor, geleneksel FEA simülasyonlarının saatler süren süresini kısaltıyor.",
+    "Benchmark sonuçları, Crashtral'ın yer değiştirme hatasını %2.7, plastik gerinim hatasını %4.8 ve OLC, tepe yavaşlama, ΔV gibi güvenlik metriklerinde sırasıyla %14, %23 ve %19 daha düşük hata ile uzman modellere üstünlük sağladığını gösteriyor.",
+    "Yeni araçlar ve daha ince mesh'ler için gereken eğitim verisi, sıfırdan eğitilen modellere göre 18 kat daha az, bu da veri maliyetlerini ve geliştirme süresini önemli ölçüde azaltıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Mistral’ın ilk fizik temelli foundation modeli, araç çarpışma simülasyonlarını saatler yerine saniyeler içinde yapabilmesiyle mühendislik tasarım süreçlerini kökten değiştirme potansiyeline sahip ve büyük endüstriyel ortaklıklarla destekleniyor.",
+  "etiketler": [
+    "physics AI",
+    "crash simulation",
+    "foundation model",
+    "Mistral AI",
+    "engineering"
+  ],
+  "anilan_modeller": [
+    "Crashtral S (29M)",
+    "Crashtral M (358M)",
+    "Crashtral L (1.5B)"
+  ],
+  "yorum_tr": "Crashtral, yüksek doğruluk ve hız sunarak otomotiv ve havacılık gibi sektörlerde tasarım döngülerini kısaltabilir; geliştiriciler için açık ağırlıklar ve fine‑tuning imkanı, özelleştirilmiş çözümler üretmeyi mümkün kılıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Crashtral L (1.5B)",
+      "benchmark": "Displacement error improvement over specialist models",
+      "skor": 2.7,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "lower error is better",
+      "kaynak_metinden_alinti": "At 1.5 billion parameters, a single Crashtral model trained on all eight vehicles is more accurate than the specialists, by 2.7% for displacement..."
+    },
+    {
+      "model": "Crashtral L (1.5B)",
+      "benchmark": "Plastic strain error improvement over specialist models",
+      "skor": 4.8,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "lower error is better",
+      "kaynak_metinden_alinti": "At 1.5 billion parameters, a single Crashtral model trained on all eight vehicles is more accurate than the specialists, by 4.8% for plastic strain..."
+    },
+    {
+      "model": "Crashtral L (1.5B)",
+      "benchmark": "Occupant Load Criterion (OLC) relative error reduction",
+      "skor": 14,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "lower error is better",
+      "kaynak_metinden_alinti": "Its errors are 14% lower than the best baseline for OLC..."
+    },
+    {
+      "model": "Crashtral L (1.5B)",
+      "benchmark": "Peak deceleration relative error reduction",
+      "skor": 23,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "lower error is better",
+      "kaynak_metinden_alinti": "Its errors are 23% lower than the best baseline for peak deceleration..."
+    },
+    {
+      "model": "Crashtral L (1.5B)",
+      "benchmark": "Velocity change (ΔV) relative error reduction",
+      "skor": 19,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "lower error is better",
+      "kaynak_metinden_alinti": "Its errors are 19% lower than the best baseline for ΔV..."
+    }
+  ],
+  "gorsel_url": null,
+  "url": "https://mistral.ai/news/mistral-crash-dynamics",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-03T12:00:09.000Z",
+  "slug": "introducing-mistral-crash-dynamics"
+}

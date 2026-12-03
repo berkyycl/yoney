@@ -1,0 +1,186 @@
+{
+  "baslik_tr": "Molmo 3: Açık Ağırlıklı Görüntü‑Dil Modeli 3D Anlayışı ve Yerleşik Uzmanlığıyla Geldi",
+  "ozet_tr": "AllenAI, Molmo 3'ü duyurdu; açık ağırlıklı bir vision‑language modeli olarak sahne geometrisi, 3D yerleşim ve mekânsal akıl yürütme yeteneklerini tek bir çatı altında topluyor. Model, nokta‑derinlik, yüzey normalleri ve çok‑görünümdeki nokta eşleştirme gibi görevlerde kapalı modelleri geride bırakarak robotik ve artırılmış gerçeklik uygulamalarına yeni bir ivme kazandırıyor.",
+  "detayli_icerik_tr": "Molmo 3, Molmo 2'nin genel görüntü ve video anlama becerilerini korurken sahne geometrisi ve 3D yerleşim konularında kapsamlı bir yetenek seti sunuyor. Model, bir nesnenin uzaklığını tahmin edebiliyor, yüzeyin yönünü belirleyebiliyor ve aynı noktayı farklı kamera açıları arasında bulabiliyor; hatta bir noktanın görünür olup olmadığını da tespit edebiliyor. Kullanıcılar, doğal dil açıklamalarıyla birlikte nokta, segmentasyon maskesi ya da 3D sınırlayıcı kutularını vererek nesneleri tanımlayabiliyor; örneğin bir çaydanlığın nasıl tutulup hareket ettirileceği gibi talimatları görsel olarak sunabiliyor.\n\nYapılan benchmark testlerinde Molmo 3, kapalı modeller olan Gemini 4 Argon ve GPT‑6 Astra gibi güçlü rakipleri geride bıraktı. Point‑to‑depth (RefDepth‑Eval) testinde %79.9 F1 skoru elde ederken, Depth‑Eval'de %83.0, NYUv2 yüzey yönelimi testinde %67.8, Normal‑Eval'de %75.4 gibi yüksek oranlar gösterdi. Ayrıca çok‑görünüm nokta eşleştirme (2D MVP‑Eval %83.0, 3D MVP‑Eval %66.6) ve çapraz‑görünüm (CrossPoint %90.1) görevlerinde de lider konumda bulunuyor.\n\nSegmantasyon ve görsel yerleşim alanında da Molmo 3, PixMoPoints‑Eval2'de %68.7 mIoU, SACo/Gold benchmark'inde %84.0 mIoU ve gRefCOCO'da %75.2 gIoU gibi sonuçlarla açık‑ağırlıklı modeller arasında öne çıkıyor. Robotik uygulamalarda ise Molmo 3 4B, LIBERO (%98.2) ve LIBERO‑Plus (%86.2) görevlerinde Qwen modelleriyle benzer başarılar elde ederken, RoboTwin 2.0 Hard ve RoboSPA‑Spatial gibi daha zorlu senaryolarda %28.7 ve %62.8 başarı oranlarıyla rakiplerinden belirgin bir üstünlük sağladı.\n\nMolmo 3'ün 4B ve 8B sürümleri, eğitim verisi, kod ve ağırlıklarıyla birlikte açık kaynak olarak yayınlandı. Araştırmacılar, 22.32 milyon benzersiz örnekten oluşan yeni oluşturulan 11 veri seti ve 2‑aşamalı eğitim prosedürü sayesinde modeli kendi ihtiyaçlarına göre uyarlayabilecek. Model, hem 2D hem de 3D veri artırımıyla geniş bir görsel yelpazede çalışabilme yeteneği kazanarak, 3D anotasyon eksikliği olan durumlarda bile etkili bir şekilde nesne konumlandırma ve derinlik tahmini yapabiliyor.",
+  "onemli_maddeler": [
+    "Molmo 3, açık ağırlıklı bir V&L modeli olarak 3D derinlik, yüzey normalleri ve çok‑görünüm nokta eşleştirme gibi görevlerde kapalı modelleri geride bıraktı.",
+    "Model, 4B ve 8B sürümleriyle hem görsel yerleşim hem de robotik manipülasyon benchmark'lerinde %90'a yakın başarı oranları elde etti.",
+    "22.32 M'lik eğitim seti ve 11 yeni veri setiyle, 2D‑to‑3D veri artırımı sayesinde 2D yerleşim örneklerinden de 3D anlayış öğrenebiliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Molmo 3, açık ağırlıklı bir vision‑language modeli olarak 3D mekânsal anlayışı tek bir çatı altında birleştiriyor ve kapalı, tescilli modelleri birçok benchmarkta geride bırakarak araştırma ve endüstri toplulukları için büyük bir sıçrama sağlıyor.",
+  "etiketler": [
+    "vision-language",
+    "3D-anlayış",
+    "açık‑ağırlık",
+    "robotik",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Molmo 3 4B",
+    "Molmo 3 8B",
+    "Gemini 4 Argon",
+    "GPT-6 Astra",
+    "Qwen3.8-27B",
+    "Qwen3-VL",
+    "Metric3D v2",
+    "SAM 3",
+    "SegCompass",
+    "Qwen3.5-4B"
+  ],
+  "yorum_tr": "Molmo 3'ün açık ağırlıklı yapısı, araştırmacıların ve geliştiricilerin 3D görsel akıl yürütme yeteneklerini özelleştirip genişletmesini mümkün kılıyor; bu da robotik ve AR/VR gibi alanlarda daha hızlı inovasyona yol açabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Molmo 3 4B",
+      "benchmark": "RefDepth-Eval",
+      "skor": 79.9,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "depth within factor 1.25",
+      "kaynak_metinden_alinti": "Molmo 3 4B scores 79.9 F1, compared with 64.1 for Gemini 4 Argon"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "Depth-Eval",
+      "skor": 83,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "point-depth within factor 1.25",
+      "kaynak_metinden_alinti": "Molmo 3 8B scores 83.0, compared with 62.0 for Gemini 4 Argon"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "NYUv2 Surface Orientation",
+      "skor": 67.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "within 11.25° of reference orientation",
+      "kaynak_metinden_alinti": "67.8% of Molmo 3 8B's predictions fall within 11.25° of the reference orientation, compared with 55.9% for Gemini 4 Argon"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "Normal-Eval (full)",
+      "skor": 75.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "within 11.25° of reference orientation, includes unanswerable points",
+      "kaynak_metinden_alinti": "Molmo 3 8B widens its lead to 75.4% versus 70.6% for Metric3D v2"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "Distance-Eval",
+      "skor": 76,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "distance within factor 1.25",
+      "kaynak_metinden_alinti": "76.0% of Molmo 3 8B's estimates fall within a factor of 1.25 of the reference distance"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "2D MVP-Eval",
+      "skor": 83,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "point location and visibility across camera views",
+      "kaynak_metinden_alinti": "Molmo 3 8B scores 83.0 on 2D MVP-Eval's measure of point location and visibility"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "3D MVP-Eval",
+      "skor": 66.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "point location, visibility and distance within factor 1.25",
+      "kaynak_metinden_alinti": "Molmo 3 8B scores 66.6, compared with 12.3 for GPT-6 Astra"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "CrossPoint",
+      "skor": 90.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "correspondence-pointing subtask",
+      "kaynak_metinden_alinti": "Molmo 3 8B scores 90.1% on the correspondence-pointing subtask"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "PixMoPoints-Eval2 (pointing)",
+      "skor": 86.8,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 8B scores 86.8 F1, ahead of GPT-6 Astra's 83.4"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "PixMoPoints-Eval2 (segmentation)",
+      "skor": 68.7,
+      "birim": "mIoU",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 8B scores 68.7 mIoU, behind Gemini 4 Argon's 69.5"
+    },
+    {
+      "model": "Molmo 3 8B",
+      "benchmark": "SACo/Gold",
+      "skor": 84,
+      "birim": "mIoU",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 8B leads all other open-weight vision-language models on SACo/Gold (84.0 mIoU)"
+    },
+    {
+      "model": "Molmo 3 4B (fine‑tuned)",
+      "benchmark": "gRefCOCO",
+      "skor": 75.2,
+      "birim": "gIoU",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "fine‑tuned Molmo 3 4B achieves state‑of‑the‑art results on gRefCOCO (75.2 gIoU vs. 71.9 for SegCompass)"
+    },
+    {
+      "model": "Molmo 3 4B",
+      "benchmark": "LIBERO",
+      "skor": 98.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 4B performs comparably to Qwen, achieving success rates of 98.2% on LIBERO"
+    },
+    {
+      "model": "Molmo 3 4B",
+      "benchmark": "LIBERO-Plus",
+      "skor": 86.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 4B achieves success rates of 86.2% on LIBERO-Plus"
+    },
+    {
+      "model": "Molmo 3 4B",
+      "benchmark": "RoboTwin 2.0 Hard",
+      "skor": 28.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 pulls ahead with a 28.7% success rate on RoboTwin 2.0 Hard, compared with 16.3% for Qwen3.5-4B"
+    },
+    {
+      "model": "Molmo 3 4B",
+      "benchmark": "RoboSPA-Spatial",
+      "skor": 62.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Molmo 3 reaches 62.8% on RoboSPA-Spatial, compared with 58.0% for Qwen"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-03T15:55:32.000Z",
+  "slug": "molmo-3-bringing-3d-understanding-and-grounding-to-an-open-v"
+}

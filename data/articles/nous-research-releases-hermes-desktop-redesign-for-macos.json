@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Nous Research, Hermes Desktop'ın macOS için Tam Yeniden Tasarımını Ana Dalda Yayınladı",
+  "ozet_tr": "Nous Research, Hermes Desktop'ın macOS sürümünü tamamen yeniden tasarlayarak ana dalına (main branch) entegre etti. Geliştiriciler, \"Every commit\" güncelleme kanalını seçerek bu yeni arayüzü resmi sürümden önce deneyebilecek.",
+  "detayli_icerik_tr": "Nous Research, Hermes Desktop'ın macOS için yaptığı tam yeniden tasarımı Hermes Agent deposunun ana dalına (main branch) birleştirdi ve bu sayede geliştiriciler resmi bir sürüm beklemeden yeni arayüzü test edebilecek. Kullanıcılar, ayarlar menüsünden \"Every commit\" güncelleme kanalını seçerek ya da terminalde `hermes update --set-channel main` komutunu çalıştırarak en son geliştirme sürümünü alabiliyor. Ancak Microsoft Store, .exe ve .dmg kurulum paketleri hâlâ stabil sürüm (v0.23.6) üzerinden güncelleniyor.\n\nYeni arayüz, sol tarafta sohbet, ajan, bağlantılar, yetenekler, kütüphane, rutinler ve ayarlar için bir ikon rayı sunuyor. Her ajan, \"Overview\", \"History\" ve \"Settings\" sekmelerine sahip ayrı bir hub içinde yer alıyor ve sohbetler kendi çalışma alanlarını koruyor; böylece terminal oturumları ve tarayıcı sayfaları, kullanıcı başka bir bölüme geçtiğinde bile açık kalıyor. Rutin yönetimi şablonları, planlamalar, çalıştırma geçmişi ve duraklatma/tekrar başlatma seçenekleriyle destekleniyor. Ayrıca \"Focus\", \"Terminal Deck\" ve \"Quad\" gibi farklı düzenler, bot kontrol ekranı, etkileşimli Hafıza Grafiği ve ışık/karanlık temalar, arka plan görselleri, özel ajan yüzleri ve evcil hayvan avatarları gibi özelleştirme imkanları da bulunuyor.\n\nİlk geri bildirimler karışık. Bazı kullanıcılar yeni ikonların kalabalık olduğunu ve tema seçimi sonrası çökme yaşadığını bildirirken, diğerleri proje sıralama ve oturum filtreleme eksikliği nedeniyle eleştiride bulundu. Geliştiriciler, sonraki commit'lerde oturum filtreleme, sıralama, proje sürükle‑bırak yeniden sıralama ve durum çubuğu özelleştirme gibi eksikleri ekleyerek bu sorunları gidermeye çalıştı. Hermes Desktop, artık varsayılan arayüz olarak sunuluyor ve ayarlar menüsündeki \"Appearance\" sekmesinden klasik kabuğa tek bir geçişle geri dönmek mümkün.\n\nHermes Agent, artık Telegram'ın macOS Dictator ajanı gibi üçüncü taraf uygulamalarda da izole bir Linux VM içinde çalıştırılıyor, bu da platformun ekosistemdeki yaygınlığını artırıyor. Nous Research, topluluk geri bildirimlerini Discord üzerinden toplamaya devam ediyor ve yeni sürümün stabil bir versiyon olarak yayınlanması için iç testler sürüyor.",
+  "onemli_maddeler": [
+    "Hermes Desktop'ın macOS için tamamen yeniden tasarımı ana dalda (main branch) yayınlandı ve \"Every commit\" kanalından erişilebilir.",
+    "Yeni arayüz, ikon rayı, sohbet yan paneli, ajan hub'ı, rutin yönetimi, farklı düzenler ve tema özelleştirmeleri gibi kapsamlı UI iyileştirmeleri getiriyor.",
+    "İlk kullanıcı geri bildirimleri karışık; çökme ve kalabalık tasarım eleştirileri sonrası oturum filtreleme ve proje sıralama gibi eksikler güncellemelerle giderildi."
+  ],
+  "kategori": "guncelleme",
+  "onem": 3,
+  "onem_gerekce": "Hermes Desktop kullanıcıları için önemli bir UI güncellemesi olsa da, sektörel çapta geniş bir etki yaratmadığı ve sadece belirli bir geliştirici topluluğunu ilgilendirdiği için orta seviyede bir önem taşıyor.",
+  "etiketler": [
+    "Hermes",
+    "Desktop",
+    "macOS",
+    "UI redesign",
+    "geliştirici"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Yeni tasarım, Hermes Agent ekosistemine görsel ve işlevsel bir yenilik getiriyor; geliştiriciler erken erişimle geri bildirim sağlayarak stabil sürümün kalitesini artırabilir. Ancak karışık kullanıcı tepkileri, tasarımın hâlâ olgunlaşma aşamasında olduğunu gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-9.webp",
+  "url": "https://www.testingcatalog.com/nous-research-releases-hermes-desktop-redesign-for-macos/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-03T00:42:53.000Z",
+  "slug": "nous-research-releases-hermes-desktop-redesign-for-macos"
+}

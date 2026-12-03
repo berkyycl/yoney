@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Intuit ve OpenAI, karmaşık iş akışlarını güvence altına alan NightFalcon'ı tanıttı",
+  "ozet_tr": "Intuit ve OpenAI, iş kurallarını ve izinleri hizmetler arasında otomatik olarak inceleyen NightFalcon adlı AI destekli güvenlik inceleme sistemini hayata geçirdi. Sistem, bulduğu güvenlik açıklarının %87’sinin gerçek zafiyet olduğunu kanıtlayarak, güvenlik ekiplerinin odaklanmasını ve düzeltme sürecini hızlandırıyor.",
+  "detayli_icerik_tr": "AI kod üretimini hızlandırdıkça, güvenlik ekiplerinin bu kodları takip etmesi ve olası zafiyetleri tespit etmesi giderek zorlaşıyor. Intuit ve OpenAI, bu soruna yanıt olarak NightFalcon'ı geliştirdi. Sistem, OpenAI’nin Daybreak Red ve Daybreak Blue modellerini kullanarak, uygulama hizmetleri, veri akışları ve iş akışlarını bir kod grafiği üzerinde haritalıyor ve tanımlı politika ve yetkilendirme kurallarına göre inceleme yapıyor.\n\nNightFalcon, potansiyel güvenlik açıklarını tespit ettikten sonra, bulguların iş akışı üzerindeki etkisini gösteren kanıtlar, yeniden üretim adımları ve önerilen düzeltmeler içeren raporlar oluşturuyor. Yüksek öncelikli bulgular, ayrı bir AI ajanı tarafından adversarial bir incelemeye tabi tutuluyor; bu aşama bulgunun kapsamını daraltabiliyor ya da tamamen reddedebiliyor.\n\nIntuit’in NightFalcon kullanımından elde ettiği sonuçlar çarpıcı: sistemin tespit ettiği bulguların %87’si gerçek zafiyet olarak doğrulandı ve düzeltildi, geri kalan %13 ise zararsız olarak sınıflandırıldı. En sık rastlanan bulgular; yetkilendirme boşlukları (%30), aşırı izinler (%20) ve eksik kimlik doğrulama (%14) olarak belirlendi. Bu veriler, güvenlik mühendislerinin tasarım hatalarına odaklanmasını ve geliştiricilere yönelik eğitim ihtiyaçlarını netleştiriyor.\n\nNightFalcon, Intuit tarafından açık kaynak olarak yayınlandı ve diğer güvenlik ekiplerinin de benzer karmaşık iş akışlarını otomatik olarak incelemesine olanak tanıyor. Açık kaynak kodu, politika örnekleri ve geri bildirim mekanizmalarıyla topluluk katkılarına açık. OpenAI modellerinin bu şekilde güvenlik süreçlerine entegre edilmesi, gelecekteki uygulama geliştirme yaşam döngülerinde güvenliğin daha erken aşamalarda ele alınmasını sağlayabilir.",
+  "onemli_maddeler": [
+    "NightFalcon, OpenAI’nin Daybreak Red ve Daybreak Blue modellerini kullanarak iş akışı bazlı güvenlik incelemesi yapıyor.",
+    "Sistemin %87’si gerçek zafiyet olarak doğrulandı ve düzeltildi; geri kalan %13 ise zararsız bulundu.",
+    "En yaygın tespit edilen sorunlar: yetkilendirme boşlukları (%30), aşırı izinler (%20) ve eksik kimlik doğrulama (%14).",
+    "NightFalcon açık kaynak olarak yayınlandı, diğer güvenlik ekiplerinin de faydalanması hedefleniyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Karmaşık iş akışlarındaki güvenlik açıklarını otomatikleştiren bir araç, büyük ölçekli kurumsal güvenlik süreçlerini dönüştürme potansiyeline sahip ve sektördeki güvenlik otomasyonu trendini güçlendiriyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "OpenAI",
+    "Intuit",
+    "NightFalcon",
+    "Cybersecurity"
+  ],
+  "anilan_modeller": [
+    "Daybreak Red",
+    "Daybreak Blue"
+  ],
+  "yorum_tr": "NightFalcon, güvenlik ekiplerinin manuel inceleme yükünü azaltarak daha stratejik güvenlik tasarımlarına odaklanmasını sağlıyor; açık kaynak yaklaşımı ise sektörde benzer çözümlerin hızla yaygınlaşmasına öncülük edebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "NightFalcon",
+      "benchmark": "Confirmed vulnerability rate",
+      "skor": 87,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "87% of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-03T14:00:00.000Z",
+  "slug": "intuit-and-openai-build-nightfalcon-to-secure-complex-workfl"
+}
