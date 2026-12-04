@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "GLM-5.4, Mistral Cloud’da Günün İlk Gününde Kullanıma Açıldı",
+  "ozet_tr": "Mistral Cloud, Z.ai’nın yeni nesil kodlama ve ajan odaklı modeli GLM‑5.4’ü Avrupa altyapısında hizmete sundu. Model, Loop Transformer mimarisi sayesinde parametre artışı olmadan daha derin akıl yürütme, 1 M token’lık bağlam penceresi ve görüntü girişi gibi özellikler sunuyor.",
+  "detayli_icerik_tr": "Mistral AI, resmi blog duyurusunda GLM‑5.4'ün Mistral Cloud üzerinden, Avrupa bölgesindeki veri merkezlerinde günün ilk gününden itibaren erişime açıldığını bildirdi. Z.ai’nın en yeni kodlama ve ajan odaklı modeli, aynı API üzerinden GLM‑5.3 kullanan müşterilere sorunsuz bir geçiş imkanı tanıyor.\n\nGLM‑5.4, Z.ai’nın Loop Transformer mimarisine dayanıyor. Bu mimari, temel GLM‑5 modelinin 28 katmanını iki turda yeniden kullanarak, parametre sayısını artırmadan akıl yürütme derinliğini yükseltiyor. Model 750 M aktif parametreye sahip ve 1 M token’a kadar giriş bağlamı, 128 K token’a kadar çıktı uzunluğu destekliyor. Ayrıca görüntü girdisi alabilme yeteneği sayesinde, UI ekran görüntüleri ve mimari diyagramlar gibi görsel veriler üzerinden de işlem yapabiliyor.\n\nYeni model, özellikle uzun kod tabanları üzerinde çalışan kodlama ajanları, çok‑adımlı planlama ve araç çağrısı gerektiren görevler ve görsel kodlama senaryoları için tasarlandı. Kullanıcılar, büyük projelerde birden fazla dosyayı aynı anda göz önünde bulundurarak uzun oturumlar yürütebilecek, görevlerini planlayıp kendi sonuçlarını kontrol edebilecek ve hatta bir UI ekran görüntüsünden doğrudan kod üretebilecek.\n\nMistral Cloud, GLM‑5.4 için aynı fiyatlandırma modelini koruyor: giriş token başına 1,4 $/M, önbelleğe alınmış giriş için 0,14 $/M ve çıktı token başına 4,4 $/M. Model, sıfır veri saklama, AB veri koruma standartlarına uyum ve öncelikli throughput gibi kurumsal güvenlik özellikleriyle sunuluyor. Kullanıcılar, talep üzerine, taahhütlü kullanım ya da özel kapasiteli seçeneklerden birini tercih edebiliyor.\n\nBu lansman, Mistral Cloud’un açık‑ağırlıklı üçüncü parti modelleri tek bir API üzerinden Avrupa altyapısında sunma stratejisinin bir parçası olarak görülüyor. GLM‑5.4, Mistral Large 4 ile birlikte, veri egemenliği ve özelleştirilebilir AI çözümleri arayan büyük işletmeler için yeni bir sınır seçeneği oluşturuyor.",
+  "onemli_maddeler": [
+    "GLM‑5.4, Mistral Cloud’un Avrupa altyapısında günün ilk gününden itibaren kullanılabilir hâle geldi.",
+    "Loop Transformer mimarisi, parametre artışı olmadan daha derin akıl yürütme sağlayarak 1 M token bağlam penceresi ve görüntü girişi ekliyor.",
+    "Kodlama ajanları, çok‑adımlı görevler ve görsel kodlama gibi senaryolar için tasarlanmış; 750 M aktif parametre ve 128 K çıktı token desteği sunuyor.",
+    "Fiyatlandırma GLM‑5.3 ile aynı; giriş 1,4 $/M, önbellek 0,14 $/M, çıktı 4,4 $/M token. Sıfır veri saklama ve AB veri koruma standartlarıyla güvenli."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "GLM‑5.4, kodlama ve çok‑adımlı ajan uygulamaları için 1 M token bağlam penceresi, görüntü girişi ve derin akıl yürütme gibi yenilikçi özellikler getirerek Avrupa’da yerel AI altyapısı arayan kurumsal müşterileri doğrudan etkiliyor.",
+  "etiketler": [
+    "GLM-5.4",
+    "Mistral Cloud",
+    "Z.ai",
+    "Loop Transformer",
+    "coding AI"
+  ],
+  "anilan_modeller": [
+    "GLM-5.4"
+  ],
+  "yorum_tr": "GLM‑5.4’ün Mistral Cloud’da sunulması, yüksek bağlam kapasitesi ve görsel giriş desteğiyle kodlama ve ajan tabanlı uygulamalarda verimliliği artıracak. Aynı zamanda AB veri egemenliği gereksinimlerine uygun bir seçenek sunarak, kurumsal müşterilerin yerel AI çözümlerine geçişini hızlandırabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "url": "https://mistral.ai/news/glm-5-4",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T05:19:19.000Z",
+  "slug": "glm-5-4-is-now-available-on-mistral-cloud-on-day-zero"
+}

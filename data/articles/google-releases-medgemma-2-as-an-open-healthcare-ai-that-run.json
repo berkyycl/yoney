@@ -1,0 +1,113 @@
+{
+  "baslik_tr": "Google, telefon ve yerel bilgisayarlarda çevrim dışı çalışan açık sağlık AI'sı MedGemma 2'yi yayınladı",
+  "ozet_tr": "Google, sağlık alanında geliştiricilerin klinik araçlarını çevrim dışı çalıştırabilmesi için MedGemma 2 modelini duyurdu. 26 b milyar parametreli sürümü sunucularda ve yerel bilgisayarlarda, 4 b parametreli E4B versiyonu ise akıllı telefon ve tabletlerde tamamen offline çalışıyor.",
+  "detayli_icerik_tr": "Google, açık kaynaklı bir sağlık yapay zekâ modeli olan MedGemma 2'yi tanıttı. Model, şirketin önceki Gemma 4 tabanlı altyapısı üzerine inşa edildi ve geliştiricilerin klinik araçlarını tıbbi gözetim altında çalıştırabilmeleri için tasarlandı. MedGemma 2, Apache 2.0 lisansı ve ek bir Health Addendum ile sunuluyor; bu sayede kod ve model ağırlıkları Hugging Face, Ollama ve Google Cloud gibi platformlarda erişilebilir hâle geliyor.\n\nMedGemma 2 iki farklı konfigürasyonda geliyor. 26 b parametreli sürüm, sunucularda ve yerel bilgisayarlarda çalıştırılabiliyor ve sorgu başına 4 milyar parametreyi aktive ediyor. Daha küçük E4B versiyonu ise sadece 4 b parametre içeriyor ve tamamen offline olarak akıllı telefon, tablet ya da dizüstü bilgisayarlarda çalışabiliyor. Her iki model de klinik karar destek sistemleri, elektronik sağlık kaydı (EHR) analizi ve tıbbi literatür taraması gibi görevlerde kullanılmak üzere tasarlandı; ayrıca kod üretimi ve kaynakça gösterme yetenekleri de bulunuyor.\n\nYapılan benchmark testlerinde MedGemma 2, aynı görevlerde Gemma 4'ün performansını geride bıraktı. MedAgentBench testinde E4B modeli %53.3 başarı oranı, 26B modeli ise %86.3 oranıyla %4‑5 arasında iyileşme sağladı. MedCalc Bench Verified'de doğruluk sırasıyla %59.1 ve %72.8 olarak ölçüldü; bu da Gemma 4'ün %21.2 ve %6.6 puanlık farkından daha yüksek sonuçlar demek. AgentEHR ve ClinSeek-Bench testlerinde de F1 skorları MedGemma 2 E4B için 27.7 ve 44.0, 26B için ise 30.7 ve 49.1 olarak kaydedildi.\n\nAncak MedGemma 2, en yeni frontier modelleriyle tam anlamıyla rekabet etmiyor. Claude Opus 5 ve GPT‑5.6 gibi modeller bazı benchmarklarda %40‑95 arasında daha yüksek başarı gösteriyor. Google, MedGemma 2'yi veri gizliliği ve offline çalışabilirlik gerektiren sağlık uygulamaları için verimli bir temel olarak konumlandırıyor; geliştiricilerin modelleri kendi veri setleriyle ince ayar yapması ve gerekli düzenleyici onayları alması bekleniyor. Bu durum, yüksek performanslı modellerle gizlilik odaklı çözümler arasındaki dengeyi yeniden gündeme taşıyor.",
+  "onemli_maddeler": [
+    "MedGemma 2 iki versiyonda sunuluyor: 26 B parametreli sunucu/yerel bilgisayar modeli ve 4 B parametreli tamamen offline E4B modeli.",
+    "Her iki model de Gemma 4'ün aynı benchmarklarda %4‑21 arasında daha yüksek performans gösterdi.",
+    "Modeller Apache 2.0 lisansı altında açık kaynak ve Hugging Face, Ollama, Google Cloud gibi platformlarda dağıtılıyor.",
+    "Geliştiriciler modelleri kendi veri setleriyle ince ayar yapabilir, ancak tıbbi düzenleyici onayları kendileri almalı.",
+    "Claude Opus 5 ve GPT‑5.6 gibi frontier modeller bazı benchmarklarda MedGemma 2'yi geride bırakıyor, bu da performans‑gizlilik dengesini vurguluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "MedGemma 2, sağlık AI'larının veri gizliliği ve offline çalışabilirlik ihtiyacını karşılayarak geliştiricilere yeni bir temel sunması ve açık kaynak lisansıyla geniş bir ekosisteme entegrasyonu sayesinde sektörde büyük etki yaratma potansiyeline sahiptir.",
+  "etiketler": [
+    "Sağlık AI",
+    "Açık kaynak",
+    "Offline AI",
+    "MedGemma",
+    "Google"
+  ],
+  "anilan_modeller": [
+    "MedGemma 2 26B",
+    "MedGemma 2 E4B",
+    "Gemma 4",
+    "Claude Opus 5",
+    "GPT-5.6 Sol",
+    "Grok-4.1-fast",
+    "GPT-5-mini"
+  ],
+  "yorum_tr": "MedGemma 2, geliştiricilere veri gizliliği odaklı, offline çalışabilen bir sağlık AI altyapısı sunarak uygulama geliştirme sürecini hızlandırabilir; ancak kritik klinik görevlerde en yüksek doğruluk için frontier modellerin hâlâ tercih edilmesi gerekebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "MedGemma 2 E4B",
+      "benchmark": "MedAgentBench – Success Rate",
+      "skor": 53.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "success rate",
+      "kaynak_metinden_alinti": "MedGemma 2 E4B 53.3%"
+    },
+    {
+      "model": "MedGemma 2 26B",
+      "benchmark": "MedAgentBench – Success Rate",
+      "skor": 86.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "success rate",
+      "kaynak_metinden_alinti": "MedGemma 2 26B 86.3%"
+    },
+    {
+      "model": "MedGemma 2 E4B",
+      "benchmark": "MedCalc Bench Verified – Accuracy",
+      "skor": 59.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "accuracy",
+      "kaynak_metinden_alinti": "MedGemma 2 E4B 59.1%"
+    },
+    {
+      "model": "MedGemma 2 26B",
+      "benchmark": "MedCalc Bench Verified – Accuracy",
+      "skor": 72.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "accuracy",
+      "kaynak_metinden_alinti": "MedGemma 2 26B 72.8%"
+    },
+    {
+      "model": "MedGemma 2 E4B",
+      "benchmark": "AgentEHR – F1",
+      "skor": 27.7,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "MedGemma 2 E4B 27.7"
+    },
+    {
+      "model": "MedGemma 2 26B",
+      "benchmark": "AgentEHR – F1",
+      "skor": 30.7,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "MedGemma 2 26B 30.7"
+    },
+    {
+      "model": "MedGemma 2 E4B",
+      "benchmark": "ClinSeek-Bench – F1",
+      "skor": 44,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "MedGemma 2 E4B 44.0"
+    },
+    {
+      "model": "MedGemma 2 26B",
+      "benchmark": "ClinSeek-Bench – F1",
+      "skor": 49.1,
+      "birim": "F1",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "MedGemma 2 26B 49.1"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png",
+  "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-03T19:21:05.000Z",
+  "slug": "google-releases-medgemma-2-as-an-open-healthcare-ai-that-run"
+}

@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "Qwen4-35B-A3B Modeli Açıklandı: 35 B Parametreli Çok Modelli MoE Modeli 1M Token Bağlam Penceresiyle",
+  "ozet_tr": "Alibaba Qwen ekibi, 35 M parametreli ve 1 M token bağlam penceresine sahip yeni Qwen4-35B-A3B modelini Hugging Face üzerinden yayınladı. Model, yerel çok modalli Mixture-of-Experts (MoE) mimarisi, per‑layer n‑gram gömme (PLE) ve yeni Qwen Sparse Attention (QSA) teknikleriyle dikkat çekiyor. Güncel ekosistemde Transformers, llama.cpp, vLLM, SGLang ve MLX gibi popüler çerçevelerle gün doğumu (day‑0) desteği sunuluyor.",
+  "detayli_icerik_tr": "Alibaba Qwen ekibi, Qwen4-35B-A3B modelini resmi Hugging Face sayfasında duyurdu. Model, yaklaşık 35 B ana parametreye ve token başına 3,8 B aktif parametreye sahip bir MoE mimarisiyle çalışıyor; ayrıca katman başına 20,5 B n‑gram gömme (PLE) parametresi bulunuyor ve toplamda yaklaşık 56 B parametreye ulaşıyor. Metin, görüntü ve video girdilerini doğal olarak işleyebilen bu model, 1 M token uzunluğunda bir bağlam penceresi sunarak uzun metinlerde tutarlı performans sağlıyor.\n\nModelin mimarisi dört katmanlı bir desen üzerine kurulu; ilk üç katmanda Gated DeltaNet ile sabit boyutlu bir hafıza güncellenirken, dördüncü katmanda Qwen Sparse Attention (QSA) sayesinde tokenlar bağlamın herhangi bir noktasına bakabiliyor. Bu dikkat mekanizması, tokenları dörtlü gruplara ayırıp ortalama anahtarlar üzerinden 512 grup seçerek en fazla 2.048 tokena erişim sağlıyor. Ayrıca, her token dört kopya halinde 2.048 boyutlu bir gömme ile başlıyor ve bu gömmeler katmanlar arasında öğrenilmiş kapılarla birleştiriliyor.\n\nGörsel ve video işleme, Vision Transformer (ViT) tabanlı bir ön işleyiciyle gerçekleştiriliyor; görüntüler 16×16 piksellik yama bloklarına bölünüyor ve 2×2 yama grupları tek bir görsel tokena dönüştürülüyor. Video için ise saniyede iki kare örnekleniyor ve ardışık kare çiftleri içinde tam dikkat uygulanıyor. Model, çeşitli kuantizasyon formatları (BF16, FP8, GGUF) ve MTP (Multi‑Token Prediction) spekülatif dekodlama desteğiyle farklı donanımlarda verimli çalışıyor.\n\nQwen4-35B-A3B, Transformers, llama.cpp, vLLM, SGLang, MLX ve Hugging Face Inference Endpoints gibi popüler araç ve platformlarda gün doğumu (day‑0) entegrasyonu alarak geliştiricilerin yerel ve bulut ortamlarında hızlıca deneme yapmasını sağlıyor. Ayrıca, modelin CyberDefense Bench testinde 12 görevden 4'ünü başarıyla tamamladığı (33 % geçme oranı) rapor edildi; güncellenmiş adaptörlerle bu oran 6/12'ye (50 %) yükseltilebiliyor. Bu sonuçlar, modelin güvenlik ve siber savunma senaryolarında da potansiyel bir araç olduğunu gösteriyor.",
+  "onemli_maddeler": [
+    "35 B ana parametre + 20,5 B per‑layer n‑gram gömme (toplam ~56 B) ile orta ölçekli modellerde yeni bir performans eşiği.",
+    "Doğal metin, görüntü ve video girdilerini destekleyen çok modalli MoE mimarisi ve 1 M token bağlam penceresi.",
+    "Day‑0 entegrasyonu: Transformers, llama.cpp, vLLM, SGLang, MLX ve Hugging Face Inference Endpoints ile anında kullanılabilir.",
+    "Yeni Qwen Sparse Attention (QSA) ve Gated DeltaNet sayesinde uzun bağlamlarda verimli ve seçici dikkat mekanizması.",
+    "CyberDefense Bench testinde %33 geçme oranı (4/12) ve adaptörlerle %50'e yükseltilebilen performans."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Qwen4-35B-A3B, 35 B parametreli bir MoE mimarisi, 1 M token bağlam penceresi ve çok modalli yetenekleriyle orta ölçekli modellerde yeni bir sınır koyuyor; aynı zamanda geniş ekosistem entegrasyonu ve Apache‑2.0 lisansı sayesinde geliştiriciler ve yerel dağıtım kullanıcıları için büyük bir etki yaratıyor.",
+  "etiketler": [
+    "Qwen4",
+    "MoE",
+    "multimodal",
+    "HuggingFace",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "Qwen3.8-Flash-Next",
+    "Qwen 3.8 Flash Next"
+  ],
+  "yorum_tr": "Qwen4-35B-A3B, açık lisanslı ve çok modalli yapısıyla yerel AI dağıtımlarını güçlendirirken, geniş ekosistem desteği sayesinde geliştiricilerin prototip oluşturma süresini kısaltıyor. Performansının özellikle siber savunma gibi uzmanlık alanlarında adaptörlerle artırılabilir olması, modelin uygulama çeşitliliğini de genişletiyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen4-35B-A3B",
+      "benchmark": "CyberDefense Bench",
+      "skor": 4,
+      "birim": "tasks",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "12 görev",
+      "kaynak_metinden_alinti": "On the same 12 held-out CyberDefense Bench tasks, the base model passed 4/12, the update-50 adapter passed 6/12, and the update-100 adapter passed 3/12."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+  "url": "https://huggingface.co/blog/qwen4",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-04T00:00:00.000Z",
+  "slug": "welcome-qwen-4-cutting-edge-intelligence-on-device"
+}

@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "Mistral AI, Üretken Çıktı İşaretleme ve Tespit Araçlarını Ürünlerine Entegre Etti",
+  "ozet_tr": "Mistral, generatif modellerinin çıktısına su işareti ve C2PA uyumlu meta veri ekleyerek içerik doğrulama imkânı sundu. Bu özellik Vibe platformunda varsayılan olarak aktif, API ve Studio kullanıcıları ise isteğe bağlı olarak açabiliyor. Yeni araçlar, AB AI Yasası gibi düzenlemelere uyumu kolaylaştırmayı hedefliyor.",
+  "detayli_icerik_tr": "Mistral, bu hafta yaptığı duyuruyla su işareti (watermark) ve meta veri tabanlı işaretleme (metadata) çözümlerini tüm ürünlerine entegre etti. Su işareti, modelin ürettiği token'lara insan gözüyle algılanamayan istatistiksel bir sinyal eklerken, meta veri kısmı C2PA (Coalition for Content Provenance and Authenticity) standardına uygun dijital imza ve zaman damgası içeriyor. Bu iki katman, Mistral'ın API, Studio ve Vibe hizmetlerinde ayrı ayrı ya da birlikte kullanılabiliyor.\n\nVibe kullanıcıları için işaretleme varsayılan olarak açıktır ve Mistral ile üçüncü taraf modellerin çıktıları otomatik olarak işaretlenir; yalnızca OCR ve ses transkripsiyon modelleri bu kapsam dışındadır. API ve Studio müşterileri ise istek parametresi üzerinden işaretlemeyi açıp kapatabiliyor; kurumsal müşteriler ise Studio içinde organizasyon seviyesinde bu özelliği yönetebiliyor. Ayrıca, Mistral özel bulut ve kendi veri merkezlerinde çalışan müşterilere, su işareti gizli anahtarlarını ve sertifikalarını yönetme sorumluluğunu bırakıyor.\n\nMistral, geçen yaz açık kaynaklı bir su işareti çözümü yayınlamış ve bu çözümü düşük gecikme süresiyle yüksek verimlilik sağlayacak şekilde tasarlamıştı. Yeni sürümde, bu altyapı üzerine geliştirilmiş bir su işareti şeması eklenerek ölçeklenebilirlik artırıldı. Kullanıcılar, Mistral'ın API tabanlı tespit aracını ya da public verification sayfasını (mistral.ai/verify) kullanarak işaretli içerikleri doğrulayabiliyor; aynı zamanda üçüncü taraf tespit araçlarıyla da meta veri ve su işareti kontrolü yapılabiliyor.\n\nBu adım, sektördeki diğer büyük generatif AI sağlayıcılarının da benzer şeffaflık çözümlerini hayata geçirmesiyle paralel bir hareket. Mistral, bu özellik sayesinde düzenleyici uyumluluğu desteklemenin yanı sıra, içerik üreticileri ve son kullanıcılar arasında güven inşa etmeyi amaçlıyor.",
+  "onemli_maddeler": [
+    "Su işareti ve C2PA uyumlu meta veri, Mistral ürünlerinde varsayılan olarak etkin (Vibe) ya da isteğe bağlı (API, Studio) olarak sunuluyor.",
+    "İşaretleme, hem metin hem de desteklenen dosya tiplerinde (ör. PDF, PNG) dijital imza ve zaman damgası içeriyor.",
+    "Mistral, açık kaynaklı su işareti çözümünü ölçeklenebilir yeni bir şemayla güncelleyerek gecikmeyi minimuma indirdi.",
+    "Kullanıcılar, API tespit aracı ve public verification sayfası üzerinden işaretli içeriği doğrulayabiliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Mevcut modellerin çıktısına şeffaflık ve izlenebilirlik eklenmesi, düzenleyici uyumluluk ve kullanıcı güveni açısından kritik bir güncelleme olarak değerlendiriliyor.",
+  "etiketler": [
+    "AI etiketi",
+    "su işareti",
+    "C2PA",
+    "Mistral Vibe",
+    "AI regülasyonları"
+  ],
+  "anilan_modeller": [
+    "Mistral Large",
+    "Mistral Small",
+    "Üçüncü taraf modeller (Vibe)"
+  ],
+  "yorum_tr": "Mistral'ın işaretleme ve tespit araçlarını sunması, sektörde standartlaşma sürecini hızlandırarak geliştiricilerin ve son kullanıcıların AI üretkenliğine dair güveni artıracak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "url": "https://mistral.ai/news/content-authenticity",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-02T10:43:32.000Z",
+  "slug": "content-authenticity-and-detection-tools-for-generative-ai-t"
+}

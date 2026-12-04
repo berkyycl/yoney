@@ -1,0 +1,66 @@
+{
+  "baslik_tr": "Amazon, Kodlama ve Ajans Çalışmaları İçin Ergo Açık Ağırlıklı Modelini Tanıttı",
+  "ozet_tr": "Amazon, Frontier Model Research ekibi tarafından geliştirilen ve 1,1 trilyon parametreli bir MoE mimarisine sahip Ergo modelini duyurdu. Açık ağırlıklı bu model, 55 milyar aktif parametre, 1M token bağlam penceresi ve 128K çıktı token kapasitesiyle kodlama ve ajans görevlerinde yüksek performans vaat ediyor.",
+  "detayli_icerik_tr": "Amazon, AWS re:Invent etkinliğinde yeni Frontier açık‑ağırlıklı modeli Ergo'yu tanıttı. 1,1 trilyon toplam parametreye sahip bir mixture‑of‑experts (MoE) transformer olan Ergo, her token için 55 milyar aktif parametre kullanıyor ve 1 milyon token'lık bağlam penceresi ile 128 bin token'a kadar çıktı üretebiliyor. Model, Amazon Bedrock ve Kiro hizmetlerinde kullanılabilir durumda ve ağırlıkları Hugging Face üzerinden indirilebilir.\n\nErgo, kodlama ve ajans odaklı görevlerde yüksek verimlilik sağlamak üzere tasarlandı. Amazon, modeli Bedrock üzerinde AWS Trainium3 çipleriyle çalıştırarak saniyede 400 çıktı tokeni ürettiğini ve bu hizmetin maliyetinin giriş tokeni başına 1 $, çıktı tokeni başına 3 $ olduğunu belirtti. Turbo modda, Trainium3SR ve SRAM‑tabanlı bir çip kombinasyonu sayesinde token üretim hızı 2.200 token/saniyeye çıkıyor. Model hâlihazırda sınırlı ön izleme aşamasında ve fiyatlandırma detayları henüz tam olarak açıklanmadı.\n\nPerformans açısından Ergo, Amazon'un raporladığı yedi kodlama benchmark'ı arasında ABD'ye özgü açık‑ağırlıklı modeller arasında birinci sırada yer alıyor. DeepSWE testinde %74,2, FrontierSWE v2'de %31,5 ve Terminal‑Bench 4.0'da %46,2 başarı sağladı. Kimi K3.1 Pro modeli DeepSWE (%77,9) ve Terminal‑Bench 4.0 (%63,3) gibi bazı ölçütlerde daha yüksek puan alırken, Ergo hâlâ açık‑ağırlıklı modeller arasında lider konumda bulunuyor. Ayrıca şirket, Ergo'nun kendi iç AI SWE benchmark'ında ortalama 14,3 dk ve 1,41 $ maliyetle görevleri tamamladığını, bu sürenin Kimi K3.1 Pro'ya göre %50 daha hızlı ve %10 daha ucuz olduğunu iddia ediyor.\n\nErgo'nun lisansı Amazon Ergo Open‑Weights License adı altında ücretsiz sunuluyor; bu lisans modelin çalıştırılması, ince ayar yapılması, değiştirilmesi, yeniden dağıtılması ve ticari kullanımını kabul edilebilir kullanım politikası çerçevesinde izin veriyor. Bedrock üzerinde veri saklama yapılmadığı belirtilirken, kendi altyapısında barındıran kullanıcıların güvenlik önlemlerini kendileri sağlamaları gerekiyor. Model yalnızca metin tabanlı ve ilk deneme doğruluğu açısından kapalı modellerin gerisinde kalıyor, ancak Amazon daha büyük modellerin eğitilmesine devam edeceğini duyurdu.",
+  "onemli_maddeler": [
+    "Ergo, 1,1 trilyon toplam parametre ve 55 milyar aktif parametreyle kodlama ve ajans görevleri için tasarlanmış bir MoE transformer.",
+    "Model, Bedrock üzerinde saniyede 400 token üretim hızı (turbo modda 2.200 token/s) ve giriş‑çıkış tokeni başına $1/$3 fiyatlandırma sunuyor.",
+    "Ergo, DeepSWE (%74,2), FrontierSWE v2 (%31,5) ve Terminal‑Bench 4.0 (%46,2) benchmark'larında ABD'ye özgü açık‑ağırlıklı modeller arasında birinci sırada yer alıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Ergo, büyük ölçekli açık‑ağırlıklı bir kodlama modeli olarak hem performans hem de maliyet açısından sektörde yeni bir referans noktası oluşturuyor; açık lisansıyla geliştiricilere geniş özelleştirme imkanı tanıyor.",
+  "etiketler": [
+    "Ergo",
+    "Amazon Bedrock",
+    "Kodlama",
+    "Açık Ağırlık",
+    "Yapay Zeka"
+  ],
+  "anilan_modeller": [
+    "Claude Code",
+    "Codex",
+    "OpenCode",
+    "Kimi K3.1 Pro",
+    "GPT-5.5",
+    "Opus 4.8",
+    "Kimi K2 Base"
+  ],
+  "yorum_tr": "Ergo'nun açık‑ağırlıklı yapısı ve rekabetçi fiyatlandırması, özellikle maliyet duyarlı geliştiriciler ve şirketler için büyük bir fırsat sunuyor; aynı zamanda performansındaki iyileşmeler, açık model ekosisteminin kapalı modellere yaklaşmasını hızlandırabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Ergo",
+      "benchmark": "DeepSWE",
+      "skor": 74.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It scores 74.2% on DeepSWE"
+    },
+    {
+      "model": "Ergo",
+      "benchmark": "FrontierSWE v2",
+      "skor": 31.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "31.5% on FrontierSWE v2"
+    },
+    {
+      "model": "Ergo",
+      "benchmark": "Terminal-Bench 4.0",
+      "skor": 46.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "46.2% on Terminal-Bench 4.0"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/download.jpeg",
+  "url": "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-01T20:33:30.000Z",
+  "slug": "amazon-releases-ergo-open-weights-model-for-coding-agents"
+}

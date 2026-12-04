@@ -1,0 +1,67 @@
+{
+  "baslik_tr": "Google, gerçek zamanlı ses modelleri Gemini 4 Live ve Gemini 4 Live Translate'ı tanıttı",
+  "ozet_tr": "Google, yanıt süresini üç katına kadar azaltan Gemini 4 Live ve 70'ten fazla dili gerçek zamanlı çeviren Gemini 4 Live Translate modellerini duyurdu. Yeni modeller, sesli asistanlar, erişilebilirlik çözümleri ve geliştiriciler için düşük gecikmeli, yüksek kaliteli ses işleme vaat ediyor.",
+  "detayli_icerik_tr": "Google, Gemini 4 Live modelini tanıtarak ilk yanıt süresini 0,39 saniyeye düşürdü; bu, önceki Gemini 3.8 Live modelinden üç kat daha hızlı. Model, ayarlanabilir akıl yürütme seviyeleri ve kamera ya da ekran değiştiğinde kullanıcıyı otomatik olarak bilgilendiren proaktif video özelliği sunuyor. Artificial Analysis tarafından yapılan Tau-Voice 2.0 müşteri hizmetleri benchmark testinde %79,6 puan alarak dördüncü sırada yer aldı.\n\nGemini 4 Live Translate ise canlı çeviri süresini iki saniyenin altına indirerek 70'ten fazla dilde çeviri yapabiliyor. Google'ın kendi testlerinde, 1.500 konuşma segmenti ve 12 dil çifti üzerinden yürütülen FLORAS, ACL 60/60 ve MCIF benchmarkları sonucunda, en düşük gecikme süresi (başlatma süresi 1,83 saniye) ve orijinal sese en yakın ses kalitesiyle birincilik elde etti. Çeviri kalitesi puanı 0,64, ses doğallığı puanı ise 3,08 olarak ölçüldü; bu değerler Qwen 3.8 LiveTranslate'ın puanlarından hafifçe düşük olsa da hâlâ rekabetçi seviyede.\n\nYeni modeller, Google'ın Antigravity kodlama aracı ve Aira gibi erişilebilirlik projelerinde kullanılacak. Antigravity'de geliştiriciler Gemini 4 Live'ı sesle birden fazla dosyayı yönetmek için, Aira ise görsel sahnelerde kör ve düşük görme yetisine sahip kullanıcıları otomatik olarak uyarmak için kullanacak. Gemini 4 Live, Gemini uygulamasında hemen kullanılabilirken, Gemini Live özelliği önümüzdeki haftalarda Google Search Live'da da yer alacak. Gemini 4 Live Translate ise Android ve iOS üzerindeki Google Translate uygulamasına dünya çapında dağıtılıyor ve Aralık 10'da Google AI gözlüklerinde kullanılmaya başlanacak.\n\nFiyatlandırma açısından, Gemini 4 Live için ses girişi 1 milyon token başına 3 $, ses çıkışı 12 $ olarak aynı kalırken, Gemini 4 Live Translate'ın ses girişi 3,5 $, ses çıkışı 21 $ ve dakikada yaklaşık 0,0368 $ maliyetle sunuluyor. Geliştiriciler, iki modeli ve 2.000'den fazla sesi Google AI Studio ve Gemini Live API üzerinden erişebilir; işletmeler için ise Gemini for Business aracılığıyla yakın gelecekte erişim sağlanacak.",
+  "onemli_maddeler": [
+    "Gemini 4 Live, ilk yanıt süresini 0,39 saniyeye indirerek önceki modelden üç kat daha hızlı.",
+    "Gemini 4 Live Translate, 70+ dilde çeviri başlatma süresini 1,83 saniyeye düşürerek en düşük gecikmeyi sağladı.",
+    "Tau-Voice 2.0 benchmark testinde Gemini 4 Live %79,6 puan alarak dördüncü sırada yer aldı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın yeni gerçek zamanlı ses modelleri, yanıt süresi ve çok dilli çeviri performansında önemli iyileşmeler sunarak sektörde rekabeti artırıyor ve geliştiricilere yeni kullanım senaryoları sağlıyor.",
+  "etiketler": [
+    "Google",
+    "Gemini",
+    "gerçek zamanlı ses",
+    "çevrim içi çeviri",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Live",
+    "Gemini 4 Live Translate",
+    "Gemini 3.8 Live",
+    "Phonic 1.1",
+    "LingX-Live-1",
+    "GPT-Live-1 Astra",
+    "Grok Voice 3.0",
+    "Qwen 3.8 LiveTranslate"
+  ],
+  "yorum_tr": "Bu modeller, düşük gecikmeli sesli etkileşim ve anlık çeviri ihtiyacı olan uygulamalar için yeni bir standart belirleyerek geliştiricilere ve son kullanıcılara daha akıcı deneyimler sunacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Live",
+      "benchmark": "Tau-Voice 2.0 customer service",
+      "skor": 79.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Artificial Analysis scores Gemini 4 Live at 79.6 percent on the Tau-Voice 2.0 customer service benchmark."
+    },
+    {
+      "model": "Gemini 4 Live Translate",
+      "benchmark": "startup latency",
+      "skor": 1.83,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "startup time",
+      "kaynak_metinden_alinti": "Gemini 4 Live Translate starts fastest (1.83 seconds) in Google's benchmark."
+    },
+    {
+      "model": "Gemini 4 Live Translate",
+      "benchmark": "translation quality",
+      "skor": 0.64,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It trails Qwen 3.8 LiveTranslate slightly in translation quality (0.64 vs. 0.66)."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
+  "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-02T19:43:05.000Z",
+  "slug": "google-launches-real-time-audio-models-gemini-4-live-and-gem"
+}
