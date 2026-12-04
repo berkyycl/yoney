@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "Ash: Kenar Bilişim İçin Geliştirilen Öncü Fiziksel AI Modeli",
+  "ozet_tr": "Multiverse Computing, fiziksel robotlar için kenar cihazlarda çalışabilecek şekilde %60 daha küçük iki Vision‑Language‑Action (VLA) modeli olan Ash‑Droid ve Ash‑Libero'yu tanıttı. Bu modeller, aynı görevlerde orijinal π0.5 modelinden daha yüksek başarı oranları sunarken bellek tüketimini yarıya indiriyor ve düşük güçlü Jetson Orin Nano gibi cihazlarda çalışabiliyor.",
+  "detayli_icerik_tr": "Robotların düşük seviyeli kontrol birimleri genellikle yerel donanımda çalışırken, bu birimlerin kararlarını yöneten AI modelleri hâlâ bulut tabanlı çözümlere bağımlı. Multiverse Computing, bu sorunu çözmek amacıyla CompactifAI teknolojisini kullanarak, Physical Intelligence tarafından geliştirilen 3.62 milyar parametreli π0.5 modelini %58‑60 oranında küçülttü ve iki yeni sürüm ortaya çıkardı: genel amaçlı Ash‑Droid ve görev‑özel Ash‑Libero. Her iki model de orijinalin yarı bellek ihtiyacını karşılayarak, kenar bilgisayarlar üzerinde çalışabilecek seviyeye geldi.\n\nAsh‑Droid, gerçek robot verileriyle eğitilmiş geniş bir veri seti üzerinden genel bir robotik yetenek sunuyor. MolmoSpaces benchmark'inde dokuz farklı görevde %30.8 başarı oranı yakalarken, aynı benchmark'te orijinal π0.5 sadece %20.5 gösterdi. Ayrıca NVIDIA Isaac Sim tabanlı RoboLab testinde %41.8 başarı elde ederek, orijinalin %30.6'sının çok üzerinde bir performans sergiledi. Bu sonuçlar, Ash‑Droid'in hem daha küçük hem de daha etkili bir VLA olduğunu gösteriyor.\n\nAsh‑Libero ise LIBERO‑PRO benchmark'inde uzmanlaşmış bir model olarak öne çıkıyor. 20 farklı senaryoda yapılan 10.000 deneme sonucunda %58.1 başarı yakaladı; bu oran, orijinal π0.5'nin %53.7'sinin üzerindedir ve özellikle nesne konum değişiklikleri ve ortam değişikliklerinde belirgin bir iyileşme sağladı. Modelin sıkıştırma ve iyileştirme aşamaları, orijinal davranışı korurken veri setindeki zayıflıkları hedef alarak ekstra bir performans artışı getirdi.\n\nDonanım ölçümlerine bakıldığında, Ash modelleri hem veri merkezi GPU'larında (NVIDIA H200, RTX 5080) hem de kenar cihazlarda (Jetson Orin Nano Super, Raspberry Pi 5) bellek tüketimini %40‑50 oranında azaltıyor ve karar süresi (latency) %40‑50 daha düşük. Jetson Orin Nano Super gibi 8 GB'lık bir kenar bilgisayarda orijinal model hiç çalışmazken, Ash‑Droid 230 ms, Ash‑Libero 221 ms sürede bir karar üretebiliyor. Bu, robotların gerçek zamanlı kontrol döngülerinde gecikmeyi minimize ederek enerji verimliliğini artırıyor.",
+  "onemli_maddeler": [
+    "Ash‑Droid ve Ash‑Libero, orijinal π0.5 modelinden %58‑60 daha küçük ve bellek tüketimini yarıya indiriyor.",
+    "MolmoSpaces, RoboLab ve LIBERO‑PRO gibi kamu benchmark'lerinde Ash modelleri %10‑8 puan daha yüksek başarı sağladı.",
+    "Jetson Orin Nano Super gibi 8 GB kenar cihazlarda orijinal model çalışmazken, Ash modelleri sorunsuz çalışıyor ve karar süresi 4‑5 kat daha hızlı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Robotik alanında kenar bilişim gereksinimlerini karşılayan, performans ve bellek açısından büyük iyileştirme sunan yeni bir VLA modeli sunulması sektörde kritik bir adım olarak değerlendiriliyor.",
+  "etiketler": [
+    "robotik",
+    "vision-language-action",
+    "edge computing",
+    "model compression",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Ash-Droid",
+    "Ash-Libero",
+    "π0.5 DROID",
+    "π0.5 LIBERO"
+  ],
+  "yorum_tr": "Ash modelleri, robotik uygulamalarda bulut bağımlılığını azaltarak gerçek zamanlı karar almayı mümkün kılıyor; geliştiriciler daha düşük maliyetli donanımla yüksek performans elde ederken, son kullanıcılar daha hızlı ve güvenilir robot deneyimi yaşayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Ash-Droid",
+      "benchmark": "MolmoSpaces",
+      "skor": 30.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "mean of 9 tasks",
+      "kaynak_metinden_alinti": "MolmoSpaces, mean of 9 tasks: 30.8% for Ash-Droid (1.51B parameters), 20.5% for the original π0.5 DROID"
+    },
+    {
+      "model": "Ash-Droid",
+      "benchmark": "RoboLab",
+      "skor": 41.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "120 tasks",
+      "kaynak_metinden_alinti": "RoboLab, 120 tasks: 41.8% success rate for Ash-Droid (1.51B parameters), 30.6% for the original π0.5 DROID"
+    },
+    {
+      "model": "Ash-Libero",
+      "benchmark": "LIBERO-PRO",
+      "skor": 58.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "mean of 20 suites",
+      "kaynak_metinden_alinti": "LIBERO-PRO, mean of 20 suites: 58.1% for Ash-Libero (1.46B parameters), 53.7% for the original (3.62B)"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-04T15:30:06.000Z",
+  "slug": "ash-a-leading-physical-ai-model-built-for-the-edge"
+}

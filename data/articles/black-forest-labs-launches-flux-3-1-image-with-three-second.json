@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Black Forest Labs, 1 MP görüntüleri 3 saniyede düzenleyen FLUX 3.1 Image modelini $0.015’dan sunuyor",
+  "ozet_tr": "Black Forest Labs, 1 megapiksel görüntüleri üç saniyede oluşturup düzenleyebilen yeni FLUX 3.1 Image modelini tanıttı. Model, 16 megapiksel çözünürlüğe kadar 15 saniye içinde işleyebiliyor ve iki fiyatlandırma seçeneğiyle sunuluyor.",
+  "detayli_icerik_tr": "Black Forest Labs, görüntü üretim ve düzenleme alanında yeni bir kilometre taşı olan FLUX 3.1 Image modelini duyurdu. Model, 1 megapiksel bir resmi sadece üç saniyede oluşturabiliyor ya da düzenleyebiliyor; 16 megapiksel çözünürlüğe kadar olan görselleri ise 15 saniyenin altında işleyebiliyor. Bu performans, önceki FLUX 3 Image modeline kıyasla üç saniyelik işlem süresinde ve yüksek çözünürlükte belirgin bir iyileşme sağlıyor.\n\nFLUX 3.1 Image iki ayrı modda kullanılabiliyor: \"Fast\" modu 1,5 cent (0,015 USD) karşılığında 1 megapiksel başına temel düzenlemeler sunarken, \"Quality\" modu 3 cent (0,03 USD) karşılığında daha ince detaylar, metin işleme ve birden fazla referans görüntüyle çalışma imkanı tanıyor. Her iki fiyatlandırma da giriş görüntülerini kapsıyor, yani kullanıcılar ek bir ücret ödemeden hem giriş hem de çıktı görüntülerini alabiliyor.\n\nModel, maskelerle düzenlenecek alanı seçme, kesin renk kodları belirleme ve nesneleri konumlandırmak için sınırlayıcı kutular (bounding boxes) kullanma gibi gelişmiş düzenleme araçları sunuyor. Black Forest Labs, bu özellikleri özellikle reklamverenlere ve marka yöneticilerine hitap edecek şekilde konumlandırıyor; tutarlı görsel kimlik ve çoklu referans görüntüleriyle çalışabilme ihtiyacı olan firmalar için ideal bir çözüm olarak tanıtılıyor.\n\nŞirket, FLUX 3.1 Image'i lisanslayarak kendi verileriyle ince ayar (fine‑tune) yapma imkanı da sağlıyor. Geliştiriciler API ve kapsamlı dokümantasyon üzerinden modele erişebiliyor; ayrıca kullanıcılar modeli ücretsiz deneme fırsatıyla test edebiliyor. Dış benchmark sonuçlarına göre FLUX 3.1 Image, FLUX 3 Image modelinden 14 sıra daha yüksek bir konuma yükselmiş ve Nano Banana 2.1'in önüne geçerek rekabetçi bir performans sergiliyor.",
+  "onemli_maddeler": [
+    "1 MP görüntüleri 3 saniyede, 16 MP'ye kadar olanları 15 saniyenin altında işleyebilen yüksek hızlı model.",
+    "Fast modu 0,015 USD/MP, Quality modu 0,03 USD/MP fiyatlandırmasıyla iki seçenek sunuluyor.",
+    "Maskeler, renk kodları ve bounding box gibi gelişmiş düzenleme araçlarıyla reklam ve marka uygulamalarına odaklı.",
+    "External benchmarklarda FLUX 3.1 Image, FLUX 3 Image'den 14 sıra daha yüksek ve Nano Banana 2.1'in önünde."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "FLUX 3.1 Image, görüntü düzenleme hızını ve çözünürlüğünü önemli ölçüde artırarak sektörde yeni bir standart belirliyor; fiyatlandırması da geniş kullanıcı kitlesine erişim sağlıyor.",
+  "etiketler": [
+    "FLUX 3.1",
+    "görüntü düzenleme",
+    "AI model",
+    "Black Forest Labs",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "FLUX 3 Image",
+    "Nano Banana 2.1"
+  ],
+  "yorum_tr": "FLUX 3.1 Image'in sunduğu milisaniye seviyesindeki hız ve düşük maliyet, reklam ve e‑ticaret gibi görsel tutarlılık gerektiren sektörlerde üretkenliği artıracak. Geliştiriciler de API üzerinden kolay entegrasyonla yeni uygulamalar yaratabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "FLUX 3.1 Image",
+      "benchmark": "external ranking vs FLUX 3 Image and Nano Banana 2.1",
+      "skor": 14,
+      "birim": "rank",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "In external benchmarks, the model ranks 14 places higher than FLUX 3 Image and ahead of Nano Banana 2.1, according to the company."
+    }
+  ],
+  "gorsel_url": "https://bfl.ai/opengraph-image-j8qpfc.png?47e2121a0eb4d5b0",
+  "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-04T17:56:52.000Z",
+  "slug": "black-forest-labs-launches-flux-3-1-image-with-three-second"
+}

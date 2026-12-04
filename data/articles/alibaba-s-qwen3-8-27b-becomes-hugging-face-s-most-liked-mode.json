@@ -1,0 +1,49 @@
+{
+  "baslik_tr": "Alibaba’nın Qwen3.8-27B, Hugging Face’in en çok beğenilen modeli oldu",
+  "ozet_tr": "Alibaba’nın Qwen3.8-27B modeli, Hugging Face platformunda bir ay içinde 13.000'den fazla beğeni alarak rekor kırdı ve şu ana kadar 19.000'den fazla beğeni topladı. Açık kaynak modellerin performans farkı daralırken, kodlama ajanları ve robotik veri yüklemeleri platformda belirgin bir artış gösterdi.",
+  "detayli_icerik_tr": "Alibaba’nın Qwen3.8-27B modeli, Ağustos 2026'da yayınlanmasının ardından Hugging Face topluluğundan büyük ilgi gördü. İlk ayında 13.000'den fazla beğeni toplayarak platformun en çok beğenilen modeli unvanını elde etti ve şu ana kadar 19.000'den fazla beğeni alarak Çin menşeli modellerin popülaritesini perçinledi. Hugging Face’in 2026 sonbahar raporuna göre, beğeni açısından en çok tercih edilen beş modelin üçü Çin’den ve Qwen3.8-27B bu listenin başında yer alıyor.\n\nRapor, açık kaynak modellerin hâlâ tescilli rakiplerine göre benchmarklarda iki ila beş ay geride olduğunu, ancak kodlama görevlerinde maliyet açısından %70'e varan tasarruf sağlayarak hızla yaklaştığını gösteriyor. DeepSWE adlı bağımsız yazılım geliştirme benchmarkında Z.ai’nın GLM-5.3 ve Moonshot AI’nın Kimi K3, Claude Fable 5’e yakın performans sergilerken, GLM-5.3 görev başına %70 daha az maliyetle çalışıyor. Araştırma görevlerinde ise açık modeller, Claude Opus 5.5’in puanının sadece yarısını yakalıyor.\n\nHugging Face üzerindeki veri akışı da değişiyor: Eylül ayında kodlama ajanları yeni depoların %14'ünü (yani 1/7) oluştururken, robotik veri seti yüklemeleri geçen yıla göre 15 kat artış göstererek kategori sıralamasında 2022'de 40. sıradan 2026'da ikinci sıraya yükseldi. Bilimsel veri setleri de aynı dönemde dört kat daha fazla paylaşıldı. Platformda en çok indirilen modellerin %41,6'sı Nvidia çipleriyle eğitilmiş; bu oran, hâlâ yarısı donanımını açıklamayan modellerin varlığına rağmen Nvidia’nın hâkimiyetini ortaya koyuyor.\n\nNvidia’nın Hugging Face’i 12,9 milyar dolarlık satın alma teklifi hâlen ABD Adalet Bakanlığı’nın antitröst incelemesinde. Şirket, platformun tüm donanım satıcılarına açık kalacağını taahhüt ederken, düzenleyiciler bu birleşmenin rekabeti kısıp kısıtlamayacağını değerlendiriyor.",
+  "onemli_maddeler": [
+    "Qwen3.8-27B, Hugging Face'te bir ay içinde 13.000'den fazla beğeni alarak platformun en çok beğenilen modeli oldu.",
+    "Açık kaynak modeller benchmarklarda hâlâ 2‑5 ay geride, ancak kodlama görevlerinde maliyet açısından %70 tasarruf sağlıyor.",
+    "Kodlama ajanları yeni depoların yaklaşık %14'ünü oluştururken, robotik veri seti yüklemeleri 15 kat artış gösterdi.",
+    "Hugging Face üzerindeki en çok indirilen modellerin %41,6'sı Nvidia çipleriyle eğitildi; Nvidia’nın satın alma teklifi antitröst incelemesinde."
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "Bir Çin açık kaynak modeli, Hugging Face topluluğunda popülerlik rekoru kırarak küresel AI ekosistemindeki güç dengesini gösteriyor ve aynı zamanda açık modellerin performans ve maliyet açısından tescilli rakiplerine yaklaşmasını işaret ediyor.",
+  "etiketler": [
+    "Qwen3.8-27B",
+    "Hugging Face",
+    "açık kaynak AI",
+    "benchmark",
+    "Nvidia"
+  ],
+  "anilan_modeller": [
+    "Qwen3.8-27B",
+    "Claude Opus 5.5",
+    "Claude Fable 5",
+    "GLM-5.3",
+    "Kimi K3",
+    "Flux.1-dev",
+    "Nemotron 3.5 Lightning"
+  ],
+  "yorum_tr": "Qwen3.8-27B’nin popülerliği, açık kaynak AI’nın hem geliştiriciler hem de son kullanıcılar arasında daha fazla benimsenebileceğinin bir göstergesi. Bu durum, tescilli modellerin hâlâ performans üstünlüğü taşısa da, maliyet ve topluluk desteği açısından açık modellerin rekabet gücünü artırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Hugging Face en çok indirilen modelleri (örneklem)",
+      "benchmark": "Nvidia eğitim payı",
+      "skor": 41.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "en çok indirilen ~3.600 model",
+      "kaynak_metinden_alinti": "Nvidia chips trained 41.6 percent of the roughly 3,600 most-downloaded models on Hugging Face."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/09/hugging_face_blue.png",
+  "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-04T17:12:56.000Z",
+  "slug": "alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-liked-mode"
+}

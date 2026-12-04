@@ -1,0 +1,81 @@
+{
+  "baslik_tr": "Anthropic ve OpenAI’nin Pretraining Kayıp ve ECI Eğrileriyle AI İlerlemesinin Ölçülmesi",
+  "ozet_tr": "Anthropic, OpenAI’nin pretraining kayıp trendini paylaşmasının ardından kendi kayıp eğrisini yayımlayarak AI ilerlemesini ölçmek için ortak metrikler öneriyor. Kayıp (perplexity) ve Epoch Capability Index (ECI) gibi ölçütlerin avantajları ve sınırlamaları detaylandırılıyor, ayrıca bu metriklerin düzenleyici hız sınırlamalarında nasıl kullanılabileceği tartışılıyor.",
+  "detayli_icerik_tr": "Anthropic’in Baş Bilim Sorumlusu Jared Kaplan, OpenAI’nin Chief Scientist’i Jakub Pachocki’nin yayımladığı pretraining kayıp (loss) trendine yanıt olarak, kendi laboratuvarının kayıp eğrisini kamuoyu ile paylaştı. Kayıp, bir modelin metin sıkıştırma yeteneğini ölçen bir gösterge olup, genellikle perplexity olarak ifade edilir ve ikinci aşama olan pekiştirmeli öğrenme (RL) sürecinden bağımsızdır. Kaplan, kaybın modelin gelecekteki yeteneklerini tahmin etmede faydalı olduğunu, ancak tek başına bir sınır koymak için üç temel dezavantajı olduğunu vurguluyor.\n\nİlk dezavantaj, kaybın modelin gerçek yeteneklerini tam olarak yansıtamamasıdır. Büyük ölçekli RL, Epoch Capability Index (ECI) gibi ölçütlerde kayda değer artışlar sağlarken, kayıp değerinde çok az değişiklik görülür. Örneğin, OpenAI’nin GPT‑4o, o1 ve o3 modelleri kayıp açısından birbirine çok yakın (≈0.904‑0.902) olmasına rağmen, AECI puanları 127'den 149'a yükselmiştir. Benzer bir durum, Anthropic’in Claude 3.5, 3.6 ve 3.7 Sonnet modellerinde de görülmekte; kayıp değerleri neredeyse aynıyken AECI puanları 130, 133 ve 140 olarak farklılaşmaktadır.\n\nİkinci dezavantaj, kayıp ölçütünün Goodhart Yasası ile oyunlaştırılabilir olmasıdır. Laboratuvarlar, kayıp değerini kötü gösterecek şekilde eğitim programlarını (ör. öğrenme oranı planlaması, ek yardımcı kayıplar, veri dağılımı kayması) ayarlayabilirler; bu durum modelin gerçek kapasitesini azaltmaz ancak kayıp temelli bir sınırın aşılmasını engeller. Kaplan, bu riski azaltmak için bağımsız değerlendiricilerin kısa finetune testleri yapmasını ve kaybın birden fazla metrikle birlikte kullanılmasını öneriyor.\n\nÜçüncü dezavantaj, kayıp sınırlaması konulduğunda laboratuvarların RL aşamasına yönelmesi ve pretraining dışı yeteneklerin hızla artmasıdır. Pretraining maliyetini sınırlamak, araştırmacıları daha fazla RL uygulamaya itebilir; bu da daha küçük ama RL ile yoğunlaştırılmış modellerin ortaya çıkmasına yol açar. Böyle bir senaryoda, RL’nin kontrol dışı gelişimi insan gözetimi olmadan tekrarlayıcı öz‑gelişime yol açabilir. Kaplan, ideal bir hız sınırlama çerçevesinin hem pretraining kaybını hem de RL‑tabanlı yetenek ölçütlerini (ör. ECI) içermesi gerektiğini savunuyor.",
+  "onemli_maddeler": [
+    "Pretraining kaybı (perplexity) modelin bilgi sıkıştırma yeteneğini ölçerken, RL aşaması yeteneklerde büyük sıçramalar yaratabilir.",
+    "Kayıp ölçütü Goodhart Yasası ile oyunlaştırılabilir; bağımsız değerlendiricilerin müdahalesi bu riski azaltabilir.",
+    "Kayıp sınırlaması yalnızca pretraining'i kısıtlarsa, laboratuvarlar RL'ye yönelerek potansiyel olarak daha tehlikeli modeller geliştirebilir."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "AI hız sınırlamaları ve güvenli geliştirme konularında kritik bir tartışma sunuyor; hem akademik hem de endüstri paydaşları için yol gösterici ölçütler öneriyor.",
+  "etiketler": [
+    "pretraining loss",
+    "ECI",
+    "AI pacing",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "Claude 1",
+    "Claude 3 Opus",
+    "Claude 3.7 Sonnet",
+    "Mythos Preview",
+    "GPT-3.5",
+    "GPT-4",
+    "GPT-4o",
+    "GPT-4.5",
+    "GPT-5",
+    "GPT-5.2",
+    "GPT-5.5",
+    "GPT-6.2 Astra",
+    "Fable 5.1"
+  ],
+  "yorum_tr": "Bu çalışma, AI laboratuvarlarının ilerlemeyi ölçmek ve kontrol altında tutmak için tek bir metrik yerine çoklu göstergeler kullanması gerektiğini ortaya koyuyor; geliştiriciler için daha şeffaf ve denetlenebilir bir yol haritası sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude 3.7 Sonnet",
+      "benchmark": "AECI",
+      "skor": 140,
+      "birim": "point",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Claude 3.7 Sonnet AECI 140"
+    },
+    {
+      "model": "GPT-4o",
+      "benchmark": "AECI",
+      "skor": 127,
+      "birim": "point",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "GPT-4o AECI 127"
+    },
+    {
+      "model": "OpenAI",
+      "benchmark": "Pretraining loss",
+      "skor": 0.904,
+      "birim": "perplexity",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "log scale",
+      "kaynak_metinden_alinti": "OpenAI loss around 0.904 for GPT-4o/o1/o3"
+    },
+    {
+      "model": "Anthropic",
+      "benchmark": "Pretraining loss",
+      "skor": 0.22,
+      "birim": "perplexity",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "log scale",
+      "kaynak_metinden_alinti": "Anthropic lowest loss so far ~0.22"
+    }
+  ],
+  "gorsel_url": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-04T00:00:00.000Z",
+  "slug": "measuring-model-capabilities-for-pacing-the-frontier"
+}
