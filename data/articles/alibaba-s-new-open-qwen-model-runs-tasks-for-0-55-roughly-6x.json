@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "Alibaba’nın yeni açık Qwen4-35B-A3B modeli, görev başına 0,55$, önceki modelden 6 kat daha ucuz",
+  "ozet_tr": "Alibaba, Qwen4-35B-A3B adlı yeni açık yapay zeka modelini duyurdu. Model, 35 milyar parametrenin sadece 3 milyarını aktif hâle getirerek 1 milyon tokena kadar girdi işleyebiliyor ve görev başına sadece 0,55$ maliyetle çalışıyor – bu da önceki Qwen3.8-27B modelinden yaklaşık altı kat daha ucuz demek.",
+  "detayli_icerik_tr": "Alibaba, Qwen4-35B-A3B modelini açık ağırlıklarla Apache 2.0 lisansı altında yayınladı. Model, Qwen4-Max mimarisini paylaşsa da yalnızca 3 milyar parametresi etkinleştirilerek hafıza tüketimini düşürüyor ve 1 milyon tokena kadar uzanan girişleri işleyebiliyor. Bu özellik, özellikle ön uç, 3D ve oyun geliştirme gibi uzun ajan görevlerinde ara adım sayısını azaltarak daha hızlı sonuçlar elde edilmesini sağlıyor.\n\nKullanıcılar, modelin akıl yürütme çabasını aşamalı olarak kontrol edebiliyor ya da tamamen kapatabiliyor. Benchmark testlerinde Qwen4-35B-A3B, DeepSWE v1.1, AutomationBench-AA ve HealthBench Professional gibi ölçütlerde Qwen3.8-Flash-Next, Qwen3.8-27B ve Inkling2 Mini modellerini geride bıraktı. Ancak Terminal Bench 4.1, FrontierCode-AA 2.0 ve GPQA testlerinde Qwen3.8-Flash-Next daha iyi performans gösterdi.\n\nArtificial Analysis tarafından oluşturulan Intelligence Index'te model 25 puan alarak 150 milyar parametrenin altındaki modeller arasında en yüksek skoru elde etti; Inkling 2 Mini, Nanbeige4.3-33B ve Qwen3.8-27B gibi rakipler 20 puan topladı. Maliyet açısından ise Qwen4-35B-A3B, görev başına 0,55$ ücretle Qwen3.8-27B'nin 3,53$'lık fiyatının yaklaşık altısı kadar bir fiyat sunuyor.\n\nAğırlık dosyaları Ollama, vLLM ve SGLang gibi platformlarda yerel olarak çalıştırılabilirken, Qwen Cloud üzerinden bir API hizmeti de sağlanıyor. Bu sayede geliştiriciler ve araştırmacılar, düşük maliyetli ve yüksek token kapasitesine sahip bir modeli kendi altyapılarında rahatlıkla entegre edebilecek.",
+  "onemli_maddeler": [
+    "Qwen4-35B-A3B, sadece 3 milyar aktif parametreyle 35 milyar parametreli bir mimariyi kullanarak hafıza ve maliyet tasarrufu sağlıyor.",
+    "Model, 1 milyon tokena kadar girişleri işleyebiliyor ve görev başına 0,55$ maliyetle önceki modelden yaklaşık 6 kat daha ucuz.",
+    "Artificial Analysis Intelligence Index'te 25 puan alarak 150B altındaki modeller arasında en yüksek skoru elde etti."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık ağırlıklı, yüksek token kapasitesine ve düşük maliyete sahip yeni bir büyük dil modeli piyasaya sürülmesi, hem araştırma topluluğu hem de ticari uygulamalar için önemli bir rekabet avantajı yaratıyor.",
+  "etiketler": [
+    "Qwen",
+    "Alibaba",
+    "açık model",
+    "AI benchmark",
+    "maliyet"
+  ],
+  "anilan_modeller": [
+    "Qwen4-35B-A3B",
+    "Qwen3.8-Flash-Next",
+    "Qwen3.8-27B",
+    "Inkling2 Mini",
+    "Qwen4-Max"
+  ],
+  "yorum_tr": "Qwen4-35B-A3B, düşük maliyetli ve yüksek token kapasitesine sahip bir açık model sunarak geliştiricilerin ve araştırmacıların erişimini genişletiyor; aynı zamanda rekabetçi benchmark sonuçları, modelin performansının da güçlü olduğunu gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen4-35B-A3B",
+      "benchmark": "Artificial Analysis Intelligence Index",
+      "skor": 25,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "According to Artificial Analysis, Qwen4-35B-A3B scores 25 points on the Intelligence Index, making it the most powerful model among those with 150 billion parameters."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/08/qwenlogo.png",
+  "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-04T10:17:36.000Z",
+  "slug": "alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x"
+}
