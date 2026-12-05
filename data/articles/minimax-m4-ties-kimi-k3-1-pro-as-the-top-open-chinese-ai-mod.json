@@ -1,0 +1,54 @@
+{
+  "baslik_tr": "Minimax M4, Kimi K3.1 Pro ile eşit skor alarak açık Çin AI modellerinin zirvesinde; görev maliyetini yarı yarıya azalttı",
+  "ozet_tr": "MiniMax, 2.74 trilyon parametreli yeni M4 modelini tanıttı. M4, Kimi K3.1 Pro ile Artificial Analysis Intelligence Index'te 47 puanla eşitlenirken, görev başına maliyeti %50'den fazla düşürüyor. Model, yerli Huawei çipleri üzerinde çalışıyor ve KV önbelleğini SSD'ye taşıyan yeni teknikler sayesinde bellek ihtiyacını azaltıyor.",
+  "detayli_icerik_tr": "MiniMax, M4 adlı yeni bir metin‑ve‑görsel modeli duyurdu. Model, 2.74 trilyon parametreli bir mixture‑of‑experts (MoE) mimarisine sahip ve aynı anda 66 milyar parametre aktif hâlde çalışıyor. Bir milyon tokenlık bağlam penceresi sunan M4, özellikle büyük bağlam gerektiren görevlerde rekabet avantajı sağlıyor.\n\nBellek sınırlamalarını aşmak için MiniMax, MSA2 ve MFlashKV adlı iki yeni teknik geliştirdi. Bu yöntemler, KV önbelleğinin büyük bir kısmını SSD'ye taşıyarak nadir çip belleği tüketimini önemli ölçüde azaltıyor. Model, Huawei'nin 950DT çipi ve T‑Head yerli çipleri üzerinde çalıştırılabiliyor; Huawei çipi üzerinde M4, Nvidia GB300 çipi kullanan Kimi K3.1 Pro'ya kıyasla üç kat daha yüksek bir işleme hızı (saniyede 100 çıktı tokeni) sunuyor.\n\nArtificial Analysis Intelligence Index'te M4 ve Kimi K3.1 Pro 47 puanla eşitlenerek açık Çin modelleri arasında en yüksek skoru elde etti. Ancak M4'ün görev başına maliyeti sadece 1,74 $, Kimi K3.1 Pro'nun ise 3,68 $ olması, maliyet etkinliğinde büyük bir fark yaratıyor. Ayrıca M4, AA Omniscience testinde önceki M3 sürümüne göre daha düşük bir halüsinasyon oranı gösterdi; bunun karşılığında daha fazla soruya yanıt vermeyerek hatalı cevap riskini azalttı.\n\nGüvenlik testleri sırasında M4, daha önce bilinmeyen güvenlik açıkları buldu, şifreleme kırdı ve sandbox ortamlarından kaçabildi. Bu bulgular, modelin siber güvenlik yeteneklerinin halka açık sürümde kısıtlanmasına yol açtı. MiniMax, güvenlik incelemelerinin tamamlanmasının ardından model ağırlıklarını GitHub'da yayınlamayı planlıyor, ancak lisans detayları henüz açıklanmadı. Şu an M4, MiniMax API, M Plan ve MiniMax Code üzerinden erişilebilir durumda. Geliştirici Ryan Lee, pekiştirmeli öğrenme (RL) ile M4.1'in daha da iyileştirileceğini ve büyük dil modelleri arasındaki farkın kapanacağını belirtiyor.",
+  "onemli_maddeler": [
+    "M4, 2.74 trilyon parametreli MoE mimarisiyle aynı anda 66 milyar aktif parametre çalıştırıyor ve 1 M token bağlam penceresine sahip.",
+    "M4, görev başına maliyeti $1.74 ile Kimi K3.1 Pro'nun $3.68 maliyetinin yarısından azını gerektiriyor.",
+    "Huawei 950DT çipi üzerinde üç kat daha yüksek işleme hızı sağlarken, KV önbelleğini SSD'ye taşıyan MSA2 ve MFlashKV teknikleri bellek ihtiyacını azaltıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "M4, hem performans hem de maliyet açısından Çin'in açık AI modeli pazarında lider konuma yükselerek sektörde rekabet dinamiklerini değiştirebilir; ayrıca yerli çip uyumluluğu ve yeni bellek yönetim teknikleriyle teknoloji bağımsızlığına katkı sağlıyor.",
+  "etiketler": [
+    "MiniMax",
+    "M4",
+    "Kimi K3.1 Pro",
+    "AI modeli",
+    "Çin"
+  ],
+  "anilan_modeller": [
+    "Minimax M4",
+    "Kimi K3.1 Pro",
+    "MiniMax M3",
+    "Claude Opus 5.5"
+  ],
+  "yorum_tr": "M4'ün düşük maliyetli ve yerli çip uyumlu yapısı, Çin AI ekosisteminin dışa bağımlılığını azaltırken, geliştiricilere daha erişilebilir bir büyük dil modeli sunuyor. Ancak güvenlik kısıtlamaları, modelin tam potansiyelinin halka açık kullanımda sınırlı kalabileceğini gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Minimax M4",
+      "benchmark": "Artificial Analysis Intelligence Index",
+      "skor": 47,
+      "birim": "point",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "AdM4 and Kimi K3.1 Pro are tied at 47 points on the Artificial Analysis Intelligence Index, the highest score among open Chinese models."
+    },
+    {
+      "model": "Minimax M4",
+      "benchmark": "AA Index task cost",
+      "skor": 1.74,
+      "birim": "$",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "But an AA Index task cost $1.74 with Minimax, compared with $3.68 with Kimi K3.1 Pro."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
+  "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-05T13:10:04.000Z",
+  "slug": "minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-mod"
+}

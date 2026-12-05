@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "Anthropic, Opus Next ve Sonnet Next checkpoint'lerini test aşamasında gösterdi",
+  "ozet_tr": "Anthropic'in yeni Opus Next ve Sonnet Next checkpoint'leri, test topluluğu tarafından şu ana kadar kaydedilen en yüksek token verimliliği ve yaratıcı çıktı kalitesiyle öne çıktı. Opus Next'in xhigh effort değeri 25'e düşürülürken, Sonnet Next 3D ve görsel görevlerde belirgin bir sıçrama kaydetti.",
+  "detayli_icerik_tr": "Anthropic'in bir sonraki Claude modelleri, gizli test aşamasında (stealth testing) yeniden değerlendirildi ve testçilerin paylaşımları, yeni Opus Next checkpoint'inin şimdiye kadarki en güçlü sürüm olduğunu gösteriyor. X platformunda \"Opus Next\" ve \"Sonnet Next\" olarak adlandırılan bu checkpoint'ler, topluluk içinde genellikle Opus 5.6 ve Sonnet 5.6 olarak anılıyor. İlk test sonuçları, Opus 5.5'e kıyasla belirgin bir performans artışı işaret ediyor.\n\nİlk olarak 2 Aralık'ta tester Legit, Opus Next ve Sonnet Next checkpoint'lerinin testlerinin bir gün önce sona erdiğini duyurdu. Aynı gün, her iki model için yeni hash değerleri ve Opus Next'in xhigh effort değerinin 30'dan 25'e düşürüldüğü bildirildi. Bu değişiklik, modelin aynı token miktarıyla daha fazla çıktı üretebilmesini sağlıyor; önceki güçlü checkpoint 30, daha zayıf checkpoint 60, Opus 5.5 ise 40 olarak ölçülmüşken, yeni Opus Next 25 ile en verimli seviyeye ulaşmış durumda.\n\nSonnet Next de aynı derecede ilgi topladı. Tester synthwavedd, modelin 3D görevleri ve görsel işleme konularında selefini geride bıraktığını belirtti. RezAIT00, Sonnet Next checkpoint'iyle 59 dosya ve 10.000'den fazla satır kod üreten bir proje paylaştı; bu proje içinde kendi WebGPU rendercisi de bulunuyor ve modelin \"Fable 5.5\" olarak adlandırılabileceği iddia edildi. Legit, Sonnet Next'in hem Sonnet 5.5 hem de Opus 5.5'ten daha verimli olduğunu vurguladı.\n\nAnthropic, aynı hafta içinde iç model kapasite indeksini (internal capability index) gösteren bir grafik yayımladı. Kasım 2026 tarihli iç model 186.3 puan alırken, halka açık Fable 5.2 modeli 179.4 puan elde etmiş. Bu 6.9 puanlık fark, Opus 5.5'ten Fable 5.2'ye geçişteki tüm adımı aşan bir sıçrama olarak yorumlanıyor. Şirket, iç modellerin halka açılma sürecinin yaklaşık yedi hafta sürdüğünü belirttiği için, yeni modellerin son Aralık ya da Ocak 2027'de duyurulması muhtemel görünüyor. Ancak şu ana kadar resmi bir duyuru ya da çıkış tarihi paylaşılmadı.",
+  "onemli_maddeler": [
+    "Opus Next checkpoint'i xhigh effort değerini 30'dan 25'e düşürerek en yüksek token verimliliğini sağladı.",
+    "Sonnet Next, 3D ve görsel görevlerde selefini geride bırakarak 10.000'den fazla satır kod üreten bir proje ortaya koydu.",
+    "Anthropic'in iç model kapasite indeksi Kasım 2026 modeli 186.3 puan alarak, halka açık Fable 5.2'den %3.8 daha yüksek bir skor elde etti."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Mevcut modellerin yeni checkpoint'leri, token verimliliği ve yaratıcı çıktı kalitesinde kayda değer bir iyileşme sunarak Anthropic'in rekabet gücünü artırıyor.",
+  "etiketler": [
+    "Anthropic",
+    "Opus Next",
+    "Sonnet Next",
+    "model güncellemesi",
+    "AI testleri"
+  ],
+  "anilan_modeller": [
+    "Opus Next (5.6)",
+    "Sonnet Next (5.6)",
+    "Opus 5.5",
+    "Sonnet 5.5",
+    "Fable 5.2"
+  ],
+  "yorum_tr": "Bu güncellemeler, geliştiricilere daha verimli ve yaratıcı modeller sunarak prototip geliştirme süresini kısaltabilir; aynı zamanda kullanıcıların daha karmaşık görsel ve kod üretim görevlerini düşük maliyetle gerçekleştirmesine olanak tanır.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "İç Model (Kasım 2026)",
+      "benchmark": "İç Kapasite İndeksi",
+      "skor": 186.3,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Kasım 2026 modeli 186.3 puan alırken, Fable 5.2 179.4 puan elde etmiş."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/HYt8flGa8AAaHvI.jpeg",
+  "url": "https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-05T14:30:25.000Z",
+  "slug": "anthropic-tests-new-opus-next-and-sonnet-next-checkpoints"
+}
