@@ -1,0 +1,51 @@
+{
+  "baslik_tr": "Pangram CEO'su: AI dedektörüne aşırı güven tehlikeli",
+  "ozet_tr": "Pangram'ın CEO'su Max Spero, şirketinin AI dedektörünün sonuçlarının yüzde bir hata oranı bile içerdiğini ve özellikle insan‑AI karışık metinlerde %65'in altında bir doğruluk sağladığını belirtti. Bağımsız testler ve eleştirmenlerin uyarıları, bu aracın kamuoyu ve akademik alanda aşırı güvenle kullanılmasının riskli olduğunu gösteriyor.",
+  "detayli_icerik_tr": "Pangram'ın AI dedektörü, tamamen insan tarafından yazılmış metinleri tanımlamada 10.000'de bir yanlış pozitif oranına (0,01%) sahiptir. Şirket, aynı zamanda tamamen AI tarafından üretilen metinlerde %2'nin altında bir hata oranı (yani %98'in üzerinde doğruluk) bildirse de, bu oran yalnızca ilk prompttan elde edilen ham metinler için geçerli.\n\nSpero, daha karmaşık senaryolarda, örneğin metnin bir kısmının AI yardımıyla, bir kısmının insan eliyle oluşturulduğu \"mixed text\" durumlarında dedektörün başarısının çok düşük olduğunu kabul etti. Pangram'ın kendi \"WildChat Edits\" testinde, karışık metinlerin yalnızca %65,17'si doğru şekilde \"mixed\" olarak sınıflandırıldı; %28'i insan yazısı, %7'si ise tamamen AI üretimi olarak etiketlendi. Cümle bazında, insan ve AI tarafından sırayla yazılmış metinlerde ise token düzeyinde %75 doğruluk sağlandı.\n\nBu sınırlamalar, dedektörün özellikle sosyal medyada ve akademik platformlarda bir başkasını AI kullandığı için suçlamada bulunmak amacıyla kullanılmasında ciddi sorunlar yaratıyor. Geçtiğimiz hafta bilgisayar bilimcisi Eric S. Raymond, bir makalesinin Pangram tarafından AI üretimi olarak işaretlenmesine sert bir eleştiri yöneltti; Spero ise yanıtında aracın \"zor durumlarda\" aşırı tahminlerde bulunabileceğini, ancak bu durumların da kullanıcılar tarafından yanlış yorumlanabileceğini vurguladı.\n\nEleştirmenler, Pangram'ın sonuçlarını doğrudan güvenilir bir kanıt olarak kullanmanın, özellikle yazarların itibarını zedeleyebileceği ve AI destekli yazımın yaygın olduğu bir ortamda haksız suçlamalara yol açabileceği konusunda uyarıda bulunuyor. Şirket, bu geri bildirimleri dikkate alarak modelini iyileştirme sözü vermiş olsa da, mevcut performans seviyeleri hâlâ tartışmalı bir konumda.",
+  "onemli_maddeler": [
+    "Tamamen insan yazısı için %0,01 (1/10.000) yanlış pozitif oranı.",
+    "Tamamen AI üretimi metinlerde %2'nin altında hata oranı (yani %98+ doğruluk).",
+    "Karışık (insan‑AI) metinlerde sadece %65,17 sınıflandırma doğruluğu; %28'i insan, %7'si AI olarak etiketleniyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 3,
+  "onem_gerekce": "AI dedektörlerinin güvenilirliği, akademik dürüstlük ve içerik denetimi açısından kritik; ancak bu haber sektörel bir dönüşüm yaratmaktan ziyade mevcut araçların sınırlamalarını vurguluyor.",
+  "etiketler": [
+    "AI-dedektör",
+    "Pangram",
+    "yanlış-pozitif",
+    "karışık-metni",
+    "Eric Raymond"
+  ],
+  "anilan_modeller": [
+    "Pangram 4"
+  ],
+  "yorum_tr": "Pangram'ın düşük hata oranları hâlâ karışık metinlerde yetersiz kalıyor; geliştiriciler bu boşluğu kapatmalı, kullanıcılar ise dedektör sonuçlarını tek başına kanıt olarak kullanmaktan kaçınmalı.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Pangram 4",
+      "benchmark": "Tamamen AI üretimi metinlerde hata oranı",
+      "skor": 2,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Spero puts the error rate below 2 percent when the initial text generated from a prompt serves as the \"ground truth.\""
+    },
+    {
+      "model": "Pangram 4",
+      "benchmark": "Karışık metin sınıflandırma doğruluğu (WildChat Edits testi)",
+      "skor": 65.17,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "WildChat Edits test",
+      "kaynak_metinden_alinti": "In Pangram's own tests, the detector correctly classified only 65.17 percent of those texts as mixed."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png",
+  "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-06T11:44:43.000Z",
+  "slug": "pangram-s-own-ceo-says-people-trust-the-ai-detector-more-tha"
+}
