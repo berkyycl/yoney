@@ -1,0 +1,56 @@
+{
+  "baslik_tr": "Alibaba, 'Black Falcon' kod adlı Wan 4.0 video modelini test ediyor",
+  "ozet_tr": "Alibaba'ya ait olduğu iddia edilen yeni video modeli Wan 4.0, 'Black Falcon' kod adıyla Higgsfield Arena'da gizli bir test sürecine alındı. Model, 45 saniyeye kadar 1080p çözünürlükte sesli video üretme yeteneğiyle mevcut en iyi video modellerini geride bırakıyor ve 1173‑1198 Elo puanlarıyla rekabeti kazanıyor.",
+  "detayli_icerik_tr": "Alibaba'nın henüz resmi olarak duyurmadığı video modeli, kod adı \"Black Falcon\" (veya \"black-falcon\") olarak Higgsfield Arena platformunda test ediliyor. AI Tracker Bot tarafından tespit edilen ön uç kodunda, modelin VIDEO_WAN_40 olarak işaretlenmesi ve Wan 3.0 girdilerinin hemen ardından yer alması, modelin Wan 4.0 sürümüne ait olduğunu gösteriyor. Model, metin, başlangıç‑bitiş kareleri ve görsel, video, ses referansları alarak en fazla 45 saniyelik, 1080p çözünürlükte ve sesli klipler üretebiliyor.\n\nİlk raporlar, Black Falcon'un 1173 Elo puanına ve %61.7 kazanma oranına ulaştığını, bu performansın o zamana kadar en yüksek puan alan Seedance 2.5 (1141 Elo) modelini geride bıraktığını gösteriyor. Daha sonraki bir arena ekran görüntüsü ise puanı 1198 Elo'ya yükselttiğini ve %60.8 kazanma oranı elde ettiğini, Seedance 2.5'in ise 1192 Elo ve 60.0% oranla çok yaklaştığını ortaya koyuyor. Bu fark, puanların yanındaki ±24‑±28 hata payları göz önüne alındığında kesin bir üstünlük olarak değerlendirilemez.\n\nErken test kullanıcıları modelin VFX entegrasyonu ve kamera çalışması açısından rakiplerinden daha iyi olduğunu, ancak oyunculuk ve ses dudak senkronizasyonunda Seedance 2.5'in bir adım önde olduğunu belirtiyor. Kullanıcılar, 21 saniyelik çoklu çekim ve ses içeren bir örnek paylaşarak modelin \"200 milyon dolarlık canavar filmi\" kalitesinde sahneler üretebildiğini vurguladı. Modelin kim tarafından geliştirildiği hâlâ belirsiz; bazı spekülasyonlar xAI video modeli ya da Alibaba'nın Wan ve HappyHorse ekiplerinin ortak çalışması \"HappyWan\" olabileceğini öne sürüyor.\n\nAlibaba, Wan 3.0'ı Ağustos 2023'te 30 saniyelik klipler ve yerel ses desteğiyle piyasaya sürmüşti. Wan 4.0'ın 45 saniyelik kliplere ve daha sıkı karakter‑sahne kontrolüne sahip olması, şirketin video üretiminde liderliğini pekiştirebilir. Modelin resmi lansmanı önümüzdeki hafta planlandığı bildiriliyor, ancak şirket henüz isim ya da teknik detayları onaylamadı.",
+  "onemli_maddeler": [
+    "Black Falcon, Alibaba'nın gizli test aşamasındaki Wan 4.0 video modeli olarak tanımlanıyor.",
+    "Model, 45 saniyeye kadar 1080p çözünürlükte sesli video üretme yeteneğiyle 1173‑1198 Elo puanları ve %60‑62 kazanma oranı elde etti.",
+    "VFX entegrasyonu ve kamera çalışması açısından rakiplerinden üstün, ancak oyunculuk ve dudak senkronizasyonunda Seedance 2.5'i geçemiyor.",
+    "Resmi duyuru henüz yapılmadı; modelin önümüzdeki hafta piyasaya sürülmesi bekleniyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Alibaba gibi bir devin video üretiminde yeni bir modelle rekabeti kazanması, sektördeki standartları yükseltip diğer firmaların AR‑GV geliştirmelerini hızlandırabilir.",
+  "etiketler": [
+    "Alibaba",
+    "Wan 4.0",
+    "video model",
+    "Higgsfield Arena",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Wan 4.0",
+    "Black Falcon",
+    "Seedance 2.5",
+    "Wan 3.0",
+    "MAGI-2"
+  ],
+  "yorum_tr": "Wan 4.0'ın piyasaya sürülmesi, video‑tabanlı yapay zeka uygulamalarında kalite ve uzunluk sınırlarını genişleterek geliştiricilere daha fazla yaratıcı özgürlük tanıyacak. Kullanıcılar ise daha sinematik ve tutarlı içerik üretiminden fayda sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Wan 4.0 (Black Falcon)",
+      "benchmark": "Higgsfield Arena",
+      "skor": 1173,
+      "birim": "ELO",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "win rate 61.7%",
+      "kaynak_metinden_alinti": "The first reports put Black Falcon at 1173 Elo with a 61.7% win rate, ahead of Seedance 2.5 at 1141"
+    },
+    {
+      "model": "Wan 4.0 (Black Falcon)",
+      "benchmark": "Higgsfield Arena",
+      "skor": 1198,
+      "birim": "ELO",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "win rate 60.8%",
+      "kaynak_metinden_alinti": "A later Arena screenshot shows 1198 and a 60.8% win rate, against 1192 for Seedance 2.5 and 1069 for MAGI-2"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Blind-pairwise-evaluation-of-video-and-image-models----Higgsfield-Arena-12-06-2026_12_56_AM.jpg",
+  "url": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-05T23:57:24.000Z",
+  "slug": "alibaba-is-testing-wan-4-0-video-model-under-quot-black-falc"
+}
