@@ -1,0 +1,55 @@
+{
+  "baslik_tr": "OpenAI, bazı Codex kullanıcılarını gizli GPT‑6.3 Astra modeline yönlendiriyor",
+  "ozet_tr": "OpenAI, GPT‑6.2 Astra seçen bazı Codex kullanıcılarını henüz duyurulmayan bir model olan \"Astra Next\"e (muhtemelen GPT‑6.3 Astra) yönlendiriyor. Testçiler, yeni modelin aynı görevleri %30‑50 daha hızlı ve token verimliliği açısından daha üstün olduğunu bildiriyor. Ayrıca, lansman sırasında yaşanan faturalama hatası düzeltildi ve Astra kullanımının plan limitlerini %40 daha hızlı tükettiği ortaya çıktı.",
+  "detayli_icerik_tr": "OpenAI, Codex kullanıcıları arasında gizli bir yönlendirme yaparak GPT‑6.2 Astra seçildiğinde yeni bir model olan \"Astra Next\"e (topluluk tarafından GPT‑6.3 Astra olarak adlandırılıyor) geçiş sağladığını doğruladı. Güvenilir testçi @legit_api, X üzerinden yaptığı açıklamada, bu modelin aynı görevleri %30‑50 daha hızlı tamamladığını ve token başına daha az tüketim sağladığını belirtti. Başka bir testçi PromptCat, \"Max effort\" modunda yeni modelin 33 dakikada, GPT‑6.2 Astra'nın ise 45 dakikada aynı işi bitirdiğini raporladı.\n\nTestçilerin paylaştığı örnek çıktılar arasında bir Sith‑Jedi stick‑man animasyonu, voxel pagoda bahçesi ve çeşitli sanat eserleri bulunuyor; bu içerikler yeni modelin görsel üretim kalitesinin yüksek olduğunu gösteriyor. Ayrıca, bazı testçiler ara yüzdeki sarı ton ve dağınık UI gibi sorunların Astra Next'te büyük ölçüde azaldığını, dolayısıyla daha temiz bir deneyim sunduğunu dile getirdi.\n\nModelin adı ve resmi çıkış tarihi hâlâ belirsiz. Topluluk, modelin GPT‑6.3 Astra ya da GPT‑6.5 Astra olabileceği konusunda spekülasyon yapıyor. OpenAI'nin resmi bir duyurusu olmamasına rağmen, Kalshi AI'nin yaptığı piyasa tahmini, GPT‑6.3 Astra'nın yıl sonuna kadar çıkma olasılığını %65 olarak gösteriyor. Aynı zamanda, OpenAI'nin GPT‑6.2 Astra lansmanında yaşadığı faturalama hatası düzeltildi; bu düzeltme sonrası kullanıcılar aynı iş yükü için plan limitlerini %40 daha hızlı tüketiyor, bu da modelin daha verimli ancak daha maliyetli olduğu anlamına geliyor.\n\nBu gelişmeler, Codex ve ChatGPT kullanıcıları için hem performans hem de maliyet açısından önemli bir dönüm noktası oluşturuyor. Geliştiriciler, yeni modelin daha hızlı yanıt süreleri ve token verimliliği sayesinde uygulama performansını artırabilirken, aynı zamanda kullanım kotası tüketiminde artışa hazırlıklı olmalı.",
+  "onemli_maddeler": [
+    "OpenAI, GPT‑6.2 Astra seçen bazı Codex kullanıcılarını gizli bir model olan \"Astra Next\"e (muhtemelen GPT‑6.3 Astra) yönlendiriyor.",
+    "Testçiler, yeni modelin aynı görevleri %30‑50 daha hızlı ve token verimliliği açısından daha üstün olduğunu raporladı.",
+    "Lansman sırasında yaşanan faturalama hatası düzeltildi; Astra kullanımının plan limitlerini %40 daha hızlı tükettiği bildirildi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Gizli bir sonraki nesil modelin test aşamasında olması, Codex ve ChatGPT geliştiricileri için performans ve maliyet dengesi açısından kritik bir güncelleme niteliği taşıyor.",
+  "etiketler": [
+    "OpenAI",
+    "GPT-6",
+    "Astra",
+    "Codex",
+    "Model Testi"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Astra",
+    "GPT-6.3 Astra",
+    "GPT-6.5 Astra",
+    "GPT-6 Sol",
+    "Astra Next"
+  ],
+  "yorum_tr": "Astra Next'in daha hızlı ve token‑verimli olması, geliştiricilerin uygulama yanıt sürelerini iyileştirmesine olanak tanırken, artan kullanım tüketimi maliyet planlamasını yeniden gözden geçirmeyi gerektirecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Task Completion Time (Max effort)",
+      "skor": 33,
+      "birim": "minute",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "PromptCat timed a routed Astra at 33 minutes on Max against 45 minutes for GPT-6.2 Astra in his own run."
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Usage consumption rate",
+      "skor": 40,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "OpenAI later fixed a launch billing mistake, so Astra usage now runs down 40% faster than in launch week."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/openai_chatgpt_6_astra_1920px.png",
+  "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-07T00:33:33.000Z",
+  "slug": "openai-routes-some-codex-users-to-gpt-6-3-astra"
+}
