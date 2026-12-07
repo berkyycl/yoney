@@ -1,0 +1,37 @@
+{
+  "baslik_tr": "Anthropic, Claude Enterprise için Auto Model Yönlendiricisini Özel Beta Olarak Test Ediyor",
+  "ozet_tr": "Anthropic, Claude Enterprise müşterileri için Auto adını verdiği model yönlendiricisini özel beta aşamasında deniyor. Auto, yeni bir sohbetin ilk mesajını analiz ederek Opus 5.5, Sonnet 5.5 veya Haiku 5.5 modellerinden en uygun olanını otomatik seçiyor ve kullanıcıların model seçimine gerek kalmadan iş akışını hızlandırıyor.",
+  "detayli_icerik_tr": "Anthropic, seçkin kurumsal müşterilerle Claude Enterprise'in birleşik sürümünde Auto adlı bir model yönlendiricisini özel beta olarak test ediyor. Gizli bir sayfada yer alan bilgilere göre Auto, yeni bir sohbetin ilk mesajını okuyarak üç modelden (Opus 5.5, Sonnet 5.5, Haiku 5.5) görevi en iyi karşılayacak olanı otomatik olarak seçiyor; böylece kullanıcıların model seçimi yapmasına artık gerek kalmıyor. Yönetici panelinden Auto özelliği etkinleştirilebiliyor ve etkinleştirildiğinde, ilgili kullanıcıların yeni sohbetleri varsayılan olarak Auto seçeneğiyle başlatılıyor.\n\nAuto'nun seçim mantığı, sohbetin görev tipine göre modelin yetenek ve maliyet dengesini optimize etmeye odaklanıyor. Opus 5.5, çok adımlı ve yüksek riskli işler (örneğin görsel tasarım, slayt hazırlama, kodlama ve veri analizi) için önerilirken; Sonnet 5.5 günlük yazım, belge hazırlama, finans ve muhasebe, istatistiksel analiz, web aramaları ve medya düzenlemeleri gibi orta düzey görevlerde tercih ediliyor. Haiku 5.5 ise veri çıkarımı, kısa özetler, etiketleme, yazım hatası düzeltme ve eğitim materyali gibi kısa ve basit görevler için tasarlanmış.\n\nAuto'nun devreye alınması, kullanıcıların model ve çaba (effort) yetkileri ne olursa olsun üç modeli de kullanabilmelerini sağlıyor; ancak Fable ve Claude Code gibi modeller kendi ayrı yetki setlerini koruyor ve Auto'nun model seti yapılandırılamaz. Özellik yalnızca birleşik Claude platformunda çalışıyor; ayrı Cowork, chat ürünleri veya Claude Code'da bulunmuyor. Kullanıcılar sohbet sırasında istedikleri başka bir modele geçiş yapabiliyor ve sohbet, seçilen modelin prompt önbelleği korunarak devam ediyor; önbellek süresi dolduğunda veya sohbet sıkıştırıldığında model değişebilir.\n\nMaliyet açısından Anthropic, Auto'nun ek bir yönlendirme ücreti almadığını ve toplam harcamanın organizasyonlar arasında büyük ölçüde dengeli olduğunu belirtiyor. Auto, daha büyük bir model seçildiğinde maliyet artışına, daha küçük bir model seçildiğinde ise tasarrufa yol açabiliyor. Yönetim panelinde Auto'yu tüm organizasyon ya da özel roller için etkinleştirme seçeneği bulunuyor; Efficient modunu kullanan roller Auto'dan muaf tutuluyor. Bu özellik, Anthropic'in kendi karar modelini geliştirdiği yönündeki spekülasyonları desteklemese de, sunucu tarafı bir yönlendirme mekanizması olarak işlev görüyor.",
+  "onemli_maddeler": [
+    "Auto, yeni bir sohbetin ilk mesajını analiz ederek Opus 5.5, Sonnet 5.5 veya Haiku 5.5 modellerinden en uygun olanını otomatik seçiyor.",
+    "Kullanıcılar model seçimini yapmadan üç modelin tüm yeteneklerinden faydalanabiliyor; Fable ve Claude Code ayrı yetki setlerini koruyor.",
+    "Auto özelliği ek bir yönlendirme ücreti almıyor; maliyet, seçilen modelin fiyatına göre değişiyor ve organizasyon bazında dengeli bir harcama sağlıyor.",
+    "Özellik yalnızca birleşik Claude platformunda çalışıyor; Cowork, ayrı chat ürünleri ve Claude Code'da bulunmuyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Claude Enterprise kullanıcı deneyimini ve verimliliğini artıran bir yönlendirme mekanizması, büyük kurumsal müşteriler için maliyet optimizasyonu ve iş akışı basitleştirmesi sağladığından sektörde önemli bir güncelleme olarak değerlendiriliyor.",
+  "etiketler": [
+    "Anthropic",
+    "Claude",
+    "Auto Router",
+    "Enterprise",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "Opus 5.5",
+    "Sonnet 5.5",
+    "Haiku 5.5",
+    "Fable 5.2",
+    "Claude Code"
+  ],
+  "yorum_tr": "Auto yönlendiricisi, kurumsal AI kullanımında model seçimini otomatikleştirerek operasyonel verimliliği artırırken, maliyet kontrolünü de kullanıcıların eline geri veriyor. Bu yaklaşım, benzer otomatik yönlendirme çözümlerini sunan rakip platformlarla rekabeti kızıştırabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/222.jpg",
+  "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-07T12:21:37.000Z",
+  "slug": "anthropic-tests-auto-router-for-claude-enterprise-in-private"
+}
