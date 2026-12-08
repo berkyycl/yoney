@@ -1,0 +1,59 @@
+{
+  "baslik_tr": "Cohere'in Transcribe 2, Açık Ağırlıklı Konuşma Tanıma Benchmark'larını Zirveye Taşıdı",
+  "ozet_tr": "Cohere, 2 milyar parametreli Transcribe 2 ve 450 milyon parametreli Transcribe 2 Nano modellerini duyurdu. Açık ağırlıklı otomatik konuşma tanıma (ASR) alanında, Transcribe 2 %4,39'luk kelime hata oranı (WER) ile Hugging Face Open ASR Leaderboard'da İngilizce ve çokdilli kategorilerde birinci sırayı elde etti.",
+  "detayli_icerik_tr": "Cohere, yeni nesil açık ağırlıklı ASR modelleri Transcribe 2 ve Transcribe 2 Nano'yı piyasaya sürdü. Transcribe 2, 2 milyar parametreye sahipken, Nano modeli 450 milyon parametreyle daha hafif bir alternatif sunuyor.\n\nTranscribe 2, Hugging Face'in Open ASR Leaderboard'unda İngilizce ve çokdilli izlerde birinci sırada yer alarak %4,39 WER ile öne çıktı. Bu performans, açık kaynak modeller arasında en düşük hata oranı anlamına geliyor ve mevcut ticari çözümlerle rekabet edebilecek seviyede.\n\nNano modeli, orijinal Transcribe'ın doğruluğunu dörtte bir boyutta koruyor ve İngilizce testlerde ElevenLabs Scribe v3 ve Mistral'ın Voxtral Mini Transcribe 3 gibi ticari hizmetleri geride bırakıyor. Her iki model de kelime‑seviyesinde zaman damgaları üretebiliyor, konuşulan dili otomatik tespit edebiliyor ve ham ya da temizlenmiş transkript seçenekleri sunuyor; toplamda 14 Avrupa, Asya ve Orta Doğu dili destekleniyor.\n\nModel ağırlıkları Apache 2.0 lisansı altında Hugging Face'te yayınlandı ve Cohere API, Model Vault ve Superwhisper, Handy gibi dikte uygulamaları üzerinden erişilebiliyor. Bu gelişme, Microsoft'un MAI-Transcribe-2-Streaming, Mistral'ın Voxtral 3 ve Nvidia'nın Nemotron 3.5 Transcribe gibi rakiplerinin ardından açık kaynak ASR performansını bir adım daha yükseltti.",
+  "onemli_maddeler": [
+    "Transcribe 2, %4,39 WER ile Hugging Face Open ASR Leaderboard'da İngilizce ve çokdilli kategorilerde birinci oldu.",
+    "Transcribe 2 Nano, 450 M parametreyle orijinal Transcribe doğruluğunu korurken ElevenLabs Scribe v3 ve Voxtral Mini Transcribe 3 gibi ticari hizmetleri geride bırakıyor.",
+    "Her iki model de kelime‑seviyesinde zaman damgaları, otomatik dil tespiti ve ham/temiz transkript seçenekleri sunuyor; 14 dili destekliyor.",
+    "Ağırlıklar Apache 2.0 lisansı altında Hugging Face'te yayınlandı ve Cohere API, Model Vault, Superwhisper ve Handy gibi platformlarla kullanılabiliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık kaynak ASR modellerinin performansının ticari çözümlerle eşit seviyeye gelmesi, geliştiriciler ve araştırmacılar için erişilebilir yüksek doğruluklu bir alternatif sunarak sektörde önemli bir dönüşüm yaratıyor.",
+  "etiketler": [
+    "ASR",
+    "speech recognition",
+    "open-source",
+    "benchmark",
+    "Cohere"
+  ],
+  "anilan_modeller": [
+    "Transcribe 2",
+    "Transcribe 2 Nano",
+    "ElevenLabs Scribe v3",
+    "Mistral Voxtral Mini Transcribe 3",
+    "MAI-Transcribe-2-Streaming",
+    "Voxtral 3",
+    "Nemotron 3.5 Transcribe",
+    "Whisper"
+  ],
+  "yorum_tr": "Bu gelişme, açık kaynak ASR çözümlerinin performansını ticari sistemlerle eşitleyerek geliştiricilere ve araştırmacılara daha erişilebilir, yüksek doğruluklu bir alternatif sunuyor. Özellikle düşük kaynaklı ortamlarda Nano'nun boyut avantajı, sesli asistan ve dikte uygulamalarının maliyetini düşürme potansiyeli taşıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Transcribe 2",
+      "benchmark": "Hugging Face Open ASR Leaderboard (English)",
+      "skor": 4.39,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "word error rate",
+      "kaynak_metinden_alinti": "Transcribe 2 ranks first among open models on Hugging Face's Open ASR Leaderboard in both the English and multilingual tracks, with a word error rate of 4.39 percent on the English datasets."
+    },
+    {
+      "model": "Nemotron 3.5 Transcribe",
+      "benchmark": "Hugging Face Open ASR Leaderboard (English)",
+      "skor": 5.33,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "average error rate",
+      "kaynak_metinden_alinti": "Nvidia's Nemotron 3.5 Transcribe took the top spot among open models on the English leaderboard with an average error rate of 5.33 percent."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2024/06/cohere_logo.png",
+  "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-07T18:34:50.000Z",
+  "slug": "cohere-s-transcribe-2-tops-open-weight-speech-recognition-be"
+}

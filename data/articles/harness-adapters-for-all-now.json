@@ -1,0 +1,60 @@
+{
+  "baslik_tr": "Hugging Face, Tüm Harness'ler İçin Adaptörleri Yayınladı",
+  "ozet_tr": "Hugging Face, açık ağırlıklı modellerin belirli araç setlerini (harness) daha verimli kullanmasını sağlayan LoRA tabanlı adaptörleri genel kullanıma sundu. Inkling 2 Mini modeline yönelik altı farklı harness için eğitilen adaptörler, Terminal‑Bench 2.1 ve SWE‑bench Pro gibi benchmarklarda anlamlı performans artışı gösterdi.",
+  "detayli_icerik_tr": "Hugging Face topluluğu, açık‑ağırlıklı modellerin mevcut araç zincirlerine (harness) daha hızlı adapte olmasını sağlamak amacıyla \"harness adapters\" adlı küçük ağırlık setlerini (LoRA) geliştirdi. Bu adaptörler, modelin temel ağırlıklarını dondurarak sadece ek bir ağırlık katmanı öğrenmesini ve eğitim sırasında harness döngüsünü korumasını sağlıyor. Eğitim sırasında bir proxy tokenları kaydeder, bir doğrulayıcı sonuçları test eder ve TRL'nin AsyncGRPOTrainer'ı başarılı denemelere daha yüksek ödül vererek LoRA'yı güncelliyor.\n\nInkling 2 Mini modeline altı farklı harness (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode ve DeepSeek Harness) için adaptörler eğitildi. Pi harness'inde, adaptör 89 görevden %70.8'ini en az bir denemede çözerken, temel model %56.2 oranındaydı. Aynı koşullarda adaptör, aynı görevleri %38 daha az çıktı tokeni ve %22 daha az araç çağrısı ile tamamladı. Hermes Agent adaptörü ise SWE‑bench Pro'nun 50 zor görevinden 42'sini çözerken, temel model sadece 36 görevde başarılı oldu; ortak çözülen 18 görevde ise adaptör %37 daha az token harcadı.\n\nAdaptörlerin eğitimi sırasında görev seçimi kritik bir rol oynadı. Hugging Face, görevleri modelin öğrenme sinyali üretebileceği \"mixed\" (bazı denemeler başarılı, bazıları başarısız) gruplarına göre sınıflandırdı ve UltraTerminal adlı 5 000'den fazla görev içeren bir veri havuzu oluşturdu. Bu havuz, farklı zorluk seviyelerini kapsayan görevleri modelin performansını artırmak için seçti. Ayrıca, eğitim sürecinde grup başına adım sayısı, token bütçesi ve gradient accumulation gibi hiperparametrelerin dikkatle ayarlanması gerektiği vurgulandı; örneğin gradient accumulation'ı 8'den 16'ya çıkarmak, grup başına adım sayısını %2.5‑3.5 kat artırdı.\n\nHugging Face, tüm bu eğitim tariflerini ve 200'den fazla yayınlanmış adaptör çalışmasını Hub üzerindeki \"harness-adapter\" etiketi altında topladı. Kullanıcılar, bu tarifleri kendi modelleri ve harness'leri için uyarlayabilir, adaptörleri LoRA olarak yükleyebilir ya da ağırlıkları birleştirerek tek bir dağıtım modeli oluşturabilir. Bu adım, açık‑ağırlıklı modellerin farklı araç ekosistemlerine entegrasyon süresini kısaltarak geliştiricilerin üretkenliğini artırmayı hedefliyor.",
+  "onemli_maddeler": [
+    "Inkling 2 Mini Pi adaptörü, Terminal‑Bench 2.1'de %70.8 başarı oranı yakaladı (temel model %56.2).",
+    "Hermes Agent adaptörü, SWE‑bench Pro'nun 50 zor görevinden 42'sini çözdü (temel model 36).",
+    "Adaptörler aynı görevleri %38 daha az çıktı tokeni ve %22 daha az araç çağrısı ile tamamladı.",
+    "UltraTerminal veri havuzu, ~5 000 görevle model eğitimi için \"mixed\" görev seçimini optimize etti."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Açık‑ağırlıklı modellerin farklı araç zincirlerine hızlı adaptasyonu, geliştiricilerin üretkenliğini artırırken benchmark sonuçlarındaki belirgin iyileşmeler sektördeki rekabeti yükseltecek.",
+  "etiketler": [
+    "harness adapters",
+    "LoRA",
+    "Terminal-Bench",
+    "SWE-bench",
+    "Hugging Face"
+  ],
+  "anilan_modeller": [
+    "Inkling 2 Mini",
+    "Qwen3.8-27B",
+    "GLM-5.3",
+    "Flash-Next",
+    "Pi",
+    "Hermes Agent",
+    "OpenCode",
+    "DeepSeek Harness",
+    "Codex CLI"
+  ],
+  "yorum_tr": "Bu adaptörler, modelin belirli araçları öğrenme süresini kısaltarak hem araştırmacıların hem de end‑user uygulamaların verimliliğini artıracak; aynı zamanda benchmark sonuçlarındaki yüzde 10‑15'lik sıçramalar, rekabetçi performansın yeni bir standardını işaret ediyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Inkling 2 Mini Pi adaptörü",
+      "benchmark": "Terminal-Bench 2.1",
+      "skor": 70.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "89 görev, 3 deneme, 1 saat limit",
+      "kaynak_metinden_alinti": "the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model."
+    },
+    {
+      "model": "Hermes Agent adaptörü",
+      "benchmark": "SWE-bench Pro",
+      "skor": 84,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "50 hard tasks, 2 saat limit, 3 deneme",
+      "kaynak_metinden_alinti": "the adapter solved 42 tasks in at least one of three tries, compared with 36 for the base model."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-07T00:00:00.000Z",
+  "slug": "harness-adapters-for-all-now"
+}

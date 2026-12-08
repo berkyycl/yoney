@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Sans AI Yazı Tipi, Web Metnini AI Botları İçin Anlamsız Hale Getiriyor",
+  "ozet_tr": "Avustralya'nın RMIT Üniversitesi, metni insanlar için okunabilir tutarken AI tarayıcılarını yanıltan Sans AI adlı özel bir yazı tipi geliştirdi. Her karakteri rastgele gizli bir kodla değiştirerek, yalnızca ilgili font dosyasıyla doğru harflere dönüştürülebilen bir sistem sunuyor.",
+  "detayli_icerik_tr": "RMIT University, Sans AI adlı yeni bir yazı tipi aracını tanıttı. Bu font, her karakteri rastgele bir gizli kodla değiştiriyor ve yalnızca aynı belgeye özgü font dosyası bu kodları gerçek harflere dönüştürebiliyor. Sonuç olarak, metni kopyalayan ya da web tarayıcılarıyla kazıyan botlar, metni anlamsız bir karakter dizisi olarak alıyor.\n\nKullanıcılar, Chrome tarayıcısı için sunulan ücretsiz bir uzantı aracılığıyla web sayfalarındaki metni seçip sağ tıklayarak karıştırabiliyor ve ardından aynı font dosyasıyla yayınlayabiliyor. Uzantı, tamamen yerel olarak çalışıyor; kaldırıldığında tüm yerel veriler siliniyor. Ayrıca, PDF formatındaki senaryolar, makaleler ve kitaplar için satır sonları ve girintileri koruyan bir dönüştürücü de sağlanıyor.\n\nSans AI fontu, 395 karakterden oluşuyor ve her biri Courier eşdeğeri genişliğe sahip. Font, birkaç Yerli Avustralya dili desteği de sunuyor. Ancak, bu yöntem ekran görüntüsü üzerinden çalışan OCR (optik karakter tanıma) yazılımları tarafından hâlâ okunabiliyor ve metnin kopyalanması, aranması ya da makine çevirisi gibi meşru kullanım senaryolarını da zorlaştırabiliyor.\n\nRMIT, bu aracın temel amacının büyük ölçekli pasif metin kazımasını engellemek olduğunu vurguluyor. Botların zaten indirdiği ya da arşivlediği içeriklere etkisi sınırlı olsa da, henüz kazınmamış sayfalar için gelecekteki kazıma girişimlerine karşı koruma sağlıyor. Bu gelişme, insan ve AI arasındaki içerik koruma yarışının yeni bir aşaması olarak görülüyor.",
+  "onemli_maddeler": [
+    "Sans AI, karakterleri rastgele gizli kodlarla değiştirerek AI botlarının metni anlamasını engelliyor.",
+    "Chrome uzantısı ve PDF dönüştürücü tamamen yerel olarak çalışıyor ve ücretsiz olarak sunuluyor.",
+    "Font, 395 eş genişlikte karakter içeriyor ve birkaç Yerli Avustralya dilini destekliyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 3,
+  "onem_gerekce": "Metin koruma araçları AI tabanlı web kazıma faaliyetlerine karşı yeni bir savunma katmanı sunuyor, ancak mevcut OCR çözümleri ve meşru kullanım senaryolarındaki sınırlamaları nedeniyle etkisi sınırlı kalıyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "Web scraping",
+    "Yazı tipi",
+    "RMIT",
+    "Chrome uzantısı"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Sans AI, içerik sahiplerine AI botlarına karşı pratik bir koruma sağlarken, OCR ve metin tabanlı analiz araçlarının hâlâ geçerli olmasını gösteriyor. Geliştiriciler bu tür çözümleri, veri koruma stratejilerinin bir parçası olarak değerlendirebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title.png",
+  "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-07T20:39:38.000Z",
+  "slug": "sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bo"
+}

@@ -1,0 +1,37 @@
+{
+  "baslik_tr": "Kodlama ajanları sosyal bilim araştırmacılarının verimliliğini artırabilir mi?",
+  "ozet_tr": "Anthropic, Claude Code'a iki aylık ücretsiz erişim sağlayan 400 sosyal bilimciyi kontrol grubuyla karşılaştırarak, kodlama ajanlarının araştırma sürecine etkisini ölçen bir randomize kontrollü deneme yürüttü. Deney, AI destekli veri temizleme, analiz ve sağlamlık kontrollerinde kullanım oranlarını artırsa da, makale çıktısı ve araştırma kalitesinde anlamlı bir fark bulamadı.",
+  "detayli_icerik_tr": "Anthropic, Mart 2026'da 1.208 niteliksel sosyal bilimciyi hedefleyen bir randomize kontrollü deneme başlattı. Katılımcıların 960'ı deneysel gruba dahil edilmek üzere önceden kodlama ajanı kullanmayanlar arasından seçildi; bunlardan 400'e Claude Code (Claude Max ücretsiz iki ay) verilirken, 560'ı kontrol grubunda bırakıldı. Ek olarak, zaten kodlama ajanı kullanan 248 erken benimseyen de takip edildi.\n\nDeney süresince, ücretsiz erişim döneminde tedavi grubunun kodlama ajanı kullanım oranı %80'e yükseldi ve deneme sonrasında %46'ya geriledi; kontrol grubunda bu oran %22 civarında kaldı. Ücretsiz dönemden sonra, tedavi grubunun %31'i Claude Max için ödeme yaparken, kontrol grubunda bu oran sadece %14 idi. Bu, erken maruz kalmanın uzun vadeli ödeme niyetini artırdığını gösteriyor.\n\nAI kullanımının araştırma aşamalarına etkisi ise daha sınırlı kaldı. Tedavi grubundaki araştırmacılar, veri temizleme (%34 vs %25), analiz (%42 vs %35) ve sağlamlık kontrolleri (%39 vs %28) gibi görevlerde kontrol grubuna göre daha yüksek oranlarda AI kullandı. Ancak, fikir üretimi veya teorik tasarım gibi erken aşamalarda fark yoktu ve altı ay sonunda makale gönderimi ya da çalışma paylaşımı açısından iki grup arasında anlamlı bir fark bulunmadı. Tedavi grubu, kontrol grubuna göre %14 daha fazla empirik proje başlattı, fakat yayın çıktısı aynı seviyedeydi.\n\nErken benimseyen araştırmacılar ise hem proje sayısında hem de yayın çıktısında kontrol grubundan belirgin şekilde daha iyi performans gösterdi. Bu durum, kodlama ajanlarını gönüllü olarak benimseyenlerin zaten daha üretken bir profil taşıdığını ve AI'nin etkisinin bu seçici grupta daha belirgin olduğunu işaret ediyor. Araştırma ayrıca, cinsiyet, disiplin ve kurum sıralaması gibi demografik faktörlerin benimseme oranları üzerindeki etkisinin devam ettiğini, ücretsiz erişimin bu uçurumları tamamen kapatamadığını ortaya koydu.",
+  "onemli_maddeler": [
+    "400 sosyal bilimciye Claude Code ücretsiz iki ay verildi; kullanım oranı ücretsiz dönemde %80, deneme sonrası %46'ya düştü.",
+    "Tedavi grubunda AI destekli veri temizleme (%34 vs %25), analiz (%42 vs %35) ve sağlamlık kontrolleri (%39 vs %28) kullanımı kontrol grubuna göre anlamlı şekilde arttı.",
+    "Ücretsiz deneme sonrası %31'i Claude Max için ödeme yaparken, kontrol grubunda bu oran %14 idi.",
+    "Tedavi grubu %14 daha fazla empirik proje başlattı ancak makale gönderimi ve yayın çıktısında kontrol grubuyla fark bulamadı.",
+    "Kodlama ajanı benimseme oranı, deney dışı katılımcılar arasında Mart 2026'da %20'den Ekim 2026'da %40'a yükseldi; ancak disiplin, cinsiyet ve kurum bazlı farklar sürdü."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "İlk randomize kontrollü deneme, AI destekli kodlama ajanlarının akademik araştırma süreçlerine etkisini nicel olarak ölçerek, hem üretkenlik hem de kalite üzerindeki sınırlı faydalarını ortaya koyuyor; bu bulgular politika yapıcılar ve üniversite yöneticileri için önemli yönlendirmeler sunuyor.",
+  "etiketler": [
+    "coding agents",
+    "social science",
+    "randomized trial",
+    "AI productivity",
+    "Claude Code"
+  ],
+  "anilan_modeller": [
+    "Claude Code",
+    "Claude Max",
+    "Claude Opus 5.5",
+    "OpenAI Codex"
+  ],
+  "yorum_tr": "Deney, kodlama ajanlarının veri işleme ve analiz aşamalarında verimliliği artırabileceğini gösterirken, araştırma kalitesi ve yayın çıktısı üzerinde henüz belirgin bir artış sağlamadığını ortaya koyuyor; bu, geliştiricilerin araçları daha geniş araştırma aşamalarına entegre etmesi gerektiğine işaret ediyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+  "url": "https://www.anthropic.com/research/social-science-rct",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-07T00:00:00.000Z",
+  "slug": "can-coding-agents-accelerate-social-science"
+}

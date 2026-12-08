@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Cohere Transcribe 2 Ailesi ve Canlı Transkripsiyon Web Uygulaması",
+  "ozet_tr": "Cohere, Apache 2.0 lisansı altında iki yeni konuşmadan metne modeli – tam boyutlu ve nano versiyonları – duyurdu. Simon Willison, Claude Opus 5.5'in yardımıyla bu modelleri gerçek zamanlı transkripsiyona uyarlayan bir web uygulaması geliştirdi.",
+  "detayli_icerik_tr": "Cohere, 7 Aralık 2026 tarihinde Transcribe 2 ailesini piyasaya sürdü. Aile, 4.32 GB büyüklüğündeki tam model ve sadece 933 MB yer kaplayan nano model olmak üzere iki sürümden oluşuyor ve tamamen Apache 2.0 lisansı ile dağıtılıyor. Bu modeller, Hugging Face OpenASR lider tablosunda yüksek puanlar elde ederek ses‑metin dönüşümünde rekabetçi bir konuma yerleşti.\n\nSimon Willison, Claude Opus 5.5'in uzaktan kontrol yeteneklerini kullanarak bu modelleri bir web arayüzüne entegre etti. Uygulama, kullanıcıların ses dosyası yüklemesine ya da mikrofon üzerinden anlık konuşma kaydetmesine olanak tanıyor ve seçilen model(ler) üzerinden metne dönüştürüyor. En dikkat çekici özellik, modellerin doğrudan canlı transkripsiyon desteği sunmamasına rağmen, Claude Opus 5.5'in ses akışındaki kısa duraklamaları algılayıp 20 saniyeye kadar olan kesitleri tekrarlı olarak işleyerek gerçek zamanlı sonuçlar üretmesi.\n\nUygulamanın kodları \"simonw/cohere-transcribe-ui\" deposunda açık kaynak olarak yayınlandı. Canlı demo, Cohere'in resmi sitesinde bulunabiliyor ve Tailscale üzerinden uzaktan erişimle test edilebiliyor. Kullanıcı deneyiminde, uzatılmış ses klibi daha doğru bir tahmin ortaya çıkardığında ara yüzün kelimeleri otomatik olarak düzeltmesi (örneğin \"ocean\" → \"oceonography\") gibi dinamik iyileştirmeler de mevcut.\n\nBu gelişme, açık kaynaklı ses‑metin modellerinin sadece toplu işleme değil, düşük gecikmeli etkileşimli senaryolarda da kullanılabileceğini gösteriyor. Geliştiriciler, Apache lisansı sayesinde modelleri kendi altyapılarına entegre edip özelleştirebilir, aynı zamanda Claude Opus 5.5 gibi yardımcı AI'ların kod üretim ve entegrasyon süreçlerini hızlandırmasıyla yeni uygulamalar geliştirebilir.",
+  "onemli_maddeler": [
+    "Cohere Transcribe 2 ailesi iki modelle (tam ve nano) Apache 2.0 lisansı altında sunuldu.",
+    "Modeller, Hugging Face OpenASR lider tablosunda yüksek puanlar alarak ses‑metin dönüşümünde öne çıktı.",
+    "Claude Opus 5.5, modelleri gerçek zamanlı transkripsiyon için uyarlayan bir web uygulaması geliştirdi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık kaynaklı, yüksek performanslı bir speech‑to‑text modeli ailesinin çıkışı ve canlı transkripsiyon için pratik bir entegrasyon örneği, sektördeki geliştirme hızını ve uygulama çeşitliliğini artırıyor.",
+  "etiketler": [
+    "speech-to-text",
+    "Cohere",
+    "Transcribe 2",
+    "canlı transkripsiyon",
+    "açık kaynak"
+  ],
+  "anilan_modeller": [
+    "Cohere Transcribe 2 (full)",
+    "Cohere Transcribe 2 Nano"
+  ],
+  "yorum_tr": "Bu model çıkışı, geliştiricilere lisans kısıtlaması olmadan yüksek doğruluklu ses‑metin çözümleri sunarak hem araştırma hem de ürün geliştirme süreçlerini hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "source": "Simon Willison",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-07T21:46:56.000Z",
+  "slug": "a-web-app-for-running-live-transcription-through-cohere-tran"
+}
