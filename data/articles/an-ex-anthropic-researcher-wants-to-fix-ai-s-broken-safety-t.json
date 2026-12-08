@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Eski Anthropic Araştırmacısı, AI Güvenlik Testlerini Yeniden Tasarlıyor",
+  "ozet_tr": "Denis Shilov ve Elena Lumagulova, AI modellerini kırmak için bir başka AI kullanarak sentetik saldırı verisi üretmeyi ve bu veriyi guardrail modeli eğitmek için bir platform geliştirdi. White Circle adlı şirketleri, bağımsız bir gözetim katmanı sunarak özellikle açık kaynak modellerdeki güvenlik açıklarını tespit etmeyi ve önlemeyi hedefliyor.",
+  "detayli_icerik_tr": "2024 sonlarında Anthropic'te bağımsız güvenlik araştırmacısı olarak çalışan Denis Shilov, bir X gönderisiyle büyük modellerden MDMA tarifleri alabilen bir jailbreak yöntemi paylaştıktan sonra şirketin iç testlerinin sadece bilinen anahtar kelimelerle sınırlı olduğunu fark etti. Bu yetersizliği aşmak için, bir başka AI modelini kırma (red‑team) görevine sokup elde edilen sentetik saldırı verisini guardrail modeli eğitmek fikrini geliştirdi.\n\nShilov ve 2017'den beri çevrimiçi tanıştığı partneri Elena Lumagulova, 2025 başında bu konsepti AI laboratuvarlarının yöneticilerine sundular. Hugging Face, OpenAI (eski Anthropic çalışanı Durk Kingma), Mistral ve DeepMind gibi önde gelen isimler, White Circle'a melek yatırım yaptı ve şirket 60 Milyon $ Series A turundan sonra 500 Milyon $ değerlemeye ulaştı.\n\nWhite Circle, bir gözetim katmanı olarak çalışıyor: bir AI modeli diğer bir modeli gerçek zamanlı olarak denetliyor, kötüye kullanım kalıplarını tanımlıyor ve kullanıcı risk profilleri oluşturuyor. Platform şu anda Lovable tarafından kullanılmakta ve açık kaynak modelleri üzerine yoğunlaşan diğer büyük ölçekli AI uygulamalarına da hizmet vermeyi hedefliyor. Shilov, mevcut laboratuvarların güvenlik testlerinin dar kapsamlı ve gecikmeli olduğunu, bağımsız denetimlerin ise gizlilik sözleşmeleri ve sınırlı erişim nedeniyle etkisiz kaldığını vurguluyor.\n\nAraştırmacı, güçlü düzenlemeler ve gerçek bağımsız denetleyicilerin zorunlu kılınması olmadan White Circle'ın dışarıya sunulmasının sınırlı bir etki yaratacağını belirtiyor. Ancak, AI ajanlarının yeteneklerinin hızla artması ve açık kaynak modellerin daha gevşek korumalarla dağıtılması, bu tür bir gözetim katmanının sektörde kritik bir boşluğu doldurabileceğini gösteriyor.",
+  "onemli_maddeler": [
+    "White Circle, AI modellerini kırmak için başka bir AI kullanarak sentetik saldırı verisi üretip guardrail modeli eğitiyor.",
+    "Şirket, 60 Milyon $ Series A yatırımıyla 500 Milyon $ değerlemeye ulaştı ve Hugging Face, OpenAI, Mistral ve DeepMind gibi liderlerden destek aldı.",
+    "Kurucular, mevcut güvenlik testlerinin dar kapsamlı ve gecikmeli olduğunu, bağımsız denetimlerin ise gizlilik sözleşmeleri nedeniyle yetersiz kaldığını savunuyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "AI güvenliği ve model denetimi alanında yeni bir bağımsız gözetim katmanı sunulması, özellikle açık kaynak modellerdeki riskleri azaltma potansiyeli taşıdığı için sektörel etkisi yüksek.",
+  "etiketler": [
+    "AI güvenliği",
+    "red teaming",
+    "guardrail modeli",
+    "bağımsız denetim",
+    "startup"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "White Circle, AI güvenlik testlerinin ölçeklenebilir ve daha kapsamlı hale gelmesi için yenilikçi bir yaklaşım sunuyor; bu, geliştiricilerin riskleri erken aşamada tespit etmesini ve kullanıcıların güvenli bir deneyim yaşamasını sağlayabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+  "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-08T08:53:06.000Z",
+  "slug": "an-ex-anthropic-researcher-wants-to-fix-ai-s-broken-safety-t"
+}

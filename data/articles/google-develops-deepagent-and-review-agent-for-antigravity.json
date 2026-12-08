@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Google, Antigravity için DeepAgent ve Review-Agent Deneysel Ajanlarını Geliştiriyor",
+  "ozet_tr": "Google, Antigravity platformuna iki yeni deneysel ajan ekledi: DeepAgent, karmaşık kodlama görevlerini planlayıp inşa ederken, Review-Agent kod değişikliklerini denetleyip hataları tespit ediyor. Her iki ajan da hâlâ geliştirme aşamasında ve resmi bir duyuru yapılmadı.",
+  "detayli_icerik_tr": "Google, Antigravity uygulamasına \"deepagent\" ve \"review-agent\" adında iki yeni deneysel ajan eklediğini duyurdu. DeepAgent, bir kodlama görevini planlamaktan inşa etmeye ve son olarak doğrulamaya kadar tüm süreci yönetmeyi hedeflerken, Review-Agent kod değişikliklerini gözden geçirerek hataları ortaya çıkarmayı ve doğruluğu teyit etmeyi amaçlıyor. Her iki ajan da \"Experimental\" etiketi taşıyor ve henüz nasıl çağrılacağı ya da hangi modellerle çalıştırılacağı açıklanmadı.\n\nAntigravity platformu, halihazırda araştırma, tarayıcı ve kendine özgü (self) gibi yerleşik alt ajanlara sahip ve /swarm komutu ile birden fazla ajanı paralel çalıştırma imkanı sunuyor. Bu komut, birincil ajanı bir ikinci ajanla eşleştirerek değişiklikleri gözden geçirme ve test etme yeteneği sağlıyor; ayrıca /boost komutu bağımsız bir doğrulama hattı oluşturuyor. DeepAgent ve Review-Agent, bu mevcut çok‑ajanlı altyapının üzerine yeni işlevler ekleyerek, planlama‑inşa‑doğrulama döngüsünü daha otomatik hâle getirmeyi hedefliyor.\n\nOrchestrator ayarları, kullanıcıların üst düzey bir modeli (örneğin Gemini 4 Neon veya Carbon) planlama ve mimari tasarım için, daha düşük maliyetli bir yürütücü modeli ise kodu inşa ve çalıştırmak için eşleştirmesine olanak tanıyor. Bu yeni ajanların hangi modellerle güçlendirileceği, kimlerin erişim elde edeceği ve ne zaman genel kullanıma açılacağı hâlâ belirsiz. En son Antigravity sürümü v2.39.0 (8 Aralık 2026) changelog'unda bu ajanlara dair bir kayıt bulunmuyor.\n\nGoogle, Antigravity'ye PixelBots gibi özelleştirilebilir avatarlı ajanlar ve macOS için Computer Use gibi yeni özellikler de eklemeye devam ediyor. Ayrıca gizli bir yapıda Neon Banana adlı bir görsel üretim deneyimi de tespit edildi. Bu gelişmeler, Google'ın çok‑ajanlı AI çalışma ortamlarını genişletme ve geliştiricilere daha esnek, maliyet‑etkin çözümler sunma stratejisinin bir parçası olarak görülüyor.",
+  "onemli_maddeler": [
+    "DeepAgent, kodlama görevlerini planlama, inşa etme ve doğrulama aşamalarını tek bir ajan içinde birleştiriyor.",
+    "Review-Agent, kod değişikliklerini otomatik olarak denetleyerek hataları tespit edip doğruluğu onaylıyor.",
+    "Antigravity platformunda /swarm ve /boost komutlarıyla çok‑ajanlı iş akışları zaten mevcut; yeni ajanlar bu altyapıyı genişletecek."
+  ],
+  "kategori": "guncelleme",
+  "onem": 3,
+  "onem_gerekce": "Deneysel bir aşamada olmasına rağmen, Google'ın Antigravity platformuna eklediği yeni ajanlar, çok‑ajanlı AI geliştirme süreçlerini otomatikleştirerek geliştiricilerin verimliliğini artırma potansiyeline sahip.",
+  "etiketler": [
+    "Google",
+    "Antigravity",
+    "AI agents",
+    "deepagent",
+    "review-agent"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Neon",
+    "Gemini 4 Carbon"
+  ],
+  "yorum_tr": "Bu ajanların entegrasyonu, geliştiricilerin kodlama ve denetleme süreçlerini tek bir komutla yönetebilmesini sağlayarak iş akışlarını hızlandırabilir. Ancak henüz deneysel aşamada oldukları ve erişim detaylarının net olmaması, geniş çaplı benimsenmelerinin önünde bir belirsizlik oluşturuyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Screenshot-2026-12-07-at-17.50.32-1.png",
+  "url": "https://www.testingcatalog.com/google-develops-deepagent-and-review-agent-for-antigravity/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-08T11:47:59.000Z",
+  "slug": "google-develops-deepagent-and-review-agent-for-antigravity"
+}

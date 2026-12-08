@@ -1,0 +1,60 @@
+{
+  "baslik_tr": "Niantic Spatial, Gerçek Dünyayı Haritalayan Vega AI Modelini Tanıttı",
+  "ozet_tr": "Niantic Spatial, fotoğraf ve sensör verilerini gerçek zamanlı, yüksek doğruluklu 3D haritalara dönüştüren Vega adlı yeni bir yapay zeka modelini duyurdu. Model, bir dakikalık 360° video kaydını önceki sistemine göre 25 kat daha hızlı işleyerek, nesnelerin konumunu ortalama 17 cm hata payıyla belirleyebiliyor. Vega, endüstriyel altyapı, robotik ve şehir planlaması gibi alanlarda gerçek dünya verisine dayalı kararları desteklemek için API üzerinden erken erişimle sunulacak.",
+  "detayli_icerik_tr": "Niantic Spatial, Pokémon Go'nun arkasındaki şirketin bir yan kuruluşu olarak geliştirdiği Vega modelini tanıttı. Vega, kullanıcıların sağladığı fotoğraf, drone görüntüsü ya da çeşitli sensör verilerini alıp, nesnelerin konumunu ve zaman içindeki değişimini içeren bir \"sinirsel harita\" (neural map) oluşturuyor. Bu haritalar, sadece görsel bir temsil sunmakla kalmıyor; aynı zamanda metin tabanlı sorgularla da taranabiliyor; örneğin \"yangın söndürücü\" ya da \"basınç valfi\" gibi ifadelerle ilgili nesneler anında bulunabiliyor.\n\nModelin en çarpıcı özelliği, bir dakikalık 360° video kaydını yaklaşık 25 kat daha hızlı işleyerek tam bir 3D sahne oluşturabilmesi. Geçmişte bir fabrika gibi büyük bir alanı haritalamak aylar sürebilirken, Vega sayesinde aynı işlem birkaç dakikada tamamlanabiliyor. Oluşturulan sinirsel harita, içindeki fotoğrafın nereden çekildiğini ortalama 17 cm hata payıyla belirleyebiliyor; bu da farklı hava koşulları, açı ya da yıllar öncesine ait görüntüler için bile geçerli.\n\nVega'nın potansiyel kullanım alanları geniş: rafineriler, inşaat sahaları, veri merkezleri gibi kritik altyapıların sürekli izlenmesi; robotik firmalarına gerçek zamanlı haritalar sağlayarak GPS'e bağımlılığı azaltma; ve şehir yönetimlerine trafik simülasyonları ya da altyapı hasar tespiti gibi senaryolarda veri temelli karar destek sağlama. Flexion adlı robotik şirketiyle yapılan pilot çalışmada, Vega verileriyle eğitilen bir navigasyon modeli %98 başarı oranı yakalarken, aynı model sentetik verilerle %94 başarı gösterdi.\n\nVega şu anda erken erişim müşterilerine API üzerinden sunuluyor ve Ocak ayında daha geniş bir kullanıcı kitlesine açılması planlanıyor. Erken erişim kullanıcıları arasında Singapur hükümeti ve Kaliforniya'daki Rancho Cordova şehri bulunuyor; bu şehir, Vega ile dört kilometrekarelik bir bölgeyi drone ile tarayarak trafik simülasyonları için dijital ikiz oluşturdu. Vega'nın geliştirilmesinde, Pokémon Go oyuncularının çevre taramalarına gönüllü olarak katıldığı geçmiş deneyimler de etkili oldu; bu uzun vadeli veri toplama süreci, modelin gerçek dünya odaklı yaklaşımını güçlendirdi.",
+  "onemli_maddeler": [
+    "Vega, bir dakikalık 360° video kaydını önceki sistemine göre 25 kat daha hızlı 3D sahneye dönüştürüyor.",
+    "Model, fotoğrafın konumunu ortalama 17 cm hata payıyla belirleyebiliyor, bu da yüksek konum doğruluğu sağlıyor.",
+    "Flexion pilotunda Vega verileriyle eğitilen robotik navigasyon modeli %98 başarı oranı elde etti."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Vega, gerçek zamanlı yüksek doğruluklu 3D haritalama yeteneğiyle endüstriyel otomasyon, robotik ve şehir planlaması gibi kritik sektörlerde devrim yaratma potansiyeline sahip; hız ve doğruluk açısından mevcut çözümleri büyük ölçüde geride bırakıyor.",
+  "etiketler": [
+    "AI",
+    "3D haritalama",
+    "robotik",
+    "Niantic",
+    "Vega"
+  ],
+  "anilan_modeller": [
+    "Vega"
+  ],
+  "yorum_tr": "Vega, gerçek dünya verisine dayalı dijital ikizlerin hızlı ve doğru oluşturulmasını sağlayarak, robotik ve altyapı yönetiminde simülasyon‑gerçeklik farkını azaltıyor; geliştiriciler ve işletmeler için maliyet ve zaman tasarrufu anlamında büyük bir avantaj sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Vega",
+      "benchmark": "Reconstruction Speed",
+      "skor": 25,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "minute of 360-degree video",
+      "kaynak_metinden_alinti": "Vega can reconstruct a scene from a minute of 360-degree video about 25 times faster than its previous system."
+    },
+    {
+      "model": "Vega",
+      "benchmark": "Localization Accuracy",
+      "skor": 17,
+      "birim": "cm",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "photo localization",
+      "kaynak_metinden_alinti": "Vega can figure out to within 17 centimeters, on average, where a photo from inside it was taken."
+    },
+    {
+      "model": "Vega",
+      "benchmark": "Navigation Success Rate",
+      "skor": 98,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "pilot with Flexion robotics",
+      "kaynak_metinden_alinti": "a navigation model trained on its data succeeded 98% of the time, compared with 94% for the same model trained on synthetic data."
+    }
+  ],
+  "gorsel_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+  "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "source": "MIT Technology Review AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-08T17:00:00.000Z",
+  "slug": "the-creator-of-pok-mon-go-has-built-an-ai-model-that-mirrors"
+}
