@@ -1,0 +1,82 @@
+{
+  "baslik_tr": "Gemini 4 Carbon, Earthborne Rangers oyununda insan seviyesine yakın pratik kazancı elde etti",
+  "ozet_tr": "Gemini 4 Carbon, Epoch AI tarafından yürütülen EBR-bench (Earthborne Rangers) testinde, sekiz pratik turu sonrasında insan oyuncuların ortalama performansına %80 oranında yaklaşarak en yüksek pratik kazancını gösterdi. Model, pratik öncesine göre 7,2 hedef tamamlayarak, aynı oyunu oynamayan modellerden belirgin bir üstünlük sağladı.",
+  "detayli_icerik_tr": "Epoch AI, yeni nesil büyük dil modellerinin oyun içi hedefleri öğrenme ve not tutma yeteneklerini ölçmek amacıyla EBR-bench adlı bir masa oyunu benchmark'ı geliştirdi. Bu testte, modeller sekiz kez puansız pratik turu oynayarak oyunun kurallarını ve hedeflerini keşfediyor, ardından gerçek performanslarını değerlendiriyor.\n\nGemini 4 Carbon, bu pratik turundan sonra, pratik yapmadan önce tamamladığı hedef sayısına ek olarak 7,2 hedef daha tamamlayarak, insan oyuncuların ortalama 9 hedeflik artışına %80 oranında yaklaştı. Bu, testteki diğer modeller arasında en büyük pratik kazancı olarak kayıtlara geçti.\n\nKasım 2026 itibarıyla, Gemini 4 Neon 5,0 hedef, Claude Fable 5.2 ise 4,4 hedef kazanırken, GPT‑5.6 Sol 2,4 ve Claude Fable 5 ise sırasıyla 1,3 hedef ekleyebildi. Bu sonuçlar, yeni nesil modellerin pratik yoluyla bilgi birikimini artırma ve notlarını daha verimli kullanma becerilerinin geliştiğini gösteriyor. Özellikle, modeller artık notlarını sıkıştırma sonrası %15 oranında atlamıyor ve not güncellemelerini dört kat daha sık yapıyor.\n\nAncak testin sınırlamaları da vurgulandı. Modellerin parametreleri sabit olduğu için, bu benchmark daha çok bilgi birikimi ve hedef takibi yeteneğini ölçüyor, gerçek oyun becerilerindeki gelişmeyi tam olarak yansıtmıyor. Epoch AI, bu eksikliği gidermek amacıyla yeni test senaryoları geliştirmeyi planlıyor.",
+  "onemli_maddeler": [
+    "Gemini 4 Carbon, pratik sonrası 7,2 hedef ekleyerek insan ortalamasına %80 oranında yaklaştı.",
+    "Modeller not tutma ve sıkıştırma sonrası hataları %15'ten aşağıya indirdi, not güncellemelerini dört kat artırdı.",
+    "Diğer modeller de pratikten fayda sağladı; Gemini 4 Neon 5,0, Claude Fable 5.2 4,4 hedef kazandı."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Model performansının pratik yoluyla insan seviyesine yaklaşması, AI’nın öğrenme ve adaptasyon yeteneklerindeki ilerlemeyi gösterdiği için sektörde önemli bir kilometre taşıdır.",
+  "etiketler": [
+    "Gemini",
+    "EBR-bench",
+    "board game AI",
+    "practice learning",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Carbon",
+    "Gemini 4 Neon",
+    "Claude Fable 5.2",
+    "Claude Fable 5",
+    "GPT-5.6 Sol"
+  ],
+  "yorum_tr": "Bu sonuçlar, büyük dil modellerinin sadece statik bilgi işlemekten öte, deneyim yoluyla hedef odaklı öğrenme yeteneklerini geliştirdiğini gösteriyor ve gelecekte oyun‑tabanlı eğitim ve simülasyon uygulamalarına yeni bir ivme kazandırabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark": "EBR-bench",
+      "skor": 7.2,
+      "birim": "objective",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "8 unscored practice rounds",
+      "kaynak_metinden_alinti": "After eight unscored practice rounds of the board game Earthborne Rangers, Gemini 4 Carbon completed 7.2 more objectives than without practice."
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "benchmark": "EBR-bench",
+      "skor": 5,
+      "birim": "objective",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "by November 2026",
+      "kaynak_metinden_alinti": "By November 2026, Gemini 4 Neon ... gained 5.0 ... objectives."
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "benchmark": "EBR-bench",
+      "skor": 4.4,
+      "birim": "objective",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "by November 2026",
+      "kaynak_metinden_alinti": "Claude Fable 5.2 gained 4.4 objectives."
+    },
+    {
+      "model": "GPT-5.6 Sol",
+      "benchmark": "EBR-bench",
+      "skor": 2.4,
+      "birim": "objective",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "by November 2026",
+      "kaynak_metinden_alinti": "GPT-5.6 Sol gained 2.4."
+    },
+    {
+      "model": "Claude Fable 5",
+      "benchmark": "EBR-bench",
+      "skor": 1.3,
+      "birim": "objective",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "by November 2026",
+      "kaynak_metinden_alinti": "Claude Fable 5 gained 1.3."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
+  "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-09T17:17:03.000Z",
+  "slug": "gemini-4-carbon-nears-human-practice-gains-on-earthborne-ran"
+}

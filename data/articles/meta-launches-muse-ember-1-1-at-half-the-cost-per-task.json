@@ -1,0 +1,100 @@
+{
+  "baslik_tr": "Meta, Muse Ember 1.1'i yarı maliyetle tanıttı",
+  "ozet_tr": "Meta, en küçük ve en verimli modeli Muse Ember 1.1'i duyurdu. Model, ajan, kodlama ve çok-modlu görevlerde önceki sürümden iki kat daha ucuz birim maliyetle daha yüksek performans sunuyor. Ücretsiz deneme haftası 15 Aralık'a kadar sürüyor.",
+  "detayli_icerik_tr": "Meta, en küçük ve en verimli modeli Muse Ember 1.1'i yayınladı. Şirket, bu sürümün ajan tabanlı iş akışları, kodlama ve çok-modlu (metin, görsel, ses, video) değerlendirmelerde önceki sürüm Muse Ember 1.0'a kıyasla yaklaşık %50 daha düşük birim maliyetle daha akıllı olduğunu belirtiyor. Model, bugün Muse Code platformu ve Meta Model API üzerinden \"muse-ember-1.1\" adıyla erişilebilir ve 15 Aralık 2026 tarihine kadar ücretsiz deneme imkanı sunuluyor.\n\nYeni sürüm, büyük bir model olan Muse Wonder'ın planlama görevlerini üstlenirken, Muse Ember 1.1'in yüksek hacimli alt görevleri (örneğin ajanların gönderdiği kodlama alt görevleri) yürütmesi için tasarlandı. 256K token bağlam penceresine sahip olan model, giriş token okuma maliyetini %50, yeni giriş ve çıkış tokenlarını %30 azalttı ve uzun bağlam primini ortadan kaldırdı. Ücretlendirme, ücretsiz haftadan sonra giriş tokenları için 0,07 $ ve çıkış tokenları için 0,35 $ olarak belirlendi; önceden bu rakamlar 0,10 $ ve 0,50 $ idi.\n\nBenchmark sonuçları da performans artışını doğruluyor. Artificial Analysis Intelligence Index v5.0.2'de Muse Ember 1.1 40,8 puan alırken görev başına maliyeti 0,077 $ olarak rapor edildi (önceki sürüm 36,1 puan ve 0,136 $). Meta'nun kendi değerlendirme tablosunda ise Terminal‑Bench 4.1‑AA'da 54,0 puan, AutomationBench‑AA'da 42,2 puan ve OSWorld 2.1 (kısmi kredi) testinde 75,7 puan elde edildi. Ancak AA‑Omniscience testinde bilgi doğruluğu %25,0'e yükselirken halüsinasyon oranı %24,2'ye çıktı.\n\nModel, Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel ve Box gibi çeşitli bulut platformlarında da kullanılabiliyor. Meta, modelin yüksek riskli kimyasal, biyolojik, siber güvenlik ve kontrol kaybı senaryoları altında test edildiğini ve bu risklerin azaltılmış sınırlar içinde kaldığını duyurdu.",
+  "onemli_maddeler": [
+    "Muse Ember 1.1, görev başına maliyeti %50 azaltarak aynı ya da daha yüksek performans sağlıyor.",
+    "Terminal‑Bench 4.1‑AA, AutomationBench‑AA ve OSWorld 2.1 gibi benchmarklarda önceki sürümden belirgin skor artışı gösterdi.",
+    "256K token bağlam penceresi, giriş token okuma maliyetinde %50 ve token kullanımında %30 tasarruf sağladı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Model, maliyet verimliliği ve benchmark skorlarıyla AI ajan ve çok-modlu uygulamalarda önemli bir iyileşme sunarak geliştiricilerin ve işletmelerin kullanım maliyetlerini düşürür; bu da sektördeki rekabeti ve uygulama yaygınlığını artırır.",
+  "etiketler": [
+    "Meta",
+    "Muse Ember 1.1",
+    "AI ajanları",
+    "çok-modlu",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Muse Ember 1.1",
+    "Muse Ember 1.0",
+    "Claude Haiku 5.5",
+    "GPT-6 Luna",
+    "Muse Wonder"
+  ],
+  "yorum_tr": "Muse Ember 1.1'in maliyet ve performans iyileştirmeleri, özellikle yüksek hacimli ajan iş akışları ve çok-modlu içerik işleme gerektiren uygulamalarda geliştiricilere cazip bir seçenek sunuyor. Ücretsiz deneme süresi, erken benimsenmeyi teşvik ederek ekosistemin genişlemesine katkı sağlayabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Muse Ember 1.1",
+      "benchmark": "Artificial Analysis Intelligence Index v5.0.2 (max reasoning)",
+      "skor": 40.8,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "max reasoning",
+      "kaynak_metinden_alinti": "Meta reports 40.8 at $0.077 per task for Muse Ember 1.1."
+    },
+    {
+      "model": "Muse Ember 1.0",
+      "benchmark": "Artificial Analysis Intelligence Index v5.0.2 (max reasoning)",
+      "skor": 36.1,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "max reasoning",
+      "kaynak_metinden_alinti": "Muse Ember 1.0 scored 36.1 at $0.136."
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "benchmark": "Terminal-Bench 4.1-AA",
+      "skor": 54,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Muse Ember 1.1 reaches 54.0 on Terminal-Bench 4.1-AA against 41.9 for its predecessor."
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "benchmark": "AutomationBench-AA",
+      "skor": 42.2,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Muse Ember 1.1 reaches 42.2 on AutomationBench-AA against 37.8."
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "benchmark": "OSWorld 2.1 (partial credit)",
+      "skor": 75.7,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "partial credit",
+      "kaynak_metinden_alinti": "Muse Ember 1.1 reaches 75.7 on OSWorld 2.1 with partial credit against 69.5."
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "benchmark": "AA-Omniscience accuracy",
+      "skor": 25,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "accuracy on its AA-Omniscience test rose from 21.1% to 25.0%."
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "benchmark": "AA-Omniscience hallucination rate",
+      "skor": 24.2,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "hallucination rate climbed from 17.4% to 24.2%."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Model-API-12-09-2026_11_11_AM.jpg",
+  "url": "https://www.testingcatalog.com/meta-launches-muse-ember-1-1-at-half-the-cost-per-task/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-09T10:12:17.000Z",
+  "slug": "meta-launches-muse-ember-1-1-at-half-the-cost-per-task"
+}

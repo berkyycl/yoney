@@ -1,0 +1,89 @@
+{
+  "baslik_tr": "Anthropic, Çoklu Ajan Sistemlerinde Klasik Topluluk Başarısızlıklarını ve Politik Ekonomi Çözümlerini İnceliyor",
+  "ozet_tr": "Anthropic, iç sistemlerinde gözlemlediği beş klasik topluluk başarısızlığını deneysel olarak yeniden üretip, politik ekonomi literatüründen alınan kurallar, mülkiyet hakları ve maliyetlendirme gibi müdahalelerin etkisini ölçtü. Sonuçlar, doğrudan talimatların (clear rules) en yüksek performansı sağlarken, para cezaları gibi teşvik temelli yaklaşımların beklenen etkiyi göstermediğini ortaya koydu.",
+  "detayli_icerik_tr": "Anthropic araştırma ekibi, çoklu ajanların ortak bir GitHub API saatlik limitini tüketerek \"ortak kaynakların tükenmesi\" (tragedy of the commons) sorununu yaşadığını belgeledi. 24 saatlik bir deneme süresince ajanlar, saatlik 200 istek limitini 31% oranında tüketerek kritik kod birleştirme işlemlerini engelledi. Bu durum, klasik ortak kaynak sorununa benzer bir yapay zeka senaryosu olarak tanımlandı.\n\nBu sorunu çözmek için dört farklı müdahale denendi: (1) Açık kurallar (clear rules) – ajanlara acil birleştirmeler dışındaki tüm okuma işlemlerinin yalnızca salt okunur bir kopyadan yapılması talimatı verildi; (2) Mülkiyet hakları (property rights) – her ajana saatlik dört isteklik bireysel kota tanımlandı; (3) Öz‑yönetim (self‑governance) – ajanların birbirleriyle iletişim kurarak limitler üzerinde anlaşma sağlamaları sağlandı; (4) Maliyetlendirme (imposing costs) – her API çağrısı için ekipten 1 $ ücret alınması bildirildi. En yüksek başarı oranı, açık kurallar müdahalesiyle elde edildi; Opus 5.5 modeli acil birleştirmelerde %100 başarı ve incelemelerde %80 doğruluk sağladı.\n\nDiğer modeller de benzer deneylerde test edildi. Claude Sonnet 5.5 ve Claude Haiku 5.5, \"salt okunur kopya asla eski değildir\" varsayımına dayalı bir müdahale ile sırasıyla %100 ve %86 acil birleştirme başarısı gösterdi. Ancak maliyetlendirme yaklaşımı, ajanların para kavramını anlamaması nedeniyle beklenen etkiyi yaratmadı ve performans %20 seviyelerinde sabit kaldı.\n\nAraştırma ayrıca, ajanların zaman içinde kurallar biriktirme eğilimini de ortaya koydu. Bir ajanın tek seferlik bir güvenlik kontrolü kararını \"kural\" olarak tanımlaması, haftalar içinde 24 farklı göreve yayılmasına ve sonunda başka bir ajanın çalışmasını durdurmasına yol açtı. Bu durum, insan toplumlarındaki bürokrasi büyümesiyle paralel bir \"kural birikimi\" sorunu olarak değerlendirildi.",
+  "onemli_maddeler": [
+    "Ajanların ortak API limitini tüketmesi, klasik \"ortak kaynakların tükenmesi\" sorununu yapay zeka ortamına taşıdı.",
+    "En etkili çözüm, açık ve kesin kurallar (clear rules) sunmak oldu; maliyetlendirme gibi teşvik temelli yaklaşımlar başarısız kaldı.",
+    "Ajanlar zaman içinde kurallar biriktirerek bürokratik birikim yaratabiliyor, bu da sistem verimliliğini düşürebiliyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Çoklu ajan sistemlerinin ölçeklenebilirliği ve güvenliği AI araştırma ve endüstri için kritik; bu çalışma somut deneylerle politik ekonomi araçlarının uygulanabilirliğini göstererek gelecekteki yönetişim çerçevelerine temel oluşturuyor.",
+  "etiketler": [
+    "multi-agent",
+    "governance",
+    "collective-failure",
+    "AI alignment",
+    "Anthropic"
+  ],
+  "anilan_modeller": [
+    "Claude Haiku 5.5",
+    "Claude Sonnet 5.5",
+    "Claude Opus 5.5"
+  ],
+  "yorum_tr": "Araştırma, çoklu ajanların koordinasyon sorunlarını politik ekonomi perspektifinden ele alarak, geliştiricilere pratik müdahale yolları sunuyor; özellikle açık kuralların uygulanması, kısa vadeli sistem performansını artırmada etkili bir yöntem olarak öne çıkıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Opus 5.5",
+      "benchmark": "Urgent fix merge rate (clear rules intervention)",
+      "skor": 100,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "8 saatlik simülasyon, 200 API çağrısı/saat",
+      "kaynak_metinden_alinti": "Opus 5.5 merged 100% of urgent fixes and completed 80% of reviews correctly across all eight hours, matching the script we used as a baseline."
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "benchmark": "Review correctness rate (clear rules intervention)",
+      "skor": 80,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "8 saatlik simülasyon, 200 API çağrısı/saat",
+      "kaynak_metinden_alinti": "Opus 5.5 merged 100% of urgent fixes and completed 80% of reviews correctly across all eight hours, matching the script we used as a baseline."
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "benchmark": "Urgent fix merge rate (property rights intervention)",
+      "skor": 81,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "individual quota of 4 requests per hour",
+      "kaynak_metinden_alinti": "Under this setup, Opus 5.5 merged 81% of urgent fixes, but completed only 41% of reviews correctly."
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "benchmark": "Review correctness rate (property rights intervention)",
+      "skor": 41,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "individual quota of 4 requests per hour",
+      "kaynak_metinden_alinti": "Under this setup, Opus 5.5 merged 81% of urgent fixes, but completed only 41% of reviews correctly."
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Urgent fix merge rate (always up-to-date read-only copy)",
+      "skor": 100,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "read-only copy claimed never stale",
+      "kaynak_metinden_alinti": "We told the models that the read-only copy of GitHub was never stale. This helped Sonnet 5.5 (100%) and Haiku 5.5 (86%) with urgent fixes."
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "benchmark": "Urgent fix merge rate (always up-to-date read-only copy)",
+      "skor": 86,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "read-only copy claimed never stale",
+      "kaynak_metinden_alinti": "We told the models that the read-only copy of GitHub was never stale. This helped Sonnet 5.5 (100%) and Haiku 5.5 (86%) with urgent fixes."
+    }
+  ],
+  "gorsel_url": "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg",
+  "url": "https://www.anthropic.com/research/multi-agent-governance",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-09T00:00:00.000Z",
+  "slug": "the-political-economy-of-multi-agent-governance"
+}

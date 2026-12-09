@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI, Codex CLI'ye Dots Desteği Ekliyor",
+  "ozet_tr": "OpenAI, Codex CLI Alpha sürümüne her zaman açık kişisel AI ajanları Dots'u entegre etti. Kullanıcılar /dot komutuyla birincil Dot'larını açabilecek ve iş hesaplarındaki ekip Dot'larıyla iletişim kurabilecek.",
+  "detayli_icerik_tr": "OpenAI, Dots adlı her zaman açık kişisel AI ajanlarını Codex CLI'ye dahil etti. Dots, Codex CLI Alpha kaynak kodundaki \"Add Dot conversations to the Codex TUI\" başlıklı commit ile eklenmiş ve /dot komutuyla birincil Dot'a erişim sağlanıyor. Özellik, \"features.tui_dots\" adlı geliştirme aşamasındaki bir bayrak aracılığıyla etkinleştirilebiliyor ve varsayılan olarak kapalı durumda.\n\nKod tabanındaki açıklamalara göre, /dot komutu \"open your Dot conversation\" olarak tanımlanmış ve kullanıcılar mesaj geçmişini okuyup arayabilir, görsel ekli mesajlar gönderebilir, yanıtları dallandırabilir ve emoji ile reaksiyon verebilir. Ayrıca, bir Dot sohbetine geçerken kodlama bağlamı korunuyor; taslaklar ve açık kodlama oturumları geri döndüğünde aynı kalıyor. Ortak kullanılan Dot'lar ise \"Shared with me\" başlığı altında listeleniyor.\n\nDots, Eylül 2026'da GPT-6 Astra tarafından desteklenen, kendi bulut bilgisayarı ve tarayıcısı olan her zaman açık ajanlar olarak tanıtıldı. Kullanıcılar ChatGPT içinde mesajlaşabilir, arama yapabilir ve Slack üzerinden de erişebilir. Şu anda Plus, Pro, Business ve Enterprise planlarıyla dünya çapında, Avrupa dahil, kullanılabiliyor ve her Dot için ayrı bir e-posta adresi (Dotmail) sağlanıyor. Codex CLI entegrasyonu, bu ajanların terminal ortamına da taşınması anlamına geliyor.\n\nOpenAI, bu entegrasyonu resmi olarak duyurmadı ve çıkış tarihi belirtilmedi. Ancak GitHub üzerindeki açık kaynak Codex deposunda yapılan commit'ler, OpenAI'nin Dot sohbet görünümünü terminalde geliştirmeye devam ettiğini gösteriyor. Bu adım, kişisel AI ajanlarının geliştirici araçlarına doğrudan gömülmesi yönündeki ilk örneklerden biri olarak görülüyor.",
+  "onemli_maddeler": [
+    "Dots, Codex CLI Alpha kaynak koduna \"Add Dot conversations to the Codex TUI\" commit'iyle eklendi.",
+    "/dot komutu ile birincil Dot açılabiliyor; ekip Dot'ları \"Shared with me\" bölümünde listeleniyor.",
+    "Özellik, \"features.tui_dots\" bayrağıyla etkinleştiriliyor ve varsayılan olarak kapalı.",
+    "Dots, GPT-6 Astra destekli her zaman açık ajanlar; Plus, Pro, Business ve Enterprise planlarında mevcut."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Codex CLI, geliştiricilerin günlük iş akışında sıkça kullandığı bir araç; Dots entegrasyonu, AI destekli asistanların doğrudan terminalde kullanılmasını sağlayarak verimliliği artırabilir ve OpenAI'nin araç ekosistemini genişletir.",
+  "etiketler": [
+    "OpenAI",
+    "Codex CLI",
+    "Dots",
+    "GPT-6 Astra",
+    "AI ajanları"
+  ],
+  "anilan_modeller": [
+    "GPT-6 Astra"
+  ],
+  "yorum_tr": "Dots'un Codex CLI'ye eklenmesi, geliştiricilerin kodlama sırasında anlık AI desteği almasını mümkün kılarak iş akışlarını hızlandırabilir. Ancak özelliğin hâlâ geliştirme aşamasında olması, erken benimseyenler için risk taşıyabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/SEO_Banner_2560x1440_02--1-.jpg",
+  "url": "https://www.testingcatalog.com/openai-preparing-to-release-dots-support-for-codex-cli/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-09T15:37:02.000Z",
+  "slug": "openai-preparing-to-release-dots-support-for-codex-cli"
+}

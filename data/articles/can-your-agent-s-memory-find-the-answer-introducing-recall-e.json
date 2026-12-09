@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Recall-eval: Kodlama Ajanları İçin Bellek Araçlarını Ölçen Yeni Benchmark",
+  "ozet_tr": "Hugging Face, kodlama ajanlarının geçmiş oturumlardan bilgi hatırlama yeteneklerini ölçmek için recall-eval adlı veri kümesini ve skorlayıcıyı duyurdu. 676 soruya sahip altı farklı dildeki oturum seti, bellek araçlarının gerçek dünyadaki performansını sayısal olarak ortaya koyuyor. İlk sonuçlar, açık kaynaklı funes 1.14.0 aracının, tek‑mesajlık BM25 tabanlı çözümlere göre çok daha yüksek bulunma oranları sağladığını gösteriyor.",
+  "detayli_icerik_tr": "Hugging Face, kodlama ajanlarının oturumlar arası tutarlılığını sağlamak amacıyla geliştirilen bellek araçlarını değerlendirmek için recall-eval veri kümesini yayınladı. Veri kümesi, 676 soruyu içeren ve İngilizce, Çince, Portekizce dillerinde altı farklı oturum setini kapsayan Parquet dosyaları, mesaj‑seviye doğru cevap referansları ve sıfır bağımlılık skorlayıcıdan oluşuyor. Setler arasında gerçek kodlama‑ajanı izleri (funes‑memory, thomasmustier‑pi‑sessions, SWE‑chat) ve araç çağrısı içermeyen kontrol sohbetleri (sharegpt) bulunuyor.\n\nHer soru, geçmiş bir çalışmadan alınan bir kararı, incelemeyi ya da test sonucunu soruyor; cevap ise oturum içinde başka bir mesajda yer alıyor ve sorunun içinde doğrudan bulunmuyor. Bu sayede bellek aracının, uzun araç‑çağrısı zincirleri içinde doğru pasajı bulma yeteneği ölçülüyor. Skorlama süreci, soruları aynı dilde sorup, dönen hit listesindeki mesajları gold referanslarıyla eşleştirerek hit@1, hit@5, found@8 ve ortalama geri dönüş oranı (MRR) gibi metrikleri hesaplıyor.\n\nVeri kümesiyle birlikte gelen baseline.py dosyası, SQLite‑tabanlı BM25 araması ve BAAI/bge‑reranker‑v2‑m3 çapraz‑kodlayıcı ile iki aşamalı bir sıralama sunuyor. Bu basit araç, her set için en iyi 8 mesajı döndürerek bir referans performans sağlıyor. Açık kaynaklı funes 1.14.0 ise hibrit semantik‑ve‑anahtar‑kelime araması, exchange framing ve yerel çapraz‑kodlayıcı yeniden sıralama gibi ek teknikler kullanarak bulunma oranlarını önemli ölçüde artırıyor.\n\nThomasmustier‑pi‑sessions setinde funes 1.14.0, 100 sorunun %87'sinde (found@8) doğru cevabı bulmuş ve MRR değeri 0.543 olarak kaydedilmiş. Bu, tek‑mesajlık BM25 tabanlı çözümlerin %38‑79 arası hit oranlarına kıyasla çok daha yüksek bir performans. Sonuçlar, bellek araçlarının sadece anahtar kelime eşleşmesiyle sınırlı kalmayıp, semantik bağlam ve mesaj blokları arasındaki ilişkileri de değerlendirmesi gerektiğini gösteriyor.",
+  "onemli_maddeler": [
+    "Recall-eval, kodlama ajanları için 676 soruluk çok dilli bir bellek benchmarku sunuyor.",
+    "funes 1.14.0, hibrit arama ve çapraz‑kodlayıcı sıralama sayesinde %87 found@8 ve 0.543 MRR elde etti.",
+    "Baseline BM25 + BAAI/bge‑reranker‑v2‑m3, tek‑mesajlık bir referans performans sağlayarak karşılaştırma imkanı tanıyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Kodlama ajanlarının uzun vadeli tutarlılığı ve üretkenliği için bellek araçlarının etkinliği kritik; recall-eval bu alanda ölçülebilir bir standart getiriyor.",
+  "etiketler": [
+    "recall-eval",
+    "kodlama ajanları",
+    "bellek araçları",
+    "benchmark",
+    "Hugging Face"
+  ],
+  "anilan_modeller": [
+    "funes 1.14.0",
+    "BM25",
+    "bge-reranker-v2-m3"
+  ],
+  "yorum_tr": "Recall-eval, kodlama ajanlarının geçmiş oturumları hatırlama yeteneğini nesnel bir şekilde ölçerek geliştiricilere yön gösteriyor; yüksek MRR ve found@8 skorları, hibrit arama ve çapraz‑kodlayıcıların bellek performansını artırmadaki önemini ortaya koyuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "funes 1.14.0",
+      "benchmark": "recall-eval thomasmustier-pi-sessions",
+      "skor": 0.543,
+      "birim": "MRR",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "found@8",
+      "kaynak_metinden_alinti": "thomasmustier-pi-sessions/questions.jsonl: 100 questions, scored on their first 8 hits. ... MRR 0.543"
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-09T00:00:00.000Z",
+  "slug": "can-your-agent-s-memory-find-the-answer-introducing-recall-e"
+}

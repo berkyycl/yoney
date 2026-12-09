@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Uyanan Ajanlar: CUGA Nasıl Dinliyor, Hareket Ediyor ve Geri Bildiriyor",
+  "ozet_tr": "IBM'in açık kaynaklı CUGA (Configurable Generalist Agent) platformu, artık zamanlanmış görevler, webhook'lar ve periyodik kontrollerle otomatik olarak uyanıp, ekiplerin kullandığı sohbet uygulamalarına rapor gönderebiliyor. Bu yeni \"Events\" ve \"Channels\" katmanları, ajanların yalnızca bir soruya yanıt vermekle kalmayıp, proaktif bir şekilde bilgi toplayıp sunmasını sağlıyor.",
+  "detayli_icerik_tr": "CUGA, IBM Research tarafından geliştirilen ve OpenAPI, LangChain gibi araçları destekleyen bir ajan çerçevesi. Platforma eklenen Events servisi, ajanların CRON zamanlayıcıları, PUSH webhook tetikleyicileri (42 yerleşik tetikleyici) ve POLL kontrolleriyle otomatik olarak çalışmasını sağlıyor. Channels katmanı ise bu ajanların Discord, Slack, Telegram, WhatsApp ve CUGA web sohbeti gibi mevcut ekip iletişim kanallarına doğrudan mesaj göndermesine imkan tanıyor.\n\nYazıda örnek olarak sunulan GitHub Watcher, CUGA'nın GitHub depolarını izleyerek her sabah #cuga-news kanalına günlük rapor, yeni yıldız ve PR bildirimlerini ise #cuga-watch kanalına anında gönderiyor. Aynı ajan, bir webhook tetiklenmesiyle (ör. bir repo yıldızlandığında) bir dakikadan kısa sürede bir satır mesaj yayınlayabiliyor. POLL tabanlı kontroller ise değişiklik bulunmadığında sessiz kalıyor, böylece yalnızca ilgili bilgiler ekibe iletiliyor.\n\nMimari açıdan CUGA iki katmandan oluşuyor: Events servisi, model çağrısı yapmadan gelen olayları doğrulayıp uygun otomasyonu başlatıyor ve gizli token gibi bilgileri koruyor; CUGA çekirdeği ise planı oluşturup araçları çalıştıran ve yanıtı üreten ajan katmanı. Bu ayrım, bir katmanı değiştirmeden diğerini yeniden kullanma esnekliği sağlıyor. Tüm yapı YAML dosyaları ve tek bir Python aracıyla tanımlanıyor ve sub‑agent'lar gpt-oss-120b modelini watsonx.ai üzerinde kullanıyor.\n\nKurumsal ortamda demo sürümde tek bir kullanıcının okuma‑sadece GitHub tokenı kullanılırken, gerçek şirketlerde organizasyon seviyesinde bir GitHub App ve IBM Cloud Code Engine gizli yöneticileriyle aynı mimari uygulanabiliyor. Adminler YAML üzerinden otomasyonları başlatıp CUGA Studio üzerinden her çalışmayı izleyebiliyor. Gelecek planları arasında birden fazla tetikleyiciyi zincirleyerek uzun vadeli iş akışlarını yönetmek, durum takibi ve tekrar eden eylemlerin önlenmesi yer alıyor.",
+  "onemli_maddeler": [
+    "CUGA'ya Events servisi eklenerek ajanların zamanlanmış, webhook ve periyodik tetikleyicilerle otomatik olarak uyanması sağlandı.",
+    "Channels katmanı sayesinde ajanlar Discord, Slack, Telegram ve WhatsApp gibi mevcut sohbet uygulamalarına doğrudan rapor gönderebiliyor.",
+    "GitHub Watcher örneği, günlük rapor, yeni yıldız ve PR bildirimlerini ekip kanallarına anlık olarak ileterek manuel kontrol ihtiyacını ortadan kaldırıyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "CUGA'nın yeni Events ve Channels özellikleri, kurumsal otomasyon ve AI ajanlarının proaktif çalışmasını mümkün kılarak geliştiricilerin iş akışlarını büyük ölçüde basitleştiriyor ve platformun benimsenmesini artırıyor.",
+  "etiketler": [
+    "CUGA",
+    "AI agents",
+    "automation",
+    "Discord",
+    "GitHub"
+  ],
+  "anilan_modeller": [
+    "gpt-oss-120b"
+  ],
+  "yorum_tr": "Bu güncelleme, AI ajanlarının sadece sorulara yanıt vermekle sınırlı kalmayıp, ekiplerin günlük iş akışlarına entegre bir şekilde proaktif bilgi sunmasını sağlıyor. Geliştiriciler, Events ve Channels katmanları sayesinde daha az kod yazarak karmaşık otomasyonlar oluşturabilecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-09T17:04:49.000Z",
+  "slug": "agents-that-wake-up-how-cuga-listens-acts-and-reports-back"
+}

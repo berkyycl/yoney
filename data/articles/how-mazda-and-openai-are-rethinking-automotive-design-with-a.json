@@ -1,0 +1,79 @@
+{
+  "baslik_tr": "Mazda ve OpenAI, Astra ile Otomotiv Tasarımını Yeniden Şekillendiriyor",
+  "ozet_tr": "OpenAI, Astra modelini Mazda'nın çarpışma güvenliği ve aerodinamik ekipleriyle birleştirerek, otomotiv tasarımında çığır açan iyileştirmeler elde etti. Model, sadece birkaç gün içinde yüzlerce tasarım denemesi yaparak enerji emilimini iki katına çıkaran çarpışma parçaları ve sürüklemeyi yüzde 9,3 oranında azaltan bütün araç optimizasyonları sundu.",
+  "detayli_icerik_tr": "OpenAI, Mazda ile yürüttüğü iş birliğinde, yeni nesil yapay zeka modeli Astra'yı mevcut mühendislik araçları ve iş akışlarıyla entegre etti. Şirketin çarpışma güvenliği ekibi, çarpışma kanseri (crash can) adlı enerji emici bir parçayı tasarlamak için Astra'yı kullandı; model, Siemens NX ve HyperMesh üzerinden otomatik olarak şekil oluşturup, yüksek doğruluklu çarpışma simülasyonları yürüttü ve sonuçta orijinal dikdörtgen tasarımın iki katı enerji emilimi sağlayan, daha hafif bir parça geliştirdi.\n\nAerodinamikte ise Astra, Mazda'nın ön paneli (face upper) üzerinde yüzlerce varyasyon üreterek OpenFOAM ile akış simülasyonları yaptı. 24 saat içinde model, üretim paneline kıyasla yerel basınç düşüşünü %12,8 azaltan bir tasarım buldu. Ancak bu iyileşme, aracın arka kısmında artan sürüklemeye yol açtı; bu durum, bütün araç optimizasyonunun gerekliliğini ortaya koydu.\n\nOpenAI, bu sorunu çözmek için dört ekipten oluşan toplam on6 AI ajanı takımı kurdu. Her ekip, aracın farklı bölgelerinde tasarım değişiklikleri önerip, simülasyonlarla performansını değerlendirdi ve ortak bir mesaj panosunda bulgularını paylaştı. Bu paralel çalışma, 2017 Mazda CX‑5 modelinde %9,3 daha düşük sürükleme sağlayan bir tasarım ortaya çıkardı.\n\nSimülasyon sürecinin zaman alıcı olması nedeniyle, Astra önceki CFD verilerini kullanarak bir surrogate model geliştirdi. 500 farklı DrivAer referans aracı verisi üzerinden eğitilen bu model, sıfır‑shot tahminlerde %5,7 hata oranını, 67 araçlık eğitimle %1,14, 400 araçlık eğitimle ise %0,95 hataya düşürdü. Surrogate sayesinde, dört saat içinde 1.200 tasarım denemesi yapılarak %8 sürükleme azaltımı hedeflendi.",
+  "onemli_maddeler": [
+    "Astra, çarpışma kanseri tasarımında enerji emilimini %100 artırdı ve ağırlığı azalttı.",
+    "Aerodinamik panel tasarımında yerel basınç düşüşünü %12,8 azaltarak ön yüz iyileştirmesi sağladı.",
+    "Tam araç optimizasyonunda dört ekipten oluşan AI ajanları %9,3 daha düşük sürükleme elde etti.",
+    "Surrogate model sayesinde drag tahmin hatası %5,7'den %0,95'e düştü, 1.200 tasarım 4 saat içinde değerlendirildi."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Astra'nın mühendislik tasarım süreçlerine entegrasyonu, otomotiv sektöründe AI‑destekli optimizasyonun pratik sınırlarını genişleterek geliştirme süresini ve maliyetini önemli ölçüde düşürüyor.",
+  "etiketler": [
+    "otomotiv",
+    "AI",
+    "tasarım",
+    "simülasyon",
+    "optimizasyon"
+  ],
+  "anilan_modeller": [
+    "Astra"
+  ],
+  "yorum_tr": "Astra'nın çoklu mühendislik disiplinlerinde bağımsız tasarım ve simülasyon yapabilmesi, otomotiv firmalarına daha hızlı prototip geliştirme ve performans iyileştirmesi fırsatı sunuyor. Ancak surrogate modellerin doğruluk sınırları, yüksek hassasiyetli fiziksel testlerin yerini tamamen alamayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Astra",
+      "benchmark": "Zero-shot vehicle drag prediction error",
+      "skor": 5.7,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "zero-shot",
+      "kaynak_metinden_alinti": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14%..."
+    },
+    {
+      "model": "Astra",
+      "benchmark": "Surrogate model drag prediction error (67 training cars)",
+      "skor": 1.14,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "trained on 67 cars",
+      "kaynak_metinden_alinti": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14%..."
+    },
+    {
+      "model": "Astra",
+      "benchmark": "Surrogate model drag prediction error (400 training cars)",
+      "skor": 0.95,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "trained on 400 cars",
+      "kaynak_metinden_alinti": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14%... to 0.95% with 400 cars"
+    },
+    {
+      "model": "Astra",
+      "benchmark": "Drag reduction on 2017 Mazda CX-5 (full vehicle)",
+      "skor": 9.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "estimated 9.3% lower drag than the baseline CX-5 design."
+    },
+    {
+      "model": "Astra",
+      "benchmark": "Local pressure deficit reduction on face upper panel",
+      "skor": 12.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "found one with a 12.8% lower local pressure deficit than the production panel."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-09T16:00:00.000Z",
+  "slug": "how-mazda-and-openai-are-rethinking-automotive-design-with-a"
+}

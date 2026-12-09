@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "OpenAI, iç modelinin hesaplama odaklı sıçramasının \"heyecan verici sınır yeteneklerini\" açtığını söylüyor",
+  "ozet_tr": "OpenAI, mühendislik disiplinlerinde simülasyonları kullanarak tasarımları iyileştiren bir iç model geliştirdiğini duyurdu. Model, daha fazla hesaplama süresi verildiğinde ortalama başarım puanını 0.26'dan 0.52'ye çıkararak, görülmemiş görevlerde belirgin bir performans artışı gösterdi.",
+  "detayli_icerik_tr": "OpenAI, iç modelini akışkanlar mekaniği, yapısal mekaniği ve robotik gibi çeşitli mühendislik alanlarında simülasyon tabanlı tasarım iyileştirmeleri yapacak şekilde eğitti. Eğitim sürecinde model, sürüklenmeyi azaltma, farklı yükleri taşıyabilecek bisiklet çerçevesi tasarlama ve nesneleri manipüle edebilen bir robotik el oluşturma gibi görevleri yerine getirdi.\n\nModelin gerçek yetenekleri, daha önce görmediği tasarım problemlerinde test edildi. Simülasyon yazılımı, her tasarımın görev gereksinimlerini ne kadar karşıladığını puanladı. Model, ek hesaplama süresi sağlandığında ortalama puanı 0.26'dan 0.52'ye yükseltti; bu, aynı görevlerde Astra adlı önceki modelin 0.21‑0.25 aralığındaki puanlarının çok üzerindeydi.\n\nOpenAI, bu sonuçların \"sonraki nesil modellerimiz için heyecan verici sınır yeteneklerini açtığını\" belirtti. Ancak, Astra'nın benzer görevlerde eğitilip eğitilmediği ve iç modelin üstünlüğünün yalnızca daha fazla hesaplama süresinden mi yoksa özel eğitim verilerinden mi kaynaklandığı hâlâ net değil.\n\nBu bulgular, yapay zekâ sistemlerinin hesaplama kaynaklarıyla ölçeklendirilmesinin, mühendislik tasarımında yeni ve karmaşık çözümler üretme potansiyelini artırabileceğini gösteriyor. OpenAI, gelecekte bu tür iç modelleri dışa açma veya daha geniş bir araştırma topluluğuyla paylaşma konusunda henüz bir plan açıklamadı.",
+  "onemli_maddeler": [
+    "OpenAI, iç modelini mühendislik tasarım simülasyonlarıyla eğitti ve yeni görevlerde yüksek performans gösterdi.",
+    "Model, ek hesaplama süresiyle ortalama puanını 0.26'dan 0.52'ye çıkararak Astra'yı geride bıraktı.",
+    "Bu gelişme, hesaplama ölçeklendirmesinin yapay zekâda sınır ötesi yeteneklerin kilidini açabileceğini gösteriyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "İç modelin hesaplama süresiyle performansının iki katına çıkması, AI araştırmalarında ölçeklenebilirlik ve mühendislik tasarım uygulamaları açısından kritik bir gösterge sunuyor.",
+  "etiketler": [
+    "OpenAI",
+    "simülasyon",
+    "mühendislik",
+    "model performansı",
+    "AI araştırma"
+  ],
+  "anilan_modeller": [
+    "İç Model (isim belirtilmemiş)",
+    "Astra"
+  ],
+  "yorum_tr": "Bu sonuç, daha fazla hesaplama gücünün model yeteneklerini önemli ölçüde artırabileceğini ve mühendislik tasarım süreçlerinde yapay zekâ kullanımının hızla yaygınlaşabileceğini işaret ediyor. Geliştiriciler, benzer ölçeklendirme stratejileriyle kendi sistemlerini güçlendirebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "İç Model (isim belirtilmemiş)",
+      "benchmark": "Simulation Design Benchmark",
+      "skor": 0.52,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "more compute time",
+      "kaynak_metinden_alinti": "With more time to reason, the internal model’s average score rose from 0.26 to 0.52."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+  "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-09T18:51:07.000Z",
+  "slug": "openai-says-its-internal-model-s-compute-driven-jump-unlocks"
+}

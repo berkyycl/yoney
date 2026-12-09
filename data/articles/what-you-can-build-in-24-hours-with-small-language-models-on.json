@@ -1,0 +1,71 @@
+{
+  "baslik_tr": "Lenovo ThinkStation PGX'de Küçük Dil Modelleriyle 24 Saatte Gerçekleştirilen Veri Gizliliği Çözümü",
+  "ozet_tr": "Dharma‑AI, Lenovo ve NVIDIA’nın hackathonunda tek bir NVIDIA GB10 Grace Blackwell tabanlı ThinkStation PGX üzerinde iki model eğitti, iki modeli NVFP4 formatında kuantize etti ve aynı anda dört modeli hizmete sundu. Sistem, şirket içi gizli verileri dış API’lere sızdırmadan işleyen üç seviyeli bir gizlilik politikası ve sürekli öğrenme döngüsüyle çalışıyor.",
+  "detayli_icerik_tr": "Lenovo’nun yeni ThinkStation PGX’i, 128 GB birleşik bellek ve NVIDIA GB10 Grace Blackwell çipiyle, şirketlerin hassas verilerini koruyarak yerel yapay zeka asistanları çalıştırmak için bir test ortamı sundu. Dharma‑AI ekibi, iki modeli sıfırdan eğiterek, iki modeli NVFP4 formatına kuantize edip, aynı anda dört modeli (OCR, anonimleştirici, karar modeli ve büyük yerel yanıt modeli) tek bir makinede çalıştırdı. \n\nProjenin temel amacı, regüle edilen sektörlerdeki firmaların dış API’lere veri sızdırmadan AI asistanı kullanabilmesini sağlamak. Gartner’ın 2025 araştırmasına göre, %69 şirket çalışanı yasaklı GenAI araçlarını kullanıyor; bu da veri sızıntısı riskini artırıyor. Dharma‑AI, bu sorunu çözmek için her isteği sayfa bazında üç gizlilik seviyesine (N‑gizli değil, A‑anonimleştirilebilir, X‑anonimleştirilemez) ayırıyor ve karmaşıklık seviyesine göre (kolay‑Nemotron, orta‑Claude Sonnet, zor‑Claude Opus) yönlendiriyor.\n\nSistemdeki üç özel model ayrı görevler için tasarlandı. DharmaOCR V2, Brezilya‑Portekizcesi belgeler için özelleştirilmiş bir tokenizasyonla %92.5 doğruluk (0.925) elde ederken, genel modeller %83.3 seviyesindeydi. Anonimleştirici, Qwen3.5‑2B tabanlı 2 M parametreli bir LoRA modeli olup 19 LGPD etiketiyle %96.2 varlık hatırlama (recall) sağladı. Karar modeli ise d1‑600M tabanlı ince ayarlı bir sınıflandırıcı olup, sentetik test setinde %98.5 doğruluk, gerçek trafikte ise %68.0 doğruluk gösterdi; bir gece süren sürekli öğrenme sonrası bu oran %87.6’ya yükseldi.\n\nTüm akış, FastAPI tabanlı bir geçit (gateway) üzerinden Anthropic Messages formatıyla sunuluyor; OCR, anonimleştirme ve karar adımları her istek için loglanıyor ve bir Redis vault’ı sayesinde gerçek değerler 1‑2 ms içinde geri konuluyor. Bu mimari, veri sızıntısını önlemek için \"fail‑closed\" prensibini benimseyerek, model ya yerel çalışıyor ya da kullanıcıya hata veriyor, bulut tabanlı bir geri dönüş yok.",
+  "onemli_maddeler": [
+    "ThinkStation PGX üzerinde aynı anda dört model (OCR, anonimleştirici, karar modeli, yanıt modeli) çalıştırıldı.",
+    "DharmaOCR V2, Brezilya‑Portekizcesi belgelerde %92.5 doğruluk elde etti.",
+    "Anonimleştirici model %96.2 varlık hatırlama sağladı; karar modeli gerçek trafikte %68.0 doğruluk, bir gece öğrenme sonrası %87.6'ya yükseldi."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Şirket içi veri gizliliğiyle büyük dil modellerinin yerel çalıştırılması, regüle edilen sektörlerde AI kullanımını güvenli hâle getirerek altyapı ve güvenlik standartlarını yükseltiyor.",
+  "etiketler": [
+    "AI Perimeter",
+    "On-device LLM",
+    "NVIDIA Grace",
+    "Quantization",
+    "Data Privacy"
+  ],
+  "anilan_modeller": [
+    "DharmaOCR V2",
+    "Qwen3.5-2B LoRA anonimleştirici",
+    "Decision model d1-600M"
+  ],
+  "yorum_tr": "Bu çözüm, büyük dil modellerinin bulut bağımlılığını azaltarak veri sızıntısı riskini minimize ediyor; geliştiriciler için yerel model dağıtımı ve sürekli öğrenme altyapısı, kullanıcılar için ise gizlilik garantili AI asistanları anlamına geliyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen3.5-2B LoRA anonimleştirici",
+      "benchmark": "Entity-level recall",
+      "skor": 96.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Entity-level recall of 96.2% sounds close to done"
+    },
+    {
+      "model": "Decision model d1-600M",
+      "benchmark": "Synthetic test accuracy",
+      "skor": 98.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The decision model scored 98.5% on its synthetic test"
+    },
+    {
+      "model": "Decision model d1-600M",
+      "benchmark": "Real traffic accuracy (initial)",
+      "skor": 68,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The decision model scored 98.5% on its synthetic test and 68.0% on real traffic"
+    },
+    {
+      "model": "Decision model d1-600M",
+      "benchmark": "Real traffic accuracy (after continuous learning)",
+      "skor": 87.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "One night of continuous learning took it to 87.6%"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-09T19:14:53.000Z",
+  "slug": "what-you-can-build-in-24-hours-with-small-language-models-on"
+}
