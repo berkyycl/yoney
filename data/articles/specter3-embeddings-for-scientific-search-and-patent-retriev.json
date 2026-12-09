@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "SPECTER3: Bilimsel Makale ve Patent Aramaları İçin Yeni Embedding Modelleri",
+  "ozet_tr": "AllenAI, SPECTER3 ailesiyle bilimsel makale ve patent aramalarını yeniden tanımlıyor. 270 M'den 4 B parametreye kadar dört model, uzun‑bağlam işleme, görev‑özel talimatlar ve sıkıştırma‑bilinçli eğitimle geliştirildi; aynı zamanda SPECTER‑Bench adlı kapsamlı bir benchmark seti sunuluyor.",
+  "detayli_icerik_tr": "AllenAI, 8 Aralık 2026 tarihinde SPECTER3'ü tanıttı. Model ailesi, önceki SPECTER2'nin 12 milyon indirme başarısını temel alarak, 270 M ila 4 B parametre arasında dört farklı boyutta sunuluyor. Yeni modeller, belgelerin tamamını (32 000 token'a kadar) okuyabilen uzun‑bağlam işleme yeteneği ve görev‑özel talimatlarla sorgu‑belge eşleştirmesi sağlıyor. Ayrıca, sıkıştırma‑bilinçli bir hedefle eğitilerek büyük arama indekslerinin depolama maliyetleri düşürülüyor.\n\nSPECTER3, modern büyük dil modelleri (Harrier, Octen‑Embedding, Perplexity) üzerine kontrastif öğrenme (InfoNCE), distilasyon ve Matryoshka gibi çok‑boyutlu sıkıştırma teknikleriyle inşa edildi. Model, gerçek araştırma sorguları ve Asta loglarından elde edilen tıklama, alıntı ve alıntılanan bölümler gibi sinyallerle eğitildi; patentler de veri setine eklendi. Bu sayede, bilimsel makale ve patent retrieval görevlerinde önceki modellere göre daha yüksek doğruluk sağlanıyor.\n\nYeni SPECTER‑Bench, 11 eğitim görevi, 28 geliştirme seti ve 54 test seti içeriyor; bunlar bilimsel makaleler, patentler, biyomedikal terimler ve RAG ajanları için gerçek sorgular gibi çeşitli veri kaynaklarından derlendi. Benchmark, yanlış negatifleri LLM (GPT‑6.1) ve modern BERT filtreleriyle temizleyerek kaliteyi artırıyor. Test sonuçları, SPECTER3‑small ve SPECTER3‑base'in aynı boyuttaki genel‑amaç modelleri geride bıraktığını, SPECTER3‑large'in ise tüm embedding modelleri arasında en yüksek performansı gösterdiğini ortaya koyuyor.\n\nPerformans ölçümlerinde, SPECTER3‑base 0.828 nDCG@10 ve %82.4 Recall@100 elde ederken, SPECTER2'nin aynı metriklerde %67.1 Recall@100 ve 0.721 nDCG@10 olduğu görülüyor. SPECTER3‑large ise %83.8 Recall@100 ile en üst seviyeyi tutturuyor. Sıkıştırılmış (256 boyut ve 1‑bit ikili) versiyonlar bile, orijinal modellerin performansını geride bırakıyor. Bu sonuçlar, modelin hem tanıdık hem de yeni görevlerde genelleme yeteneğini kanıtlıyor ve bilimsel arama sistemleri, araştırma asistanları ve patent inceleme araçları için güçlü bir temel sunuyor.",
+  "onemli_maddeler": [
+    "SPECTER3, tam metin (32 000 token) işleyebilen ve görev‑özel talimatlarla sorgu embedleme yapan ilk bilimsel embedding modeli.",
+    "SPECTER‑Bench, 54 test setiyle önceki SciRepEval'e göre iki kat daha fazla görev ve daha temiz negatif örnekler sunuyor.",
+    "SPECTER3‑base %82.4 Recall@100 ve 0.828 nDCG@10 ile önceki SPECTER2'yi önemli ölçüde geride bırakıyor; SPECTER3‑large en yüksek Recall@100 (%83.8) elde ediyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Bilimsel literatür ve patent aramaları için yeni nesil embedding modelleri, araştırma verimliliğini artırırken, açık benchmark setiyle ekosistemde standartları yükseltiyor.",
+  "etiketler": [
+    "embedding",
+    "scientific-search",
+    "patent-retrieval",
+    "benchmark",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "SPECTER3-small",
+    "SPECTER3-base",
+    "SPECTER3-large",
+    "SPECTER3-late"
+  ],
+  "yorum_tr": "SPECTER3, uzun‑bağlam ve görev‑özel talimatlarıyla bilimsel arama kalitesini yükselterek araştırmacıların ve patent uzmanlarının daha doğru sonuçlar elde etmesini sağlayacak; aynı zamanda sıkıştırma seçenekleriyle büyük indeks maliyetlerini kontrol altında tutacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "SPECTER3-base",
+      "benchmark": "nDCG@10",
+      "skor": 0.828,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SPECTER3-base averaged 0.828 nDCG@10 ... compared with 0.721 for SPECTER2 and 0.792 for Harrier-0.6B"
+    },
+    {
+      "model": "SPECTER3-base",
+      "benchmark": "Recall@100",
+      "skor": 82.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SPECTER3-base averaged 82.4% Recall@100 ... compared with 67.1% for SPECTER2 and 79.6% for Harrier-0.6B"
+    },
+    {
+      "model": "SPECTER3-large",
+      "benchmark": "Recall@100",
+      "skor": 83.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SPECTER3-large averaged 83.8%, the highest of any embedding model we tested"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-08T20:06:21.000Z",
+  "slug": "specter3-embeddings-for-scientific-search-and-patent-retriev"
+}

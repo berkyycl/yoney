@@ -1,0 +1,66 @@
+{
+  "baslik_tr": "Google, Katmanlar ve Nesne Düzenleme Özellikli Nano Banana 3'ü Tanıttı",
+  "ozet_tr": "Google, en hassas görüntü modeli Nano Banana 3'ü küresel olarak kullanıma sundu. Model, katmanlar, nesne izolasyonu, hex renk ve font kontrolü gibi adım‑adım düzenleme yetenekleriyle görüntü üretimini gerçek bir editör iş akışına dönüştürüyor.",
+  "detayli_icerik_tr": "Google, Nano Banana 3 adlı yeni görüntü modelini bugün itibarıyla tüm dünyaya açtı ve bu modeli \"en iyi ve en hassas\" olarak nitelendiriyor. Model, görüntü üretimini sadece bir çıktı süreci olmaktan çıkarıp, katmanlar, nesneler, renk kodları ve fontlar gibi detaylı düzenleme adımlarını destekleyen bir iş akışına dönüştürüyor.\n\nNano Banana 3, bir görseldeki bireysel nesneleri tanıyabiliyor; kullanıcı bir nesneyi dokunarak, çizim yaparak ya da metin komutu vererek izole edip, sahnenin geri kalanını koruyarak değiştirebiliyor. Görüntü, arka plan, nesne ve metin katmanlarına ayrılabiliyor ve gizli arka plan otomatik olarak dolduruluyor. Hex kodlarıyla tam renk ayarı, font isimleriyle metin yeniden stilizasyonu ve şeffaf arka planlar sayesinde çıkartma, ikon gibi öğeler oluşturulabiliyor. API ve Flow üzerinden SVG çıktısı, katmanlı dosyalar ve sahne‑bilinçli gölgeler, yansımalar gibi efektler sunuyor. Model, 1K‑2K çözünürlükte yerel üretim yaparken, 4K‑8K'ye kadar upscaling imkanı sağlıyor.\n\nModel, Gemini uygulaması, Google Search, Gemini Notebook, Google Pics, Docs, Slides ve Drive gibi ürünlerde kullanılabiliyor. Pro, Ultra ve AI Pro for Education abonelikleri ek araçlarla erişim sağlarken, Adobe, Comfy ve Figma Weave entegrasyonları da mevcut. API üzerinden model kimliği \"gemini-nano-banana-3\" olarak tanımlanıyor ve sadece ücretli katmanda sunuluyor. Fiyatlandırma Nano Banana 2.1 ile aynı; 1K görüntü için 0,034 $, 2K için 0,0504 $, 4K için 0,113 $, 8K için 0,3402 $.\n\nNano Banana 3, Gemini 3.6 Flash tabanlı ve Gemini 4 Hydrogen tarafından genişletilmiş bir mimari üzerine inşa edilmiş. Google'ın kendi testlerinde model, Layered SVG benchmark'ında 1093 ELO, Layer Decomposition'da 1109 ELO ve renk kontrolünde 1146 ELO skorları elde ederek GPT‑Image‑2.5 Sunburst gibi rakiplerini geride bırakmış. Tüm çıktılara SynthID watermark'i ve C2PA Content Credentials ekleniyor, bu da telif ve doğruluk açısından ek güvenlik sağlıyor.",
+  "onemli_maddeler": [
+    "Katmanlar, maske ve şeffaflık desteğiyle nesne bazlı düzenleme",
+    "Hex kodları ve font isimleriyle kesin renk ve metin kontrolü",
+    "SVG çıktısı ve 1K‑8K çözünürlükte yerel üretim, 4K‑8K upscaling",
+    "API ve Gemini uygulamalarında ücretli katmanda sunulması, fiyatların Nano Banana 2.1 ile aynı kalması",
+    "Google değerlendirmelerinde 1093‑1109 ELO skorlarıyla rakip modelleri geride bırakması"
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın en hassas görüntü modeli Nano Banana 3'ün tanıtımı, katmanlı düzenleme ve yüksek çözünürlük gibi yeni özelliklerle yaratıcı ve kurumsal AI kullanımını genişletiyor; bu, sektörde rekabeti ve uygulama entegrasyonlarını önemli ölçüde etkileyebilir.",
+  "etiketler": [
+    "Google",
+    "Nano Banana 3",
+    "görüntü modeli",
+    "AI",
+    "Gemini"
+  ],
+  "anilan_modeller": [
+    "Nano Banana 3",
+    "Nano Banana 2.1",
+    "Gemini 3.6 Flash",
+    "Gemini 4 Hydrogen",
+    "GPT-Image-2.5 Sunburst"
+  ],
+  "yorum_tr": "Nano Banana 3'ün katman ve nesne odaklı düzenleme yetenekleri, tasarımcıların ve geliştiricilerin daha ince kontrol sağlamasına olanak tanırken, aynı fiyat seviyesindeki sunumu, rekabetçi bir alternatif olarak pazar dinamiklerini yeniden şekillendirebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Nano Banana 3",
+      "benchmark": "Layered SVG",
+      "skor": 1093,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Google's own evaluations it scores 1093 Elo on Layered SVG against 994 for GPT-Image-2.5 Sunburst"
+    },
+    {
+      "model": "Nano Banana 3",
+      "benchmark": "Layer Decomposition",
+      "skor": 1109,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "1109 against 997 on Layer Decomposition"
+    },
+    {
+      "model": "Nano Banana 3",
+      "benchmark": "Color control",
+      "skor": 1146,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Sunburst leads on color control, 1146 to 1033"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Google-Gemini-12-08-2026_09_58_PM.jpg",
+  "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-08T20:59:22.000Z",
+  "slug": "google-launches-nano-banana-3-with-layers-and-object-editing"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Kritik Güvenlik Açıklarına Koordineli Yanıtı Ölçeklendirmek: OpenAI Codex ve Daybreak Modelleriyle",
+  "ozet_tr": "OpenAI, Codex ve yeni Daybreak modellerini kullanarak kritik güvenlik açıklarının tespit ve tamir sürecini hızlandırıyor. Şirket, araştırmacılar, geliştiriciler ve güvenlik sağlayıcıları arasında koordinasyonu güçlendirerek, açıkların yaygın etkisini azaltmayı hedefliyor.",
+  "detayli_icerik_tr": "OpenAI, uzun süredir kullanılan yazılımlarda ortaya çıkan kritik güvenlik açıklarını tespit eden araştırmacılara yapay zeka destekli araçlar sunarak, bu açıkların etkisini sınırlamayı amaçlıyor. Codex ve Daybreak modelleri, rapor gelen an itibarıyla açıkların hangi ürünlerde ve konfigürasyonlarda etkili olduğunu hızlıca haritalamaya yardımcı oluyor.\n\nGeçtiğimiz günlerde Searchlight Cyber ekibi, Codex ve Daybreak modellerini kullanarak .NET Framework üzerindeki \"NemesIIS\" adlı bir zafiyeti ortaya çıkardı. Bu zafiyet, Microsoft Exchange Server ve SharePoint Server arasında ortak kullanılan bir bileşende bir dizi mantık hatasından kaynaklanıyordu. OpenAI, Codex ile her iki ürünün ikili dosyalarını analiz ederek, farklı yapılandırmalarda ortaya çıkan riskleri ayrı ayrı doğruladı; Exchange sunucusunda kimlik doğrulaması gerektirmeyen uzaktan kod yürütme (RCE) mümkünken, SharePoint'te aynı eylem için yetkili bir hesabın gerekli olduğu belirlendi.\n\nOpenAI, bulguları Microsoft ve ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) ile paylaştı; Microsoft hızlı bir yama geliştirdi. Bu süreçte OpenAI, Codex'i geçici koruma mekanizmaları tasarlamak ve test etmek için de kullandı, böylece kurumların resmi güncellemeyi dağıtmadan önce savunma önlemlerini uygulamaları sağlandı. Şirket, Daybreak erişimini güvenilir güvenlik araştırmacılarına, açık kaynak bakımcılarına ve kritik hizmet sağlayıcılarına genişletti, böylece savunma tarafının da aynı AI yeteneklerinden faydalanması hedeflendi.\n\nOpenAI, benzer bir yaklaşımı daha önce PHP dilindeki kritik bir zafiyeti keşfeden araştırmacılarla da uygulamış ve Wiz, Cloudflare gibi firmalarla iş birliği yaparak düzeltme sürecini hızlandırmıştı. Şirket, \"Patch the Planet\" girişimiyle açık kaynak bakımcılarına AI destekli zafiyet analizi ve yama geliştirme imkanı sunuyor. Bu çabalar, internetin büyük bir kısmının ortak yazılımlara dayanması nedeniyle tek bir keşfin küresel ölçekte koruma sağlayabileceği fikrini pekiştiriyor.",
+  "onemli_maddeler": [
+    "OpenAI, Codex ve Daybreak modelleriyle .NET Framework üzerindeki NemesIIS zafiyetini analiz ederek, Exchange ve SharePoint üzerindeki farklı risk profillerini ortaya koydu.",
+    "Şirket, Daybreak erişimini güvenilir güvenlik araştırmacılarına ve açık kaynak bakımcılarına genişleterek savunma tarafının da AI destekli araçlardan faydalanmasını sağladı.",
+    "Microsoft, OpenAI'nin hızlı koordinasyonu sayesinde zafiyete yönelik bir yama yayınladı; OpenAI ise geçici koruma çözümleri geliştirmek için Codex'i kullandı."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "AI destekli güvenlik araçlarının genişletilmesi, kritik yazılım açıklarının tespiti ve onarımı sürecini hızlandırarak sektördeki savunma kapasitesini önemli ölçüde artırıyor.",
+  "etiketler": [
+    "siber güvenlik",
+    "AI",
+    "vulnerability",
+    "OpenAI",
+    "Daybreak"
+  ],
+  "anilan_modeller": [
+    "Codex",
+    "Daybreak"
+  ],
+  "yorum_tr": "Bu adım, yapay zekanın sadece araştırma aşamasında değil, savunma ve yama geliştirme süreçlerinde de aktif rol alabileceğini gösteriyor. Güvenlik ekipleri AI destekli araçlara erişim sağladıkça, açıkların istismar edilmeden önce kapatılma süresi ciddi şekilde kısalacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-08T18:00:00.000Z",
+  "slug": "scaling-a-coordinated-response-to-critical-vulnerabilities"
+}

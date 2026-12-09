@@ -1,0 +1,47 @@
+{
+  "baslik_tr": "Google, yeni Nano Banana 3 görüntü modeliyle Photoshop'a meydan okuyor",
+  "ozet_tr": "Google, görüntüleri katmanlara ayırma, şeffaf arka plan üretme ve düzenlenebilir SVG dışa aktarımı sağlayan Nano Banana 3 modelini duyurdu. Model, 1K‑8K çözünürlükte çıktı verebiliyor ve Gemini uygulamaları, Google Workspace ve API üzerinden dünya çapında kullanıma sunuluyor.",
+  "detayli_icerik_tr": "Google, Nano Banana 3 adlı yeni görüntü modelini tanıttı. Model, bir görüntüyü üç ila altı ayrı katmana bölerek arka plan, nesneler ve metin gibi bileşenleri bağımsız olarak düzenlemeye olanak tanıyor. Şeffaf arka planları RGBA PNG formatında ve katmanlı SVG dosyalarını dışa aktarabiliyor; bu sayede kullanıcılar nesneleri, metinleri ve arka planları yeniden oluşturmak zorunda kalmadan doğrudan düzenleyebiliyor.\n\nNano Banana 3, varsayılan olarak 1K çözünürlükte 1.000 görüntü üretirken, 2K yerel çıkışı destekliyor ve 8K'a kadar yükseltilebiliyor. Model, Google Search, Gemini uygulaması, Google Docs, Slides, Drive ve Google Pics gibi tüketici hizmetlerinde 18 yaş ve üzeri kullanıcılara sunuluyor. Ayrıca Google AI Pro, Ultra ve Education abonelikleriyle de erişilebiliyor. Geliştiriciler, modeli Google Antigravity, Gemini API'nin ücretli katmanı ve Google AI Studio üzerinden API anahtarıyla kullanabiliyor; işletmeler ise Gemini for Business aracılığıyla entegrasyon sağlayabilecek.\n\nTeknik olarak Nano Banana 3, nesne, arka plan ve metin tanıma yeteneği sayesinde kullanıcıların bir nesneyi tek bir dokunuş, çizim ya da metin komutuyla izole etmesine imkan tanıyor. Kullanıcılar ikili PNG maskeleriyle de ince kontrol sağlayabiliyor. Model, bir istek içinde görüntüyü katmanlara ayırırken arka planda gizli kalan alanları otomatik olarak dolduruyor ve şeffaf PNG'ler sayesinde çıkartma ve ikon üretimini kolaylaştırıyor. Katmanlı SVG dışa aktarımı, metin ve grup öğelerinin düzenlenebilir kalmasını sağlıyor; dinamik gölgeler, eğimli yüzey etiketleri ve su yansımaları gibi efektler sahneye uyumlu şekilde güncellenebiliyor.\n\nGoogle'ın iç benchmark sonuçları, Nano Banana 3'ün katman ayrımı (1.109 Elo) ve katmanlı SVG (1.093 Elo) gibi görevlerde GPT‑Image‑2.5 Sunburst modelini geride bıraktığını gösteriyor. Model, karakter ve ürün tutarlılığı, dünya bilgisi, metin renderlama ve hassas düzenleme gibi alanlarda da en yüksek puanları alıyor. Ancak renk kontrolü (1.033 Elo) ve stilizasyon (1.040 Elo) gibi ölçütlerde rakip modellerin gerisinde kalıyor. Model, her ürettiği görüntüye görünmez bir SynthID watermark'ı ve C2PA Content Credentials ekleyerek kaynağın izlenebilirliğini sağlıyor.",
+  "onemli_maddeler": [
+    "Nano Banana 3, görüntüleri katmanlara ayırarak nesne, metin ve arka planı bağımsız düzenleme imkanı sunuyor.",
+    "Model, RGBA PNG şeffaflık ve katmanlı SVG dışa aktarımıyla profesyonel tasarım iş akışlarını destekliyor.",
+    "Google'ın iç benchmarklarında katman ayrımı ve SVG görevlerinde 1.100+ Elo puanla rakiplerini geride bıraktı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Nano Banana 3, profesyonel görüntü düzenleme yeteneklerini jeneratif AI ile birleştirerek tasarım, reklam ve içerik üretiminde yeni bir standart oluşturuyor; aynı zamanda geniş API ve Workspace entegrasyonlarıyla geliştiriciler ve kurumsal müşteriler için büyük bir ekosistem sağlıyor.",
+  "etiketler": [
+    "Google",
+    "Nano Banana 3",
+    "image generation",
+    "AI editing",
+    "Gemini"
+  ],
+  "anilan_modeller": [
+    "Nano Banana 3",
+    "Nano Banana 2.1",
+    "GPT-Image-2.5 Sunburst",
+    "Nano Banana Pro",
+    "Gemini 3.6 Flash",
+    "Gemini 4 Hydrogen"
+  ],
+  "yorum_tr": "Nano Banana 3, katman bazlı düzenleme ve şeffaf çıktı yetenekleriyle kreatif profesyonellerin iş akışlarını hızlandırırken, API erişimi sayesinde geliştiricilerin yeni uygulamalar yaratmasını da kolaylaştırıyor. Ancak renk kontrolü ve stilizasyon gibi alanlarda hâlâ iyileştirme fırsatları bulunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Nano Banana 3",
+      "benchmark": "agentic tasks",
+      "skor": 0.601,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On agentic tasks, it scores 0.601, compared with 0.450 and 0.201 for the other models."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
+  "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-08T19:18:26.000Z",
+  "slug": "google-takes-aim-at-photoshop-with-its-new-nano-banana-3-ima"
+}
