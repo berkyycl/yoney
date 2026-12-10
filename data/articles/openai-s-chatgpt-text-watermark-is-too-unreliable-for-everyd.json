@@ -1,0 +1,81 @@
+{
+  "baslik_tr": "OpenAI'nin ChatGPT metin su işareti günlük kullanım için çok güvenilmez",
+  "ozet_tr": "OpenAI'nin yeni nesil textGrain su işareti, su işaretli GPT-5.4 çıktılarının %90'ını tespit ederken, metinlerde %20 oranında rastgele kelime silindiğinde tespit oranı %47.26'ya düşüyor. Benzer testlerde Google Deepmind'in SynthID-Text ve TextSeal gibi rakip çözümler daha da düşük başarı gösteriyor.",
+  "detayli_icerik_tr": "OpenAI, ChatGPT çıktılarının takibini kolaylaştırmak amacıyla textGrain adıyla bir metin su işareti geliştirdi ve bu kodu Apache 2.0 lisansı altında GitHub'da yayınladı. Yeni bir genişletilmiş çalışma, su işaretli GPT-5.4 metinlerinin %90'ının orijinal hâlinde başarılı bir şekilde tespit edildiğini ortaya koydu.\n\nAraştırmacılar, aynı metinlerde %20 oranında rastgele kelime silme işlemi uyguladıklarında tespit oranının %47.26'ya gerilediğini gösterdi. Bu oran, Google Deepmind'in SynthID-Text (%43.45) ve TextSeal (%38.78) gibi alternatif su işareti çözümlerinin performansından sadece biraz daha iyiydi. Ayrıca, kelimelerin %6'sının eş anlamlılarıyla değiştirilmesi durumunda textGrain %80.37 tespit başarısı sağladı.\n\nÇalışma, su işareti algılamanın düzenleyici beklentileri karşılaması gerektiğini vurgularken, metin düzenlemelerinin tespit oranını ciddi şekilde düşürdüğüne işaret ediyor. Yazarlar, su işaretinin modelin rastgele token seçimini ne kadar kısıtladığını ayarlayabilecekleri bir sürekli ölçek sunduğunu ve bu ayarın kaliteyle tespit güvenilirliği arasında bir denge oluşturduğunu belirtti.\n\nOpenAI'nin su işaretini yalnızca AB pazarında zorunlu kılması ve API kullanıcıları için opsiyonel tutması, rekabetçi bir ortamda su işareti teknolojisinin ne kadar etkili olacağına dair soru işaretleri yaratıyor. 2023 anketine göre, kullanıcıların yaklaşık %30'u su işareti uygulandığında hizmeti daha az kullanacaklarını belirtti; bu da su işareti politikalarının benimsenmesinde potansiyel bir direnç olduğunu gösteriyor.",
+  "onemli_maddeler": [
+    "textGrain, su işaretli GPT-5.4 metinlerinin %90'ını tespit ediyor, ancak %20 kelime silindiğinde oran %47.26'ya düşüyor.",
+    "Google Deepmind'in SynthID-Text (%43.45) ve TextSeal (%38.78) gibi rakip çözümler, aynı koşullarda daha düşük tespit başarısı gösteriyor.",
+    "Kelime eş anlamlılarıyla %6'lık bir değişiklik, textGrain'in tespit oranını %80.37'ye yükseltiyor.",
+    "Su işareti yalnızca AB'de zorunlu; API kullanıcıları için opsiyonel, bu da küresel ölçekte algılama güvenilirliğini sınırlıyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Su işareti tespitinin güvenilirliği, AI içerik denetimi ve düzenleyici politikalar için kritik; düşük tespit oranları günlük kullanım ve yasal uyumluluk açısından önemli riskler taşıyor.",
+  "etiketler": [
+    "ChatGPT",
+    "watermark",
+    "textGrain",
+    "AI detection",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-5.4",
+    "Google Deepmind SynthID-Text",
+    "TextSeal"
+  ],
+  "yorum_tr": "Su işareti tespitindeki bu belirsizlik, geliştiricileri daha dayanıklı izleme mekanizmaları geliştirmeye zorlayacak ve kullanıcıların AI destekli içerik üretiminde şeffaflık beklentilerini artıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-5.4 (textGrain)",
+      "benchmark": "Watermark detection rate (unedited)",
+      "skor": 90,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "OpenAI's textGrain detects its watermark in about 90 percent of the unedited, watermarked GPT-5.4 texts"
+    },
+    {
+      "model": "GPT-5.4 (textGrain)",
+      "benchmark": "Watermark detection rate after deleting 20% random words",
+      "skor": 47.26,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "20% random word deletion",
+      "kaynak_metinden_alinti": "When researchers delete 20 percent of the words at random, the detection rate drops to 47.26 percent"
+    },
+    {
+      "model": "Google Deepmind SynthID-Text",
+      "benchmark": "Watermark detection rate after deleting 20% random words",
+      "skor": 43.45,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "20% random word deletion",
+      "kaynak_metinden_alinti": "compared with 43.45 percent for Google Deepmind's SynthID-Text"
+    },
+    {
+      "model": "TextSeal",
+      "benchmark": "Watermark detection rate after deleting 20% random words",
+      "skor": 38.78,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "20% random word deletion",
+      "kaynak_metinden_alinti": "and 38.78 percent for TextSeal"
+    },
+    {
+      "model": "GPT-5.4 (textGrain)",
+      "benchmark": "Watermark detection rate after replacing ~6% words with synonyms",
+      "skor": 80.37,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "6% synonym replacement",
+      "kaynak_metinden_alinti": "When the researchers replace about 6 percent of the words with synonyms, textGrain still detects 80.37 percent of the watermarked texts"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+  "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-09T20:27:00.000Z",
+  "slug": "openai-s-chatgpt-text-watermark-is-too-unreliable-for-everyd"
+}

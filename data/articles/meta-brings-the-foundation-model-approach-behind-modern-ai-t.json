@@ -1,0 +1,75 @@
+{
+  "baslik_tr": "Meta, evrensel beyin modeliyle modern AI temelli beyin araştırmalarını destekliyor",
+  "ozet_tr": "Meta FAIR, beş farklı beyin kaydı yöntemini tek bir yapay zeka mimarisinde birleştiren Universal Brain Model'i (UBM) tanıttı. 113.100 saatlik veriyle eğitilen model, 60 rakip arasında NeuralBench benchmark'inde tüm cihazlarda birinci sırayı elde etti ve tiplenmiş cümle çözümlemesi ile nöbet tespitinde uzman sistemleri geride bıraktı.",
+  "detayli_icerik_tr": "Meta FAIR'ın Beyin & AI ekibi, EEG, MEG, iEEG, fMRI ve fNIRS gibi beş farklı beyin kaydı yöntemini tek bir temel modelde birleştirerek Universal Brain Model (UBM) adlı yeni bir mimari geliştirdi. Model, yaklaşık 38.100 katılımcının 526 çalışmasından elde edilen 113.100 saatlik halka açık beyin kaydıyla eğitildi; bu verilerin büyük çoğunluğu iEEG (61.100 saat) ve EEG (42.300 saat) kaynaklıydı.\n\nEğitim sürecinde model, beyin verilerinin %75'ini rastgele maskeleyerek kalan %25'ini doldurmaya çalıştı; aynı zamanda katılımcıların görüntü, ses ve metin gibi uyarıcılara verdiği tepkileri, DINOv2, w2v‑BERT ve Llama 3.2 gibi dondurulmuş AI modellerinin özellikleriyle eşleştirmeyi amaçlayan ikinci bir hedefe de sahipti. Bu çok‑görevli yaklaşım, sadece %3'lük bir eğitim süresi payını oluşturan uyarıcı verileriyle bile tüm beş kayıt yönteminde performans artışı sağladı.\n\nUniversal Brain Model, NeuralBench benchmark'inde 74 görev ve 99 veri seti üzerinden 60 rakip model arasında her kayıt yöntemi için birinci sırayı alarak %73'lük bir kombinasyon oranıyla üst üçte yer aldı. Model, MEG sinyallerinden tiplenmiş cümleleri %71 karakter doğruluğu ile çözerken, önceki Brain2Qwerty v1'in %63'ünü geride bıraktı. Klinik EEG kayıtlarında saat başı bir yanlış alarmda hastalar başına %75 nöbet tespit oranı yakaladı; bu oran, 2025 Seizure Detection Challenge kazananı SeizureTransformer'ın %60'ının çok üzerindeydi. Ayrıca uyku evreleme görevinde %79 başarı elde etti.\n\nAraştırmacılar, modelin kişilik özellikleri, ADHD, otizm ve demans gibi hastalıkların tanısında yetersiz kaldığını vurguluyor ve klinik uygulamalara doğrudan geçişin riskli olacağını belirtiyor. Şu an için sadece kod ve 1.6‑85 milyon parametreli daha küçük sürümler MIT lisansı altında açık kaynak olarak paylaşılırken, en büyük 308 milyon parametreli modelin ağırlıkları henüz gizli tutuluyor; bu durumun yasal ve gizlilik incelemelerinden kaynaklandığı belirtiliyor.",
+  "onemli_maddeler": [
+    "Universal Brain Model, beş farklı beyin kaydı yöntemini tek bir AI mimarisinde birleştirerek NeuralBench'te tüm cihazlarda birinci oldu.",
+    "Model, MEG sinyallerinden tiplenmiş cümleleri %71 karakter doğruluğu ve EEG kayıtlarında %75 nöbet tespit oranı ile uzman sistemleri geride bıraktı.",
+    "113.100 saatlik, 38.100 katılımcıya ait halka açık veriyle eğitildi; en büyük sürüm 308 M parametreye sahip ve sadece üç gün içinde 8 H100 GPU ile tamamlandı.",
+    "Model, kişilik ve nörolojik hastalık tanısı gibi klinik görevlerde başarısız; bu nedenle sadece kod ve küçük modeller açık kaynak olarak sunuluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Meta'nın evrensel beyin modeli, çoklu beyin kayıt yöntemlerini tek bir temel modelde birleştirerek hem AI hem de nörobilim alanında yeni bir paradigma oluşturuyor; benchmark başarısı ve açık kaynak stratejisi sektörde geniş etki potansiyeli taşıyor.",
+  "etiketler": [
+    "Meta",
+    "Universal Brain Model",
+    "NeuralBench",
+    "foundation model",
+    "neuroscience"
+  ],
+  "anilan_modeller": [
+    "Universal Brain Model",
+    "Brain2Qwerty",
+    "Brain2Qwerty v1",
+    "Brain2Qwerty v2",
+    "TRIBE v2",
+    "SeizureTransformer"
+  ],
+  "yorum_tr": "Universal Brain Model, çok modlu beyin verilerini tek bir çatı altında işleyebilmesiyle araştırmacıların veri entegrasyonu ve model genelleştirme konularında yeni bir yol haritası sunuyor; ancak klinik tanı uygulamalarına doğrudan geçişin sınırlı olması, modelin sorumlu kullanımının önemini vurguluyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Universal Brain Model",
+      "benchmark": "MEG typed sentence decoding",
+      "skor": 71,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "character accuracy",
+      "kaynak_metinden_alinti": "The Universal Brain Model decoded typed sentences from MEG signals with 71 percent character accuracy, compared with 63 percent for Meta's earlier Brain2Qwerty v1"
+    },
+    {
+      "model": "Universal Brain Model",
+      "benchmark": "EEG seizure detection",
+      "skor": 75,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "detection rate at one false alarm per hour",
+      "kaynak_metinden_alinti": "At one false alarm per hour, the Universal Brain Model detected an average of 75 percent of seizures per patient in clinical EEG recordings, compared with 60 percent for SeizureTransformer"
+    },
+    {
+      "model": "Universal Brain Model",
+      "benchmark": "Sleep staging",
+      "skor": 79,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The Universal Brain Model also led on sleep staging (79 percent versus 69 percent)"
+    },
+    {
+      "model": "Universal Brain Model",
+      "benchmark": "NeuralBench overall ranking",
+      "skor": 73,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "top three placement",
+      "kaynak_metinden_alinti": "It placed in the top three on 73 percent of all combinations of task and recording method"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
+  "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T08:32:45.000Z",
+  "slug": "meta-brings-the-foundation-model-approach-behind-modern-ai-t"
+}

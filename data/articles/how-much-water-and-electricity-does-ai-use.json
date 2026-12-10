@@ -1,0 +1,125 @@
+{
+  "baslik_tr": "AI’nın su ve enerji tüketimi: OpenAI’nin 2026 raporu",
+  "ozet_tr": "OpenAI, Temmuz 2026’da gerçekleşen gerçek sorgu verileri üzerinden, bir ChatGPT ya da Codex isteğinin ne kadar su ve elektrik tükettiğini ölçen ilk endüstri raporunu yayımladı. Rapor, doğrudan veri merkezi kullanımını ve elektrik üretiminde harcanan suyu ayrı ayrı ele alarak, medyan, ortalama ve %90 dilimindeki tüketim değerlerini ortaya koyuyor.",
+  "detayli_icerik_tr": "OpenAI, ChatGPT ve Codex’in bir sorguya yanıt vermesi için gereken enerji ve su miktarını üç farklı ölçekte (medyan, ortalama, %90 dilimi) raporladı. Elektrik tüketimi medyan seviyede 0,33 watt-saat iken, ortalama 2,9 watt-saat ve %90 diliminde 2,7 watt-saat olarak belirlendi; bu değerler bir televizyonun 15 saniyeden iki dakikaya kadar çalışmasıyla kıyaslanıyor. Veri merkezinde doğrudan kullanılan su miktarı ise medyan 0,002 ml, ortalama 0,97 ml ve %90 diliminde 1,0 ml olarak ölçüldü; bu, susam tanesi büyüklüğünde bir damla ile bir çay kaşığının beşte biri arasında değişiyor.\n\nDolaylı su tüketimi, yani elektrik üretiminde harcanan su, yalnızca ABD lokasyonları için raporlandı ve medyan 0,91 ml, ortalama ve %90 diliminde ise 11 ml olarak belirlendi. CO₂ eşdeğeri emisyonları da aynı kapsamda ölçülerek medyan 0,15 g, ortalama ve %90 diliminde 1,5 g olarak sunuldu; bu, bir benzinli arabanın iki ayak ya da 20 feet yolculuk yapmasıyla eşdeğer.\n\nRapor, sorgu tipine göre büyük farklılıklar olduğunu vurguluyor; kod revizyonları gibi karmaşık istekler, basit tarif sorularına göre çok daha fazla enerji ve su harcıyor. Ayrıca veri merkezlerinin soğutma sistemleri (kapalı döngü vs. buharlaşmalı) su tüketiminde büyük varyanslara yol açıyor. OpenAI, Mart‑Temmuz 2026 döneminde ortalama elektrik tüketiminde %27, su tüketiminde ise %49 azalma kaydetti, bu iyileştirmelerin büyük kısmı yazılım optimizasyonlarından kaynaklanıyor.\n\nŞirket, gelecekte yeni veri merkezleri için yerel koşullara uygun su planları geliştirecek ve bazı kampüslerde su pozitif olma hedefi koyacak. Bu şeffaflık, hem kullanıcıların hem de politika yapıcıların AI’nın çevresel etkilerini daha iyi anlamasını ve sürdürülebilir çözümler geliştirmesini amaçlıyor.",
+  "onemli_maddeler": [
+    "ChatGPT/Codex bir sorgu için ortalama 2,9 Wh elektrik ve 0,97 ml su (veri merkezi) tüketiyor.",
+    "Dolaylı su tüketimi (elektrik üretimi) ABD’de ortalama 11 ml, bu da bir çay kaşığının iki katı.",
+    "CO₂e emisyonları ortalama 1,5 g, bir benzinli aracın 20 feet yolculuğuna eşdeğer.",
+    "Mart‑Temmuz 2026’da ortalama elektrik %27, su %49 azaldı; iyileştirmeler büyük ölçüde yazılım optimizasyonlarından geldi."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "OpenAI’nin veri merkezi tüketim raporu, AI’nın çevresel etkileri konusunda sektörel şeffaflık ve sürdürülebilirlik çabalarına ışık tutarak politika ve endüstri kararlarını yönlendirecek nitelikte.",
+  "etiketler": [
+    "AI enerji tüketimi",
+    "su kullanımı",
+    "sürdürülebilirlik",
+    "OpenAI raporu",
+    "veri merkezi"
+  ],
+  "anilan_modeller": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "yorum_tr": "Rapor, AI hizmetlerinin gerçek kaynak tüketimini ortaya koyarak geliştiricilerin ve işletmelerin enerji verimliliği odaklı tasarımlar yapmasına yardımcı olacak; aynı zamanda kullanıcıların ve düzenleyicilerin çevresel etkileri daha iyi değerlendirmesini sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "ChatGPT",
+      "benchmark": "Electricity per query (median)",
+      "skor": 0.33,
+      "birim": "watt-hours",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median",
+      "kaynak_metinden_alinti": "Electricity: Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Electricity per query (average)",
+      "skor": 2.9,
+      "birim": "watt-hours",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "average",
+      "kaynak_metinden_alinti": "Electricity: Average: 2.9 watt-hours, a little over two minutes of TV."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Electricity per query (90th percentile)",
+      "skor": 2.7,
+      "birim": "watt-hours",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "90th percentile",
+      "kaynak_metinden_alinti": "Electricity: 90th percentile: 2.7 watt-hours, about two minutes of TV."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Water at data center per query (median)",
+      "skor": 0.002,
+      "birim": "milliliters",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median",
+      "kaynak_metinden_alinti": "Water consumed at the data center: Median: 0.002 milliliters, a drop about the size of a sesame seed."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Water at data center per query (average)",
+      "skor": 0.97,
+      "birim": "milliliters",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "average",
+      "kaynak_metinden_alinti": "Water consumed at the data center: Average: 0.97 milliliters, about a fifth of a teaspoon."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Water at data center per query (90th percentile)",
+      "skor": 1,
+      "birim": "milliliters",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "90th percentile",
+      "kaynak_metinden_alinti": "Water consumed at the data center: 90th percentile: 1.0 milliliter, also about a fifth of a teaspoon."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Indirect water per query (U.S. sites) median",
+      "skor": 0.91,
+      "birim": "milliliters",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median",
+      "kaynak_metinden_alinti": "Water consumed to generate electricity (U.S. sites only): Median: 0.91 milliliters, about a fifth of a teaspoon."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "Indirect water per query (U.S. sites) average",
+      "skor": 11,
+      "birim": "milliliters",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "average",
+      "kaynak_metinden_alinti": "Water consumed to generate electricity (U.S. sites only): Average: 11 milliliters, a little over two teaspoons."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "CO2e emissions per query (U.S. sites) median",
+      "skor": 0.15,
+      "birim": "grams",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median",
+      "kaynak_metinden_alinti": "Emissions (U.S. sites only): Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet."
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "CO2e emissions per query (U.S. sites) average",
+      "skor": 1.5,
+      "birim": "grams",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "average",
+      "kaynak_metinden_alinti": "Emissions (U.S. sites only): Average: 1.5 grams, about 20 feet of driving."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-09T09:00:00.000Z",
+  "slug": "how-much-water-and-electricity-does-ai-use"
+}
