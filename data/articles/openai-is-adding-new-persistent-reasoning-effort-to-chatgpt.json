@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI, ChatGPT'ye Yeni \"Persistent\" Akıl Yürütme Seviyesi Ekledi",
+  "ozet_tr": "OpenAI, ChatGPT web arayüzüne henüz genel kullanıma açılmamış bir \"Persistent\" akıl yürütme seviyesini entegre etti. Bu seviyenin, henüz duyurulmamış olduğu söylenen GPT‑6.3 Astra modeliyle ilişkili olduğu iddia ediliyor.",
+  "detayli_icerik_tr": "OpenAI, ChatGPT'nin ayar menüsüne yeni bir kaydırıcı ekleyerek \"Persistent\" (Kalıcı) adlı bir akıl yürütme seviyesini gizli bir şekilde sunmuş. Kullanıcılar kaydırıcıyı son durak noktasının yaklaşık 80 piksel ötesine sürüklediğinde bir saniyelik dolma animasyonu ile seviye kilitleniyor ve arayüzde Ultra seviyesinin yanında yeni bir görsel stil gösteriliyor. Bu seçenek yalnızca desteklenen modellerde ve etkinleştirilmiş hesaplarda görünüyor; seçimi varsayılan olarak kaydedilmiyor ve otomasyonlar, yan sohbet model seçicisi ya da paylaşılan konular bu seviyeyi atlıyor.\n\nKod incelemeleri, Persistent modunun uzun süren görevler için tasarlandığını ortaya koyuyor. Model, istenen sonuç hazır olana kadar çalışmaya devam ediyor, \"result_ready\" bayrağıyla sonlandırılıyor ve ardından izlemeye devam ediyor. Süreç içinde gelen takip soruları kuyruğa alınıyor ve bir araç ipucu, \"Persistent dışındaki akıl yürütme seviyeleri bu ajan üzerinde etkisizdir\" şeklinde uyarı veriyor. Bu, modun işi bitirip ardından izleme görevini sürdürdüğü anlamına geliyor.\n\nBu özellik, OpenAI'nin açık kaynak Codex istemcisinde Ağustos 2023'te eklediği \"persistent\" akıl yürütme çabasının bir uzantısı olarak görülüyor. Codex tarafında, sadece bu çabayı ilan eden modellere gösterilen bir seçenek vardı ve yeni bir değişiklik, model kataloglarının kök Persistent dönüşleri için talimat ve zaman aşımı belirlemesine izin veriyor. Ancak hâlâ kamuya açık bir model bu özelliği taşıyor olarak listelenmemiş.\n\nSızıntılara göre, bu yeni akıl yürütme seviyesi GPT‑6.3 Astra modeliyle ilişkilendiriliyor. Bir geliştirici, OpenAI Codex kurumsal sayfasındaki izin girişlerinde \"persistent.access\" adlı bir satırın yalnızca 6.3 Astra modelinde bulunduğunu ve bu satırın daha sonra kaldırıldığını rapor etmiş. GPT‑6.2 Astra Kasım 2026'da yayınlanmışken, GPT‑6.3 Astra'nın henüz resmi bir duyurusu yapılmadı. Bu durum, Persistent seviyesinin önümüzdeki günlerde yeni bir modelin lansmanına eş zamanlı olarak kullanılmaya başlanabileceği spekülasyonlarını güçlendiriyor.",
+  "onemli_maddeler": [
+    "\"Persistent\" akıl yürütme seviyesi ChatGPT arayüzüne gizli bir kaydırıcıyla eklendi.",
+    "Seviye, uzun süren görevleri tamamlayıp sonuçları izlemeye devam edecek şekilde tasarlandı.",
+    "Kod incelemeleri, bu özelliğin henüz kamuya açık bir modelde bulunmadığını, muhtemelen GPT‑6.3 Astra'ya özgü olduğunu gösteriyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "ChatGPT'nin temel akıl yürütme yeteneklerine yeni bir katman eklenmesi, hem geliştiriciler hem de son kullanıcılar için uzun vadeli ve karmaşık görevlerde performans artışı vaat ediyor; aynı zamanda potansiyel yeni bir modelin (GPT‑6.3 Astra) öncesinde kritik bir sinyal niteliği taşıyor.",
+  "etiketler": [
+    "ChatGPT",
+    "Persistent reasoning",
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "Yapay Zeka"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "GPT-6.2 Astra"
+  ],
+  "yorum_tr": "Persistent akıl yürütme seviyesi, geliştiricilerin uzun vadeli ve tekrarlayan işlemleri daha sorunsuz yönetmesini sağlayarak ChatGPT'nin iş akışlarını genişletmesi açısından önemli bir adım. Ancak modelin henüz genel kullanıma açılmaması, beklentileri yönetmek ve olası performans risklerini değerlendirmek için dikkatli bir izleme süreci gerektirecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Screenshot-2026-12-11-at-11.13.38.png",
+  "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T10:33:36.000Z",
+  "slug": "openai-is-adding-new-persistent-reasoning-effort-to-chatgpt"
+}

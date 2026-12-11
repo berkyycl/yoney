@@ -1,0 +1,61 @@
+{
+  "baslik_tr": "OpenAI, ChatGPT ve Codex'in İlk Kullanım Verileriyle Ağır Kullanıcıların Kaynak Yükünü Ortaya Çıkardı",
+  "ozet_tr": "OpenAI, Temmuz 2026'da alınan rastgele bir örnek üzerinden ChatGPT ve Codex isteklerinin elektrik, su ve CO₂ tüketimini ilk kez yayınladı. Ortalama bir istek sadece 0.33 Wh enerji ve 0.002 ml soğutma suyu harcarken, en yoğun %10'luk dilimde bu değerler 2.7 Wh ve 1 ml'ye kadar çıkıyor. Şirket, bireysel verimlilik artışının toplam yükü dengeleyemeyebileceği uyarısında bulundu.",
+  "detayli_icerik_tr": "OpenAI, Temmuz 2026'da gerçekleşen tüm ChatGPT ve Codex isteklerinin %0,1'lik rastgele bir örnekle veri merkezlerinde harcanan elektrik, su ve CO₂ miktarını ölçtü. Analiz, metin, görüntü, ses üretimi, web aramaları ve çok adımlı iş akışlarını kapsıyor ve kullanılan altyapının bulut sağlayıcılarından kiralandığını belirtiyor. \n\nŞirket, ortalama ve medyan değerlerin yanı sıra %90'lık dilimi de raporlayarak, büyük kod tabanlarını yeniden işleyen ya da teknik veri setlerini analiz eden \"güç kullanıcılarının\" kaynak tüketimini vurguladı. Medyan bir istek sadece 0.33 watt-saat (Wh) enerji ve 0.002 mililitre (ml) su tüketirken, %90'lık dilimde bu değerler sırasıyla 2.7 Wh ve 1 ml'ye yükseliyor. Ortalama değerler ise 2.9 Wh ve 0.97 ml olarak raporlandı. \n\nDolaylı su tüketimi, yani elektrik üretimi için kullanılan su, doğrudan tüketimden çok daha yüksek; medyan istek başına 0.91 ml, ortalama ve %90'lık dilimde ise 11 ml (yaklaşık iki çay kaşığı) su harcanıyor. CO₂ emisyonları ise medyan 0.15 gram iken ortalama ve %90'lık dilimde 1.5 gram olarak ölçülmüş. Bu rakamlar, OpenAI'ın kullandığı ABD veri merkezlerinin yerel enerji karışımına dayanıyor ve yenilenebilir enerji sözleşmeleriyle önemli ölçüde düşürülebiliyor. \n\nOpenAI, Mart‑Temmuz 2026 döneminde istek başına ortalama enerji tüketiminin %27, doğrudan su tüketiminin ise %49 azaldığını belirtti. Ancak şirket, toplam talebin artışıyla bu verimlilik kazançlarının gölgelenebileceği konusunda uyarıda bulundu. Günlük 2,5 milyar istek ve Codex eklentileri, Dots gibi arka plan ajanları gibi yeni kullanım senaryoları, kaynak yoğun isteklerin daha yaygınlaşmasına yol açabilir. OpenAI, bu istatistikleri düzenli olarak güncellemeyi planlamasa da, kendi veri merkezlerini kurduğunda su pozitifliği hedefi gibi uzun vadeli sürdürülebilirlik planlarını duyurdu.",
+  "onemli_maddeler": [
+    "Medyan bir istek sadece 0.33 Wh enerji ve 0.002 ml su tüketirken, %90'lık dilimde bu değerler 2.7 Wh ve 1 ml'ye çıkıyor.",
+    "Dolaylı su tüketimi (elektrik üretimi için) medyan 0.91 ml, ortalama ve %90'lık dilimde 11 ml olarak raporlandı.",
+    "CO₂ emisyonları medyan 0.15 g, ortalama ve %90'lık dilimde 1.5 g; yenilenebilir enerji sözleşmeleriyle %89 azalma sağlanabiliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "OpenAI'ın ilk kez yayınladığı bu kullanım verileri, AI hizmetlerinin çevresel etkisini nicel olarak ortaya koyarak sektörde sürdürülebilirlik tartışmalarını derinleştiriyor ve politika yapıcılar ile işletmeler için kritik bir referans noktası oluşturuyor.",
+  "etiketler": [
+    "AI sürdürülebilirliği",
+    "enerji tüketimi",
+    "su kullanımı",
+    "CO2 emisyonları",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "yorum_tr": "Kaynak kullanımının büyük bir kısmının az sayıda ağır kullanıcı tarafından oluşturulması, verimlilik iyileştirmelerinin toplam çevresel ayak izini azaltmayabileceği anlamına geliyor; geliştiricilerin daha hafif modeller ve kullanım optimizasyonları üzerine odaklanması kaçınılmaz.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "ChatGPT",
+      "benchmark": "Electricity consumption per request (median)",
+      "skor": 0.33,
+      "birim": "Wh",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median",
+      "kaynak_metinden_alinti": "The median request uses 0.33 watt-hours of electricity"
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "On-site cooling water per request (median)",
+      "skor": 0.002,
+      "birim": "ml",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median",
+      "kaynak_metinden_alinti": "The median request uses 0.002 milliliters of water to cool the data center"
+    },
+    {
+      "model": "ChatGPT",
+      "benchmark": "CO₂ emissions per request (average)",
+      "skor": 1.5,
+      "birim": "g",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "average",
+      "kaynak_metinden_alinti": "CO₂ emissions average 1.5 grams per request"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+  "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T16:19:10.000Z",
+  "slug": "openai-s-first-usage-figures-show-that-a-tiny-slice-of-heavy"
+}

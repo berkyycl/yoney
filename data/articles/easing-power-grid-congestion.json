@@ -1,0 +1,53 @@
+{
+  "baslik_tr": "CANOS-PST ve CANOS-Switch modelleriyle güç şebekesi tıkanıklığı milisaniyeler içinde gideriliyor",
+  "ozet_tr": "Google DeepMind, güç şebekelerindeki tıkanıklığı ortadan kaldırmak için iki yeni makine öğrenmesi modeli tanıttı: CANOS-PST ve CANOS-Switch. Bu modeller, faz kaydırıcı transformatörleri (PST) ve alt istasyon anahtarlarını kontrol ederek, geleneksel optimizasyon araçlarından binlerce kat daha hızlı çözümler sunuyor. Simülasyonlarda, aşırı yükleri yüzde 31 ve yüzde 21 oranında azaltarak, maliyetli jeneratör ayarlamalarına gerek kalmadan tıkanıklığı hafifletiyor.",
+  "detayli_icerik_tr": "Enerji talebinin artmasıyla birlikte, şebekeler sık sık fiziksel kapasite sınırlarına çarpıyor; hatta yeterli üretim olsa bile iletim hatları aşırı yüklenebiliyor. Bu durum, hatların aşırı ısınması ve sistem güvenliğinin tehlikeye girmesi riskini doğuruyor. Geleneksel yöntemler, jeneratör çıkışını kısıp artırarak tıkanıklığı gidermeye çalışıyor, ki bu hem maliyetli hem de çevresel açıdan istenmeyen bir çözüm.\n\nDeepMind'in Energy Grids ekibi, bu sorunu iki ayrı donanım kontrol stratejisi üzerinden ele alıyor. CANOS-PST, faz kaydırıcı transformatörlerin (PST) ayarlarını optimize ederek güç akışını yönlendiriyor; CANOS-Switch ise alt istasyonlardaki anahtarları açıp kapatarak şebekenin topolojisini değiştiriyor. Her iki model de bir grafik sinir ağı (GNN) ile gömülü diferansiyel bir güç akışı çözücüsünü birleştirerek, fiziksel olarak geçerli kontrol ayarlarını milisaniyeler içinde tahmin edebiliyor.\n\nModelin performansı, gerçekçi ABD iletim şebekeleri ve ARPA‑E Grid Optimization Competition verileriyle oluşturulan sentetik veri setlerinde test edildi. 1.000'den fazla alt istasyon ve 29 PST içeren bir ağda CANOS-PST, toplam hat aşırı yüklerini %31 azaltarak geleneksel optimizere eşdeğer sonuçlar verdi, ancak çözüm süresi iki‑üç mertebe (order of magnitude) daha kısaydı. Benzer şekilde, 15 anahtarlı bir ağda CANOS‑Switch, aşırı yükleri %21 oranında düşürdü; bu, hızlı yaklaşık bir çözücünün %10'luk performansının iki katı ve daha yavaş ama doğru bir optimizere eşdeğer bir sonuçtu.\n\nBu bulgular, şebeke operatörlerinin binlerce senaryoyu gerçek zamanlı olarak inceleyebilmesini sağlayarak, hem günlük tıkanıklıkların daha ucuz ve temiz bir şekilde çözülmesine hem de yeni yenilenebilir enerji projelerinin şebeke kapasitesi sınırlamaları nedeniyle reddedilmemesine olanak tanıyor. Gerçek operasyonlara geçiş için hâlâ kapsamlı offline testler ve uzman değerlendirmeleri gerekiyor, ancak milisaniyelik çözüm süreleri, gelecekteki kontrol odalarında çoklu ekipman tiplerinin birlikte koordine edilmesi için bir temel oluşturuyor.",
+  "onemli_maddeler": [
+    "CANOS-PST ve CANOS‑Switch, şebeke tıkanıklığını milisaniyeler içinde çözebilen yeni ML modelleri.",
+    "Simülasyonlarda CANOS-PST %31, CANOS‑Switch %21 oranında hat aşırı yüklerini azalttı ve geleneksel optimizere eşdeğer sonuçlar verdi.",
+    "Modeller, grafik sinir ağı ve diferansiyel güç akışı çözücüsü kombinasyonu sayesinde fiziksel geçerliliği koruyor.",
+    "Bu hız, operatörlerin günlük tıkanıklıkları düşük maliyetle gidermesini ve yenilenebilir enerji projelerinin şebeke kısıtlamalarından bağımsız değerlendirilmesini mümkün kılıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Güç şebekelerindeki tıkanıklık, yıllık milyarlarca dolarlık maliyet ve yenilenebilir enerji entegrasyonunu engelliyor; milisaniyelik çözüm süresi sunan yeni modeller sektörde devrim niteliğinde bir adım olarak değerlendiriliyor.",
+  "etiketler": [
+    "güç şebekesi",
+    "makine öğrenimi",
+    "enerji",
+    "konjesyon",
+    "grafik sinir ağı"
+  ],
+  "anilan_modeller": [
+    "CANOS-PST",
+    "CANOS-Switch"
+  ],
+  "yorum_tr": "Bu modeller, şebeke operatörlerine gerçek zamanlı kontrol imkanı sunarak maliyetleri düşürürken yenilenebilir enerji entegrasyonunu hızlandırabilir; ancak geniş ölçekli saha testleri ve düzenleyici onaylar öncesinde dikkatli bir geçiş süreci gerekecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "CANOS-PST",
+      "benchmark": "line overload reduction",
+      "skor": 31,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "synthetic network with >1000 substations, 29 PSTs",
+      "kaynak_metinden_alinti": "CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster."
+    },
+    {
+      "model": "CANOS-Switch",
+      "benchmark": "line overload reduction",
+      "skor": 21,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "synthetic network with 15 switches",
+      "kaynak_metinden_alinti": "CANOS-Switch cuts overloads by 21% — more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) — at similar speedups."
+    }
+  ],
+  "gorsel_url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "sourceTier": "resmi",
+  "date": "2026-12-11T14:59:34.000Z",
+  "slug": "easing-power-grid-congestion"
+}

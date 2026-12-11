@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "hf-s3ream ile Petabayt Ölçeğinde Amazon S3'ten Hugging Face Bucket'larına Anlık Kopyalama",
+  "ozet_tr": "Hugging Face, AWS S3'ten Hugging Face Storage Bucket'larına veri akışını doğrudan bulutlar arası gerçekleştiren hf-s3ream aracını duyurdu. Araç, veri akışını kullanıcı bilgisayarına yönlendirmeden, HF Jobs üzerinde paralel işlerle saatler içinde petabayt seviyesindeki veri setlerini kopyalıyor ve maliyeti TiB başına 1 doların altına düşürüyor.",
+  "detayli_icerik_tr": "Hugging Face, yeni hf-s3ream aracını tanıtarak, Amazon S3'te depolanan büyük veri setlerini doğrudan Hugging Face Bucket'larına kopyalamanın en hızlı ve maliyet etkin yolunu sundu. Kullanıcılar aracı terminal üzerinden bir CLI uzantısı olarak ya da Hugging Face Space üzerinden web arayüzüyle başlatabiliyor; her iki yöntem de aynı planı ve iş akışını kullanıyor. Kopyalama işlemi HF Jobs üzerinde dakikalar bazında faturalandırılıyor ve işlerin paralel olarak yürütülmesi sayesinde veri akışı, kullanıcı cihazına hiç dokunmadan gerçekleşiyor.\n\nAraç, Xet adlı depolama sistemini kullanarak yalnızca hedefte eksik olan veri parçalarını yükliyor; bu sayede bir kopyalama işlemi yarıda kesilse bile yeniden başlatıldığında zaten var olan dosyalar tekrar yüklenmiyor. En büyük testte, 1.017 TiB (11.7 milyon dosya) veri 5 saat 40 dakikada, ortalama 50 GiB/s, zirve 70 GiB/s hızla kopyalandı ve maliyet TiB başına 1 doların altında tutuldu. Daha küçük ölçekli testlerde ise 30.2 TiB'lik NOAA veri seti sadece 17 dakikada aktarıldı.\n\nhf-s3ream, geleneksel yöntemlerin (mount-s3 + hf sync, rclone) aksine ara bir makineye ihtiyaç duymuyor; her bir kopyalama işi bağımsız bir job olarak S3'ten okur ve doğrudan hedef bucket'a yazar. İşlerin sayısı, depolamanın yanıt süresine göre dinamik olarak ayarlanıyor; daha fazla job eklemek sadece depolama sınırına ulaşıncaya kadar hızı artırıyor. Kullanıcılar, kopyalama sırasında canlı grafiklerle ilerlemeyi izleyebiliyor, işi durdurup istediği zaman yeniden bağlanabiliyor ve --skip-existing gibi parametrelerle zaten var olan dosyaları atlayabiliyor.\n\nAraç, AWS kimlik bilgilerini güvenli bir şekilde şifreli iş sırları olarak HF API'ye gönderiyor ve sadece okuma izinlerine sahip minimal IAM politikalarıyla çalışabiliyor. Açık kaynak kodlu olması, hem CLI hem de Space arayüzünün aynı sürümde çalışmasını sağlıyor ve topluluk tarafından denetlenebilir. Bu özellikler, büyük veri setlerini paylaşmak ve model eğitimi için hazır hale getirmek isteyen araştırmacı ve şirketler için veri taşıma sürecini büyük ölçüde basitleştiriyor.",
+  "onemli_maddeler": [
+    "hf-s3ream, veri akışını kullanıcı cihazına yönlendirmeden, HF Jobs üzerinde paralel işlerle petabayt seviyesindeki veri setlerini kopyalıyor.",
+    "En büyük testte 1.017 TiB veri 5 saat 40 dakikada, ortalama 50 GiB/s hızla ve TiB başına 1 doların altında maliyetle taşındı.",
+    "Araç, Xet depolama sistemi sayesinde yalnızca eksik veri parçalarını yükleyerek yeniden başlatmalarda veri tekrarını önlüyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Büyük veri setlerinin bulutlar arası aktarımını ortadan kaldırarak maliyet ve zaman tasarrufu sağlıyor, veri mühendisliği iş akışlarını dönüştürüyor.",
+  "etiketler": [
+    "AWS",
+    "S3",
+    "Hugging Face",
+    "veri aktarımı",
+    "bulut"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "hf-s3ream, veri bilimciler ve AI araştırmacıları için petabayt ölçeğinde veri taşıma sürecini otomatikleştirerek altyapı maliyetlerini düşürüyor ve iş akışlarını hızlandırıyor; özellikle büyük ölçekli model eğitimi projelerinde büyük bir pratik fayda sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-11T00:00:00.000Z",
+  "slug": "petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face"
+}

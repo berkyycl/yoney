@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "Anthropic'in yeni araştırma raporu 219 senaryoda 2029'a kadar AI patlamasını öngörüyor",
+  "ozet_tr": "Anthropic'in web sitesinde yayımlanan ve altı yazar tarafından kaleme alınan bir çalışma, 219 senaryoyu inceleyerek AI yeteneklerinin 2028‑2029 civarında insan uzmanlarını geride bırakacak bir hızla artacağını gösteriyor. Çoğu senaryoda sistemler 300 AECI puanına ulaşarak mevcut modellerin iki katı bir ilerleme kaydediyor ve bu durum bir “AI patlaması” riskini gündeme taşıyor.",
+  "detayli_icerik_tr": "Anthropic'in internet sitesinde yayımlanan ve altı yazarın imzasını taşıyan çalışma, dünyada yapay zekânın kendini yineleyerek iyileştirme (recursive self-improvement) noktasına yaklaşma ihtimalini 219 farklı senaryo üzerinden modelledi. Çalışmada kullanılan Anthropic Epoch Capabilities Index (AECI) adlı iç performans göstergesine göre, mevcut Claude modellerinin 2024‑2026 dönemindeki gelişim trendi uzatılarak iki yıl içinde AI yeteneklerinin geçmiş iki yıla göre iki katı bir hızla artacağı öngörülüyor.\n\nSenaryolar üç ana gruba ayrılıyor: (1) Hesaplama gücünün mevcut seviyede kalması (108 senaryo) – bu durumda %44’ü 2028 sonuna kadar 300 AECI puanına ulaşırken medyan tarih Şubat 2029; (2) Hesaplama gücünün daha da artması (108 senaryo) – %94’ü 2028 sonuna kadar bu eşiği geçiyor ve medyan tarih Ocak 2028; (3) Düzensiz ilerleme (3 senaryo) – bazıları 2028, bazıları 2029‑2030’da 300 puana ulaşıyor. Tüm senaryolarda çoğunluk, 2028 sonuna kadar 300 puan eşiğini aşmayı öngörüyor.\n\n300 AECI puanı, çalışmanın belirttiği gibi, günümüzün en iyi modellerinin GPT‑2’ye göre sahip olduğu farkın en az aynı seviyesinde bir üstünlük anlamına geliyor. Yazılım görevlerinde her beş puanlık artış, modelin %50 başarı oranıyla tamamlayabildiği görevin süresini iki katına çıkarıyor; 300 puanda bu süre bir haftadan 100.000 yıldan fazla bir zamana uzuyor. Ancak yazarlar, bu skorun mevcut testlerin ötesinde ölçülemeyecek kadar yüksek olduğunu ve “neredeyse anlamsız” olduğunu kabul ediyor.\n\nAraştırmacılar, bu hızlı ilerlemenin yalnızca teknik bir sıçrama olmadığını, aynı zamanda siber saldırı, biyolojik silah, otonom drone saldırısı ve toplumsal manipülasyon gibi büyük riskleri de beraberinde getireceğini vurguluyor. Senaryolarda sadece kaynak sınırlamalarıyla bir “patlamayı” durdurmanın mümkün olmadığı, gerçek bir yavaşlamanın ancak laboratuvarların yeni sınır‑modelleri iç araştırma için kullanmadan önce bekleme süresi uygulamasıyla birkaç ay gecikme sağlayabileceği belirtiliyor. Ayrıca Anthropic, iç sistem “Model 7”in yeteneklerinin artması nedeniyle bir sonraki sınır‑modelin ön‑eğitimini en erken Ocak 2029’a kadar ertelediğini ve otomatik AI araştırma risk derecesini “düşük”tan “belirsiz”e yükselttiğini duyurdu.\n\nBu bulgular, AI güvenliği ve politika tartışmalarında yeni bir döneme işaret ederken, Anthropic’in kendi iç değerlendirmeleriyle kamuoyu arasında bir denge kurma çabası olarak da yorumlanabilir.",
+  "onemli_maddeler": [
+    "219 senaryonun %44‑%94'ü 2028 sonuna kadar 300 AECI puanına ulaşarak mevcut modellerin iki katı bir ilerleme gösteriyor.",
+    "300 AECI puanı, modelin insan uzmanlarını geride bırakacağı ve haftalık görevleri 100.000 yıldan fazla sürecek görevlere dönüştüreceği anlamına geliyor.",
+    "Araştırma, sadece hesaplama gücünü azaltmanın AI patlamasını durduramayacağını, laboratuvarların yeni modelleri kullanmadan önce bekleme süresi uygulaması gibi daha radikal önlemler gerektiğini belirtiyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "AI yeteneklerinin yakın gelecekte insan uzmanlarını geride bırakma potansiyeli ve beraberinde getireceği riskler, sektör ve politika açısından kritik bir uyarı niteliği taşıyor.",
+  "etiketler": [
+    "AI safety",
+    "recursive self-improvement",
+    "Anthropic",
+    "AECI",
+    "AI acceleration"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 3",
+    "Model 7"
+  ],
+  "yorum_tr": "Bu çalışma, AI gelişiminin hızını ve potansiyel tehlikelerini somut bir ölçekte ortaya koyarak, geliştiricilerin ve düzenleyicilerin daha proaktif güvenlik önlemleri alması gerektiğini gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude (Anthropic internal models)",
+      "benchmark": "Anthropic Epoch Capabilities Index (AECI)",
+      "skor": 300,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Across all 219 scenarios, most cross the 300-point threshold by the end of 2028."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+  "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T19:28:21.000Z",
+  "slug": "nearly-every-scenario-in-anthropic-s-new-paper-ends-in-an-ai"
+}

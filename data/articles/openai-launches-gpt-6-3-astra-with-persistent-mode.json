@@ -1,0 +1,74 @@
+{
+  "baslik_tr": "OpenAI, GPT-6.3 Astra’yı Persistent Mod ile Tanıttı",
+  "ozet_tr": "OpenAI, kodlama, görsel tasarım ve profesyonel iş akışları için yeni amiral gemisi modeli GPT-6.3 Astra’yı duyurdu. Model, ses ve video anlayışıyla birlikte 24 saatlik Persistent Mod sayesinde tek bir istekte saatlerce çalışabiliyor ve Plus, Pro ve Business planlarında üç kat daha fazla kullanım hakkı sunuyor.",
+  "detayli_icerik_tr": "OpenAI, GPT-6.3 Astra’yı hem ChatGPT hem de Codex platformlarında Plus, Pro, Business, Edu ve Enterprise kullanıcıları için kullanıma sundu. API üzerinden gpt-6.3-astra adıyla erişilebilen model, giriş tokeni başına 8 $, önbellekli giriş için 0,40 $ ve çıktı tokeni başına 40 $ fiyatlandırma politikasıyla GPT-6.2 Astra ile aynı maliyet yapısını koruyor. Ayrıca aynı planda Plus, Pro ve Business kullanıcıları için kullanım kotası üç katına çıkarıldı.\n\nEn büyük yenilik, Codex ve Responses API’da beta aşamasında sunulan Persistent Mod. Bu özellik, modelin tek bir istekte maksimum çaba harcamasının ötesinde, 24 saatlik bir zaman diliminde sorunu kendi başına çözmesine izin veriyor; bu sayede model varsayımlarını sorgulayarak her denemeyi bir sonraki iyileştirme için kullanabiliyor. OpenAI, bu modda Astra’nın zor matematik araştırma problemlerinde %78,5 başarı elde ettiğini, önceki %67,3'lük performansın çok üstünde olduğunu belirtiyor.\n\nAstra, ses ve hareketi doğrudan token olarak işleyebiliyor; ses kaynağının tonunu ve arka plan seslerini metin transkriptinin kaçırdığı detayları yakalıyor. Video için ise ardışık kareleri birleştirerek token tasarrufu sağlıyor ve uzun kayıtların belirli bölümlerini daha yüksek kare hızıyla yeniden inceleyebiliyor. Bu multimodal yetenekler ChatGPT ve Codex içinde kullanılabilir hâle getirildi ve geliştiricilere Responses API ve Agents API üzerinden sunuldu.\n\nPerformans açısından Astra, Terminal-Bench 4.1 testinde %67,3 skorla Claude Fable 5.2 (%65,8) ve Gemini 4 Neon (%61,2) gibi rakiplerini geride bıraktı. KernelGen 1P çekirdek benchmarkında %76,5, Vals Code Migration’da ise %89,6 puan alarak maliyet‑verimlilik açısından da öne çıktı. API hizmet hızı standart ve hızlı modlarda %25 artış gösterdi ve modelin bağlam penceresi 1.050.000 tokena yükseltildi.",
+  "onemli_maddeler": [
+    "Persistent Mod sayesinde model tek bir istekte 24 saate kadar kesintisiz çalışabiliyor.",
+    "Ses ve video tokenizasyonu ile doğrudan multimodal anlayış sunuyor.",
+    "Terminal-Bench 4.1, KernelGen 1P ve Vals Code Migration gibi benchmarklarda lider performans sergiledi.",
+    "Plus, Pro ve Business planlarında kullanım kotası üç katına çıkarıldı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "GPT-6.3 Astra, yeni kalıcı çalışma modu ve multimodal yetenekleriyle LLM pazarında önemli bir sıçrama yapıyor; hem performans hem de maliyet açısından rakiplerini geride bırakarak sektörde geniş çaplı uygulama potansiyeli yaratıyor.",
+  "etiketler": [
+    "GPT-6.3 Astra",
+    "Persistent Mode",
+    "Ses ve Video Anlama",
+    "Kodlama",
+    "Benchmark"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Gemini 4 Neon",
+    "GPT-6.2 Astra"
+  ],
+  "yorum_tr": "Persistent Mod ve yerleşik ses‑video işleme, geliştiricilerin uzun vadeli ve karmaşık projeleri tek bir model üzerinden yürütmesini mümkün kılıyor; bu da üretkenlik ve maliyet verimliliği açısından sektöre yeni fırsatlar sunacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 67.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Astra scores 67.3% on Terminal-Bench 4.1, ahead of Claude Fable 5.2 and Claude Opus 5.5 at 65.8% and Gemini 4 Neon at 61.2%"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "KernelGen 1P",
+      "skor": 76.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Astra scored 76.5% on its KernelGen 1P kernel benchmark, up from 60.8%."
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Hard math research problems",
+      "skor": 78.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "24 saat",
+      "kaynak_metinden_alinti": "with up to 24 hours per problem, OpenAI says Astra scored 78.5% on hard math research problems, up from 67.3% at max effort"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Vals Code Migration",
+      "skor": 89.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It also posts 89.6% on Vals Code Migration"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-34.webp",
+  "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T22:16:13.000Z",
+  "slug": "openai-launches-gpt-6-3-astra-with-persistent-mode"
+}

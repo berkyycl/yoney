@@ -1,0 +1,34 @@
+{
+  "baslik_tr": "Google, Antigravity’da Banked Reset Özelliği İçin Gerçek Reset Düğmesi Hazırlıyor",
+  "ozet_tr": "Google, kodlama asistanı Antigravity için \"banked resets\" adı verilen yeni bir kota yenileme düğmesi geliştirdiğini duyurdu. Kullanıcılar, en erken süresi dolan reseti seçerek Gemini günlük ve haftalık limitlerini %100'e çıkarabilecek ve bu işlem, kalan kota %20'nin altına düştüğünde otomatik olarak kullanılabilecek.",
+  "detayli_icerik_tr": "Google DeepMind tarafından geliştirilen ve halihazırda 5 milyon haftalık aktif kullanıcıya ulaşan Antigravity, yakında bir \"Banked Resets\" paneliyle kullanıcılara ekstra kota yenileme imkanı sunacak. Uygulamanın ayarlar menüsünde yer alan yeni panel, \"Refill your Gemini limits to 100%. The soonest-expiring reset is used first.\" ifadesiyle birlikte bir \"Use reset\" butonu, mevcut reset sayacı ve %100 token gösteren bir kasa animasyonu içeriyor.\n\nEn son test sürümünde, bir \"Gemini quota reset\" kartı hem beş saatlik hem de haftalık Gemini limitlerini kapsıyor ve süresi dolmak üzere olan resetin 7 gün kaldığı belirtiliyor. Aynı zamanda Claude ve GPT modelleri bölümü de \"Covered by Banked Resets\" etiketiyle işaretlenmiş. Kullanıcı \"Use reset\" butonuna bastığında, \"Use 1 banked reset?\" onayı çıkıyor ve en erken süresi dolan reset, günlük ve haftalık Gemini limitlerini %100'e getiriyor; ayrıca ayrı bir haftalık bonus reseti de mevcut.\n\nAntigravity CLI (v1.5.18 ve v1.5.20) bu mantığı zaten barındırıyor: kalan kota %20'nin altına düştüğünde banked reset kullanılabilir hâle geliyor, haftalık reset tarihini etkilemeden kotayı %100'e dolduruyor. Testçiler, kota ortasında görev kesildiğinde \"Use banked reset & retry\" seçeneğinin de mevcut olduğunu belirtiyor. Bu özellik, OpenAI Codex'teki benzer bir mekanizmayla kıyaslanıyor, ancak Google'ın yaklaşımı kullanıcıların ekstra kotayı istedikleri zaman harcamasına izin veriyor.\n\nVarun Mohan ve Eliza Huang gibi Antigravity ekibi üyeleri, banked resetlerin kapasite tahminleri ve planlama açısından kritik olduğunu vurguladı. Şu ana kadar resmi bir çıkış tarihi açıklanmasa da, panelin hâlihazırda uygulamada bulunması ve bir Cuma günü yayına alınmasının olası olduğu belirtiliyor. Bu güncelleme, Gemini 4 Neon etrafında yapılan kota iyileştirmeleri ve AI Ultra aboneleri için ayrı bir kota sunan pilot programlarla paralel bir şekilde geliştiriliyor.",
+  "onemli_maddeler": [
+    "Banked Resets paneli, Gemini günlük ve haftalık limitlerini %100'e doldurabilen gerçek bir reset düğmesi sunuyor.",
+    "Resetler, kalan kota %20'nin altına düştüğünde otomatik olarak kullanılabilir hâle geliyor ve haftalık reset takvimini etkilemiyor.",
+    "Antigravity CLI sürümlerinde (v1.5.18, v1.5.20) aynı mantık zaten mevcut; yeni UI ile kullanıcı deneyimi artırılıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Antigravity, milyonlarca geliştiricinin kullandığı bir kodlama asistanı; kota yönetimindeki bu iyileştirme, kullanıcı verimliliğini artırırken Google'ın altyapı kapasite planlamasını da optimize ediyor.",
+  "etiketler": [
+    "Antigravity",
+    "Gemini",
+    "banked resets",
+    "Google",
+    "AI coding"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Neon",
+    "Claude",
+    "GPT"
+  ],
+  "yorum_tr": "Banked reset özelliği, geliştiricilerin kota sınırlamalarını daha esnek yönetmesini sağlayarak üretkenliği artıracak. Google'ın bu adımı, rekabetçi AI kodlama pazarında kullanıcı bağlılığını güçlendirebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Screenshot-2026-12-11-at-00.20.43-1.png",
+  "url": "https://www.testingcatalog.com/google-prepares-reset-button-for-antigravity-banked-resets/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T13:03:10.000Z",
+  "slug": "google-prepares-reset-button-for-antigravity-banked-resets"
+}

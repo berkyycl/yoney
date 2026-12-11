@@ -1,0 +1,62 @@
+{
+  "baslik_tr": "Agent Swarm'larda İletişim: HiddenBench Protokolleri ve Performans Değerlendirmesi",
+  "ozet_tr": "Hugging Face, dört ajanlı bir sürü (swarm) sisteminde farklı iletişim protokollerinin etkinliğini HiddenBench üzerinden ölçerek, aynı token bütçesinde bağımsız oylamayı geride bırakıp bırakmadığını ortaya koydu. Sonuçlar, faktör aktarımı ve ortak bağlam gibi protokollerin doğruluk oranını %95'in üzerine çıkarırken, basit bir kara tahta (blackboard) yaklaşımının %36 gibi düşük bir performans sergilediğini gösterdi.",
+  "detayli_icerik_tr": "Hugging Face'in \"Swarms, Solos, Messageboards, and Artifactory\" adlı blog serisinin ikinci bölümü, çok ajanlı LLM sistemlerinde iletişimin ne zaman fayda sağladığını ölçmek için bir dizi deney sunuyor. Araştırmacılar, dört küçük ajanı aynı model (Qwen3‑4B‑Instruct‑2507) ile çalıştırarak, her birine farklı ipuçları verip bu ipuçlarını paylaşma ya da paylaşmama senaryolarını karşılaştırdı. Aynı token bütçesi (4.096 token) altında, \"Serial solo\", \"Independent vote\" ve \"Communicating Team\" (Team@4) gibi üç temel yapılandırma incelendi.\n\nDeğerlendirme, Recursive Collective Intelligence: Emergence on an Equal‑Budget Ladder adlı çerçeveye dayanıyor ve \"pass@n\", \"maj@n\" gibi metriklerle birlikte bir \"margin\" (sürü doğruluğu – pass@n farkı) hesaplanıyor. Bu çerçevede, bir protokolün aynı bütçedeki bağımsız denemeleri geçmesi, gerçek bir iletişim avantajı sağladığını gösteriyor. HiddenBench üzerindeki testlerde, basit bir kara tahta (blackboard) %36.9 doğrulukla bağımsız oylamayı geride bıraktı, ancak faktör aktarımı (fact forwarding) %95.9 doğrulukla %31 puanlık bir artış sağladı.\n\nTablodaki sonuçlar, protokollerin token tüketimlerine göre de farklılık gösterdi. Örneğin, faktör aktarımı 6.2 bağımsız deneme eşdeğeri token harcarken, ortak bağlam + faktör aktarımı %97.2 doğrulukla 6.0 eşdeğer token harcadı ve +0.328 margin elde etti. Tek bir ajan tüm ipuçlarını gördüğünde ise %94.2 doğruluk elde edildi, bu da iletişimli takımların hâlâ bir adım önde olduğunu doğruluyor. Ayrıca, aynı bilgiye sahip ajanların bir arada çalıştığı senaryolarda (Qwen3.5‑9B) iletişim protokolleri token‑eşdeğer oylamayı geçemediği gözlemlendi.\n\nAraştırmanın pratik kısmı, okuyucuların kendi dizüstü bilgisayarlarında aynı deneyleri tekrarlayabilmesi için adım‑adım kurulum talimatları ve kod örnekleri sundu. UV, llama.cpp ve Hugging Face CLI kullanılarak model indirilip, 60 soruluk test seti üzerinde çalıştırılabiliyor. Sonuçlar JSON ve görsel çıktılar olarak kaydediliyor, böylece araştırmacılar kendi veri setleriyle karşılaştırmalı analiz yapabiliyor.",
+  "onemli_maddeler": [
+    "Fact forwarding protokolü, aynı token bütçesinde bağımsız oylamayı %31 puan aşarak %95.9 doğruluk elde etti.",
+    "Ortak bağlam + fact forwarding kombinasyonu %97.2 doğrulukla en yüksek performansı gösterdi.",
+    "Basit blackboard yaklaşımı sadece %36.9 doğrulukla bağımsız oylamayı geride bıraktı, iletişimin kalitesi protokole bağlı olarak büyük farklılıklar gösteriyor.",
+    "Tek ajan tüm ipuçlarını gördüğünde %94.2 doğruluk elde edildi; iletişimli takımlar hâlâ bu seviyenin üzerindedir."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Çok ajanlı LLM sistemlerinde iletişim protokollerinin etkinliğini sayısal olarak ortaya koyması, araştırmacılar ve geliştiriciler için yeni tasarım yönleri sunarak alandaki ilerlemeyi hızlandırıyor.",
+  "etiketler": [
+    "agent-swarm",
+    "communication-protocol",
+    "HiddenBench",
+    "LLM-benchmark",
+    "multi-agent"
+  ],
+  "anilan_modeller": [
+    "Qwen3-4B-Instruct-2507",
+    "Qwen3.5-9B"
+  ],
+  "yorum_tr": "Bu bulgular, çok ajanlı LLM'lerde iletişim stratejilerinin doğru seçilmesinin performansı token maliyetine göre önemli ölçüde artırabileceğini gösteriyor; geliştiriciler, faktör aktarımı gibi protokolleri uygulayarak daha verimli ve doğru sistemler inşa edebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "benchmark": "HiddenBench communication protocols",
+      "skor": 36.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "nB 8.6",
+      "kaynak_metinden_alinti": "Blackboard scored 36.9%."
+    },
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "benchmark": "HiddenBench communication protocols",
+      "skor": 95.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "nB 6.2",
+      "kaynak_metinden_alinti": "Fact forwarding scored 95.9%, about 31 percentage points above independent pass@n, while spending the equivalent of 6.2 independent attempts."
+    },
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "benchmark": "Full-information agent, equal budget",
+      "skor": 94.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "A single agent given all the facts at equal budget scored 94.2%."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-11T00:00:00.000Z",
+  "slug": "swarms-solos-messageboards-and-artifactory-when-does-it-help"
+}

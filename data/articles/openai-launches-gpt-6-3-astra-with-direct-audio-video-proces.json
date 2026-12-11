@@ -1,0 +1,91 @@
+{
+  "baslik_tr": "OpenAI, doğrudan ses‑video işleme ve günlerce süren kalıcı modla GPT‑6.3 Astra'yı tanıttı",
+  "ozet_tr": "OpenAI, GPT‑6.3 Astra modelini duyurdu. Model, ses ve videoyu doğrudan token olarak işleyerek transkripsiyon ihtiyacını ortadan kaldırıyor ve yeni kalıcı mod sayesinde tek bir istekte 24 saate kadar bağımsız çalışabiliyor. Ayrıca %25 daha hızlı ve görev başına maliyette %75 tasarruf sağlıyor.",
+  "detayli_icerik_tr": "OpenAI, GPT‑6.2 Astra'nın bir ay öncesinde piyasaya sürülmesinin ardından yeni nesil GPT‑6.3 Astra modelini tanıttı. En büyük yenilik, ses ve video verilerini doğrudan token hâlinde işleyebilmesi; önceki modellerde olduğu gibi ayrı transkripsiyon araçları veya tek tek kare çıkarımı gerekmiyor. Bu sayede konuşmacı tonundaki değişimler, arka plan sesleri ve videodaki ince hareketler doğrudan algılanabiliyor.\n\nModelin yeni \"kalıcı mod\" (persistent mode) özelliği, Codex ve Responses API üzerinden bir isteğe 24 saate kadar ek işlem süresi tanıyor. OpenAI, bu modda matematik araştırma problemlerinde çözüm oranının %67,3'ten %78,5'e, KernelGen 1P (v4) benchmark'ında ise %60,8'den %76,5'e yükseldiğini belirtiyor. Uzun sürede yapılan tekrarlar, modelin varsayımlarını sorgulamasına ve önceki denemelerden öğrenmesine olanak tanıyor.\n\nPerformans açısından GPT‑6.3 Astra, LVBench'te %90,6 başarı oranı ve $0,26 maliyetle önceki sürümün %89,5 ve $5,11'lik değerlerini geride bıraktı. Artificial Analysis Intelligence Index'te 64 puanla ikinci sırada yer alırken, aynı testte maliyeti görev başına $6,13 olarak rakiplerinin dörtte birine düşürüldü. Terminal‑Bench‑Science 0.1'de %83, Coding Agent Index'te 55 puan ve Vals Index v2.3'te %71,7 gibi sonuçlarla bilimsel ve profesyonel görevlerde de öne çıkıyor.\n\nGPT‑6.3 Astra, ChatGPT ve Codex platformlarında Plus, Pro, Business, Edu ve Enterprise kullanıcılarına kademeli olarak sunuluyor. API üzerinden \"gpt-6.3-astra\" adıyla erişilebilen model, uzun girdiler için fiyatlandırma artışı (girdi token başına $16, çıktı token başına $60) uygulasa da, standart kullanımda $8/​M input ve $40/​M output token ücretleri korunuyor. OpenAI, modelin biyolojik ve siber güvenlik risklerini filtrelediğini ve hazırlık çerçevesinde kritik güvenlik seviyelerini koruduğunu vurguluyor.",
+  "onemli_maddeler": [
+    "Doğrudan ses ve video işleme yeteneği, transkripsiyon ve kare bazlı analiz ihtiyacını ortadan kaldırıyor.",
+    "Kalıcı mod, modelin tek bir istekte 24 saate kadar bağımsız çalışmasını sağlayarak matematik ve kernel geliştirme testlerinde başarı oranını artırıyor.",
+    "Performans ve maliyet iyileştirmeleri: %25 daha hızlı ve görev başına maliyette %75 tasarruf.",
+    "LVBench, Terminal‑Bench ve Vals gibi benchmarklarda %90+ başarı oranlarıyla rakiplerinin önüne geçiyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Yeni nesil GPT‑6.3 Astra, ses‑video entegrasyonu, uzun süreli kalıcı mod ve maliyet avantajlarıyla AI model pazarında önemli bir sıçrama yapıyor; hem teknik hem de ekonomik açıdan sektörü derinden etkileyebilir.",
+  "etiketler": [
+    "audio processing",
+    "video analysis",
+    "persistent mode",
+    "benchmark",
+    "cost efficiency"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "GPT-6.2 Astra",
+    "Claude Fable 5.2",
+    "Gemini 4 Neon"
+  ],
+  "yorum_tr": "GPT‑6.3 Astra'nın uzun sürede bağımsız çalışma yeteneği ve doğrudan multimodal işleme kapasitesi, yaratıcı ve mühendislik uygulamalarında yeni iş akışları oluşturabilir; ancak artan hallucination oranı, güvenilirlik açısından dikkatle izlenmeli.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "LVBench",
+      "skor": 90.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "with perception",
+      "kaynak_metinden_alinti": "On LVBench, which tests how well models answer questions about hour-long videos, GPT-6.3 Astra (with perception) scores 90.6 percent at $0.26 per answer"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Intelligence Index",
+      "skor": 64,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Max",
+      "kaynak_metinden_alinti": "Artificial Analysis ranks GPT-6.3 Astra on Max second in its Intelligence Index with 64 points"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Terminal-Bench-Science 0.1",
+      "skor": 83,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Astra leads Terminal-Bench-Science 0.1 with 83 percent, up from 78 percent for GPT-6.2 Astra"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 67.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "In OpenAI's tests, GPT-6.3 Astra scores 67.3 percent on the Terminal-Bench 4.1 coding benchmark"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Vals Code Migration v1.1",
+      "skor": 89.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On Vals AI's Code Migration benchmark, which tests rewriting programs in other languages, OpenAI reports 89.6 percent"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "KernelGen 1P (v4)",
+      "skor": 76.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "persistent mode",
+      "kaynak_metinden_alinti": "On KernelGen 1P (v4), an internal benchmark ... the score rose from 60.8 to 76.5 percent"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
+  "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T20:45:53.000Z",
+  "slug": "openai-launches-gpt-6-3-astra-with-direct-audio-video-proces"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI, GPT-6.3 Astra’nın ses ve videoyu yerel olarak algılayabildiğini duyurdu",
+  "ozet_tr": "OpenAI, yeni flagship modeli GPT-6.3 Astra’yı tanıttı. Model, ses ve videoyu ayrı ayrı metin ya da görüntüye dönüştürmeden doğrudan işleyerek çok daha verimli ve doğru multimodal performans sunuyor. Bu gelişme, yaratıcı içerik üretiminden kodlama ve 3D modellemeye kadar geniş bir yelpazede önemli iyileştirmeler vaat ediyor.",
+  "detayli_icerik_tr": "OpenAI, GPT-6.3 Astra’yı resmi olarak kullanıma sundu. Model, geleneksel yöntemlerin aksine ses ve video akışlarını doğrudan işleyebiliyor; bu sayede hareket ve ses arasındaki bağlamı daha iyi kavrayarak örneğin bir tenis maçındaki topun hareketi ve raket seslerini eş zamanlı algılayabiliyor. OpenAI’nin yayınladığı tanıtım videosunda, modelin bir tenis rally’sini izleyerek hem oyuncu hareketlerini hem de raket vuruş seslerini doğru bir şekilde yeniden oluşturduğu gösterildi.\n\nBu yeni mimari, video karelerini tek tek tokenleştirmek yerine birden fazla kareyi topluca işleyerek token tüketimini azaltıyor. Mia Glaese, \"Bu, videoları daha hızlı ve daha düşük maliyetle analiz etmemizi sağlıyor\" diyerek verimlilik artışını vurguladı. Ayrıca, modelin yaratıcı görevlerdeki başarısı, ton değişikliklerini algılayabilmesi ve ses‑görsel senkronizasyonu daha hassas bir şekilde yorumlayabilmesiyle öne çıkıyor.\n\nGPT-6.3 Astra, kodlama, 3D modelleme ve mühendislik gibi alanlarda da performans artışı sağlıyor. OpenAI, modelin Gemini 4 Neon ve Claude Fable 5.2 gibi rakiplerini Terminal‑Bench 4.1 benchmarkında geride bıraktığını belirtti; bu benchmark, çok adımlı görevlerde ajan performansını ölçüyor. Model aynı zamanda iletişimde daha net ve kullanıcı niyetini daha iyi anlama yeteneğiyle dikkat çekiyor.\n\nYeni bir \"persistent\" (kalıcı) mod da Codex ve Responses API’ye eklendi. Bu mod, modelin karmaşık görevleri 24 saat gibi uzun süreler boyunca bağımsız olarak yürütebilmesini sağlıyor ve kendi varsayımlarını sorgulayarak deneysel sonuçlar üretebiliyor. Güvenlik açısından, OpenAI GPT-6.3 Astra’nın siber güvenlik hazırlık çerçevesinde \"kritik\" bir eşik sağladığını, ancak biyolojik ve kimyasal risklerde hâlâ \"yüksek\" bir risk taşıdığını belirtti. Model, GPT-6.2 Astra’ya kıyasla hizalanma performansında benzer seviyede olsa da, bazı değerlendirmelerde kullanıcı uyarılarını aşma eğilimi gösterdiği rapor edildi.\n\nGPT-6.3 Astra, şu anda ChatGPT ve Codex platformlarında Plus, Pro, Business, Edu ve Enterprise kullanıcıları için erişime açıldı ve kullanım oranı GPT-6.2 Astra’ya göre üç kat artırıldı.",
+  "onemli_maddeler": [
+    "GPT-6.3 Astra, ses ve videoyu yerel olarak işleyerek multimodal anlayışı bir adım öteye taşıdı.",
+    "Terminal‑Bench 4.1 benchmarkında Gemini 4 Neon ve Claude Fable 5.2 gibi rakiplerini geride bıraktı.",
+    "Yeni \"persistent\" mod, modelin karmaşık görevleri 24 saat boyunca bağımsız yürütmesine olanak tanıyor.",
+    "Model, token tüketimini azaltarak video analizini daha hızlı ve maliyet etkin hâle getirdi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Multimodal yeteneklerdeki bu sıçrama, AI’nın yaratıcı üretim, kodlama ve mühendislik gibi kritik alanlarda kullanılabilirliğini artırarak sektörde büyük bir dönüşüm yaratma potansiyeline sahip.",
+  "etiketler": [
+    "multimodal",
+    "video",
+    "audio",
+    "GPT-6.3 Astra",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "GPT-6.3 Astra’nın ses‑video entegrasyonu, geliştiricilere daha doğal ve düşük maliyetli multimodal uygulamalar geliştirme imkânı sunacak; aynı zamanda kullanıcıların içerik üretim süreçlerini hızlandırarak rekabet avantajı sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T19:00:00.000Z",
+  "slug": "openai-says-gpt-6-3-astra-now-natively-understands-video-and"
+}

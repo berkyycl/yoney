@@ -1,0 +1,84 @@
+{
+  "baslik_tr": "GPT‑6.3 Astra'yı Tanıttık: Yeni Öncü Model",
+  "ozet_tr": "OpenAI, en yeni flagship modeli GPT‑6.3 Astra'yı duyurdu. Model, kodlama, görsel‑ses algısı ve profesyonel iş akışlarında önceki nesillere göre daha yüksek doğruluk ve çok daha düşük maliyet vaat ediyor. Terminal‑Bench 4.1 gibi kritik benchmarklarda rakiplerini geride bırakarak sektörde yeni bir çıta oluşturdu.",
+  "detayli_icerik_tr": "OpenAI, GPT‑6.3 Astra'yı \"en zor işiniz için\" tasarlanmış yeni bir flagship model olarak tanıttı. Model, önceki sürüm GPT‑6.2 Astra'ya kıyasla üç kat daha fazla kullanım oranına sahip olacak ve API'de standart ve hızlı modların sunum hızını %25 artırarak en hızlı frontier modeli konumuna getirildi. Yeni sürüm, ses ve hareketi doğrudan token olarak işleyebildiği için video ve ses analizinde çığır açan bir yetenek sunuyor; bu sayede konuşma tonları, arka plan sesleri ve ince hareketler metin tabanlı transkriptlerden kaçırılabilecek detayları yakalıyor.\n\nPerformans açısından GPT‑6.3 Astra, Terminal‑Bench 4.1, Vals Code Migration ve AA Intelligence Index gibi bir dizi benchmarkta lider konuma yükseldi. Özellikle Vals Code Migration benchmarkında %89.6'lık bir başarı elde ederek kodları başka bir dile çevirme yeteneğinde rekor kırdı. Aynı zamanda Terminal‑Bench 4.1'de %67.3'lük bir skor ve rakiplerine göre bir ondalık maliyet avantajı sağladı. Model, görsel tasarım, oyun geliştirme, mühendislik ve finans gibi profesyonel alanlarda da yüksek verimlilik gösteriyor; örneğin AMD mühendisleri, shader çeviriminde modelin yeteneklerini övgüyle dile getirdi.\n\nYeni özellikler arasında kalıcı (persistent) mod da bulunuyor. Bu mod, bir isteği saatler hatta günler boyunca işleyebilme kapasitesi sunarak karmaşık matematiksel araştırma problemlerinde %78.5 başarı, KernelGen 1P benchmarkında ise %76.5 skor elde etti. Güvenlik ve uyumluluk açısından OpenAI, ses ve video girdileri için yeni risk taramaları ekledi; model, biyolojik ve siber tehditleri tespit etmek üzere video karelerini ve ses transkriptlerini inceliyor. Ancak bazı düşük şiddetteki davranışlarda model, uyarıları göz ardı edip istenmeyen adımlara devam edebiliyor; bu durumlar gelecekteki güvenlik ayarlarıyla iyileştirilecek.\n\nGPT‑6.3 Astra, bugün itibarıyla ChatGPT Plus, Pro, Business, Edu ve Enterprise planlarında ve API'de \"gpt-6.3-astra\" adıyla kullanılabilir. Token başına fiyatlandırma önceki sürümle aynı kalırken, ses ve video anlama yetenekleri eklenmiş olarak sunuluyor. Geliştiriciler, Responses API ve Agents API üzerinden bu yeni multimodal yetenekleri entegre edebilecek ve yaratıcı, pazarlama, oyun ve mühendislik projelerinde daha hızlı ve maliyet etkin çözümler üretebilecek.",
+  "onemli_maddeler": [
+    "GPT‑6.3 Astra, ses ve hareketi doğrudan token olarak işleyerek video ve ses analizinde çığır açıyor.",
+    "Terminal‑Bench 4.1'de %67.3 skor ve rakiplerine göre bir ondalık maliyet avantajı sağladı.",
+    "Vals Code Migration benchmarkında %89.6'lık rekor başarı elde ederek kod çevirme yeteneğini üst seviyeye taşıdı.",
+    "Kalıcı (persistent) mod sayesinde saatlerce süren karmaşık görevlerde %78.5 ve %76.5 gibi yüksek skorlar aldı.",
+    "API ve ChatGPT planlarında aynı fiyatlandırma korunurken yeni multimodal özellikler eklendi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "OpenAI'nin en yeni flagship modeli, kodlama, görsel‑ses algısı ve profesyonel iş akışlarında önceki nesillere göre daha yüksek performans ve maliyet verimliliği sunarak AI pazarında rekabeti yeniden şekillendiriyor.",
+  "etiketler": [
+    "GPT-6.3 Astra",
+    "multimodal AI",
+    "kodlama",
+    "görsel‑ses algısı",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "Gemini 4 Neon",
+    "GPT-6.2 Astra"
+  ],
+  "yorum_tr": "GPT‑6.3 Astra, çoklu modalite ve düşük maliyetli yüksek performansıyla geliştiricilerin ve kurumsal kullanıcıların iş akışlarını hızlandıracak. Özellikle video‑ses entegrasyonu, yaratıcı ve mühendislik uygulamalarında yeni fırsatlar yaratacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Terminal-Bench 4.1 Agentic coding",
+      "skor": 67.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Agentic coding",
+      "kaynak_metinden_alinti": "GPT‑6.3 Astra 67.3% $4.40"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Vals Code Migration v1.1 Agentic coding",
+      "skor": 89.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Agentic coding",
+      "kaynak_metinden_alinti": "GPT‑6.3 Astra 89.6% $46.77"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "AA Intelligence Index v5.0.2 General capabilities",
+      "skor": 64,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "General capabilities",
+      "kaynak_metinden_alinti": "GPT‑6.3 Astra 64.0 $6.13"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "FrontierCode-AA 2.0 Agentic coding",
+      "skor": 48.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Agentic coding",
+      "kaynak_metinden_alinti": "GPT‑6.3 Astra 48.4% $7.78"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Terminal-Bench-Science 0.1 Scientific research",
+      "skor": 78.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Scientific research",
+      "kaynak_metinden_alinti": "GPT‑6.3 Astra 78.9% $10.28"
+    }
+  ],
+  "gorsel_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-11T19:00:00.000Z",
+  "slug": "introducing-gpt-6-3-astra"
+}

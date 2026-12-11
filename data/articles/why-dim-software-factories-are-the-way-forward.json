@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Neden 'Dim' Yazılım Fabrikaları Geleceğin Yolu",
+  "ozet_tr": "Yapay zeka destekli kod üretimi devasa bir hız kazansa da, güvenli ve sorumlu bir şekilde dağıtım yapabilmek hâlâ büyük bir sorun. MIT Technology Review'in yeni analizinde, yüksek hacimli AI ajanlarıyla çalışan yazılım fabrikalarının iki uç noktası – insan denetimiyle yavaşlayan 'light' fabrikalar ve denetimsiz 'dark' fabrikalar – arasındaki dengeyi sağlayacak bir ara model öneriliyor: 'dim' fabrikalar.",
+  "detayli_icerik_tr": "Geçmişte otomotiv sektöründe kaliteyi üretim sürecinin sonuna bırakmak yerine, Toyota gibi firmalar hatasız üretimi hedefleyerek verimliliği artırmıştı. Benzer bir dönüşümün yazılım dünyasında da gerektiği vurgulanıyor; National Bureau of Economic Research'in bir çalışması, geliştiricilerin AI ajanlarını kullandıktan sonra satır sayısının %2.450 artarken, sürüm sayısının sadece %30 yükseldiğini gösteriyor. Bu durum, kod üretiminin artmasına rağmen, güvenli bir şekilde dağıtım yapmanın zorlaştığını ortaya koyuyor.\n\nGeleneksel \"insan döngüsü\" yaklaşımı, her satırı inceleyen bir denetçi gerektiriyor; ancak AI ajanları yüz kat daha fazla kod ürettiğinde bu denetim imkânsız hale geliyor. Wharton araştırması, katılımcıların AI'nın doğru önerilerini %93, yanlış önerilerini ise %80 oranında takip ettiğini gösteriyor; bu da insan denetiminin artık yeterli bir güvenlik ağı olmadığını işaret ediyor. Makale, bu sorunu çözmek için iki uç model arasında bir orta yol öneriyor: \"dim\" fabrikalar.\n\n\"Dim\" fabrikalarda, insan müdahalesi sadece kritik aşamalara sınırlanıyor. İlk aşamada, yazılımın ne yapması gerektiği ve ajanların hangi alanlarda değişiklik yapabileceği net bir şekilde tanımlanıyor. Ardından, deterministik kurallara dayalı kontroller devreye giriyor; bu kontroller aynı girdide her zaman aynı sonucu veriyor ve ajanların kendi testlerini manipüle etmesini önlüyor. Bir kontrol başarısız olduğunda üretim hattı durduruluyor ve denetleyiciye, neyin kontrol edildiği, neyin başarısız olduğu ve ajan tarafından ne denendiği hakkında ayrıntılı bir denetim izi sunuluyor.\n\nBu yaklaşım, özellikle regüle edilen sektörlerde ve yüksek riskli projelerde, hataların birikmesini önleyerek güvenli bir dağıtım süreci sağlıyor. Yazar, \"dim\" fabrikaların ne kadar karanlık olacağına, projenin risk seviyesine göre karar verilebileceğini ve gerektiğinde daha fazla kontrol noktası eklenebileceğini belirtiyor. Sonuç olarak, AI destekli kod üretiminin hızıyla, kalite ve sorumluluk odaklı bir denetim mekanizmasının birleştirilmesi, geleceğin yazılım geliştirme paradigmalarını şekillendirecek.",
+  "onemli_maddeler": [
+    "AI ajanlarıyla üretilen kod miktarı artarken, insan denetimi yetersiz kalıyor.",
+    "\"Dim\" fabrikalar, kritik aşamalarda insan müdahalesi ve deterministik kontrollerle hataları önceden durduruyor.",
+    "Denetim izleri, denetleyicilere ve düzenleyicilere şeffaf bir rapor sunarak sorumluluğu artırıyor."
+  ],
+  "kategori": "diger",
+  "onem": 3,
+  "onem_gerekce": "Yapay zeka destekli kod üretiminin yaygınlaşmasıyla ortaya çıkan kalite ve güvenlik sorunlarına pratik bir çözüm önerisi sunması, sektördeki tartışmalara yeni bir bakış açısı katıyor ancak doğrudan bir teknoloji çıkışı ya da araştırma raporu olmadığı için orta seviyede önem taşıyor.",
+  "etiketler": [
+    "yapay zeka",
+    "kod üretimi",
+    "yazılım geliştirme",
+    "otomasyon",
+    "güvenlik"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Bu yaklaşım, AI ajanlarıyla ölçeklenebilir kod üretimini, insan denetiminin kritik noktalarla sınırlanması sayesinde daha güvenli bir hâle getiriyor. Geliştiriciler ve yöneticiler, hataların birikmesini önleyerek regülasyon uyumluluğunu ve ürün kalitesini artırabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "source": "MIT Technology Review AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T18:23:07.000Z",
+  "slug": "why-dim-software-factories-are-the-way-forward"
+}

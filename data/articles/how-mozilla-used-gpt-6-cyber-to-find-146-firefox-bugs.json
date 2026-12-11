@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Mozilla, GPT-6 Cyber ile 146 Firefox güvenlik hatası buldu",
+  "ozet_tr": "Mozilla, OpenAI'nin GPT-6 Cyber modelini kullanan yeni bir agentik iş akışı sayesinde üç hafta içinde 146 güvenlik hatası tespit etti; bunların 17'si yüksek şiddette. Bu bulgular, 2025 yılına kıyasla hataların keşfi ve düzeltilmesinde yaklaşık sekiz kat artış sağladı.",
+  "detayli_icerik_tr": "Mozilla, uzun yıllardır tarayıcı güvenliğini güçlendirmeye odaklanırken, GPT-6 Cyber tabanlı bir iş akışı geliştirerek Firefox kod tabanını taradı ve üç hafta içinde 146 güvenlik hatası ortaya çıkardı. Bu hatalardan 17'si yüksek şiddette olarak sınıflandırıldı ve her bir bulgu, Mozilla'nın mevcut fuzzing araçlarıyla doğrulandı. Doğrulanan bulgular, mühendislik inceleme sürecine alındı; burada bir mühendis kanıtları değerlendirip nihai yama üzerinde çalışıyor, ardından başka bir mühendis kod kalitesi ve regresyon testlerini kontrol ederek yamayı ana kod tabanına entegre ediyor.\n\nİş akışı, Codex SDK'sına ince bir Python sarmalayıcı ekleyerek mevcut güvenlik araştırma araçlarıyla bütünleştirildi. Sistem, seçilen kod parçalarını tarar, commit geçmişini inceler ve bilinen hatalarla ilişkili desenleri arar. Mozilla'nın teknik dokümantasyonu ve tehdit modeli, hedef seçimini yönlendirirken, bellek güvenliği ve web içeriği maruziyeti gibi dosya‑seviyesi risk faktörleri de göz önünde bulunduruluyor. Her hedef, Firefox kaynak koduna ve fuzzing araçlarına erişimi olan ayrı bir sanal makinede çalışan bir ajan tarafından işleniyor; ajan potansiyel zafiyet teorileri geliştiriyor ve bunları test ediyor.\n\nBulgu, deterministik bir kontrol aşamasından geçiyor; örneğin, bir test vakası Firefox'u çökertmeli. İkinci bir ajan, bulgunun geçerliliğini, kod değişikliğiyle çöküşün gerçekten ortaya çıkıp çıkmadığını ve Mozilla'nın tehdit modeline göre şiddetini değerlendiriyor. Bu iki aşama sayesinde yanlış pozitif oranı çok düşük tutuluyor. Ayrıca, sistem otomatik olarak bir öneri yama ve test vakası üretiyor; bu, mühendislerin sorumluluğunu korurken düzeltmeleri hızlandırıyor.\n\nMozilla, elde edilen geri bildirimleri iş akışını iyileştirmek için kullanıyor; Bugzilla, Slack ve kod inceleme yorumlarından gelen veriler, üretilen yamalardaki tekrarlayan sorunları tespit etmeye yardımcı oluyor. Sonuç olarak, 2025 yılına göre hataların keşfi ve düzeltilmesi yaklaşık sekiz kat artmış durumda. Bu başarı, OpenAI'nin siber modellerinin Pwn2Own 2026 yarışmasından önceki güvenlik güncellemelerinde de etkili olduğunu gösteriyor; bazı saldırı senaryoları bu yamalar sayesinde engellendi ve yarışmada Firefox başarılı bir şekilde savunuldu.",
+  "onemli_maddeler": [
+    "Mozilla, GPT-6 Cyber ile üç hafta içinde 146 güvenlik hatası buldu, bunların 17'si yüksek şiddette.",
+    "2025 yılına kıyasla hataların keşfi ve düzeltilmesi yaklaşık 8 kat artış gösterdi.",
+    "İki aşamalı ajan kontrol mekanizması sayesinde yanlış pozitif oranı çok düşük tutuldu."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 5,
+  "onem_gerekce": "GPT-6 Cyber'un gerçek dünya güvenlik programına entegrasyonu, büyük ölçekli yazılım güvenliği testlerinde yapay zekânın etkinliğini kanıtlayarak sektördeki güvenlik süreçlerini kökten değiştirme potansiyeline sahip.",
+  "etiketler": [
+    "Mozilla",
+    "GPT-6 Cyber",
+    "Firefox",
+    "Güvenlik",
+    "Yapay Zeka"
+  ],
+  "anilan_modeller": [
+    "GPT-6 Cyber"
+  ],
+  "yorum_tr": "Bu gelişme, güvenlik ekiplerinin yapay zekâ destekli otomasyonla daha hızlı ve doğru zafiyet tespiti yapabileceğini gösteriyor; geliştiriciler hataları erken aşamada yakalayarak kullanıcıları koruma maliyetini azaltabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-11T00:00:00.000Z",
+  "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "SpaceXSI, Grok Bot için Projeler ve Toplantı Hesapları Özelliğini Test Aşamasına Getirdi",
+  "ozet_tr": "SpaceXSI, Grok Bot masaüstü uygulamasında macOS için yeni \"Projects\" bölümü ve Google Meet hesaplarını tanıyan bir ayar üzerinde testler yürütüyor. Bu özellikler hâlâ deneme aşamasında olup henüz kullanıcılara sunulmadı, ancak 1.9.0 sürümüne yaklaştıkça erişime açılması bekleniyor.",
+  "detayli_icerik_tr": "SpaceXSI, Grok Bot'un yeni bir sürümü olan 1.9.0 için iki önemli işlevi test ediyor. İlk olarak, uygulamanın kenar çubuğunda ayrı bir \"Projects\" bölümü oluşturuluyor. Kullanıcılar \"New project\" butonuyla yeni bir proje ekleyebiliyor ve proje, klasör simgesiyle listeleniyor. Şu anki deneme sürümü, projelerin nasıl oluşturulup listelendiğini gösteriyor; içeriğin nasıl yönetileceği henüz aktif değil.\n\nİkinci yenilik, ayarlar menüsüne eklenen \"Meeting accounts\" sekmesi. Video kamera simgesiyle gösterilen bu sekme, Google Meet, Zoom ve Microsoft Teams gibi platformlarda botun bir hesabı tanımasını sağlıyor. Kullanıcı, ilgili alana bir Google Meet hesabı ekleyebiliyor ve bot, toplantı sırasında bu hesabı kullanan kişinin kim olduğunu anlayarak \"Bot knows it's you when one of these accounts is in a meeting\" mesajını veriyor. Bu özellik, botun toplantı içi sorulara yanıt vermesini ve toplantı sonunda özet ve aksiyon maddeleri sunmasını destekliyor.\n\nSpaceXSI belgelerine göre, Grok Bot zaten Google Meet, Zoom ve Microsoft Teams çağrılarına katılabiliyor, toplantı sohbetinde soruları yanıtlayabiliyor ve farklı plan (Team, Enterprise, Ultra, Super) kapsamında özet raporları oluşturabiliyor. Yeni \"Meeting accounts\" sekmesi, botun toplantıdaki sahibini doğrudan tanıyarak daha kişiselleştirilmiş bir deneyim sunmayı hedefliyor.\n\nProjeler özelliği ise botların iş akışlarını, müşterileri ve iş birimlerini daha düzenli bir şekilde gruplayabilmesi için tasarlandı. Resmi changelog'da henüz yer almayan bu özellik, paylaşılan projeler, not sayfası ve kütüphane gibi işlevlerle birlikte gelecekte kalıcı bir organizasyon aracı haline gelmesi planlanıyor. SpaceXSI, bu iki yeniliğin kesin çıkış tarihini açıklamasa da, 1.9.0 sürümünün yakın gelecekte yayınlanması bekleniyor.",
+  "onemli_maddeler": [
+    "Grok Bot masaüstü uygulamasına \"Projects\" bölümü eklendi; projeler kenar çubuğunda listeleniyor.",
+    "Ayarlar menüsüne \"Meeting accounts\" sekmesi getirildi; botun Google Meet hesabını tanıması sağlanıyor.",
+    "Yeni özellikler hâlâ test aşamasında ve Grok Bot 1.9.0 sürümüne dahil edilmesi planlanıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 3,
+  "onem_gerekce": "Yeni proje yönetimi ve toplantı hesabı tanıma özellikleri, Grok Bot'un kurumsal iş akışları ve toplantı entegrasyonlarını güçlendirecek, ancak henüz kullanıma sunulmadığı için etkisi sınırlı kalıyor.",
+  "etiketler": [
+    "Grok Bot",
+    "SpaceXSI",
+    "AI Asistan",
+    "Google Meet",
+    "Projeler"
+  ],
+  "anilan_modeller": [
+    "Grok Bot 1.9.0",
+    "Grok Bot 1.0"
+  ],
+  "yorum_tr": "Bu güncellemeler, Grok Bot'un ekip içi iş birliğini ve toplantı içi otomasyonu artırarak geliştiriciler ve son kullanıcılar için daha akıcı bir deneyim vaat ediyor. Ancak test aşamasında olduğu için gerçek faydaları, resmi sürümle birlikte netleşecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Screenshot-2026-12-11-at-14.23.09-1.png",
+  "url": "https://www.testingcatalog.com/spacexsi-testing-collaborative-projects-for-grok-bot/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T14:47:18.000Z",
+  "slug": "spacexsi-testing-collaborative-projects-for-grok-bot"
+}
