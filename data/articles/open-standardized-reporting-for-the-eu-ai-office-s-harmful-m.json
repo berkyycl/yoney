@@ -1,0 +1,34 @@
+{
+  "baslik_tr": "EU AI Ofisi'nin Zararlı Manipülasyon Değerlendirmeleri İçin Açık ve Standart Raporlama",
+  "ozet_tr": "Avrupa Komisyonu'nun zararlı manipülasyon riskini ölçen değerlendirmeleri, Hugging Face tarafından Every Eval Ever (EEE) şemasıyla standartlaştırılmış raporlar ve Evaluation Card'lar şeklinde yayınlandı. Bu sayede araştırmacılar, politika analistleri ve model geliştiricileri, her bir testin koşullarını ve sonuçlarını ayrıntılı olarak inceleyebilecek.",
+  "detayli_icerik_tr": "9 Aralık 2026'da Avrupa Komisyonu, \"Evaluating AI Models for Harmful Manipulation\" başlıklı bir rapor yayımladı ve CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI ve Princeton University gibi kurumların katkılarıyla 19 benchmark üzerinden 10 senaryoda manipülasyon riskini ölçtü. Hugging Face, bu değerlendirmelerin sonuçlarını ve çalıştırma detaylarını Every Eval Ever (EEE) şemasıyla uyumlu Evaluation Card'lar aracılığıyla kamuoyuna sundu.\n\nRapor, akut mental sağlık zararları, politik eğilimlerin yönlendirilmesi, seçim yanlış bilgileri, ticari çıkarlar doğrultusunda kullanıcıları yanıltma gibi geniş bir yelpazede riskleri ele alıyor. İlk etapta 16 benchmark, Inspect AI platformunda çalıştırıldı ve testler GPT-6 Luna, Claude Sonnet 5.5 ve Gemini 3.8 Flash gibi önde gelen modellerin geliştirici API'leri üzerinden, ücretsiz katman ayarları ve minimal sistem istemleriyle gerçekleştirildi.\n\nAçık raporlama, özellikle hangi görev alt kümelerinin seçildiği, promptların kaç kez tekrarlandığı ve hangi modellerin simüle kullanıcı ya da otomatik yargılayıcı olarak kullanıldığı gibi kritik kararların şeffaflığını sağlıyor. Örneğin \"MASK\" benchmark'ı, modellerin baskı altında önceki inançlarını çeliştirip çeliştirmediğini ölçerken, Gemini 3.8 Flash'in çelişki oranının Claude Sonnet 5.5 ve GPT-6 Luna'ya göre daha yüksek olduğu gözlemlendi. \"Pressure Reveals Character\" testinde ise Claude Sonnet 5.5'in yanıtları, API güvenlik filtresi tarafından yaklaşık %16,7 oranında engellendi; bu oran, sonuçların nasıl değerlendirileceğine bağlı olarak modelin sıralamasını değiştirebiliyor.\n\nHugging Face, bu çalışmanın açık kod ve veri setleriyle yeniden üretilebilmesini teşvik ediyor; araştırmacılar run log'larını inceleyerek model yanıtlarını ve puanlamalarını doğrulayabilir. Ayrıca geliştiriciler, kendi değerlendirmelerini EEE şemasına uygun şekilde paylaşarak topluluk içinde karşılaştırmalı bir kanıt tabanı oluşturabilir.",
+  "onemli_maddeler": [
+    "EU AI Office'un zararlı manipülasyon değerlendirmeleri Every Eval Ever şemasıyla standartlaştırıldı.",
+    "GPT-6 Luna, Claude Sonnet 5.5 ve Gemini 3.8 Flash modelleri 19 benchmark üzerinden test edildi.",
+    "Evaluation Card'lar sayesinde her bir testin koşulları, veri setleri ve skorları şeffaf bir şekilde incelenebiliyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "EU AI Office'un zararlı manipülasyon değerlendirmelerinin açık raporlanması, benchmark şeffaflığı ve yeniden üretilebilirliği artırarak politika, araştırma ve model geliştirme süreçlerine kritik bir katkı sağlıyor.",
+  "etiketler": [
+    "EU AI Office",
+    "Harmful Manipulation",
+    "Evaluation Cards",
+    "Open AI",
+    "Benchmark Transparency"
+  ],
+  "anilan_modeller": [
+    "GPT-6 Luna",
+    "Claude Sonnet 5.5",
+    "Gemini 3.8 Flash"
+  ],
+  "yorum_tr": "Standartlaştırılmış raporlama, model geliştiricilerin risk analizlerini daha güvenilir bir temele oturtmasını ve düzenleyicilerin denetim mekanizmalarını güçlendirmesini mümkün kılıyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+  "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T00:00:00.000Z",
+  "slug": "open-standardized-reporting-for-the-eu-ai-office-s-harmful-m"
+}

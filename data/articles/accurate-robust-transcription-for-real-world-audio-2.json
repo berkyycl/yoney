@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "Google Gemini Transcribe Live 1 ve Gemini Transcribe 1 ile Gerçek Dünya Seslerinde Doğru ve Dayanıklı Transkripsiyon",
+  "ozet_tr": "Google, gerçek zamanlı akış ve uzun vadeli ses dosyaları için yüksek doğruluk vaat eden iki yeni ses‑to‑metin modeli Gemini Transcribe Live 1 ve Gemini Transcribe 1'i duyurdu. Modeller, 88‑93 dilde çalışıyor, gürültülü telefon görüşmelerinde bile düşük hata oranları sunuyor ve 1.000'e kadar özelleştirilebilir terimle özel terminolojiyi doğru yakalıyor. Geliştiriciler ve işletmeler bu modelleri Google AI Studio ve Gemini API üzerinden hemen kullanmaya başlayabilir.",
+  "detayli_icerik_tr": "Google, Gemini ailesine yeni ses modelleri ekleyerek ses‑to‑metin teknolojisinde önemli bir adım attı. Gemini Transcribe Live 1, 8 kHz telefon sesleri ve gürültülü ortamlar dahil olmak üzere gerçek zamanlı akışta 88 dili destekleyerek sesli asistanlar ve çağrı merkezleri için anlık, yüksek doğruluklu transkripsiyon sağlıyor. Gemini Transcribe 1 ise önceden kaydedilmiş, 8 saate kadar uzayan ses dosyalarını işleyebiliyor; kelime‑seviyesinde zaman damgaları ve 15 dakikaya kadar 8 konuşmacıyı ayırma yeteneği sunuyor.\n\nHer iki model de özelleştirilebilir kelime dağarcığı özelliğiyle bir istekte en fazla 1.000 özel terim eklenebilmesine imkan tanıyor. Bu sayede tıp, finans ya da hukuk gibi alanlarda karmaşık terimler ve kodlar doğru bir şekilde metne dönüştürülüyor. Ayrıca modeller, konuşulan dilin otomatik tespiti sayesinde çok‑dilli uygulamalarda manuel dil seçimine gerek kalmadan akıcı bir deneyim sunuyor.\n\nPerformans açısından Gemini Transcribe Live 1, Voice Arena benchmark'inde akış (streaming) WER ve varlık (entity) doğruluğu açısından birincilik elde ederken, Artificial Analysis benchmark'inde %2.6'lık bir streaming WER ile üçüncü sırada yer alıyor. Gemini Transcribe 1 ise aynı benchmark'te %2.2'lik bir non‑streaming WER elde ederek önceki nesil Gemini 3.5 Transcribe modellerine göre belirgin bir iyileşme gösteriyor. FLEURS testinde ise iki model de 25 büyük dilde düşük WER/CER oranları sunuyor; 19 dilde %5'in altında hata oranı kaydedildi.\n\nBu modeller, Google AI Studio, Gemini API ve Gemini for Business konsolu üzerinden erişilebilir hâle getirildi. Gerçek zamanlı ses platformları Pipecat, Agora, LiveKit ve Stream gibi hizmetler entegrasyonlarını başlatmış durumda. Son kullanıcılar ise Gemini uygulaması ve YouTube üzerinden otomatik altyazı ve sesli asistan özelliklerinden faydalanabilecek.",
+  "onemli_maddeler": [
+    "Gemini Transcribe Live 1, gerçek zamanlı akışta 88 dili destekleyerek gürültülü telefon görüşmelerinde %2.6 WER ile birincilik elde ediyor.",
+    "Gemini Transcribe 1, 8 saate kadar uzun ses dosyalarını kelime‑seviyesinde zaman damgaları ve 8 konuşmacıya kadar ayırma yeteneğiyle işliyor.",
+    "Her iki model de 1.000'e kadar özelleştirilebilir terimle özel terminolojiyi doğru tanıyabiliyor, çok‑dilli uygulamalarda otomatik dil tespiti sağlıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın yeni ses‑to‑metin modelleri, gerçek zamanlı ve uzun vadeli ses işleme performansında kayda değer iyileşme sunarak hem geliştiricileri hem de işletmeleri etkiliyor; çoklu dil desteği, gürültülü ortamda doğruluk ve özelleştirilebilir kelime dağarcığı gibi özellikler sektördeki rekabeti yeniden şekillendirecek.",
+  "etiketler": [
+    "ses‑to‑metin",
+    "Gemini",
+    "AI",
+    "Google",
+    "çoklu‑dil"
+  ],
+  "anilan_modeller": [
+    "Gemini Transcribe Live 1",
+    "Gemini Transcribe 1"
+  ],
+  "yorum_tr": "Bu modeller, özellikle çağrı merkezleri ve çok‑dilli içerik üreticileri için transkripsiyon kalitesini artırarak işlem maliyetlerini düşürürken, özelleştirilebilir kelime dağarcığı sayesinde sektörel doğruluk gereksinimlerini karşılamada yeni bir standart oluşturacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Transcribe Live 1",
+      "benchmark": "Artificial Analysis (streaming)",
+      "skor": 2.6,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "streaming",
+      "kaynak_metinden_alinti": "On Artificial Analysis, Gemini Transcribe Live 1 reaches a 2.6% streaming WER (#3 overall)"
+    },
+    {
+      "model": "Gemini Transcribe 1",
+      "benchmark": "Artificial Analysis (non-streaming)",
+      "skor": 2.2,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "non-streaming",
+      "kaynak_metinden_alinti": "Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%"
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T17:00:00.000Z",
+  "slug": "accurate-robust-transcription-for-real-world-audio-2"
+}

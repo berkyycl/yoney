@@ -1,0 +1,75 @@
+{
+  "baslik_tr": "Google, Gemini Transcribe 1 ve Gemini Transcribe Live 1'i daha düşük fiyat ve hata oranlarıyla piyasaya sürdü",
+  "ozet_tr": "Google, yeni nesil ses tanıma modelleri Gemini Transcribe 1 ve Gemini Transcribe Live 1'i duyurdu. Modeler, önceki sürümlere göre %16‑29 daha düşük kelime hata oranı, 0,33‑0,40 saniye daha hızlı sonuç ve %30‑36 daha uygun fiyat sunuyor.",
+  "detayli_icerik_tr": "Google, ses tanıma portföyüne iki yeni model ekleyerek Gemini 3.5 Transcribe ve Gemini 3.5 Transcribe Live'ın yerini Gemini Transcribe 1 ve Gemini Transcribe Live 1'e bıraktı. Yeni isimlendirme şeması, geliştiricilere ve işletmelere daha net bir ürün sınıflandırması sağlarken, her iki model de hız, doğruluk ve maliyet açısından önemli iyileştirmeler vaat ediyor.\n\nGemini Transcribe Live 1, Artificial Analysis'ın streaming sıralamasında üçüncü sıraya yükseldi. Modelin son transkript için kelime hata oranı (WER) %4,00'dan %2,58'e düştü ve konuşmacı durduktan 0,33 saniye sonra sonuç veriyor; bu da önceki %0,40'lık gecikmenin altında. Aynı zamanda dakikada 1.000 dakikalık kullanım ücreti $6,40 olarak belirlenmiş; bu da önceki sürümden %29 daha ucuz.\n\nGemini Transcribe 1 ise non‑streaming indeksinde dokuzuncu sırada yer alıyor ve WER'ı %2,18'e indirerek %16'lık bir iyileşme sağladı. Model, ses dosyalarını gerçek zamanının 145 katı hızında işleyebiliyor ve 1.000 dakikalık kullanım başına $3,20 ücretle, önceki sürümden %36 daha ekonomik. Ayrıca aynı anda sekiz konuşmacıyı ayırt edebilme yeteneği, çoklu katılımcılı toplantı ve podcast transkripsiyonları için büyük avantaj sunuyor.\n\nHer iki model de şu anda Gemini API, Google AI Studio ve Gemini for Business konsolu üzerinden geliştiricilere ve işletmelere sunuluyor. Tüketiciler ise Gemini uygulaması içinde ve YouTube'un otomatik altyazı sisteminde, hatta Chrome ve Google Antigravity gibi ürünlerde bu modellerin gücünden faydalanabilecek. Bu geniş entegrasyon, Google'ın ses tanıma teknolojisini hem kurumsal hem de bireysel kullanım senaryolarına daha derinlemesine yerleştirme stratejisinin bir parçası olarak görülüyor.",
+  "onemli_maddeler": [
+    "Gemini Transcribe Live 1, WER'ı %2.58'e düşürerek streaming sıralamasında 3. sıraya yükseldi.",
+    "Gemini Transcribe 1, gerçek zamanının 145 katı hızında çalışıyor ve WER'ı %2.18'e indirdi.",
+    "Her iki model de önceki sürümlerine göre %29‑36 daha düşük maliyetle sunuluyor.",
+    "Modeler, aynı anda sekiz konuşmacıyı ayırt edebilme yeteneğiyle çoklu konuşmacı senaryolarına uygun."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın ses tanıma pazarındaki liderliğini pekiştiren, hem performans hem de maliyet açısından kayda değer iyileştirmeler içeren yeni modellerin lansmanı sektörde geniş etkiler yaratacak.",
+  "etiketler": [
+    "speech recognition",
+    "Gemini",
+    "Google AI",
+    "transcription",
+    "AI pricing"
+  ],
+  "anilan_modeller": [
+    "Gemini Transcribe 1",
+    "Gemini Transcribe Live 1",
+    "Gemini 3.5 Transcribe",
+    "Gemini 3.5 Transcribe Live",
+    "MAI-Transcribe-2",
+    "Grok Voice Transcribe 2.0"
+  ],
+  "yorum_tr": "Bu güncelleme, düşük maliyetli ve yüksek doğruluklu ses‑metin dönüşümüne ihtiyaç duyan geliştiriciler ve işletmeler için önemli bir fırsat sunuyor; aynı zamanda YouTube ve Chrome gibi tüketici ürünlerinde daha iyi altyazı deneyimi sağlayarak kullanıcı memnuniyetini artıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Transcribe Live 1",
+      "benchmark": "Artificial Analysis streaming leaderboard",
+      "skor": 2.58,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "streaming",
+      "kaynak_metinden_alinti": "Its word error rate for the final transcript drops from 4.00 percent to 2.58 percent, and results arrive 0.33 seconds after the speaker stops, down from 0.40 seconds."
+    },
+    {
+      "model": "Gemini Transcribe Live 1",
+      "benchmark": "Artificial Analysis streaming leaderboard rank",
+      "skor": 3,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "streaming rank",
+      "kaynak_metinden_alinti": "Gemini Transcribe Live 1 ranks third on Artificial Analysis's streaming leaderboard."
+    },
+    {
+      "model": "Gemini Transcribe 1",
+      "benchmark": "Artificial Analysis non‑streaming leaderboard",
+      "skor": 2.18,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "non‑streaming",
+      "kaynak_metinden_alinti": "Gemini Transcribe 1 ranks ninth on the overall speech recognition leaderboard, cutting its word error rate by 16 percent to 2.18 percent."
+    },
+    {
+      "model": "Gemini Transcribe 1",
+      "benchmark": "Transcription speed",
+      "skor": 145,
+      "birim": "times real time",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It transcribes audio at 145 times real time."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
+  "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T20:55:33.000Z",
+  "slug": "google-releases-gemini-transcribe-1-and-gemini-transcribe-li"
+}

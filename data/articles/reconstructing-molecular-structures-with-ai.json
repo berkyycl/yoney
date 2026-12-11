@@ -1,0 +1,79 @@
+{
+  "baslik_tr": "GPT‑6.2 Astra, Cryo‑EM Analizinde Uzman Seviyesinde Performans Gösterdi",
+  "ozet_tr": "OpenAI, GPT‑6.2 Astra’nın CryoAnalysisBench benchmarkinde deneysel cryo‑EM verilerini uzman düzeyinde yeniden yapılandırabildiğini duyurdu. Model, yoğun veri işleme ve atomik modelleme adımlarını kendi geliştirdiği yazılımla saatler içinde tamamlayarak geleneksel paketlere kıyasla benzer ya da daha iyi çözünürlük elde etti.",
+  "detayli_icerik_tr": "OpenAI, yeni nesil yapay zeka modeli GPT‑6.2 Astra’nın cryo‑elektron mikroskobu (cryo‑EM) verilerini analiz etme yeteneğini ölçmek için Ligo Biosciences iş birliğiyle CryoAnalysisBench adlı 100 görevden oluşan bir benchmark geliştirdi. Benchmark, harita yeniden yapılandırma, atomik model oluşturma ve yerel çözünürlük iyileştirme gibi aşamaları kapsıyor ve modellerin çıktıları uzmanlar tarafından üretilen referans yapılarla karşılaştırılıyor.\n\nDeneylerde Astra, ham mikroskop filmlerinden hareketle hareket düzeltmesi, parçacık seçimi, sınıflandırma ve yoğunluk haritası oluşturma gibi adımları kendi yazdığı GPU‑yerel kodlarla yürüttü. Uzmanların kullandığı RELION ya da Coot gibi paketlere ihtiyaç duymadan, bazı veri setlerinde analiz süresini birkaç saate indirerek 2.2 Å çözünürlükte bir harita elde etti. Özellikle 20S proteazom, apoferritin ve β‑galaktosidaz gibi standart örneklerde modelin yarı‑harita çözünürlükleri (FSC 0.143) sırasıyla 2.03 Å, 1.50 Å ve 1.76 Å olarak rapor edilen değerlerin 0.1 Å içinde kaldı.\n\nDaha zorlayıcı hedeflerde de Astra etkileyici sonuçlar verdi: 150 kDa influenza hemagglutinin trimeri için 3.17 Å, 110 kDa nitrit redüktazı için 3.09 Å çözünürlük elde edildi. Atomik modelleme aşamasında, %80'den fazla kompleks için Cα lDDT skoru en az 0.85 olarak ölçüldü; hatta huntingtin‑HAP40 ve SPT‑ORM1 gibi modellerde sterik çakışma ve MolProbity skorları referans yapılarından daha iyiydi. Model, uzmanların kararlarını yönlendiren ara sonuçları kullanarak simetri ve parçacık seçimi gibi kritik adımları otomatik olarak ayarladı.\n\nSonuçlar, frontier AI ajanlarının cryo‑EM iş akışlarını bağımsız ve verimli bir şekilde yürütebileceğini gösteriyor. OpenAI, bu yeteneklerin laboratuvarlardaki zaman ve maliyet engellerini azaltarak daha fazla moleküler kompleksin yapısal incelenmesini mümkün kılacağını vurguluyor. Gelecekte AI‑destekli veri işleme, deneysel ilerlemelerle birleşerek yapısal biyolojinin ölçeğini ve hızı artırabilir.",
+  "onemli_maddeler": [
+    "GPT‑6.2 Astra, CryoAnalysisBench benchmarkinde 100 görevde uzman seviyesinde harita ve model performansı gösterdi.",
+    "Model, RELION ve Coot gibi özel yazılımlara ihtiyaç duymadan 1.50‑3.17 Å aralığında çözünürlük elde etti.",
+    "Atomik modelleme aşamasında %80'den fazla kompleks için Cα lDDT ≥ 0.85 ve bazı durumlarda MolProbity skorları referans yapıların üzerinde çıktı.",
+    "Astra, kendi GPU‑yerel analiz yazılımını yazarak işlem süresini yarıya indirdi ve bazı veri setlerini birkaç saat içinde tamamladı."
+  ],
+  "kategori": "benchmark",
+  "onem": 5,
+  "onem_gerekce": "Frontier AI modellerinin cryo‑EM veri işleme sürecini otomatikleştirerek biyomedikal araştırmalarda zaman ve maliyet tasarrufu sağlaması, ilaç keşfi ve yapısal biyoloji alanında devrim niteliğinde bir etki yaratma potansiyeline sahiptir.",
+  "etiketler": [
+    "cryo-EM",
+    "yapay zeka",
+    "yapısal biyoloji",
+    "GPT-6.2",
+    "CryoAnalysisBench"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Astra"
+  ],
+  "yorum_tr": "Bu gelişme, yapısal biyoloji laboratuvarlarının veri işleme sürecini hızlandırarak daha fazla projeyi aynı sürede tamamlamalarına olanak tanıyacak; geliştiriciler ise AI‑tabanlı analiz araçlarını daha geniş bir yelpazede entegre edebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "CryoAnalysisBench",
+      "skor": 1.5,
+      "birim": "Å",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "half-map FSC 0.143",
+      "kaynak_metinden_alinti": "Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "CryoAnalysisBench",
+      "skor": 1.76,
+      "birim": "Å",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "half-map FSC 0.143",
+      "kaynak_metinden_alinti": "It reached 1.76 Å for β-galactosidase"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "CryoAnalysisBench",
+      "skor": 2.03,
+      "birim": "Å",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "half-map FSC 0.143",
+      "kaynak_metinden_alinti": "It reached 2.03 Å for the 20S proteasome"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "CryoAnalysisBench",
+      "skor": 3.17,
+      "birim": "Å",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "half-map FSC 0.143",
+      "kaynak_metinden_alinti": "Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "benchmark": "CryoAnalysisBench",
+      "skor": 0.85,
+      "birim": "lDDT",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Cα lDDT",
+      "kaynak_metinden_alinti": "In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85)"
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T08:00:00.000Z",
+  "slug": "reconstructing-molecular-structures-with-ai"
+}

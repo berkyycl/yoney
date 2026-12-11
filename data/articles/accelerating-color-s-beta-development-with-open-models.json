@@ -1,0 +1,84 @@
+{
+  "baslik_tr": "Color AI Asistanının Beta Geliştirmesi Açık Modellerle Hızlandırıldı",
+  "ozet_tr": "Color, duygusal zekâya sahip bir sesli asistan olarak, açık kaynaklı modellerle yeniden yapılandırılan konuşma boru hattı sayesinde yanıt süresinde büyük bir iyileşme sağladı. Yeni akustik sonlandırma modeli ve optimize edilmiş TTS altyapısı, hem gecikmeyi %61 azalttı hem de kaynak tüketimini %45 düşürdü.",
+  "detayli_icerik_tr": "Hugging Face'in ses‑ses (S2S) çerçevesi üzerine kurulan Color projesi, modüler bir mimari sayesinde konuşma akışının her aşamasında farklı açık‑ağırlıklı modelleri takas edebiliyor. Sistem, kullanıcı konuşmasını Silero VAD modeliyle algılayıp ses akışını ASR motoruna yönlendiriyor; bir duraklama tespit edildiğinde ise akustik sonlandırma (endpointing) modeli devreye giriyor. Yeni tasarımda, LiveKit'in çok dilli sonlandırma modelinin yerine Pipecat'in Smart Turn v3.2 modeli kullanılıyor; bu model yalnızca kelimeleri değil, ses tonunu da analiz ederek daha doğru bir \"turn\" belirliyor.\n\nYeni Smart Turn modeli, sadece 8,68 MB boyutunda bir ONNX kontrol noktasıyla çalışıyor ve önceki LiveKit modeline göre %98 daha hafif. Gerçek zamanlı deneylerde, algılayıcı çağrısı için bekleme süresi 92 ms'den 36 ms'ye, yani %61 azalmaya ulaştı. Ayrıca, konuşmacının son ses örneğinden Color'ın yanıt vermesine geçen süre 585 ms'den 529 ms'ye düştü ve erken kesintilerin oranı %33'ten %25'e geriledi.\n\nSes üretiminde ise vLLM‑Omni motoru, özelleştirilmiş bir Qwen3‑TTS kontrol noktasıyla çalışıyor. Color'ın ses profili sadece 11 KB'lık bir konuşmacı gömme dosyası olarak paketlenerek, büyük özel imajların yerine hafif bir veri seti sunuluyor. Bu sayede, motor güncellemeleri sorunsuz bir şekilde uygulanabiliyor ve sesin ton tutarlılığı korunuyor. Dudak senkronizasyonu için ise wav2vec2 tabanlı Charsiu modeli, 200 ms'lik ses çerçevelerinde çalıştırılarak hizalama gecikmesi %67 azaltıldı ve gerçek‑zamanlı ile sonradan yapılan hizalama arasındaki uyum %33'ten %93'e yükseltildi.\n\nBu geliştirmeler, açık kaynaklı ses modellerinin ve araçlarının hızlı bir şekilde entegrasyonuna olanak tanıyarak, gerçek zamanlı, duyarlı ve duygusal zekâya sahip bir asistan yaratma vizyonunu destekliyor. Color, telefonunuzu bir kenara bırakıp sevdiklerinizle daha fazla vakit geçirmenizi sağlamak için, konuşma algılamadan ses üretimine kadar tüm süreci optimize etmiş durumda.",
+  "onemli_maddeler": [
+    "Silero VAD ve Pipecat Smart Turn v3.2 ile ses sonlandırma süresi %61 azaldı (92 ms → 36 ms).",
+    "Smart Turn modeli sadece 8,68 MB boyutunda, LiveKit modeline göre %98 daha hafif.",
+    "vLLM‑Omni ve Qwen3‑TTS entegrasyonu sayesinde ses profili 11 KB'lık bir gömme dosyasıyla taşınıyor.",
+    "Charsiu ile dudak senkronizasyonu gecikmesi %67 azaldı ve hizalama uyumu %33'ten %93'e yükseldi."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Gerçek zamanlı sesli asistanların performans ve kaynak verimliliği kritik; bu güncellemeler yanıt süresini ve CPU tüketimini önemli ölçüde düşürerek sektördeki rekabeti etkileyebilir.",
+  "etiketler": [
+    "sesli asistan",
+    "açık kaynak",
+    "gerçek zamanlı",
+    "model optimizasyonu",
+    "AI"
+  ],
+  "anilan_modeller": [
+    "Silero VAD",
+    "Pipecat Smart Turn v3.2",
+    "Qwen3-ASR",
+    "Qwen3-TTS",
+    "vLLM-Omni",
+    "Charsiu"
+  ],
+  "yorum_tr": "Bu güncellemeler, açık‑ağırlıklı modellerin modüler bir ses platformunda nasıl verimlilik kazandırabileceğini gösteriyor; geliştiriciler daha hafif ve hızlı çözümlerle ölçeklenebilir asistanlar inşa edebilecek, kullanıcılar ise daha akıcı ve kesintisiz bir deneyim yaşayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "LiveKit multilingual endpointing model",
+      "benchmark": "Median detector wait time",
+      "skor": 92,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Median time the agent waited for the detector call 92 ms"
+    },
+    {
+      "model": "Pipecat Smart Turn v3.2",
+      "benchmark": "Median detector wait time",
+      "skor": 36,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Median time the agent waited for the detector call 36 ms"
+    },
+    {
+      "model": "Smart Turn endpointing model",
+      "benchmark": "Startup time for speech input path",
+      "skor": 178,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "it went from 1.63 seconds to just 178 milliseconds to set up"
+    },
+    {
+      "model": "Smart Turn endpointing model",
+      "benchmark": "CPU usage per minute of audio",
+      "skor": 3.45,
+      "birim": "CPU-seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "from 6.33 CPU-seconds to just 3.45 seconds to process one minute of audio"
+    },
+    {
+      "model": "Charsiu alignment model",
+      "benchmark": "Alignment agreement (real‑time vs post‑hoc)",
+      "skor": 93,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "agreement between real-time and post-hoc alignment went from 33% to 93% across all speech frames"
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+  "url": "https://huggingface.co/blog/color-speech",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T00:00:00.000Z",
+  "slug": "accelerating-color-s-beta-development-with-open-models"
+}

@@ -1,0 +1,34 @@
+{
+  "baslik_tr": "Google Cloud TPU’larıyla Yeni Olmo Modeli Eğitildi: 72,6 Milyar Parametreli MoE Modeli",
+  "ozet_tr": "Allen Institute for AI (Ai2), Google Cloud iş birliğiyle 72,6 milyar parametreli, token başına 4,1 milyar aktif parametreye sahip yeni bir Olmo modeli geliştirdi. Tek bir 3.072 Cloud TPU v4 dilimi üzerinde 14 trilyon tokenı 17,8 günde işleyerek, önceki Olmo 3 32B modeline göre %70 daha az eğitim hesabı harcadı. Model, açık kaynak eğitim tarifesi ve yeni EMO yönlendirme mekanizmasıyla topluluk araştırmalarına yeni bir referans sunuyor.",
+  "detayli_icerik_tr": "Allen Institute for AI (Ai2), Google Cloud ile ortaklaşa yürüttüğü çalışmada, Olmo serisinin bir sonraki sürümünü 72,6 milyar toplam parametreli bir mixture‑of‑experts (MoE) mimarisiyle eğitti. Model, her token için 256 uzmana yönlendirme yapıp yalnızca 8 uzmanı ve ortak bir uzmanı aktif hâle getirerek, 4,1 milyar parametreyi işlemeye alıyor. Bu sayede, aynı görevde Olmo 3 32B'ye kıyasla yaklaşık %70 daha az eğitim hesabı kullanılıyor.\n\nEğitim, tek bir 3.072 Cloud TPU v4 çip dilimi üzerinde gerçekleştirildi ve 14 trilyon token, 17,8 gün içinde işlendi. Toplam 422 saatlik duvar‑saatın %96,3'ü (406,5 saat) gerçek eğitim adımlarına, %1,7'si (7,0 saat) kontrol noktası ve değerlendirmeye, %2,0'si (8,4 saat) ise plan dışı yeniden başlatmalara harcandı. Eğitim sırasında kullanılan yazılım yığını, JAX tabanlı MaxText, Cloud Pathways, Pallas özel çekirdekleri ve GKE üzerinden tek denetleyiciyle 768 hosta yayılan bir yapı içeriyordu.\n\nMimari açıdan, yeni Olmo modeli MoE katmanlarında token başına 8 uzmanı seçiyor ve her sekizinci katmanda tam dikkat (full attention) kullanırken geri kalan katmanlarda Kimi Delta Attention adı verilen lineer dikkat mekanizmasıyla önceki tokenların özetini tutuyor. Ayrıca EMO (Expert Mixture Optimization) adı verilen bir yöntemle uzman grupları matematik ve kod gibi alanlara özel olarak eğitildi; yönlendirme stratejisi, tokenların yalnızca o ana kadar görülen metne dayanarak uzman seçmesini sağlayacak şekilde revize edildi.\n\nİlk testlerde model, Olmo 3 32B ile benzer ya da daha iyi performans gösterirken, eğitim verimliliği açısından büyük bir tasarruf sağladı. Pre‑training Kasım 2026'da tamamlandı; ardından aynı TPU dilimi üzerinde yeni veri karışımıyla orta‑eğitim ve denetimli ince ayar (fine‑tuning) gerçekleştirildi. Şu anda pekiştirmeli öğrenme (RL) aşaması sürüyor. Ai2, modelin tam sürümünü 2027'nin başlarında yayınlamayı planlıyor ve araştırmacıların erken erişim talebinde bulunmalarına izin veriyor.",
+  "onemli_maddeler": [
+    "72,6 milyar parametreli MoE mimarisi, token başına sadece 4,1 milyar aktif parametre kullanıyor.",
+    "Tek bir 3.072 Cloud TPU v4 dilimiyle 14 trilyon token 17,8 günde işlendi, %70 daha az eğitim hesabı harcandı.",
+    "EMO yönlendirme stratejisi, uzman havuzunu sadece görülen metne göre seçerek erken token performansını iyileştirdi."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Açık kaynak büyük dil modeli geliştirmesinde yeni bir mimari ve verimli TPU tabanlı eğitim süreci, topluluk araştırmalarını ve rekabeti önemli ölçüde etkileyebilir.",
+  "etiketler": [
+    "Olmo",
+    "Google Cloud",
+    "TPU",
+    "Mixture of Experts",
+    "Açık AI"
+  ],
+  "anilan_modeller": [
+    "Olmo 3 7B",
+    "Olmo 3 32B",
+    "Olmo (next version)"
+  ],
+  "yorum_tr": "Bu iş birliği, açık kaynak model geliştirme sürecinin farklı donanım ve yazılım yığınlarına taşınabilirliğini göstererek araştırmacıların daha verimli büyük modeller üretmesini sağlayacak. Aynı zamanda maliyet tasarrufu ve yeni mimari denemeler, sektördeki rekabeti ve inovasyonu hızlandırabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T15:05:52.000Z",
+  "slug": "training-the-next-olmo-with-google-cloud-tpus"
+}

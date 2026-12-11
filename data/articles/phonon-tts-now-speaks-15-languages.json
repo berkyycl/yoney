@@ -1,0 +1,66 @@
+{
+  "baslik_tr": "Phonon TTS 15 dili destekliyor, 40M parametreyle cihazda çalışıyor",
+  "ozet_tr": "Hugging Face, Phonon adlı hafif metin‑okuma modelini on yeni dil ekleyerek toplamda 15 dile genişletti. 40 M parametreli bu modeller, yerel cihazlarda gerçek zamanlı ve gizlilik odaklı ses üretimi sağlarken, kör testlerde doğallık ve ifade açısından rakiplerinden %78‑%97 oranında üstün çıktı.",
+  "detayli_icerik_tr": "Ekim 2024'te ilk kez tanıtılan Phonon, yalnızca 40 M parametreyle çalışan bir metin‑okuma (TTS) modeli olarak cihazlarda (telefon, laptop, tarayıcı) çalışabilen bir çözüm sundu. Topluluk desteğiyle bir milyon indirme barajını aşan model, şimdi Arapça, Hollandaca, Fince, Hintçe, İtalyanca, Japonca, Korece, Norveççe, Lehçe ve İsveççe dillerini ekleyerek toplamda 15 dili kapsıyor.\n\nYeni modeller, her dil için ayrı bir checkpoint olarak sunuluyor ve hem sabit ses hem de ses klonlama görevlerinde Open TTS Leaderboard'da dokuz dilde birinci sırada yer alıyor. Özellikle Norveççe testinde, 15 kat daha büyük bir model olan OmniVoice'a karşı %61 oy alarak üstünlük sağladı. Diğer dokuz dilde ise ifadeli cümlelerde %78‑%97 oranında tercih edildi.\n\nModelin boyutu ve hızı, gerçek zamanlı konuşma üretiminde büyük avantaj sağlıyor: Apple M5 Pro tabanlı bir MacBook Pro'nun tek çekirdeğinde ses üretimi gerçek zamanlı hızın 35 katı ve ilk ses çıktısı sadece 5 ms gecikmeyle gerçekleşiyor. Bu performans, çevrim dışı uygulamalarda (okuma uygulamaları, akıllı ev asistanları, araç içi sistemler) veri gizliliği ve düşük gecikme gereksinimlerini karşılamak için ideal.\n\nPhonon modelleri CC BY‑NC 4.0 lisansı altında sunuluyor; araştırma ve ticari olmayan kullanım ücretsiz. Hugging Face Transformers entegrasyonu, Rust‑tabanlı ptts inference motoru ve çoklu platform desteği (CPU, CUDA, Metal, Vulkan, WebGPU, Core ML, Snapdragon QNN) sayesinde geliştiriciler, Python, Rust, C, Swift ve hatta Docker üzerinden kolayca entegrasyon sağlayabiliyor.",
+  "onemli_maddeler": [
+    "Arapça, Hollandaca, Fince, Hintçe, İtalyanca, Japonca, Korece, Norveççe, Lehçe ve İsveççe dillerinin eklenmesiyle toplam 15 dil desteği.",
+    "Kör dinleme testlerinde %78‑%97 oranında tercih edilerek doğallık ve ifade açısından rakip modelleri geride bırakması.",
+    "Sadece 40 M parametreyle cihazda çalışabilen, gerçek zamanlıda 35× hız ve 5 ms gecikme süresi sunması.",
+    "CC BY‑NC 4.0 lisansı altında ücretsiz dağıtım ve çoklu platform (CPU, GPU, NPU, WebAssembly) desteği."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Phonon'un 15 dile genişlemesi ve üstün performansı, yerel cihazlarda yüksek kaliteli çok‑dilli TTS sunarak gizlilik ve düşük gecikme gerektiren uygulamalara yeni bir seçenek getiriyor.",
+  "etiketler": [
+    "text-to-speech",
+    "on-device AI",
+    "multilingual",
+    "Hugging Face",
+    "Phonon"
+  ],
+  "anilan_modeller": [
+    "gradium/phonon-40m-ar",
+    "gradium/phonon-40m-nl",
+    "gradium/phonon-40m-fi",
+    "gradium/phonon-40m-hi",
+    "gradium/phonon-40m-it",
+    "gradium/phonon-40m-ja",
+    "gradium/phonon-40m-ko",
+    "gradium/phonon-40m-no",
+    "gradium/phonon-40m-pl",
+    "gradium/phonon-40m-sv",
+    "gradium/phonon-40m-en",
+    "gradium/phonon-40m-fr",
+    "gradium/phonon-40m-de",
+    "gradium/phonon-40m-es",
+    "gradium/phonon-40m-pt"
+  ],
+  "yorum_tr": "Phonon'un çok‑dilli genişlemesi, yerel cihazlarda yüksek kalite ses üretimi isteyen geliştiriciler ve son kullanıcılar için hem gizlilik hem de performans açısından önemli bir adım. Küçük boyutu ve açık kaynak yapısı, sektördeki rekabeti artırarak daha fazla yenilikçi ses uygulamasının ortaya çıkmasını teşvik edecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Phonon 40M",
+      "benchmark": "Expressive listening test (native listeners)",
+      "skor": 78,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "percentage of votes in blind test",
+      "kaynak_metinden_alinti": "In blind tests on expressive sentences, native listeners picked Phonon in 78 to 97% of the votes in nine of the ten languages."
+    },
+    {
+      "model": "Phonon 40M",
+      "benchmark": "Expressive listening test (Norwegian vs OmniVoice)",
+      "skor": 61,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "percentage of votes in blind test",
+      "kaynak_metinden_alinti": "In Norwegian, against OmniVoice, a model about 15 times its size, Phonon won 61% of the votes."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+  "url": "https://huggingface.co/blog/phonon-15-languages",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T00:00:00.000Z",
+  "slug": "phonon-tts-now-speaks-15-languages"
+}

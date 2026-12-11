@@ -1,0 +1,83 @@
+{
+  "baslik_tr": "QVAC TranscribePsy2: Daha Doğru Çok Dilli Konuşma Tanıma, Telefonlardan GPU'lara",
+  "ozet_tr": "Tether AI Research, açık kaynaklı konuşma tanıma ailesinin ikinci nesli TranscribePsy2'yi iki farklı boyutta sunuyor. 0.6B modeli 25 Avrupa dilinde, 250M-EU-sub modeli ise sekiz dilde önceki nesillere göre %20‑%27 daha az hata yapıyor ve hem telefonlarda hem de GPU'larda yüksek hızla çalışıyor.",
+  "detayli_icerik_tr": "Tether AI Research, 10 Aralık 2026 tarihinde TranscribePsy2 serisini duyurdu. Seride iki model bulunuyor: 0.6 b milyar parametreli TranscribePsy2-0.6B, 25 Avrupa dilini kapsarken, 254 M parametreli TranscribePsy2-250M-EU-sub sekiz dili (Multilingual LibriSpeech) destekliyor. Her iki model de GGUF formatında telefon, laptop ve masaüstü cihazlarda çalıştırılabiliyor; ayrıca NVIDIA NeMo ve TensorRT üzerinden fast-gpu-asr ile GPU hızlandırması sağlanıyor.\n\nPerformans açısından TranscribePsy2-0.6B, Open ASR Leaderboard üzerindeki 25 test setinde NVIDIA Parakeet‑TDT‑0.6B‑v3'ü geride bırakarak İngilizce takibinde %19, çok dilli takibinde %17 daha az hata yapıyor. Common Voice 25.0 benchmark'inde ise ortalama %20 daha düşük hata oranı elde edildi. 250M‑EU‑sub modeli ise aynı boyutta önceki nesline kıyasla İngilizce %27, çok dilli %25 daha az hata gösteriyor.\n\nHız açısından da dikkat çekici sonuçlar var. fast-gpu-asr entegrasyonu sayesinde 0.6B modeli, aynı GPU üzerinde NeMo'ya göre 2.5‑3.3 kat daha hızlı çalışıyor. 250M‑EU‑sub modeli ise tek bir NVIDIA H100 GPU’da İngilizce transkripsiyon için 17.000 kat gerçek zamanlı hız (RTFx) sağlıyor. GGUF dosyaları 4‑bit’e kadar düşürülerek cihaz üzerindeki bellek tüketimi azaltıldı; 0.6B modelinin 4‑bit sürümü 411 MiB, 250M‑EU‑sub modelinin 4‑bit sürümü ise 180 MiB boyutunda.\n\nModeller Apache 2.0 lisansı altında araştırma ve eğitim amaçlı kullanılmak üzere yayınlandı. Temiz mod (clean mode) seçeneği, varsayılan olarak kapalı olup, metni doldurucu kelimelerden arındırarak düzenlenmiş bir transkript sunuyor. Ancak yüksek riskli, tıbbi, yasal ya da güvenlik kritik uygulamalarda insan denetimi olmadan kullanılmaması gerektiği vurgulandı.",
+  "onemli_maddeler": [
+    "TranscribePsy2-0.6B, 25 Avrupa dilinde Open ASR Leaderboard testlerinde %19‑%20 daha düşük hata oranı sağladı.",
+    "TranscribePsy2-250M-EU-sub, aynı boyutta önceki nesline göre İngilizce %27, çok dilli %25 daha az hata üretiyor.",
+    "fast-gpu-asr entegrasyonu sayesinde modeller GPU’da 2.5‑3.3 kat hızlanma ve 250M‑EU‑sub için 17.000x gerçek zamanlı hız elde ediyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Çok dilli konuşma tanıma alanında hem doğruluk hem de cihaz ve GPU verimliliği açısından yeni bir performans eşiği belirleyen, açık kaynaklı ve geniş dil desteği sunan bir model serisi olduğu için sektörü önemli ölçüde etkileyebilir.",
+  "etiketler": [
+    "speech recognition",
+    "multilingual",
+    "open-source",
+    "GPU",
+    "GGUF"
+  ],
+  "anilan_modeller": [
+    "TranscribePsy2-0.6B",
+    "TranscribePsy2-250M-EU-sub",
+    "Parakeet-TDT-0.6B-v3",
+    "TranscribePsy-250M-EU-sub",
+    "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+    "thewhisper-large-v3-turbo"
+  ],
+  "yorum_tr": "TranscribePsy2 serisi, düşük kaynaklı cihazlarda yüksek doğruluk ve hız vaat ederek, mobil ve kenar bilişim uygulamalarında çok dilli ses işleme çözümlerinin yaygınlaşmasını hızlandırabilir. Geliştiriciler, açık kaynak lisansı sayesinde modelleri özelleştirerek yeni hizmetler oluşturabilir, ancak yüksek riskli senaryolarda hâlâ insan denetimi gerekecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "TranscribePsy2-0.6B",
+      "benchmark": "Open ASR Leaderboard English error reduction",
+      "skor": 19,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "English track",
+      "kaynak_metinden_alinti": "TranscribePsy2-0.6B is better on all 25 Open ASR Leaderboard test sets, with 19% fewer errors in English"
+    },
+    {
+      "model": "TranscribePsy2-0.6B",
+      "benchmark": "Open ASR Leaderboard Multilingual error reduction",
+      "skor": 17,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "multilingual track",
+      "kaynak_metinden_alinti": "with 17% fewer errors in the multilingual track"
+    },
+    {
+      "model": "TranscribePsy2-0.6B",
+      "benchmark": "Common Voice 25.0 average error reduction",
+      "skor": 20,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "24 languages",
+      "kaynak_metinden_alinti": "makes 20% fewer errors on average across the 24 languages of Common Voice test sets"
+    },
+    {
+      "model": "TranscribePsy2-250M-EU-sub",
+      "benchmark": "Open ASR Leaderboard English error reduction",
+      "skor": 27,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "English track",
+      "kaynak_metinden_alinti": "with 27% fewer errors in English"
+    },
+    {
+      "model": "TranscribePsy2-250M-EU-sub",
+      "benchmark": "Open ASR Leaderboard Multilingual error reduction",
+      "skor": 25,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "multilingual track",
+      "kaynak_metinden_alinti": "with 25% fewer errors in the multilingual track"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T09:18:08.000Z",
+  "slug": "qvac-transcribepsy2-more-accurate-multilingual-speech-recogn"
+}

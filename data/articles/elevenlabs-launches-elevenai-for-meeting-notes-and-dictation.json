@@ -1,0 +1,51 @@
+{
+  "baslik_tr": "ElevenLabs, Toplantı Notları ve Dikte İçin ElevenAI'yi Erken Erişimle Tanıttı",
+  "ozet_tr": "ElevenLabs, Scribe v3 tabanlı yeni masaüstü uygulaması ElevenAI'yi erken erişimle duyurdu. Uygulama, 90'dan fazla dilde gerçek‑zamanlı konuşmadan metne dönüşüm, toplantı kaydı, özet ve eylem maddeleri üretme yetenekleri sunuyor.",
+  "detayli_icerik_tr": "ElevenLabs, Scribe v3 adlı en doğru konuşmadan metne (Speech‑to‑Text) modelini kullanan ElevenAI adlı bir masaüstü uygulamasını erken erişimle piyasaya sürdü. Uygulama, Apple Silicon tabanlı macOS 12 ve üzeri sistemlerde çalışıyor; Windows sürümü ise önümüzdeki haftalarda gelecek. İlk 1.111 kayıt yapan kullanıcı, uygulamayı anında kullanabilirken, sonraki katılımlar dalgalar halinde açılacak.\n\nElevenAI, bir klavye kısayoluyla aktif hâle getirilebilen sistem‑geneli dikte özelliği sunuyor. Kullanıcılar, kelime kelime (verbatim) ya da dolgu sözcükleri temizlenmiş bir metin arasında seçim yapabiliyor; ayrıca özel bir sözlük sayesinde isim ve terimler doğru şekilde yazılıyor. Uygulama, Zoom, Google Meet, Microsoft Teams ve yüz yüze toplantılar dahil olmak üzere çeşitli platformlardaki görüşmeleri kaydedip, konuşmacı etiketleriyle birlikte bir transkript, özet, eylem maddeleri ve taslak bir takip mesajı oluşturuyor.\n\nElevenLabs, Scribe v3'ün Artificial Analysis Speech‑to‑Text indeksinde %98,1 kelime doğruluğu sağladığını ve aynı modelin canlı (Live) sürümünün bir sonraki en iyi gerçek‑zamanlı modelden %39 daha az konuşmacı etiketleme hatası yaptığını belirtiyor. Transkriptler yerel olarak yalnızca okunabilir bir MCP sunucusunda saklanabiliyor; kullanıcı onayıyla ElevenLabs sunucularına paylaşılabiliyor. Kurumsal müşteriler için bölgesel veri ikametgahı, yönetim kontrolü ve özel entegrasyon seçenekleri sunuluyor.\n\nŞirket, gelecekte kurumsal müşterilerin metin‑to‑speech ve speech‑to‑text modellerini, ayrıca açık kaynak LLM'leri sürekli ince ayar (fine‑tuning) yapabilmeleri için bir hizmet geliştireceklerini duyurdu. ElevenAI, ElevenAgents yığını üzerine inşa edildiği için, toplantı bağlamını anlayan ajanlar takip eylemlerini otomatik olarak gerçekleştirebilecek. Şu an için sistem‑geneli sesli kontrol ve Windows desteği geliştirme aşamasında.",
+  "onemli_maddeler": [
+    "ElevenAI, Scribe v3 modelini kullanarak %98,1 kelime doğruluğu ve %39 daha az konuşmacı etiketleme hatası sağlıyor.",
+    "Uygulama, Apple Silicon Mac'lerde çalışıyor; Windows sürümü yakında geliyor.",
+    "Dikte, toplantı kaydı, özet, eylem maddeleri ve takip taslağı gibi özellikler tek bir arayüzde sunuluyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "ElevenLabs'ın iş dünyasına yönelik kapsamlı bir AI asistanı sunması, konuşmadan metne teknolojisinin kurumsal kullanımını genişletiyor ve yeni entegrasyon modelleri için bir referans noktası oluşturuyor.",
+  "etiketler": [
+    "speech-to-text",
+    "AI asistanı",
+    "toplantı notları",
+    "ElevenLabs",
+    "Ürün lansmanı"
+  ],
+  "anilan_modeller": [
+    "Scribe v3"
+  ],
+  "yorum_tr": "ElevenAI, çok dilli ve yüksek doğruluklu konuşmadan metne dönüşümle uzaktan çalışma ortamlarını daha verimli hâle getiriyor; geliştiriciler ve kurumsal kullanıcılar, entegrasyon ve özelleştirme imkanları sayesinde iş akışlarını otomatikleştirebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Scribe v3",
+      "benchmark": "Artificial Analysis Speech to Text index",
+      "skor": 98.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "ElevenLabs cites 98.1% word accuracy on the Artificial Analysis Speech to Text index"
+    },
+    {
+      "model": "Scribe v3 Live",
+      "benchmark": "Speaker‑labeling error reduction",
+      "skor": 39,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "realtime",
+      "kaynak_metinden_alinti": "Scribe v3 Live makes 39% fewer speaker-labeling errors than the next-best realtime model it tested"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-26.webp",
+  "url": "https://www.testingcatalog.com/elevenlabs-launches-elevenai-for-meeting-notes-and-dictation/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T16:01:12.000Z",
+  "slug": "elevenlabs-launches-elevenai-for-meeting-notes-and-dictation"
+}

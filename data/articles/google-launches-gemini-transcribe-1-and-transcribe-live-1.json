@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "Google, Gemini Transcribe 1 ve Transcribe Live 1 modellerini duyurdu",
+  "ozet_tr": "Google, Gemini Audio ailesine yeni iki ses‑metin modeli ekledi: gerçek zamanlı akış için Gemini Transcribe Live 1 ve uzun biçimli kayıtlar için Gemini Transcribe 1. Modeller, geliştiriciler ve işletmeler için API, AI Studio ve Gemini uygulaması üzerinden anında kullanılabilir.",
+  "detayli_icerik_tr": "Google, Gemini Audio serisinin yeni bir adlandırma sistemiyle tanıtılan Gemini Transcribe 1 ve Gemini Transcribe Live 1 modellerini duyurdu. Bu iki model, önceki Gemini 3.5 Transcribe serisinin yerini alıyor ve Gemini API, Google AI Studio ve iş müşterileri için konsol üzerinden erişime açıldı.\n\nGemini Transcribe Live 1, gerçek zamanlı akış için tasarlandı; 8 kHz sıkıştırılmış telefon sesini, gürültülü yanıtları ve hesap kodları gibi alfanümerik ifadeleri işleyebiliyor. Model, 88 dili desteklerken, konuşmacı kesintilerini önleyerek hızlı dönüşler sağlıyor. Gemini Transcribe 1 ise önceden kaydedilmiş ses dosyaları için toplu işleme yeteneği sunuyor; bir istek başına 8 saate kadar ses, 15 dakikadan kısa kayıtlar için 8 konuşmacıya kadar ayrım ve kelime‑seviyesinde zaman damgaları sağlıyor. Ayrıca 93 dili destekleyerek Gemini 3.5 Transcribe modeline göre %30 daha hızlı işlem yapıyor.\n\nHer iki model de isteğe bağlı olarak 1.000'e kadar özel terim eklenmesine izin veriyor; bu sayede ilaç isimleri, hisse senedi kodları ya da yasal atıflar gibi alan‑spesifik kelimeler tanınıyor. Model çıktısında otomatik dil etiketleri de bulunuyor, bu da uygulamaların dil seçimini manuel yapmadan yönlendirilmesini sağlıyor. Pipecat, Agora, LiveKit ve Stream gibi platformlar canlı modeli entegre ederken, Vivo ve Fonos gibi müşteriler %40'a varan gecikme azalması ve %30 civarında hata oranı düşüşü raporladı.\n\nFiyatlandırma açısından Google, ücretsiz bir katman sunmanın yanı sıra saatlik $0.19 (Transcribe 1) ve $0.38 (Transcribe Live 1) ücretlendirme öneriyor. Modeller, Gemini uygulaması, YouTube otomatik altyazıları ve yakında Chrome ile Antigravity entegrasyonlarıyla da kullanılabilecek.",
+  "onemli_maddeler": [
+    "Gemini Transcribe Live 1, 88 dili destekleyerek gerçek zamanlı telefon ve sesli asistan akışlarında %36 daha az hata sağlıyor.",
+    "Gemini Transcribe 1, 8 saate kadar ses işleyebiliyor, 15 dakikadan kısa kayıtlar için 8 konuşmacıya kadar ayrım yapıyor ve önceki modele göre %30 daha hızlı.",
+    "Her iki model de isteğe bağlı 1.000 özel terim ve otomatik dil etiketleri sunarak sektörel jargon ve çok‑dilli senaryolara uyum sağlıyor.",
+    "Artificial Analysis benchmark'inde Transcribe Live 1 %2.6 streaming WER, Transcribe 1 %2.2 non‑streaming WER elde etti; Voice Arena'da canlı akışta birinci sırada yer aldı.",
+    "Ücretlendirme $0.19/saat (batch) ve $0.38/saat (canlı) seviyelerinde belirlenerek geniş ölçekli kullanım için rekabetçi bir maliyet sunuyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Ses‑metin alanında büyük bir model güncellemesi; gerçek zamanlı ve uzun biçimli transkripsiyon yetenekleri, geniş dil desteği ve rekabetçi fiyatlandırma ile sektördeki konumunu güçlendiriyor.",
+  "etiketler": [
+    "Gemini",
+    "speech-to-text",
+    "AI",
+    "Google",
+    "transcription"
+  ],
+  "anilan_modeller": [
+    "Gemini Transcribe 1",
+    "Gemini Transcribe Live 1"
+  ],
+  "yorum_tr": "Bu modeller, özellikle çağrı merkezi ve medya altyazı çözümlerinde yüksek doğruluk ve düşük gecikme vaat ederek geliştiriciler ve işletmeler için yeni bir standart oluşturabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Transcribe Live 1",
+      "benchmark": "Artificial Analysis",
+      "skor": 2.6,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "streaming word error rate",
+      "kaynak_metinden_alinti": "Gemini Transcribe Live 1 reaches a 2.6% streaming word error rate, placing third"
+    },
+    {
+      "model": "Gemini Transcribe 1",
+      "benchmark": "Artificial Analysis",
+      "skor": 2.2,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "non-streaming audio word error rate",
+      "kaynak_metinden_alinti": "Gemini Transcribe 1 scores 2.2% on non-streaming audio"
+    },
+    {
+      "model": "Gemini Transcribe Live 1",
+      "benchmark": "Voice Arena",
+      "skor": 1,
+      "birim": "rank",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "streaming word error rate",
+      "kaynak_metinden_alinti": "Gemini Transcribe Live 1 ranks first for streaming on word error rate"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-31.webp",
+  "url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T21:23:22.000Z",
+  "slug": "google-launches-gemini-transcribe-1-and-transcribe-live-1"
+}

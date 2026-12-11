@@ -1,0 +1,47 @@
+{
+  "baslik_tr": "Nemotron Modellerinin Açık Veri Setleri Hugging Face'te Yayınlandı",
+  "ozet_tr": "NVIDIA, Nemotron 3 ve 3.5 serileri için kullanılan ön‑ve son‑eğitim veri setlerini açık kaynak olarak sunarak sektördeki şeffaflık standartlarını yükseltti. 7 model için 72 veri seti ve 338 000 RL promptu yayınlanırken, tüm modeller Artificial Analysis Openness Index'te 83/100 puan aldı.",
+  "detayli_icerik_tr": "NVIDIA, Nemotron 3 Nano, 3 Super, 3 Ultra ve 3.5 Super VL modellerinin eğitiminde kullanılan veri setlerini Hugging Face platformunda yayınladı. Toplamda yedi model için 72 ayrı veri seti erişime açıldı; bu setler arasında Common Crawl tabanlı Nemotron‑CC, kod verisi içeren Nemotron‑Pretraining‑Code ve STEM, hukuk gibi alanlara yönelik özel koleksiyonlar bulunuyor. Veri setlerinin bir kısmı sentetik olarak üretilmiş; web sayfalarının yeniden ifade edilmesi, çevirileri ve matematik‑hukuk çözümleri gibi örnekler, güçlü açık öğretmen modelleri (DeepSeek, GLM, gpt‑oss, Kimi, Mistral, phi‑4, Qwen ve NVIDIA'nın önceki Nemotron modelleri) kullanılarak oluşturuluyor.\n\nSentetik verinin kalite kontrolü üç aşamalı bir süreçle sağlanıyor: yapısal hataların elenmesi, tekrarlayan mantıkların filtrelenmesi ve otomatik doğrulamalar (derleyici, sayısal ve dil tanıma kontrolleri). Ayrıca, belirli politik içeriklere karşı hedefli filtreler uygulanıyor. Bu denetimler, hem ön‑eğitim hem de son‑eğitim (SFT ve RL) veri setlerinde yürütülüyor; RL aşamasında 3 Ultra modeli için 338 000 promptun bir çeyreği talimat takibi, geri kalanı ise araç kullanımı, yazılım mühendisliği, matematik ve kodlama üzerine odaklanıyor.\n\nNemotron serisinin açıklık performansı, Mozilla'nın Eylül 2026 \"State of Open Source AI\" raporunda deşifre edildi; tüm modeller Artificial Analysis Openness Index'te 83/100 puan alarak sektördeki en yüksek şeffaflık skorlarından birini elde etti. NVIDIA, önümüzdeki beş yılda açık model geliştirmesine 26 milyar dolar yatırım yapacağını ve bu sürede daha fazla eğitim verisini topluluğa sunmayı hedeflediğini duyurdu.",
+  "onemli_maddeler": [
+    "Nemotron 3 ve 3.5 serileri için 72 veri seti ve 338 000 RL promptu açık kaynak olarak yayınlandı.",
+    "Tüm Nemotron modelleri Artificial Analysis Openness Index'te 83/100 puan alarak en şeffaf aile konumuna geldi.",
+    "NVIDIA, önümüzdeki beş yılda açık model geliştirmesine 26 milyar dolar ayıracağını açıkladı."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Açık veri setlerinin yayınlanması, büyük dil modellerinin şeffaflığı ve yeniden üretilebilirliği açısından sektörde kritik bir adım oluşturuyor; aynı zamanda geliştiricilerin kendi veri üretim kapasitelerini artırmalarına olanak tanıyor.",
+  "etiketler": [
+    "Nemotron",
+    "Açık Veri",
+    "Yapay Zeka",
+    "NVIDIA",
+    "Hugging Face"
+  ],
+  "anilan_modeller": [
+    "Nemotron 3 Nano",
+    "Nemotron 3 Super",
+    "Nemotron 3 Ultra",
+    "Nemotron 3.5 Super VL",
+    "Nemotron 3.5 Lightning",
+    "Nemotron 3.5 Bolt E4B"
+  ],
+  "yorum_tr": "Bu veri seti açılımı, araştırmacıların ve geliştiricilerin modelleri daha derinlemesine incelemesini ve kendi eğitim süreçlerini hızlandırmasını sağlayacak; aynı zamanda endüstride veri şeffaflığına yönelik beklentileri yükseltecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Nemotron 3 Nano",
+      "benchmark": "Artificial Analysis Openness Index",
+      "skor": 83,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Nemotron 3 Nano, 3 Super, 3 Ultra ve 3.5 Super VL each scoring 83 out of 100 on the Artificial Analysis Openness Index."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-10T19:15:09.000Z",
+  "slug": "the-open-data-behind-nemotron-models"
+}

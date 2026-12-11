@@ -1,0 +1,44 @@
+{
+  "baslik_tr": "Google, Gemini Uygulamasına Entegre Yeni Ses Transkripsiyon Modellerini Tanıttı",
+  "ozet_tr": "Google, Gemini uygulamasına doğrudan entegre edilen iki yeni ses transkripsiyon modeli duyurdu: Gemini Transcribe Live 1 ve Gemini Transcribe 1. Modeller, gerçek zamanlı akış ve uzun süreli toplu transkripsiyon görevlerinde daha yüksek doğruluk ve hız vaat ediyor.",
+  "detayli_icerik_tr": "Google, Gemini uygulamasına yerleştirilen iki yeni yapay zeka modelini tanıttı. Gemini Transcribe Live 1, 8 kHz telekomünikasyon frekansında gerçek zamanlı ses akışlarını, telefon görüşmelerini ve kısa, gürültülü yanıtları işlemek üzere tasarlandı. Model, alfanümerik karakterlerin ve gürültülü konuşmaların tanınmasında önceki sürümlere göre daha güçlü bir performans sunuyor.\n\nGemini Transcribe 1 ise toplu (batch) transkripsiyon için geliştirildi ve 8 saat uzunluğundaki ses dosyalarını kelime seviyesinde zaman damgalarıyla işleyebiliyor. 15 dakikadan kısa kayıtlar için aynı anda sekiz konuşmacıyı tanıyabilen model, uzun içerik üreticileri ve podcast yapımcıları için büyük bir kolaylık sağlıyor. Google, bu modelin önceden kaydedilmiş sesleri Gemini 3.5 Transcribe modeline kıyasla %30 daha hızlı işlediğini belirtiyor.\n\nYeni modeller sadece Gemini uygulamasında değil, YouTube'da otomatik altyazı oluşturma, Chrome tarayıcısı ve Google Antigravity gibi hizmetlerde de kullanılabilecek. Bu entegrasyon, Google'ın ses işleme ekosistemini genişleterek kullanıcıların farklı platformlarda tutarlı ve yüksek kaliteli transkripsiyon deneyimi yaşamalarını hedefliyor.\n\nGeçtiğimiz hafta tanıtılan Gemini 4 ses modellerinin ardından gelen bu güncelleme, Google'ın ses tabanlı yapay zeka çözümlerine yaptığı yatırımı ve rekabetçi konumunu pekiştiriyor. Geliştiriciler ve içerik üreticileri, bu modelleri API üzerinden de erişebilir hale gelirse, uygulama içi ses analitiği ve otomatik metin üretimi gibi yeni kullanım senaryoları ortaya çıkabilir.",
+  "onemli_maddeler": [
+    "Gemini Transcribe Live 1 gerçek zamanlı akış ve telefon görüşmeleri için optimize edildi.",
+    "Gemini Transcribe 1, 8 saate kadar uzun ses dosyalarını kelime seviyesinde zaman damgalarıyla işleyebiliyor.",
+    "Transcribe 1 modeli, Gemini 3.5 Transcribe'e göre %30 daha hızlı işlem yapıyor.",
+    "Modeller Gemini uygulamasının yanı sıra YouTube, Chrome ve Google Antigravity'de de kullanılacak."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Ses tabanlı yapay zeka hizmetlerinde yeni nesil modellerin tanıtılması, hem içerik üreticileri hem de geliştiriciler için işlem hızı ve doğruluk açısından büyük bir adım oluşturuyor; bu da sektördeki rekabeti ve inovasyonu doğrudan etkiliyor.",
+  "etiketler": [
+    "Google",
+    "Gemini",
+    "Transkripsiyon",
+    "AI",
+    "Ses İşleme"
+  ],
+  "anilan_modeller": [
+    "Gemini Transcribe Live 1",
+    "Gemini Transcribe 1"
+  ],
+  "yorum_tr": "Bu modeller, uzun ve gerçek zamanlı ses verilerinin daha hızlı ve doğru bir şekilde işlenmesini sağlayarak içerik üreticileri ve işletmeler için verimliliği artıracak. Geliştiriciler de entegrasyon sayesinde yeni ses analitiği uygulamaları geliştirme fırsatı bulacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Transcribe 1",
+      "benchmark": "Processing speed vs Gemini 3.5 Transcribe",
+      "skor": 30,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "hız",
+      "kaynak_metinden_alinti": "Gemini Transcribe 1 can process pre-recorded audio around 30 percent faster than the Gemini 3.5 Transcribe it released in August."
+    }
+  ],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T19:29:32.000Z",
+  "slug": "google-s-new-gemini-transcription-models-are-built-right-int"
+}

@@ -1,0 +1,51 @@
+{
+  "baslik_tr": "Black Forest Labs, Flux görüntü üretim tekniğiyle inşa ettiği Flung 8B dil modelini duyurdu",
+  "ozet_tr": "Black Forest Labs, görüntü üretiminde kullanılan Flux tekniğini metin üretimine taşıyan Flung 8B modelini yayınladı. Diffusion tabanlı bu dil modeli, aynı anda birden fazla token üreterek yüksek hızda çalışıyor ve pekiştirmeli öğrenme sonrası yanlış yanıt oranını %97'den %34'e düşürdü.",
+  "detayli_icerik_tr": "Black Forest Labs, görüntü üretiminde kullanılan Flux tekniklerini metin üretimine taşıyan Flung 8B modelini yayınladı. Diffusion (akış) tabanlı bir dil modeli olan Flung, metni gürültülü sayı dizilerinden adım adım oluşturuyor ve bir blok içinde aynı anda birden fazla token üretebiliyor.\n\nGeleneksel büyük dil modelleri soldan sağa tek tek token üretirken, Flung 128 tokenlik bloklarda çalışıyor ve en hızlı ayarında bir geçişte ortalama 6,5 token üretebiliyor. Model, gürültü seviyesini ayarlayarak kelime vektörlerini küçük tutuyor; bu sayede %90 gürültüde sadece %4 token doğrudan tanınıyor ve model bağlamdan yararlanmak zorunda kalıyor.\n\nFlung, yaklaşık bir trilyon tokenlik açık veri setiyle sıfırdan eğitildi ve tek bir GPU’da çalıştırılabiliyor. Eğitim sonrası pekiştirmeli öğrenme (RL) aşamasında, otomatik kod testleri ve referans cevaplarla değerlendirilerek hatalı yanıt oranı %97’den %34’e düşürüldü. Model, bilgi testlerinde sahte yanıtları %10’a indirerek daha güvenilir çıktı sağlıyor.\n\nPerformans açısından Flung, aynı boyuttaki açık difüzyon modelleri (LLaDA) ve bazı kodlama testlerinde benzer ya da daha iyi sonuçlar veriyor; ancak OLMo 3 7B gibi otoregresif modellerin gerisinde kalıyor. Şirket, bu yaklaşımı çok-modelli sistemlerde de kullanmayı ve metin‑görüntü entegrasyonu sağlamayı planlıyor.",
+  "onemli_maddeler": [
+    "Flung 8B, Flux tabanlı difüzyon tekniğiyle metni gürültülü sayı dizilerinden adım adım oluşturuyor.",
+    "Model, bir blokta ortalama 6,5 token üreterek yüksek hızda çalışıyor ve kalite kaybı düşük.",
+    "Pekiştirmeli öğrenme sonrası yanlış yanıt oranı %97’den %34’e düştü, sahte bilgiler üretimi %10’a indi.",
+    "Açık veri setiyle yaklaşık bir trilyon token üzerinden sıfırdan eğitildi, tek GPU’da çalıştırılabilir.",
+    "Flung, aynı boyuttaki diğer difüzyon modelleriyle rekabet edebiliyor ancak otoregresif modellerin gerisinde kalıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Diffusion temelli bir dil modelinin ilk kez büyük ölçekli olarak yayınlanması, hem araştırma topluluğu hem de gelecekteki çok-modelli sistemler için yeni bir yol haritası sunması bakımından sektörde önemli bir gelişmedir.",
+  "etiketler": [
+    "difüzyon",
+    "dil modeli",
+    "Flux",
+    "Black Forest Labs",
+    "AI araştırma"
+  ],
+  "anilan_modeller": [
+    "Flung 8B",
+    "Flux",
+    "Mercury",
+    "Gemini Diffusion",
+    "LLaDA",
+    "iLLaDA 8B",
+    "Sigma 8B",
+    "OLMo 3 7B"
+  ],
+  "yorum_tr": "Flung, difüzyon temelli dil modellerinin pratikte uygulanabilirliğini göstererek araştırma topluluğu için yeni bir yol haritası sunuyor. Hız avantajı, özellikle kod üretimi gibi uzun bağlamların paralel işlenebildiği senaryolarda fayda sağlayabilir, ancak kalite açısından otoregresif modellerin gerisinde kalması, geniş çaplı uygulamalarda sınırlayıcı olabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Flung 8B",
+      "benchmark": "knowledge test wrong answer rate",
+      "skor": 34,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On a knowledge test, wrong answers fell from 97 percent to 34 percent."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
+  "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T19:35:48.000Z",
+  "slug": "black-forest-labs-releases-flung-8b-its-first-language-model"
+}
