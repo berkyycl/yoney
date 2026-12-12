@@ -1,0 +1,34 @@
+{
+  "baslik_tr": "Google SynthID Detektörü C2PA Metaverisini Kontrol Ediyor",
+  "ozet_tr": "Google, yapay zeka içerik tespit aracını güncelleyerek C2PA (Coalition for Content Provenance and Authenticity) metaverisini okuyabiliyor. Bu sayede kullanıcılar, bir görselin hangi uygulamalarla üretildiği, kullanılan varlıklar ve düzenleme geçmişi gibi detayları görebilecek.",
+  "detayli_icerik_tr": "Google'ın SynthID Detektörü, yapay zeka tarafından üretilen ya da düzenlenen görselleri işaretlemek için geliştirdiği bir dijital damga sistemidir. İlk lansmanında yalnızca birkaç iş ortağı – OpenAI, Nvidia, Kakao ve Apple – bu damgayı destekliyordu. Yeni güncelleme ile sistem, C2PA içerik kimlik bilgilerini de tarayarak daha geniş bir ekosistemdeki dosyaları analiz edebiliyor.\n\nC2PA, Adobe Photoshop, Canon, Nikon ve Sony gibi büyük fotoğrafçılık ve düzenleme araçları tarafından desteklenen bir standarttır. Bu standart, dosyanın üreticisi, kullanılan uygulamalar, kullanılan varlıklar ve dosya üzerindeki değişikliklerin kronolojik sırasını içeren kriptografik imzalar sunar. Google'ın güncellenmiş Detektörü, bu bilgileri görüntüleyerek hem AI‑türevi içeriklerin tespitini artırıyor hem de kullanıcıya içeriğin kökeni hakkında şeffaf bir bakış sağlıyor.\n\nGoogle ayrıca blog gönderisinde, AI video ve avatar platformu HeyGen'in SynthID'i kullanmaya başlayacağını duyurdu. Aynı zamanda Google Cloud, Verify AI API'sini genel kullanıma açtı; bu API, görüntü piksellerini AI üretim izleri için tararken aynı zamanda C2PA metaverisini ve kriptografik imzaları doğruluyor. Bu iki hizmetin birleşimi, hem görsel hem de video içeriklerinde sahtecilik ve manipülasyon riskini azaltmayı hedefliyor.\n\nBu gelişme, içerik üreticileri, medya kuruluşları ve platform yöneticileri için önemli bir adım. Artık AI tarafından oluşturulan içeriklerin kaynağı ve düzenleme geçmişi daha net bir şekilde ortaya konulacak, bu da dezenformasyonla mücadelede yeni bir araç seti sunacak.",
+  "onemli_maddeler": [
+    "SynthID Detektörü artık C2PA içerik kimlik bilgilerini okuyabiliyor.",
+    "C2PA, Adobe Photoshop ve büyük kamera üreticileri gibi geniş bir araç yelpazesi tarafından destekleniyor.",
+    "Google Cloud Verify AI API genel kullanıma açıldı; hem piksel analizi hem de C2PA metaverisi doğrulaması yapıyor.",
+    "AI video platformu HeyGen, SynthID entegrasyonunu yakında başlatacak."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Google'ın AI içerik tespitinde C2PA desteği eklemesi, sahte AI görsellerinin tespiti ve şeffaflık açısından sektörde geniş çaplı bir etki yaratacak.",
+  "etiketler": [
+    "SynthID",
+    "C2PA",
+    "AI content detection",
+    "Google Cloud",
+    "Verify AI"
+  ],
+  "anilan_modeller": [
+    "SynthID",
+    "Verify AI"
+  ],
+  "yorum_tr": "Bu güncelleme, AI üretimli içeriklerin doğrulanabilirliğini artırarak medya güvenilirliğini güçlendirecek ve geliştiricilere daha kapsamlı bir tespit altyapısı sunacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-11T23:13:05.000Z",
+  "slug": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now"
+}

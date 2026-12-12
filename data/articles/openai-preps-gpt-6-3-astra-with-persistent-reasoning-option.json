@@ -1,0 +1,49 @@
+{
+  "baslik_tr": "OpenAI, GPT-6.3 Astra'yı Kalıcı Akıl Yürütme Seçeneğiyle Yakında Kullanıma Sunabilir",
+  "ozet_tr": "OpenAI, GPT-6.3 Astra modelinin önümüzdeki günlerde yayınlanabileceğine dair ipuçları verdi. Model, yeni bir \"persistent reasoning\" (kalıcı akıl yürütme) seçeneği ve daha hızlı token işleme modlarıyla geliyor. Mazda ile yapılan ortak araştırmada, uzun süren akıl yürütme süresinin model performansını iki katına çıkardığı gözlemlendi.",
+  "detayli_icerik_tr": "OpenAI'nin Codex Enterprise sayfasının kaynak kodunda, henüz duyurulmamış bir model olan GPT-6.3 Astra'ya ait izin girdileri tespit edildi. Bu girdiler, önceki GPT-6.2 modellerinin ardından gelen bir satırda \"chatgpt.workspace.model.gpt-6.3-astra.access\" olarak görünüyor ve diğer modellere kıyasla on adet izin içeriyor. Yeni eklenen onuncu izin \"reasoning.persistent\" olarak adlandırılıyor ve düşük, orta, yüksek, xhigh, max ve ultra gibi mevcut akıl yürütme seviyelerinin yanına eklenmiş durumda.\n\nModelin ayrıca \"fast\" ve \"ultrafast\" hız seçenekleri de sunacağı belirtiliyor, ancak kalıcı akıl yürütme modunun tam olarak ne işe yarayacağı henüz açıklanmadı. Bu özellik, modelin daha uzun süreli ve tutarlı düşünme yeteneği kazanmasını sağlayabilir ve özellikle karmaşık mühendislik simülasyonları gibi görevlerde fark yaratabilir.\n\nOpenAI, bu gelişmeyi Mazda ile ortak yürüttüğü bir araştırma bağlamında duyurdu. Araştırmada, Astra'nın Codex içinde otomotiv parçaları tasarlayıp simüle ettiği ve sürüklenmeyi azaltma, çarpışma enerjisini emme gibi hedeflere odaklandığı gösterildi. Aynı çalışmada, OpenAI'nin iç modelinin tutulan simülasyon optimizasyon görevlerinde ortalama puanı 0.26'dan 0.52'ye yükselirken, Astra'nın puanı 0.21‑0.25 aralığında sabit kaldı. Bu fark, daha uzun akıl yürütme süresinin model performansını iki katına çıkarabileceğini işaret ediyor.\n\nŞirket içi sohbetlerde de modelin çıkışıyla ilgili ipuçları paylaşıldı. Codex lideri Tibo, Slack'te birinin \"big\" (büyük) dediğini onaylayarak modelin ölçeğinin artacağına işaret etti. Ayrıca, bazı Codex kullanıcılarının GPT-6.2 Astra'dan daha hızlı ve token‑verimli bir modele yönlendirildiği ve bu modelin \"Astra Next\" olarak adlandırıldığı bildirildi. Yeni kod adları \"gpt-saffron\" ve \"gpt-marigold\" da Amp CLI derlemesinde ortaya çıktı ve testçiler bu isimlerin GPT-6.3 Sol ve Astra'ya karşılık geldiğini düşünüyor. Tüm bu sinyaller, OpenAI'nin GPT-6.3 Astra'yı bugün ya da bu Cuma günü yayınlaması ihtimalini güçlendiriyor.",
+  "onemli_maddeler": [
+    "OpenAI'nin Codex sayfasında GPT-6.3 Astra'ya ait izin girdileri ve yeni \"reasoning.persistent\" seçeneği tespit edildi.",
+    "Mazda ile yapılan araştırmada, uzun akıl yürütme süresinin iç modelin performansını %100 artırdığı gösterildi.",
+    "Model, \"fast\" ve \"ultrafast\" hız modlarıyla birlikte geliyor; kalıcı akıl yürütme modunun etkisi henüz açıklanmadı.",
+    "OpenAI iç iletişiminde modelin ölçeğinin büyük olacağına dair ipuçları paylaşıldı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "OpenAI'nin amiral gemisi model serisinin yeni bir versiyonu ve kalıcı akıl yürütme gibi yenilikçi bir özellik içermesi, sektörde büyük bir etki yaratma potansiyeline sahip.",
+  "etiketler": [
+    "GPT-6.3",
+    "Astra",
+    "persistent reasoning",
+    "OpenAI",
+    "Mazda"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "GPT-6.2 Astra",
+    "GPT-6.2 Sol",
+    "GPT-6.3 Sol",
+    "gpt-saffron",
+    "gpt-marigold",
+    "İç model (isim verilmemiş)"
+  ],
+  "yorum_tr": "Kalıcı akıl yürütme seçeneği, uzun vadeli problem çözme ve mühendislik simülasyonlarında modelin yetkinliğini artırarak geliştiricilere daha güçlü bir araç sunabilir; aynı zamanda OpenAI'nin hızlı model yenileme temposu, rekabeti kızıştıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "İç model (isim verilmemiş)",
+      "benchmark": "simulation optimization tasks",
+      "skor": 0.52,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "held-out tasks",
+      "kaynak_metinden_alinti": "OpenAI added simulation optimization tasks ... then tested it on unseen tasks ... With more time to reason, the internal model's average score rose from 0.26 to 0.52"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-30.webp",
+  "url": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-10T09:36:20.000Z",
+  "slug": "openai-preps-gpt-6-3-astra-with-persistent-reasoning-option"
+}
