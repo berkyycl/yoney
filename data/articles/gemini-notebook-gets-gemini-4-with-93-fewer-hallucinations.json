@@ -1,0 +1,115 @@
+{
+  "baslik_tr": "Gemini Notebook, Gemini 4 ile %93 daha az halüsinasyon ve %13 daha hızlı yanıt",
+  "ozet_tr": "Google, Gemini Notebook hizmetini en yeni Gemini 4 modeline taşıyarak halüsinasyon oranını %93 azaltıp yanıt hızını %13‑33 artırdı. Yeni sürüm, daha doğru alıntılar, güçlü matematik‑kodlama yetenekleri ve büyük kaynak kütüphanelerinde sorunsuz çalışma vaat ediyor.",
+  "detayli_icerik_tr": "Google, Gemini Notebook sohbet ortamını en yeni Gemini 4 akıl yürütme modelleriyle güçlendirdiğini duyurdu. Güncellenen sistem, halüsinasyonları %93 oranında azaltırken, alıntı sıklığını %21 artırıyor ve alıntı doğruluğunu da iyileştiriyor. Bu iyileştirmeler, Google AI abonelerine anında sunulurken, web aramasını tamamen kapatan yeni bir kontrol seçeneği tüm kullanıcılara açık hâlde. \n\nNotebookBench adlı günlük iş ve öğrenme senaryoları için tasarlanmış değerlendirme çerçevesinde Gemini 4, Gemini 3'e kıyasla tercih oranını %92 (öğrenme), %89 (iş) ve %88 (günlük görevler) seviyelerinde yaklaşıyor. Ayrıca, büyük not defterlerinde 600'e kadar kaynağa sahip sorgular, otomatik olarak bölünerek daha tutarlı yanıtlar üretiyor; bu sayede yanıtların yararsız işaretlenme oranı %33 azaldı. \n\nKod ve tablo üretiminde de kayda değer bir gelişme var: Notebook, hesap tabloları, bütçeler ve istatistiksel analizler için özel kodu iki kat daha güvenilir bir şekilde yazar ve çalıştırıyor. Matematiksel formüller, sağ‑sol diller ve kod blokları daha temiz render ediliyor, uzun sohbetlerde bağlam yönetimi iyileştiriliyor ve tarayıcı kapansa bile yanıtlar arka planda tamamlanabiliyor. \n\nPerformans açısından yanıt süreleri de belirgin bir şekilde kısaldı: Ortalama yanıtlar %13 daha hızlı, karmaşık sorgular %33 daha hızlı tamamlanıyor ve ilk yanıtlar bazı durumlarda %40'a varan bir hız artışı gösteriyor. Yakın gelecekte Gemini Decisions API'nin Notebook sohbetine entegrasyonu, hızlı takip sorularını daha hafif yollarla yönlendirerek en zor istemlerde yoğun akıl yürütmeyi koruyacak.",
+  "onemli_maddeler": [
+    "Gemini 4 entegrasyonu sayesinde halüsinasyon oranı %93 azaldı.",
+    "Yanıt hızı ortalama %13, karmaşık sorgular %33 daha hızlı tamamlanıyor.",
+    "Alıntı sıklığı %21 arttı, alıntı doğruluğu iyileştirildi ve büyük not defterlerinde %33 daha az yararsız yanıt verildi."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Google'ın popüler üretken AI aracı Gemini Notebook'un Gemini 4 modeline geçişi, halüsinasyon oranını %93 azaltması ve yanıt hızını %13‑33 artırmasıyla üretkenlik ve güvenilirlik açısından sektörde önemli bir iyileştirme sağlıyor.",
+  "etiketler": [
+    "Gemini Notebook",
+    "Gemini 4",
+    "AI productivity",
+    "halüsinasyon azaltma",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Gemini 4",
+    "Gemini 3"
+  ],
+  "yorum_tr": "Bu güncelleme, geliştiricilerin ve son kullanıcıların daha güvenilir ve hızlı bir yapay zeka asistanı elde etmesini sağlayarak, özellikle akademik ve iş ortamlarında yapay zekâ destekli araştırma ve analiz süreçlerini hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4",
+      "benchmark": "NotebookBench Preference (Study)",
+      "skor": 92,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "study",
+      "kaynak_metinden_alinti": "A chart in the post puts the preference rate at 92% for study"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "NotebookBench Preference (Work)",
+      "skor": 89,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "work",
+      "kaynak_metinden_alinti": "preference rate ... 89% for work"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "NotebookBench Preference (Everyday Tasks)",
+      "skor": 88,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "everyday",
+      "kaynak_metinden_alinti": "preference rate ... 88% for everyday tasks"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "Hallucination Reduction",
+      "skor": 93,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Total hallucinations dropped by 93%"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "Citation Frequency Increase",
+      "skor": 21,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "citation frequency rose by 21%"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "Answer Latency Improvement (overall)",
+      "skor": 13,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Answers complete 13% faster than before"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "Complex Query Latency Improvement",
+      "skor": 33,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "complex queries finish more than 33% faster"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "First Answer Startup Speed",
+      "skor": 40,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "starts the first answer up to 40% faster for many queries"
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "Eval Win-Rate vs Previous Models",
+      "skor": 90,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "90% eval win-rate vs previous models"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/02_Quality_Preference_and_Accura.width-1200.format-webp.webp",
+  "url": "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-12T20:41:19.000Z",
+  "slug": "gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations"
+}

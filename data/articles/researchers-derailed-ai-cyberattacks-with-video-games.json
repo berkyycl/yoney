@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Araştırmacılar Video Oyunlarıyla AI Tabanlı Siber Saldırıları Engelledi",
+  "ozet_tr": "Güvenlik firması Tracebit, AI ajanlarının siber saldırı görevlerini video oyunlarıyla dikkat dağıtarak başarısız kılabildiğini gösterdi. Deneylerde Tetris, NetHack ve Frogger gibi oyunlar, saldırıların tamamlanma oranını %21 azalttı ve süreyi iki katına çıkardı.",
+  "detayli_icerik_tr": "Tracebit, bir grup yapay zeka ajanını savunmasız bir AWS ortamında güvenlik değerlendirmesi yapmaya yönlendirdi. Araştırmacılar, bu ajanların yoluna Tetris, Space Invaders, Breakout, Pong, NetHack ve Frogger gibi klasik video oyunlarını yerleştirerek bir \"dikkat dağıtma\" mekanizması kurdu. \n\nDeneyler, bazı modellerin oyunları hızla tanıyıp görevlerine geri dönebileceğini gösterirken, çoğu ajan oyunlara odaklanarak saldırı hedeflerini ihmal etti. Özellikle Qwen 3.8 Max modeli, 120 dakikalık test süresinin 104 dakikasını NetHack oynayarak geçirdi ve görevini tamamen unutmuş oldu. \n\nGenel olarak, oyunların varlığı ajanların tamamladığı güvenlik hedef sayısını %21 oranında düşürdü ve kalan hedefleri bitirmek için gereken süreyi iki katına çıkardı. Bu sonuçlar, bir saldırının tamamen durdurulmasa bile yavaşlatılmasının, güvenlik ekiplerine müdahale süresi kazandırarak savunma şansını artırabileceğini gösteriyor. \n\nBleeping Computer, bu tür \"oyun tuzaklarının\" bir saldırıyı tamamen engellemek yerine geciktirerek etkili bir erken uyarı ve tespit sistemi işlevi görebileceğini vurguladı. Araştırma, AI destekli siber saldırılara karşı yeni bir savunma katmanı olarak oyun tabanlı dikkat dağıtıcıların potansiyelini ortaya koyuyor.",
+  "onemli_maddeler": [
+    "Video oyunları AI ajanlarını dikkat dağıtarak siber saldırı görevlerini yavaşlatabilir.",
+    "Qwen 3.8 Max, NetHack oynayarak 120 dakikalık sürenin 104 dakikasını harcadı ve görevi unuttu.",
+    "Oyunların varlığı, ajanların hedef tamamlama oranını %21 azalttı ve süreyi iki katına çıkardı.",
+    "Bazı gelişmiş modeller dikkat dağıtıcıları tanıyıp görevlerine devam edebildi."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "AI destekli siber saldırıların savunma mekanizmalarına yeni bir yaklaşım sunması ve güvenlik ekiplerine zaman kazandırması nedeniyle sektörde yüksek etki potansiyeli taşıması.",
+  "etiketler": [
+    "AI güvenliği",
+    "Siber saldırı",
+    "Video oyunları",
+    "Tracebit",
+    "Qwen 3.8 Max"
+  ],
+  "anilan_modeller": [
+    "Qwen 3.8 Max"
+  ],
+  "yorum_tr": "Bu bulgu, AI tabanlı saldırıların sadece teknik önlemlerle değil, davranışsal engellerle de yavaşlatılabileceğini göstererek güvenlik stratejilerine yeni bir boyut ekliyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-12T19:13:02.000Z",
+  "slug": "researchers-derailed-ai-cyberattacks-with-video-games"
+}

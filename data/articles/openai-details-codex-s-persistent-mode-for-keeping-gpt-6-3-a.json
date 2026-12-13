@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI, Codex'in Kalıcı Modunu Açıklayarak GPT-6.3 Astra'nın Tek Tek Prompt Gerektirmeden Çalışmasını Sağladı",
+  "ozet_tr": "OpenAI, Codex ile birlikte gelen Persistent Mode özelliğini ayrıntılı olarak duyurdu. Bu mod, GPT-6.3 Astra'nın çok aşamalı kodlama ve görsel görevleri, her adımda yeni bir prompt almadan kendi kendine ilerletmesini sağlıyor. Özellik varsayılan olarak kapalı, ancak masaüstü uygulamasında birkaç tıklama ya da /persistent komutuyla etkinleştirilebiliyor.",
+  "detayli_icerik_tr": "OpenAI, yeni GPT-6.3 Astra modeline entegre edilen Persistent Mode (Kalıcı Mod) özelliğini belgelerinde detaylandırdı. Mod, Codex'in çok adımlı projeleri, örneğin bir React Native uygulamasını Kotlin ve Swift'e dönüştürme gibi, tek bir oturumda yürütmesine imkan tanıyor. Kullanıcılar, modelin bir hedefe ulaşmak için kendi kendine iterasyon yapmasını sağlayarak, her adımda yeni bir prompt girmeye gerek kalmıyor.\n\nPersistent Mode varsayılan olarak kapalıdır; etkinleştirmek için ChatGPT masaüstü uygulamasının Ayarlar > Genel menüsünden modu açmak yeterli. Açıldıktan sonra model seçicinin yanına bir sonsuzluk (∞) simgesi ekleniyor ve kullanıcı bu simgeye tıklayarak \"Persistent\" seçeneğini işaretliyor. Alternatif olarak, sohbet içinde \"/persistent\" ya da \"/goal\" komutlarıyla da mod aktif hâle getirilebiliyor. Mod aktifken, modelin mantık çabası sabit kalıyor ve belirlenen hedefe ulaşana kadar çalışmaya devam ediyor.\n\nBu özellik özellikle çok aşamalı ve uzun süren görevler için tasarlandı. OpenAI, bir React Native uygulamasını adım adım iki yerel uygulamaya (Kotlin ve Swift) dönüştürme senaryosunu örnek veriyor; Codex, mevcut kod tabanını referans alarak özellikleri tek tek taşıyabiliyor. Görsel çalışmalar da destekleniyor; örneğin bir 3D sahnede kullanıcı yeni bir kamera açısı belirttiğinde, Codex sahneyi analiz edip geometri ya da ışıklandırmayı otomatik olarak düzeltebiliyor. Mod, \"Resting\" (Bekleme) durumunda model token tüketmez; token kullanımı yalnızca değişiklik kontrolü ya da eylem anında gerçekleşir.\n\nOpenAI, Persistent Mode'un potansiyel dezavantajına da değiniyor: bazı görevler çok daha fazla token tüketebilir ve bu da kullanıcıların kota sınırlarına daha çabuk ulaşmasına yol açabilir. Bu yüzden OpenAI, promptların sonuç odaklı ve kısıtlamaları net bir şekilde tanımlanmasını öneriyor. Örneğin, \"JavaScript kod tabanını TypeScript'e dönüştür, mevcut davranışı koru, strict mode'da derle ve tüm testleri geç\" gibi bir hedef tanımı, modelin ilerlemeyi ölçmesini ve işi tamamladığını doğrulamasını kolaylaştırıyor.",
+  "onemli_maddeler": [
+    "Persistent Mode, GPT-6.3 Astra'nın çok aşamalı kodlama ve görsel görevleri tek oturumda yürütmesini sağlıyor.",
+    "Mod varsayılan olarak kapalı; masaüstü uygulamasında ayarlar üzerinden veya \"/persistent\" komutuyla etkinleştirilebiliyor.",
+    "Resting (Bekleme) durumunda model token tüketmez, ancak uzun görevlerde toplam token harcaması artabilir.",
+    "Kullanıcıların hedefi net ve ölçülebilir şekilde tanımlamaları, modelin ilerlemeyi doğrulamasını kolaylaştırıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Persistent Mode, geliştiricilerin çok aşamalı kodlama ve tasarım projelerini tek bir akışta yürütmesini sağlayarak verimliliği artırıyor; aynı zamanda token tüketiminde yeni maliyet dinamikleri getirerek kullanım politikalarını da etkiliyor.",
+  "etiketler": [
+    "Persistent Mode",
+    "Codex",
+    "GPT-6.3 Astra",
+    "OpenAI",
+    "AI coding"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Persistent Mode, uzun vadeli ve karmaşık görevlerde geliştiricilerin iş akışını sadeleştirerek OpenAI ekosistemine değer katıyor. Ancak artan token tüketimi, maliyet yönetimi ve kota planlaması açısından dikkat gerektirecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+  "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-12T18:41:18.000Z",
+  "slug": "openai-details-codex-s-persistent-mode-for-keeping-gpt-6-3-a"
+}
