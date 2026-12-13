@@ -1,0 +1,42 @@
+{
+  "baslik_tr": "GPT-6.3 Astra, 20 dakikada robotik mikrofilm tarayıcıyı çalıştırmayı öğrendi",
+  "ozet_tr": "OpenAI'nin GPT-6.3 Astra modeli, tarihçi Mark Humphries'in denemesinde sadece 20 dakikada bir ScanPro 3000 robotik mikrofilm tarayıcısını tamamen kontrol etmeyi başardı. Model, odak, zoom, parlaklık ve kontrast ayarlarını otomatik yaparak bir sayfayı ortalama 3,7 saniyede taradı ve reel başına yaklaşık 0,5 $ maliyetle 200 reel taramayı aylık abonelikle karşılayabiliyor.",
+  "detayli_icerik_tr": "OpenAI'nin en yeni dil modeli GPT-6.3 Astra, The Decoder tarafından duyurulan bir deneyde, tarihçi Mark Humphries'in yönlendirmesiyle bir mikrofilm tarayıcısını kendi başına çalıştırdı. Humphries, zor taranması gereken mikrofilm rulolarını modele sundu ve Astra, sadece 20 dakikalık bir öğrenme sürecinin ardından tarayıcının yazılımını kontrol eden bir script yazdı. Bu script, film şeridini ileri-geri sarma, odak, zoom, parlaklık ve kontrast ayarlarını otomatik olarak optimize etme yeteneği kazandırdı.\n\nModel, oluşturduğu script'i yeniden kullanılabilir bir \"skill\" olarak kaydetti; böylece sonraki taramalarda öğrenme sürecini atlayarak doğrudan çalışmaya başladı. Tarama hızı sayfa başına ortalama 3,7 saniye olarak ölçüldü; bu, bir insan operatörün ortalama 10‑15 saniyesine kıyasla önemli bir hız farkı. Tipik bir mikrofilm rulası iki saatten kısa bir sürede tamamen tarandı ve tüm görüntüler hatasız odaklanmış, doğru isimlendirilmiş ve içeriğe göre klasörlenmiş olarak çıktı.\n\nMaliyet açısından da dikkat çekici bir tablo ortaya çıktı. Humphries'in Codex günlüklerine göre bir rulayı taramak yaklaşık 5 milyon token tüketti ve bu da yaklaşık 0,5 $ maliyete tekabül ediyor. OpenAI'nin sübvansiyonlu abonelik planı kapsamında, 100 $ aylık planla ayda 200 rulaya, yani 200 000 görüntüye kadar tarama yapılabilir. Humphries, bu teknolojinin arşivlerdeki büyük ölçekli dijitalleştirme projelerini ekonomik açıdan mümkün kılacağını, ancak tarihçilerin yorumlama görevini hâlâ elinde tutacağını vurguladı.\n\nBu deney, AI ajanlarının fiziksel laboratuvar ve arşiv ortamlarında doğrudan cihazları kontrol etme potansiyelini gösteriyor. Anthropic ve HHMI Janelia Research Campus'un duyurduğu Model Hardware Standard (MHS) gibi standartlar, cihaz arayüzlerini doğal dil üzerinden yönetmeyi hedeflerken, Astra'nın \"Computer Use\" arayüzü zaten mevcut bilgisayar üzerinden cihaz kontrolünü mümkün kılıyor. Ancak bu yaklaşım, gizlilik ve siber güvenlik risklerini de beraberinde getiriyor; AI sistemlerinin bilgisayar kontrolü, kötü niyetli kullanım senaryolarına karşı yeni savunma mekanizmaları gerektiriyor.",
+  "onemli_maddeler": [
+    "GPT-6.3 Astra, sadece 20 dakikada robotik mikrofilm tarayıcısını tam kontrol etmeyi öğrendi.",
+    "Tarama hızı sayfa başına 3,7 saniye; bir rulayı iki saatten kısa sürede hatasız taradı.",
+    "Tarama maliyeti yaklaşık 0,5 $; aylık 100 $ abonelikle 200 rulaya kadar tarama yapılabilir."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Modelin fiziksel cihazları doğrudan kontrol edebilmesi, AI ajanlarının laboratuvar ve arşiv otomasyonunda yeni bir dönemi başlatma potansiyeli taşıdığı için sektörde önemli bir güncelleme olarak değerlendirildi.",
+  "etiketler": [
+    "GPT-6.3 Astra",
+    "AI ajanları",
+    "robotik tarama",
+    "Computer Use",
+    "mikrofilm dijitalleştirme"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Bu gelişme, AI ajanlarının gerçek dünyadaki ekipmanları kontrol etme yeteneğini pratik bir örnekle kanıtlayarak, arşiv ve laboratuvar otomasyonunda maliyet ve zaman tasarrufu sağlayabilir. Ancak güvenlik ve gizlilik risklerinin de yeni politikalarla ele alınması gerekecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "Sayfa başına tarama süresi",
+      "skor": 3.7,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The system took about 3.7 seconds per page, making it considerably faster than a human."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+  "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-13T14:35:39.000Z",
+  "slug": "gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in"
+}

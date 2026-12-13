@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Nvidia Nanolize, AI ajanlarıyla şişirilmiş kod tabanlarını sıfırdan yeniden inşa ediyor",
+  "ozet_tr": "Nvidia, Nanolize adlı yeni AI tabanlı aracını tanıttı; bu sistem, şişirilmiş yazılım projelerini baştan yazarak kod miktarını ortalama %45‑%59 oranında azaltmayı hedefliyor. Kod üreten ajan ile test tasarlayan ajan birbirinden tamamen ayrılarak daha güvenilir ve sürdürülebilir bir yeniden yapılandırma süreci sağlanıyor.",
+  "detayli_icerik_tr": "Nvidia Research ekibi, yıllar içinde birikmiş opsiyonel özellikler, uyumluluk katmanları ve dağınık yardımcı fonksiyonlar nedeniyle şişen kod tabanlarını yeniden yapılandırmak için Nanolize adlı bir AI ajan platformu geliştirdi. Sistem, iki ayrı yapay zeka ajanı kullanıyor: biri tamamen yeni kod üretirken, diğeri bu kodun doğruluğunu ve kapsamını ölçen test senaryolarını tasarlıyor. Bu ayrım, kodun hem işlevsel hem de kalite açısından tutarlı olmasını sağlıyor.\n\nNanolize'in en çarpıcı iddiası, yeniden yazılan kodun orijinal kodun %45‑%59'u kadar daha kısa olmasını sağlamak. Bu oran, özellikle büyük ölçekli kurumsal uygulamalarda bakım maliyetlerini ve teknik borcu önemli ölçüde azaltabilir. Araç, AI tarafından üretilen kodun da aynı zamanda yeni özellik ekleme ve mevcut hataları giderme potansiyelini korumasını hedefliyor.\n\nAraç, mevcut yazılım geliştirme süreçlerine entegrasyon kolaylığı sunmak için API ve komut satırı arayüzleriyle destekleniyor. Geliştiriciler, Nanolize'i mevcut kod depolarına bağlayarak otomatik analiz ve yeniden yazma adımlarını başlatabiliyor. Test ajanı, üretilen kodun kapsamlı bir test setiyle doğrulanmasını sağladığından, insan müdahalesi minimuma indirgeniyor.\n\nNvidia, Nanolize'i sadece bir kod yeniden yazma aracı olarak konumlandırmıyor; aynı zamanda AI destekli yazılım mühendisliğinin geleceğine bir örnek olarak gösteriyor. Şirket, bu teknolojinin açık kaynak toplulukları ve büyük ölçekli kurumsal müşteriler tarafından benimsenmesini bekliyor ve ilerleyen dönemlerde daha fazla özelleştirilebilir modül eklemeyi planlıyor.",
+  "onemli_maddeler": [
+    "Nanolize, kod miktarını %45‑%59 oranında azaltarak bakım maliyetlerini düşürmeyi vaat ediyor.",
+    "Kod üreten ajan ile test tasarlayan ajan tamamen ayrı çalışıyor, bu da güvenilirliği artırıyor.",
+    "API ve CLI entegrasyonları sayesinde mevcut geliştirme ortamlarına sorunsuzca eklenebiliyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Yazılım geliştirme süreçlerinde AI destekli otomatik yeniden yapılandırma, büyük ölçekli projelerde teknik borcu azaltma potansiyeli taşıdığı için sektörel etkisi yüksek bir yenilik olarak değerlendiriliyor.",
+  "etiketler": [
+    "AI kodlama",
+    "yazılım yeniden yapılandırma",
+    "Nvidia",
+    "Nanolize",
+    "geliştirici araçları"
+  ],
+  "anilan_modeller": [
+    "Nanolize"
+  ],
+  "yorum_tr": "Nanolize, kod tabanlarını yeniden yapılandırma sürecini otomatikleştirerek geliştiricilerin verimliliğini artırabilir ve teknik borç birikimini önleyebilir. Ancak, AI tarafından üretilen kodun uzun vadeli bakım ve güvenlik etkileri, kapsamlı test süreçleriyle dikkatle izlenmelidir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+  "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-13T15:08:42.000Z",
+  "slug": "nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloated-codebase"
+}
