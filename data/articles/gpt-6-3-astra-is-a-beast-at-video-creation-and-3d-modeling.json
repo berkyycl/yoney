@@ -1,0 +1,39 @@
+{
+  "baslik_tr": "GPT-6.3 Astra, video üretimi ve 3D modellemede dev gibi performans sergiliyor",
+  "ozet_tr": "OpenAI'nin yeni GPT-6.3 Astra modeli, sadece iki gün içinde video ve 3D animasyon konularında çığır açıcı yeteneklerini gösterdi. Görüntü üretim aracını kodla birleştirerek tamamen özgün animasyonlar ve yüksek detaylı 3D sahneler oluşturabiliyor.",
+  "detayli_icerik_tr": "OpenAI'nin en yeni modeli GPT-6.3 Astra, genel kullanıma sunulmasının 48 saatinden kısa bir sürede video ve 3D modelleme alanında dikkat çekici sonuçlar verdi. Kullanıcılar, ChatGPT iOS uygulamasındaki \"Work\" oturumunda Ultra modunu seçerek, modelin statik görüntü üretim aracını (muhtemelen ChatGPT Images 2.6) kullanıp bir dizi referans görseli oluşturduktan sonra, bu görselleri C++ tabanlı özel bir animasyon motoru ile birleştirerek 30 saniyelik bir animasyon ürettiler. Model, 1.635 satır C++, 660 satır Python ve 158 satır JavaScript kodu üreterek tüm süreci otomatikleştirdi.\n\nAstra'nın video üretim süreci, \"image_gen\" aracıyla oluşturulan altı referans görselinin her birinin üç panelden oluşan bir triptiği (modelin kendi tanımı) üzerine kurulu. C++ kodu, bu panel dizilerini akışkan simülasyonları (tears.h), dönen para ve kağıtlar (money.h) ve pelikan bisiklet sahnesi (cycling.h) gibi özel bileşenlerle canlandırıyor. Seslendirme CMU'nun Flite motoru, müzik ise Python üzerinden FluidSynth ve TimGM6mb.sf2 ses fontu ile üretildi. Altyazılar da Node.js tabanlı bir script ile oluşturuldu.\n\nModelin video üretimindeki başarısının yanı sıra, 3D modelleme yetenekleri de öne çıktı. Kullanıcı, Astra'yı Blender ile entegre ederek \"kakapo\" adlı bir kuşun ultra gerçekçi 3D videosunu oluşturdu. İlk karede muhteşem tüy detayları görülürken, animasyonun devamında bazı uyumsuzluklar ortaya çıktı; bu da modelin henüz video analiz yeteneklerini tam olarak kullanamadığını gösteriyor. Bununla birlikte, Astra'nın tarayıcı kontrolü ve kod üretimi yetenekleri sayesinde, kullanıcılar Three.js, Blender ve diğer araçlarla büyük ölçekli 3D sahneler (ör. 184 dönümlük bir bahçe, San Francisco Sutro Baths yeniden yapımı) oluşturabiliyor.\n\nOpenAI, önceki yıl Sora video üretim modelini hizmet dışı bıraktı ve yerine Astra'nın kod‑tabanlı yaklaşımını getirdi. Kullanıcılar, $200/ay planları kapsamında 6.3 modeline 3 kat daha fazla kullanım hakkı elde ediyor ve Ultra modunu rahatça kullanabiliyor. Ayrıca, Astra'nın oyun geliştirme projelerinde (ör. Battle Drones RTS) grafik iyileştirmeleri ve yeni estetik dokunuşlar sunması, modelin yaratıcı iş akışlarına entegrasyonunun ne kadar geniş bir yelpazeye yayıldığını gösteriyor.",
+  "onemli_maddeler": [
+    "GPT-6.3 Astra, statik görüntü üretimini kodla birleştirerek tamamen özgün video ve animasyonlar oluşturabiliyor.",
+    "Model, C++, Python ve JavaScript kodları üreterek kendi animasyon motorunu inşa ediyor; 1.635 satır C++ kodu örnek verildi.",
+    "OpenAI, Sora modelini kapatıp video üretiminde Astra'nın kod‑tabanlı yaklaşımına geçti.",
+    "Astra, Blender entegrasyonu sayesinde yüksek detaylı 3D sahneler ve karakter modelleri üretebiliyor.",
+    "6.3 modeline geçiş, 6.2'ye kıyasla 3 kat daha yüksek kullanım kotası sunarak Ultra modunun maliyetini düşürüyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "GPT-6.3 Astra, OpenAI'nin en yeni büyük ölçekli modeli olarak video üretimi, kod‑tabanlı animasyon ve 3D modelleme gibi kritik yaratıcı alanlarda yeni bir paradigma sunuyor; sektördeki üretkenlik ve içerik oluşturma süreçlerini kökten değiştirme potansiyeline sahip.",
+  "etiketler": [
+    "video-oluşturma",
+    "3D-modelleme",
+    "GPT-6.3",
+    "Astra",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "ChatGPT Images 2.6",
+    "Sora",
+    "Claude Opus 5.5",
+    "GPT-6.2",
+    "Codex"
+  ],
+  "yorum_tr": "Astra'nın kod‑tabanlı video ve 3D üretim yetenekleri, geliştiricilerin ve içerik üreticilerinin yaratıcı süreçlerini otomatikleştirerek zamandan ve maliyetten tasarruf etmelerini sağlayacak; aynı zamanda OpenAI'nin model tabanlı kod üretimindeki ilerlemesini de gözler önüne seriyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://static.simonwillison.net/static/2026/triptych.jpg",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "Simon Willison",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-13T22:16:51.000Z",
+  "slug": "gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling"
+}
