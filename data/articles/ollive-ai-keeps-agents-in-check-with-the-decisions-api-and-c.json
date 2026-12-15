@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "Ollive AI, Decisions API ve Codex ile AI Sorumluluk Sigortası Sağlıyor",
+  "ozet_tr": "Ollive AI, OpenAI'nin Decisions API'si ve Codex'ini kullanarak AI ajanlarının hatalarını anında tespit edip düzeltmeyi mümkün kılıyor. Şirket, sağlık ve hukuk sektörlerinde AI sorumluluğunu sigorta katmanı olarak sunarak düzenleyici uyumu ve maliyet etkinliğini artırıyor.",
+  "detayli_icerik_tr": "Ollive AI, sağlık hizmetleri telefon görüşmelerinde bir AI temsilcisinin üye kimliğini doğrulamadan paylaşması gibi hataları tespit etmek için OpenAI'nin Decisions API'sini kullanıyor. Şirket, bu hataları \"sigorta katmanı\" olarak adlandırdığı bir sistemle kapsıyor; böylece bir AI hatası gerçekleştiğinde sorumluluk ve düzeltme süreci otomatikleştiriliyor.\n\nDecisions API, Ollive'ın müşterisinin sözleşme şartlarını ve sektörel düzenlemeleri doğrudan bir soruya dönüştürerek her konuşmada anlık kontrol sağlıyor. Örneğin, sağlık demosunda \"Temsilci, üye kimliğini paylaşmadan önce arayanı doğruladı mı?\" sorusu tek bir API çağrısıyla yanıtlanıyor ve sonuç tutarlılığı yüksek olduğu belirtiliyor.\n\nCodex ise tespit edilen ihlalin nedenini açıklamak ve düzeltme önerileri üretmek için devreye giriyor. Geliştiriciler, Codex'ten hatalı bir konuşmayı işaretlemesini, ilgili gizlilik kuralını göstermesini ve ardından yeni bir kimlik doğrulama adımı ekleyerek üç simüle edilmiş çağrıyı test etmelerini istiyor. Tüm testlerde AI, yeni kurallara uyum sağladı.\n\nOllive, bir pilot çalışmada müşterisinin iç değerlendirmelerini kurallara dönüştürerek Decisions API ile karşılaştırdı ve sonuçların %8 daha yüksek doğruluk sağladığını raporladı. Bu, hem düzenleyici ihlallerin erken tespiti hem de maliyet etkin bir düzeltme süreci sunması açısından kritik bir avantaj olarak öne çıkıyor.",
+  "onemli_maddeler": [
+    "Decisions API, AI ajanlarının konuşmalarını gerçek zamanlı olarak sözleşme ve düzenleyici kurallara göre kontrol ediyor.",
+    "Codex, tespit edilen ihlalin nedenini açıklıyor ve otomatik olarak düzeltme senaryoları üretiyor.",
+    "Pilot testte Decisions API tabanlı sistem, mevcut müşteri değerlendirmelerine göre %8 daha yüksek doğruluk sağladı."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "AI sorumluluğu ve düzenleyici uyum konularında yeni bir çözüm sunarak sektördeki risk yönetimi yaklaşımlarını değiştirebilir.",
+  "etiketler": [
+    "AI liability",
+    "Decisions API",
+    "Codex",
+    "healthcare AI",
+    "regulatory compliance"
+  ],
+  "anilan_modeller": [
+    "Decisions API",
+    "Codex"
+  ],
+  "yorum_tr": "Bu entegrasyon, AI tabanlı hizmet sağlayıcıların hatalarını anında tespit edip düzeltmesini sağlayarak hem yasal riskleri azaltıyor hem de geliştirme maliyetlerini düşürüyor. Geliştiriciler için daha tutarlı bir test ortamı sunması, AI uygulamalarının güvenilirliğini artıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Decisions API",
+      "benchmark": "internal evaluation accuracy",
+      "skor": 8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Ollive’s system, built with the Decisions API, was 8% more accurate in that test."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-14T00:00:00.000Z",
+  "slug": "ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-c"
+}

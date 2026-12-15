@@ -1,0 +1,79 @@
+{
+  "baslik_tr": "DeepSeek V4.1-Flash-1214 Güncellemesi: Paralel Araç Çağrıları ve Gelişmiş Bilgisayar Kontrolü ile Hız Artışı",
+  "ozet_tr": "DeepSeek, açık ağırlıklı V4.1-Flash modelinin yeni 1214 sürümünü duyurdu. Paralel araç çağrıları sayesinde ajanların görev tamamlama süresi önemli ölçüde kısalıyor ve uzun vadeli bilgisayar kontrol yetenekleri genişliyor. Model, aynı zamanda bir dizi benchmark testinde önceki sürümüne göre kayda değer performans artışı gösterdi.",
+  "detayli_icerik_tr": "DeepSeek, V4.1-Flash-1214 güncellemesini resmi olarak yayınladı. Yeni sürüm, modelin aynı anda birden fazla aracı (tool) çağırabilmesini sağlayarak ara adımlarda oluşan bekleme sürelerini ortadan kaldırıyor ve toplam çıktı uzunluğunu önceki sürümle korurken işlem hızını artırıyor. Model ağırlıkları Hugging Face ve ModelScope üzerinden MIT lisansı altında erişilebilir hâle getirildi; ayrıca web, mobil uygulama ve API üzerinden aynı isimle (deepseek-flash) kullanılabiliyor.\n\nGüncellemenin en çarpıcı yönü, uzun süreli bilgisayar kontrol görevlerinde gösterdiği gelişme. Uygun bir ajan çerçevesi, gerekli izinler ve net talimatlarla model, ekranı okuyup arka planda bilgisayarı yöneterek karmaşık görevleri tamamlayabiliyor. DeepSeek, 3D sahne yeniden oluşturma ve video tabanlı hareketli kodlama gibi ileri seviye senaryolara da destek verdiğini belirtiyor. Bunun yanı sıra, model kendi kendini geliştirme yetenekleri kapsamında kernel geliştirme ve framework tasarımı gibi iki kritik beceride ilerleme kaydetti.\n\nPerformans açısından, V4.1-Flash-1214 bir dizi iç ve dış benchmark testinde önceki sürüm V4.1-Flash-1017'yi geride bıraktı. Terminal-Bench 4.1, Terminal-Bench Science, SWE-sweep, OSWorld V2.1 ve Tsinghua Üniversitesi'nin THU-ResearchMath* gibi ölçütlerde yüzde bazlı skorlar kayda değer artış gösterdi. Özellikle Terminal-Bench 4.1 testinde %61.1 puan alarak aynı testteki daha büyük modellerle rekabet edebildi.\n\nÜretim ortamı için DeepSeek, Rust tabanlı bir kütüphane paketi (Deepseek-recipe) sunuyor; bu paket Python bağlayıcılarıyla API isteklerini DeepSeek'in dahili konuşma formatına dönüştürüyor, prompt ve token ID'lerini kodluyor ve yanıtları (nedensel adımlar, araç çağrıları, görseller vb.) ayrıştırıyor. API fiyatlandırması ve erişim limitleri aynı kalırken, modelin yeni adıyla (deepseek-flash) çağrılması mevcut entegrasyonları etkilemiyor.",
+  "onemli_maddeler": [
+    "Paralel araç çağrıları sayesinde ajanların görev tamamlama süresi önemli ölçüde azaldı.",
+    "Uzun vadeli bilgisayar kontrol yetenekleri geliştirildi; model ekran okuyup arka planda karmaşık görevleri yürütebiliyor.",
+    "Terminal-Bench 4.1, OSWorld V2.1 gibi benchmarklarda %61.1 ve %83.3 gibi yüksek skorlar elde edildi.",
+    "Model ağırlıkları MIT lisansı altında açık kaynak olarak sunuldu, Rust tabanlı Deepseek-recipe kütüphanesi üretim entegrasyonlarını kolaylaştırıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Model, paralel araç çağrıları ve genişletilmiş bilgisayar kontrolüyle hem performans hem de kullanım senaryoları açısından önemli bir adım atıyor; benchmark sonuçları da rekabet gücünü artırıyor.",
+  "etiketler": [
+    "DeepSeek",
+    "V4.1-Flash",
+    "AI agents",
+    "benchmark",
+    "open-source"
+  ],
+  "anilan_modeller": [
+    "DeepSeek V4.1-Flash-1214"
+  ],
+  "yorum_tr": "Bu güncelleme, açık kaynaklı büyük dil modelleri arasında performans ve verimlilik açısından yeni bir çıta oluşturuyor. Geliştiriciler, paralel araç çağrıları ve Rust SDK'sı sayesinde daha hızlı ve ölçeklenebilir ajan uygulamaları inşa edebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "DeepSeek V4.1-Flash-1214",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 61.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Terminal-Bench 4.1 61,1"
+    },
+    {
+      "model": "DeepSeek V4.1-Flash-1214",
+      "benchmark": "Terminal-Bench Science",
+      "skor": 46.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Terminal-Bench Science 46,5"
+    },
+    {
+      "model": "DeepSeek V4.1-Flash-1214",
+      "benchmark": "SWE-sweep",
+      "skor": 13.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SWE-sweep 13,1"
+    },
+    {
+      "model": "DeepSeek V4.1-Flash-1214",
+      "benchmark": "OSWorld V2.1",
+      "skor": 83.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "OSWorld V2.1 83,3"
+    },
+    {
+      "model": "DeepSeek V4.1-Flash-1214",
+      "benchmark": "THU-ResearchMath*",
+      "skor": 65.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "THU-ResearchMath* 65,7"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+  "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-14T16:07:19.000Z",
+  "slug": "deepseek-s-v4-1-flash-1214-update-speeds-up-agents-with-para"
+}

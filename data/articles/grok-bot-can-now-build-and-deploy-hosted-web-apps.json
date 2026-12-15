@@ -1,0 +1,34 @@
+{
+  "baslik_tr": "Grok Bot artık web uygulamalarını oluşturup barındırabiliyor",
+  "ozet_tr": "SpaceXAI, Grok Bot'un 1.11.2 sürümüyle birlikte tam bir web uygulama oluşturma, barındırma, veritabanı ve kimlik doğrulama hizmeti sunduğunu duyurdu. Kullanıcılar tek bir sohbet komutuyla fikirlerini çalışan bir uygulamaya dönüştürebilecek ve güvenli bir şekilde yayınlayabilecek.",
+  "detayli_icerik_tr": "SpaceXAI, Grok Bot'un en yeni sürümü 1.11.2'de \"Apps\" özelliğini genişleterek, botun yalnızca kod üretmekle kalmayıp aynı zamanda uygulamayı barındırma, PostgreSQL veritabanı sağlama ve kullanıcı oturum açma mekanizmalarını otomatik olarak yapılandırmasını sağladı. Bu işlem, her uygulama için izole bir hosting hesabı oluşturulması ve gerektiğinde veritabanının otomatik provision edilmesiyle gerçekleşiyor. \n\nGrok Build dokümantasyonuna göre, bu yeni akışta bot, bir sohbet penceresinde \"Synthesizer uygulaması oluştur\" gibi bir talimat aldığında, tüm kodu yazar, gerekli bağımlılıkları kurar, veritabanı şemasını oluşturur ve güvenli bir şekilde barındırma ortamına dağıtır. Yayınlamadan önce kullanıcılar uygulamayı ön izleme, URL seçme ve paylaşım ayarlarını belirleme imkanı buluyor; uygulama yalnızca yayınlandığında canlı hâle geliyor. \n\nGüvenlik açısından, her yayın öncesi dört zorunlu kontrol çalıştırılıyor: gizli anahtarların ve kimlik bilgileri içeren dosyalar engelleniyor, .env ve source map dosyaları dışarıda bırakılıyor ve bir AI güvenlik incelemesi, potansiyel ciddi sorunları tespit edip engelliyor. Uygulama sahipleri, erişim seviyesini davet edilen kişiler, ekip üyeleri ya da bağlantıya sahip herkes olarak belirleyebiliyor; takımlar ve kurumsal planlar için halka açık paylaşım varsayılan olarak devre dışı bırakılıyor ve yalnızca yönetici onayıyla açılabiliyor. \n\nBu özellik, yalnızca bulut ajanı bulunan tüm ücretli planlarda kullanılabiliyor ve yerel ortamda desteklenmiyor. Bot artık bir geçiş parolası istemiyor; planı desteklemeyen kullanıcılar ise yükseltme ya da faturalama adımını öneren bir bilgilendirme alıyor. Grok Bot'un bu adımı, geliştiricilerin prototip oluşturma sürecini hızlandırırken, altyapı yönetimiyle ilgili karmaşıklıkları ortadan kaldırarak AI‑destekli uygulama geliştirme ekosistemine yeni bir ivme kazandırıyor.",
+  "onemli_maddeler": [
+    "Grok Bot, tek bir sohbet komutuyla tam işlevli web uygulaması oluşturup barındırabiliyor.",
+    "Uygulama için otomatik PostgreSQL veritabanı provision edilmesi ve yerleşik kimlik doğrulama sağlanıyor.",
+    "Yayın öncesi gizli anahtar ve AI güvenlik incelemesi dahil olmak üzere dört zorunlu güvenlik kontrolü uygulanıyor.",
+    "Erişim kontrolü ve paylaşım ayarları, ekip ve kurumsal planlarda yönetici onayıyla düzenlenebiliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Grok Bot'un tam bir uygulama geliştirme ve dağıtım zincirini sohbet üzerinden sunması, AI destekli yazılım geliştirme süreçlerini kökten değiştirerek geliştiricilerin altyapı yönetimi süresini azaltıyor ve güvenli bir dağıtım ortamı sağlıyor.",
+  "etiketler": [
+    "Grok Bot",
+    "Web Uygulama",
+    "AI Geliştirme",
+    "Barındırma",
+    "Güvenlik"
+  ],
+  "anilan_modeller": [
+    "Grok Bot",
+    "Grok Build"
+  ],
+  "yorum_tr": "Bu güncelleme, AI asistanlarının sadece kod üretmekle kalmayıp, tam bir SaaS çözümü sunabilme kapasitesini gösteriyor; geliştiriciler için prototip süresi kısalırken, güvenlik ve altyapı yönetimi konularında da standart bir çerçeve sağlanıyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/HZh7AJ3boAAwVrW.jpeg",
+  "url": "https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-14T22:15:24.000Z",
+  "slug": "grok-bot-can-now-build-and-deploy-hosted-web-apps"
+}

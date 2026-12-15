@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "OpenAI Skydive, yüksek hızlı sesle kontrol edilen bilgisayar kullanımını sunuyor",
+  "ozet_tr": "OpenAI, masaüstü ChatGPT uygulamasına Skydive adlı yeni bir özellik ekleyerek sesli komutlarla bilgisayar kontrolünü 17 kat daha hızlı hale getirdi. Yeni sistem, Astra modeli ve özel bir güvenlik yığını sayesinde düşük gecikmeli, gerçek zamanlı etkileşim sunuyor.",
+  "detayli_icerik_tr": "OpenAI, bugün Skydive adlı yeni özelliği duyurdu. Bu özellik, masaüstü ChatGPT uygulamasına entegre edilerek kullanıcıların bilgisayarlarını sesli komutlarla yönlendirmesine olanak tanıyor ve OpenAI'nin mevcut sesli asistanından 17 kat daha hızlı çalışıyor. Skydive, bir dizi görevde – sayı oyunu oynama, e-posta yazma ve görsel diyagram çizme – modelin tepkilerini anlık olarak alıp uygulayarak düşük gecikmeli bir deneyim sağladı.\n\nSkydive'in hızı, model, ağ ve istemci tarafındaki optimizasyonların bir araya gelmesiyle mümkün oldu. OpenAI mühendislerinden Ryan Hileman, \"Model, ağ ve istemci hepsi inanılmaz hızlarda çalışmalı; bir tanesi yavaşlarsa sistem tümüyle yavaşlar\" dedi. Araştırma ekibinden Hanson Wang, \"en hızlı modda Skydive dakikada 300 tıklama yapabiliyor, bu da Terra modeline göre yaklaşık 26 kat daha hızlı\" şeklinde bir performans rakamı verdi.\n\nYeni özellik, yüksek token tüketimi nedeniyle sadece Pro abonelik kullanıcılarına sunuluyor. $100/ay planı haftada 5 saat, $500/ay planı ise 25 saat kullanım hakkı tanıyor. Bu da Skydive'in daha çok sınırlı, yoğun iş akışlarında kullanılacağını gösteriyor. Ayrıca gerçek zamanlı etkileşimlerin güvenliğini sağlamak için iki aşamalı bir güvenlik yığını geliştirildi; birincil aşama modelin iç aktivasyonlarını inceleyen bir prob, ikincil aşama ise potansiyel hataları ikinci bir akıl yürütme sistemiyle kontrol ediyor.\n\nSkydive'in bir diğer önemli yönü, erişilebilirlik alanında potansiyel faydası. Ürün yöneticisi Ryan Hileman, ellerinde şiddetli ağrıya neden olan bir durum olduğunu ve bu yüzden erişilebilir bilgisayar kullanımına odaklandığını belirtti. OpenAI, video editörlüğü gibi karmaşık görevleri sesle yapabilen Danny Kurtzman ve Steve Way gibi kas hastalığı yaşayan sanatçılarla iş birliği yaparak Skydive'in gerçek hayattaki etkisini gösterdi. Hileman, \"Artık klavye ve fareden daha hızlı bir döneme giriyoruz\" diyerek teknolojinin dönüştürücü gücüne işaret etti.",
+  "onemli_maddeler": [
+    "Skydive, mevcut sesli asistanına göre 17 kat daha düşük gecikme süresi sunuyor.",
+    "Astra modeli sayesinde dakikada 300 tıklama yapabilen yüksek hızlı etkileşim sağlanıyor.",
+    "Yeni iki aşamalı güvenlik yığını, gerçek zamanlı komutların güvenliğini artırıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Skydive, sesli kontrol ve AI destekli bilgisayar kullanımını birleştirerek üretkenliği artırıyor ve erişilebilirlik açısından önemli bir adım sunuyor; ancak yüksek maliyet ve sınırlı kullanım süresi nedeniyle etkisi kademeli olacak.",
+  "etiketler": [
+    "OpenAI",
+    "Skydive",
+    "sesli kontrol",
+    "AI asistan",
+    "erişilebilirlik"
+  ],
+  "anilan_modeller": [
+    "Astra",
+    "Terra"
+  ],
+  "yorum_tr": "Skydive, geliştiricilere düşük gecikmeli sesli komut altyapısı sunarak yeni uygulama senaryoları yaratma fırsatı verirken, yüksek token maliyeti nedeniyle sadece yoğun profesyonel kullanıcılar tarafından benimsenebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Astra",
+      "benchmark": "click rate",
+      "skor": 300,
+      "birim": "click/min",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Skydive can click 300 times per minute, which is about 26x faster than the company’s Terra model in ChatGPT."
+    },
+    {
+      "model": "Astra",
+      "benchmark": "latency improvement",
+      "skor": 17,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "OpenAI says this new feature works 17x faster than its existing Voice offering."
+    }
+  ],
+  "gorsel_url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+  "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "source": "TechCrunch AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-14T19:38:11.000Z",
+  "slug": "openai-s-skydive-offers-high-speed-voice-controlled-computer"
+}

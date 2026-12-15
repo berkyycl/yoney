@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "OpenAI, Skydive ile ChatGPT'yi Canlı Video Üzerinden Bilgisayar Kontrolü Yapabilen Yeni Arayüzünü Tanıttı",
+  "ozet_tr": "OpenAI, ChatGPT'nin bilgisayarları sesli ya da metin komutlarla gerçek zamanlı kontrol etmesini sağlayan Skydive adlı yeni arayüzü duyurdu. Canlı video akışı ve anlık ses tokenları sayesinde model, ekranı izlerken aynı anda eylem gerçekleştiriyor ve önceki sürümden 10 kat daha hızlı çalışıyor.",
+  "detayli_icerik_tr": "OpenAI, Skydive adlı yeni bir arayüzle ChatGPT'nin masaüstü bilgisayarları kontrol etme yeteneğini kökten yeniden tasarladı. Kullanıcılar, sesli ya da metin komutlarla modelin ekranı tanımasını, fare imlecini hareket ettirmesini, tıklama, yazma ve uygulamalar arası geçiş yapmasını sağlayabiliyor. İşlem adımları ekranda gösteriliyor; kullanıcı ister izleyip devreye girebilir, ister yönlendirmeyi tamamen devralabilir.\n\nSkydive, önceki \"screenshot loop\" yöntemine kıyasla canlı video akışı kullanıyor. Model, ekranı anlık olarak izlerken aynı anda ses tokenlarıyla gelen talimatları işliyor, bu da yanıt süresini dramatik şekilde kısaltıyor. OpenAI, bu yeni mimarinin GPT‑6 model ailesi üzerindeki hız, doğruluk ve güvenlik iyileştirmelerinden kaynaklandığını belirtiyor. Standart modda modelin tepki süresi, önceki sürümden 17 kat, \"Fastest\" modda ise 26 kat daha hızlı.\n\nPerformans ölçümlerinde, OSWorld 2.1 adlı gerçek‑dünya masaüstü görevleri benchmark'unda Skydive ortalama iki dakika içinde bir görevi tamamlayarak 11 dakikadan 5,5 kat daha hızlı çalıştı. İnsan kullanıcıların ortalama 1,6 saat harcaması gereken aynı görevlerde Skydive, süreci dakikalar içinde bitiriyor. Ancak model, yavaş yanıt veren web siteleri ya da uygulamalar gibi dış faktörlerden etkilenebiliyor ve bazı uygulamalarda etkileşim hızı sınırlı olabiliyor.\n\nSkydive, macOS için ChatGPT masaüstü uygulamasına entegre edildi ve Business Premium kullanıcıları ile EEA, İsviçre ve Birleşik Krallık dışındaki Pro aboneleri erişebiliyor. Windows ve bu bölgelerdeki Pro kullanıcıları için destek yakında geliyor. Kullanıcılar, uygulamayı Dock'tan, klavye kısayolundan ya da ChatGPT arayüzünden başlatıp ses ve metin arasında geçiş yapabiliyor; işlem sırasında ekranda çizimler, vurgular ve metin yanıtları da gösterilebiliyor. Güvenlik açısından, modelin planladığı eylemler gerçek zamanlı olarak denetleniyor ve risk algılandığında durduruluyor; hassas işlemler öncesinde kullanıcıdan onay isteniyor.",
+  "onemli_maddeler": [
+    "Skydive, ekranı canlı video akışıyla izleyerek anlık komutları işliyor ve önceki sürümden 10 kat daha hızlı.",
+    "Standart modda 17×, \"Fastest\" modda 26× hız artışı sağlanıyor; OSWorld 2.1 benchmark'unda görev süresi 5,5× kısalıyor.",
+    "MacOS'ta kullanılabilir; Business Premium ve EEA dışındaki Pro aboneleri erişim hakkına sahip, Windows desteği yakında geliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Skydive, ChatGPT'nin bilgisayar kontrol yeteneklerini gerçek zamanlı ve görsel olarak sunmasıyla üretkenlik araçları pazarında önemli bir adım atıyor ve mevcut kullanıcı deneyimini köklü biçimde iyileştiriyor.",
+  "etiketler": [
+    "ChatGPT",
+    "Skydive",
+    "Canlı Video",
+    "Bilgisayar Kontrolü",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-6.1 Terra",
+    "GPT-6"
+  ],
+  "yorum_tr": "Skydive, geliştiricilere ve son kullanıcılara bilgisayar otomasyonunu daha hızlı ve güvenli bir şekilde entegre etme imkanı sunarak iş akışlarını hızlandırabilir; aynı zamanda gerçek zamanlı güvenlik denetimleri, yanlış eylemlerin önüne geçerek güvenilirliği artırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.1 Terra",
+      "benchmark": "Speed improvement (standard mode)",
+      "skor": 17,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "standard mode",
+      "kaynak_metinden_alinti": "Skydive is 17 times as fast in standard mode as GPT-6.1 Terra was with ChatGPT's previous computer use feature."
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "benchmark": "Speed improvement (fastest mode)",
+      "skor": 26,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "fastest mode",
+      "kaynak_metinden_alinti": "In \"Fastest\" mode, it's 26 times as fast, with no loss in accuracy."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
+  "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-14T20:08:32.000Z",
+  "slug": "openai-launches-skydive-to-let-chatgpt-control-computers-via"
+}

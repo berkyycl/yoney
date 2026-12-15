@@ -1,0 +1,79 @@
+{
+  "baslik_tr": "Programmatic Inference: Granite modelleri için kendini doğrulayan programlar",
+  "ozet_tr": "IBM Research, istekleri Python programına dönüştüren ve model çağrılarını anlık kontrol edip yeniden deneyecek bir çerçeve olan Programmatic Inference (ProgInf) yöntemini tanıttı. Granite 4.1 3B ve 8B modelleri bu sistemle çalıştırıldığında, yedi farklı talimat‑takip benchmarkında ortalama 4,7‑5,3 puanlık bir performans artışı sağlandı.",
+  "detayli_icerik_tr": "IBM Research, dil modellerinin yalnızca yanıt üretmekle kalmayıp, yanıtların belirli kurallara uyup uymadığını da kontrol etmesi gerektiğini vurguluyor. Bu ihtiyacı karşılamak için geliştirilen Programmatic Inference (ProgInf), iki bileşenden oluşuyor: istek bazlı Python programı üreten bir Program Generator ve bu programı çalıştırıp model çağrılarını yanıtlayan bir Executor. Program Generator, hafif bir LoRA adaptörüyle eğitilirken, Executor aynı Granite temel modelini ek bir eğitim olmadan kullanıyor.\n\nProgInf, Mellea adlı açık kaynak Python kütüphanesini kullanarak model çağrıları, doğrulama kontrolleri ve onarım adımlarını tek bir programda birleştiriyor. Kullanıcı isteğinde belirtilen ya da ima edilen gereksinimler Python tabanlı kontroller ya da model yargıları şeklinde programa ekleniyor; bir kontrol başarısız olursa, ilgili model çağrısı geri bildirimle yeniden deneniyor. Bu süreç, sabit bir deneme bütçesi içinde gerçekleşiyor ve sonunda hem kod hem de yürütme izleriyle birlikte denetlenmiş bir yanıt sunuluyor.\n\nGranite 4.1 modelleri (3 B ve 8 B) üzerinde yapılan deneylerde, ProgInf doğrudan yanıt üretimine kıyasla tüm benchmarklarda puan artışı sağladı. Özellikle IFEval, IFBench ve FollowBench gibi talimat‑takip testlerinde 3 B modelinde ortalama 4,7 puan, 8 B modelinde ise 5,3 puanlık iyileşme kaydedildi. Ayrıca 3 B ProgInf, 8 B doğrudan modelin ortalama puanına (%42,1 vs %41,0) eşdeğer bir performans gösterdi. En yüksek kazançlar, birden fazla sayısal ve biçimsel gereksinimin aynı anda kontrol edildiği görevlerde gözlendi.\n\nAraştırma, yerel onarım mekanizmasının (repair) ek token harcamasıyla elde edilen faydayı da ölçtü. Sıcaklık 0 ayarında çalışan onarım, Best‑of‑N ve reddetme örnekleme (rejection sampling) yöntemlerine benzer puan artışı sağlarken, ek token sayısı çok daha düşük kaldı. Bu, özellikle kurumsal uygulamalarda sabit format, uzunluk sınırlamaları ve çoklu kurallar içeren isteklerin güvenilir bir şekilde işlenmesi için ProgInf'in cazip bir çözüm olduğunu gösteriyor.",
+  "onemli_maddeler": [
+    "ProgInf, istekleri Python programına çevirerek model yanıtlarını anlık kontrol ve otomatik onarım imkanı sunar.",
+    "Granite 4.1 3B modeli, ProgInf ile 8B doğrudan modelin performansına yakın sonuçlar elde etti.",
+    "Yerel onarım, Best‑of‑N ve reddetme örnekleme gibi yöntemlere kıyasla daha az ek token harcamasıyla benzer iyileşme sağladı."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Programmatic Inference, büyük dil modellerinin güvenilirliğini artırarak kurumsal AI uygulamalarında hatasız çıktı üretimini mümkün kılıyor; benchmark sonuçları, yöntemin farklı model boyutlarında tutarlı performans kazancı sağladığını gösteriyor.",
+  "etiketler": [
+    "Programmatic Inference",
+    "Granite",
+    "Mellea",
+    "LoRA",
+    "AI inference"
+  ],
+  "anilan_modeller": [
+    "Granite 4.1 3B",
+    "Granite 4.1 8B"
+  ],
+  "yorum_tr": "ProgInf, model çıktılarının doğrulanması ve otomatik düzeltme süreçlerini birleştirerek geliştiricilere daha güvenli ve kontrol edilebilir bir AI hizmeti sunuyor; bu da özellikle sıkı kalite ve uyumluluk gereksinimi olan sektörlerde büyük bir avantaj sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Granite 4.1 3B",
+      "benchmark": "IFEval",
+      "skor": 85.2,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "3B ProgInf 85.2 +3.7"
+    },
+    {
+      "model": "Granite 4.1 8B",
+      "benchmark": "IFEval",
+      "skor": 88.8,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "8B ProgInf 88.8 +5.3"
+    },
+    {
+      "model": "Granite 4.1 3B",
+      "benchmark": "TreB (exact match)",
+      "skor": 18.5,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "3B ProgInf TreB, exact match 18.5 +5.1"
+    },
+    {
+      "model": "Granite 4.1 8B",
+      "benchmark": "TreB (exact match)",
+      "skor": 19,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "8B ProgInf TreB, exact match 19.0 +18.9"
+    },
+    {
+      "model": "Granite 4.1 8B",
+      "benchmark": "CUTE",
+      "skor": 75.5,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "8B ProgInf CUTE 75.5 +13.6"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-14T21:49:44.000Z",
+  "slug": "programmatic-inference-compiling-requests-into-self-verifyin"
+}

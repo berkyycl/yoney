@@ -1,0 +1,69 @@
+{
+  "baslik_tr": "Robotların Planlamasından Kontrole: Simülasyon ve Pekiştirmeli Öğrenme ile Gerçek Dünyada Başarı",
+  "ozet_tr": "Robotlar planlama konusunda ilerleme kaydederken, hareket hâlinde hâlâ yetersiz kalıyor. MIT araştırmacısı Pulkit Agrawal, taklit öğrenmenin sınırlarını vurgulayarak, simülasyonda pekiştirmeli öğrenmenin başarısını yüzde 98'e kadar çıkardığını gösterdi. Bu yaklaşım, robotların dokunma ve hata toleransını geliştirerek gerçek dünyada daha güvenilir hâle gelmesini sağlıyor.",
+  "detayli_icerik_tr": "MIT Technology Review'de yayımlanan haberde, günümüz robotlarının planlama (System 2) yeteneklerinin güçlü olduğu, ancak bu planları hızlı ve hatasız bir şekilde uygulama (System 1) konusunda eksik kaldığı belirtiliyor. Geleneksel taklit öğrenme yöntemleri, insan operatörlerin robotu binlerce saat yönlendirmesiyle elde edilen veriye dayanıyor; fakat bu veriler, robotun farklı kütle, sertlik ve hız profilleri nedeniyle insan elinden farklı bir dokunuş gerektiren durumları yansıtamıyor.\n\nAgrawal, bu sorunun çözümünün robotun kendi bedeninde pratik yapması olduğunu savunuyor. Fizik motorlarında binlerce robot kopyasının aynı anda deneme-yanılma yoluyla öğrenmesi, gerçek dünyada maliyetli ve riskli denemelerden çok daha verimli. Simülasyonda üç saatlik eğitim, bir robotun yürüme ve koşma gibi karmaşık hareketleri öğrenmesi için yüzlerce gün deneyime eşdeğer.\n\nDeneysel sonuçlar çarpıcı: Tekrarlanan taklit gösterimleriyle %80 başarı oranına ulaşan bir montaj görevinde, robotun kendi kendine hataları düzelterek %90, ardından temas odaklı pekiştirmeli öğrenme ile %98 başarı elde edildi. Google'ın Gemini 4 Argon modeli ise tek bir fotoğraftan fizik tabanlı bir masaüstü simülasyonu oluşturup 4.500'den fazla eğitim bölümü üretirken, robotun gerçek dünyadaki başarı oranını %56'dan %75'e çıkardı.\n\nAraştırmacılar, simülatörün mükemmel bir fizik modeli olmasının gerekmediğini, fakat sürtünme, sertlik ve ağırlık gibi parametrelerin geniş bir aralıkta varyasyon gösterdiği sürece kontrolörün dokunma duyusuna dayanarak uyum sağlayabileceğini vurguluyor. Bu yaklaşım, daha ucuz donanım ve gevşek kalibre edilmiş robotların da güvenilir bir şekilde çalışabilmesini mümkün kılıyor ve robotik alanını planlamadan kontrol seviyesine (System 2'den System 1'e) kaydırıyor.",
+  "onemli_maddeler": [
+    "Taklit öğrenme %80 başarıyla sınırlı kalırken, pekiştirmeli öğrenme %98'e kadar çıkabiliyor.",
+    "Simülasyonda binlerce deneme, gerçek dünyada yüzlerce gün deneyime eşdeğer bir öğrenme hızı sağlıyor.",
+    "Google Gemini 4 Argon, tek fotoğrafla fiziksel bir ortam simülasyonu oluşturup robot başarısını %56'dan %75'e yükseltti."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Robotik kontrolünde simülasyon ve pekiştirmeli öğrenmenin başarısını gösteren sayısal sonuçlar, sektördeki araştırma ve geliştirme yönelimlerini köklü şekilde değiştirebilir.",
+  "etiketler": [
+    "robotik",
+    "pekiştirmeli öğrenme",
+    "simülasyon",
+    "taklit öğrenme",
+    "AI planlama"
+  ],
+  "anilan_modeller": [
+    "Gemini 4 Argon"
+  ],
+  "yorum_tr": "Simülasyon tabanlı pekiştirmeli öğrenme, robotların gerçek dünyadaki hataları tolere etme ve hızlı adaptasyon yeteneğini artırarak endüstriyel otomasyonda yeni bir dönemi başlatabilir. Geliştiriciler, bu yöntemi benimseyerek maliyetli fiziksel denemeleri azaltabilir, kullanıcılar ise daha güvenilir ve esnek robotik çözümlerden faydalanabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4 Argon",
+      "benchmark": "Real-world task success rate",
+      "skor": 75,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The company claims that a robot trained this way went from 56% success to 75% in real-world tasks."
+    },
+    {
+      "model": "Imitation learning (simulation)",
+      "benchmark": "Assembly task success rate",
+      "skor": 80,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Improvement stopped at about 80% success, after a hundred thousand demonstrations."
+    },
+    {
+      "model": "Reinforcement learning controller (simulation)",
+      "benchmark": "Assembly task success rate",
+      "skor": 90,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Letting the robot act and correct itself, however, resulted in a success rate of about 90%."
+    },
+    {
+      "model": "Reinforcement learning controller (contact)",
+      "benchmark": "Assembly task success rate",
+      "skor": 98,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "When a reinforcement learning controller practiced the contact itself, it reached 98% starting from 50 demonstrations."
+    }
+  ],
+  "gorsel_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "source": "MIT Technology Review AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-15T08:24:23.000Z",
+  "slug": "ai-taught-robots-to-think-now-they-need-to-learn-to-move"
+}

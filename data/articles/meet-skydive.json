@@ -1,0 +1,60 @@
+{
+  "baslik_tr": "OpenAI, MacOS için Skydive Arayüzünü Tanıttı: Bilgisayar Kullanımında 10 Kat Hız",
+  "ozet_tr": "OpenAI, ChatGPT masaüstü uygulamasına Skydive adını verdiği yeni bir arayüz ekledi. Kullanıcılar sesli ya da yazılı komutlarla bilgisayarlarını gerçek zamanlı olarak kontrol edebilecek ve mevcut ChatGPT bilgisayar kullanım yeteneklerinden 10 kat daha hızlı aksiyon alabilecek.",
+  "detayli_icerik_tr": "OpenAI, 14 Aralık 2026 tarihinde Skydive adlı yeni bir arayüzü duyurdu. Skydive, kullanıcıların bilgisayarlarını sesli ya da yazılı komutlarla yönlendirmesine olanak tanıyor; ekranı görebiliyor, tıklama, yazma ve uygulama içinde gezinme gibi eylemleri gerçek zamanlı olarak gerçekleştiriyor. Özellikle macOS için ChatGPT masaüstü uygulamasında sunulan bu özellik, mevcut ChatGPT bilgisayar kullanım yeteneklerinden 10 kat daha hızlı çalışıyor.\n\nSkydive, GPT‑6 model ailesinin son gelişmelerinden faydalanarak hem hız hem de doğruluk açısından büyük bir sıçrama sağlıyor. Model, ekranı sürekli bir video akışı olarak alıyor ve ses komutlarını anlık ses tokenları olarak işliyor; bu sayede eylemler sırasında bile ekranı izleyebiliyor. Kullanıcılar, Skydive'in yaptığı işlemleri ekranda bir katman üzerinden izleyebiliyor, geri bildirim verebiliyor ve yön değiştirebiliyor. Ayrıca, Skydive görsel açıklamalar, çizimler ve anotasyonlar ekleyerek yeni bir iş birliği deneyimi sunuyor.\n\nPerformans testlerinde Skydive, \"Response Time\" ölçümünde varsayılan katmanda %1700 (17×) ve en hızlı katmanda %2600 (26×) daha hızlı çıktı. OSWorld 2.1 benchmark'ında ise görev başına ortalama 2 dakika harcayarak, önceki 11 dakikalık sürenin üzerindeki %500'lük (5×) bir hız artışı sağladı. Bu sonuçlar, insanların aynı görevi ortalama 1,6 saat içinde tamamlamasına kıyasla çok daha verimli bir çalışma ortamı sunduğunu gösteriyor.\n\nSkydive şu anda Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışındaki tüm Pro kullanıcıları ile global Business Premium kullanıcıları için macOS'ta kullanılabilir. Windows sürümü ve sınırlı bölgelerdeki Pro erişimi yakın gelecekte planlanıyor. Kullanıcılar, Skydive'i başlatmak için uygulamanın sol alt köşesindeki ikona tıklayabilir ya da klavye kısayolu ile oturumu açabilir. Özelleştirilebilir fare hızı ve anlık durdurma seçenekleri sayesinde kullanıcı kontrolü her zaman elinde tutuyor.",
+  "onemli_maddeler": [
+    "Skydive, bilgisayar kontrolünü sesli ya da yazılı komutlarla gerçek zamanlı ve 10×+ hızda gerçekleştiriyor.",
+    "GPT‑6.1 Terra modeli üzerine inşa edilen Skydive, OSWorld 2.1 benchmark'ında görev süresini 5× kısaltarak %500 verimlilik artışı sağladı.",
+    "Skydive, macOS ChatGPT masaüstü uygulamasında Pro ve Business Premium kullanıcılarına sunuluyor; Windows ve Avrupa bölgelerinde yakın gelecekte erişime açılacak."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Skydive, AI destekli bilgisayar kullanımını önemli ölçüde hızlandırarak üretkenliği artırıyor ve OpenAI'nin mevcut ChatGPT ekosistemine yeni bir katman ekliyor.",
+  "etiketler": [
+    "AI",
+    "computer use",
+    "ChatGPT",
+    "Skydive",
+    "macOS"
+  ],
+  "anilan_modeller": [
+    "GPT-6.1 Terra"
+  ],
+  "yorum_tr": "Skydive, geliştiricilere ve son kullanıcılara AI ile etkileşimi hızlandırma fırsatı sunarak iş akışlarını yeniden şekillendirebilir; aynı zamanda gerçek zamanlı güvenlik kontrolleriyle riskleri minimize ediyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.1 Terra",
+      "benchmark": "Response Time (Default tier)",
+      "skor": 17,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "response latency",
+      "kaynak_metinden_alinti": "Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier)."
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "benchmark": "Response Time (Fastest tier)",
+      "skor": 26,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "response latency",
+      "kaynak_metinden_alinti": "Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier)."
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "benchmark": "OSWorld 2.1",
+      "skor": 5,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "task completion time",
+      "kaynak_metinden_alinti": "Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-14T18:00:00.000Z",
+  "slug": "meet-skydive"
+}
