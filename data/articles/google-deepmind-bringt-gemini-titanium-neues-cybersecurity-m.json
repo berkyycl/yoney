@@ -1,0 +1,127 @@
+{
+  "baslik_tr": "Google DeepMind Gemini Titanium'ı Tanıttı: 48 Saatte 100'den Fazla Zero-Day Keşfi",
+  "ozet_tr": "Google DeepMind, siber savunma odaklı yeni yapay zeka modeli Gemini Titanium'ı duyurdu. Model, sadece 48 saatlik test sürecinde kritik internet altyapılarında 100'ün üzerinde daha önce bilinmeyen zero‑day açığı tespit etti ve mevcut güvenlik çözümlerine kıyasla beş kat daha fazla doğrulanmış zafiyet buldu.",
+  "detayli_icerik_tr": "Google DeepMind, Gemini Titanium adını verdiği yeni bir yapay zeka modelini siber güvenlik alanına özel olarak geliştirdi. Model, Google'ın CodeMender adlı otomatik zafiyet keşif ajanı üzerinden çalışıyor ve beş önde gelen güvenlik araştırmacısı ve grup tarafından 48 saatlik deneme sürecinde 100'den fazla yeni zero‑day açığı ortaya çıkarıldı. Bu bulgular, sorumlu açıklama sürecinden geçirilerek ilgili sistem sahiplerine bildirildi.\n\nTitanium, Chromium'un C++ kod tabanında rakip modellerin beş katı doğrulanmış zafiyet tespit etti ve toplamda 140 yeni zafiyet keşfetti. Model, SEC‑bench Pro testinde %92,2 başarı oranıyla birinci sırada yer alırken, ExploitBench PLUS testinde %63,5 başarı elde etti. WebExploitBench v1.2, CWE‑Bench v2, SRE‑Bench ve PostExploitBench gibi bir dizi iç ve dış benchmarkta da Gemini 4 Neon ve diğer rakip modelleri geride bıraktı.\n\nGüvenlik operasyonları açısından da etkileyici sonuçlar gösteren Titanium, gerçek müşteri uyarılarında %85,2 doğruluk, simüle edilmiş kök neden analizlerinde ise %79,9 doğruluk sağladı. Model, aynı zamanda dolaylı prompt enjeksiyonları ve siber jailbreak saldırılarına karşı %0,0‑0,3 oranında başarısızlıkla direnç gösterdi; bu oranlar Gemini 4 Neon'a göre yedi kat daha düşük.\n\nErişim şu anda Fairwind Beacon programı kapsamında sadece kritik altyapı operatörleri, müttefik hükümetler ve yetkilendirilmiş güvenlik araştırmacılarına sınırlı. Google, ilerleyen dönemlerde Gemini for Business API üzerinden ek kurum ve devlet dairelerine açmayı planlıyor; fiyatlandırma ise giriş token başına 6 $, çıkış token başına 30 $ olarak belirlendi.",
+  "onemli_maddeler": [
+    "Gemini Titanium, 48 saat içinde 100'den fazla yeni zero‑day açığı tespit etti.",
+    "SEC‑bench Pro testinde %92,2 Pass@1 skoruyla lider konumda.",
+    "Model, gerçek güvenlik uyarılarında %85,2 doğruluk ve simüle senaryolarda %79,9 doğruluk sağladı.",
+    "Fairwind Beacon programı ile sadece güvenilir altyapı operatörlerine ve hükümetlere sınırlı erişim sunuluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Siber güvenlikte sıfır‑gün açıklarını otomatik keşfetme yeteneği, hem savunma hem de saldırı senaryolarında büyük bir dönüşüm yaratabilir; büyük ölçekli kurumlar ve devletler için kritik bir güvenlik aracı olarak konumlanıyor.",
+  "etiketler": [
+    "siber güvenlik",
+    "yapay zeka",
+    "gemini titanium",
+    "zero-day",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Gemini Titanium",
+    "Gemini 4 Neon",
+    "GPT Astra",
+    "Claude Fable / Mythos"
+  ],
+  "yorum_tr": "Gemini Titanium, güvenlik araştırmacılarına hız ve kapsam açısından yeni bir standart sunarken, erişim kısıtlamaları sayesinde kötü niyetli kullanım riskini de kontrol altında tutuyor. Bu denge, sektörde AI‑destekli savunma çözümlerinin benimsenmesini hızlandırabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "SEC-bench Pro",
+      "skor": 92.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SEC-bench Pro, Titanium found logic flaws with a 92.2 percent success rate on the first attempt."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "ExploitBench PLUS",
+      "skor": 63.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "ExploitBench PLUS, Titanium achieved a 63.5 percent success rate."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "WebExploitBench v1.2",
+      "skor": 65.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "WebExploitBench v1.2, Titanium outperformed Gemini 4 Neon by 14.6 percentage points with 65.9% average vulnerability recall."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "CWE-Bench v2",
+      "skor": 77.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "CWE-Bench v2, Titanium set a new high with 77.1% Pass@1."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "SRE-Bench",
+      "skor": 99.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SRE-Bench Reverse engineering, Titanium achieved a 99.2 percent success rate."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "PostExploitBench",
+      "skor": 87,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "PostExploitBench Enterprise security ops Host recall (Pass@3) ↑ 87.0% for Titanium."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "Agentic Prompt Injection",
+      "skor": 65.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Agentic Prompt Injection Red Teaming AI red teaming ASR ↑ 65.3% for Titanium."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "Indirect Prompt Injection 2.0",
+      "skor": 0.3,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Indirect Prompt Injection 2.0 Prompt injection defense ASR@15 ↓ 0.3% for Titanium, lower is better."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "Real alert accuracy",
+      "skor": 85.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Titanium achieved 85.2 percent accuracy on real alerts."
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "Simulated root cause analysis accuracy",
+      "skor": 79.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Titanium achieved 79.9 percent accuracy on simulated root cause analysis."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
+  "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-16T19:02:15.000Z",
+  "slug": "google-deepmind-bringt-gemini-titanium-neues-cybersecurity-m"
+}

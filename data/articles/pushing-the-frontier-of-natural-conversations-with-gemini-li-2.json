@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "Google Gemini Live 1 ve Gemini Live Duplex 1 ile gerçek zamanlı ses‑video sohbetlerde devrim",
+  "ozet_tr": "Google, Gemini Live 1 ve Gemini Live Duplex 1 modellerini duyurdu. Yeni full‑duplex model aynı anda görme, dinleme ve konuşma yeteneğiyle, ses‑video etkileşimlerinde insan‑benzeri akıcılık vaat ediyor. Modeller, hem geliştiriciler hem de son kullanıcılar için çok‑dilli, düşük gecikmeli ve ölçeklenebilir bir deneyim sunuyor.",
+  "detayli_icerik_tr": "Google, Gemini Live 1 ve Gemini Live Duplex 1'i, düşük gecikmeli ses‑görsel diyalog üzerine kurulu ortak bir altyapı ile tanıttı. Gemini Live Duplex 1, tam çift yönlü (full‑duplex) bir model olarak aynı anda kamera görüntüsünü izleyebiliyor, ses alabiliyor ve yanıt verebiliyor; bu sayede kullanıcılar konuşurken ara vermeden, kesintisiz bir iş birliği deneyimi yaşıyor. Gemini Live 1 ise üretim odaklı bir gerçek zamanlı diyalog motoru olarak, 70'ten fazla dil ve 2000'den fazla ses seçeneğiyle küresel ölçekte ses ajanlarını desteklemek üzere geliştirildi.\n\nModeller, Gemini 4 Live temelinden yükseltilmiş bir altyapı kullanıyor; daha sıcak, doğal ve ifadeli sesler, gerçek zamanlı video ve ekran anlama yetenekleri sunuluyor. Gemini Live Duplex 1, özellikle İngilizce için optimize edilmiş olsa da 2000'den fazla ses seçeneğiyle geniş bir ses yelpazesi sağlıyor. Gemini Live 1 ise çok adımlı araç çağrıları sırasında akıcı anlatım ve daha güçlü çok‑dilli görev tamamlama yetenekleriyle öne çıkıyor.\n\nPerformans açısından modeller, bir dizi benchmark'ta lider konumda. Full‑Duplex‑Bench v1.5 testinde Gemini Live Duplex 1, kullanıcı kesintileri, dinleme ipuçları, arka plan konuşması ve yan sohbet gibi dört görevde ortalama %88.4 başarı elde ederek birinciliği elde etti. Ayrıca Artificial Analysis Speech‑to‑Speech Index'te Duplex modeli genel sıralamada birinci, Live 1 modeli ise üçüncü sırada yer alıyor. Gemini Live 1, Tau‑Bench 3.0 Voice görev tamamlama oranını %88.0'e yükselterek önceki sürümün %79.2'sinden önemli bir artış gösterdi.\n\nGüvenlik açısından, sürekli ses‑video akışı yeni riskler taşıdığı için Google, aktif dinleme ipuçlarının zararlı içeriği teyit etmemesini ve gerçek zamanlı akışların izlenmesini sağlayan ek denetimler ekledi. Tüm ses çıktıları, tespit edilebilirlik için ince bir SynthID su işareti içeriyor. Geliştiriciler, modelleri Google AI Studio, Live Interactions API ve Gemini API üzerinden deneyebilir, ayrıca Agora, LiveKit ve Vercel gibi platformlarla entegrasyon sağlayarak küresel ölçekte ses ajanları oluşturabilir.",
+  "onemli_maddeler": [
+    "Gemini Live Duplex 1, aynı anda görme, dinleme ve konuşma yeteneğiyle tam çift yönlü (full‑duplex) sohbeti mümkün kılıyor.",
+    "Full‑Duplex‑Bench v1.5'te %88.4 ortalama başarıyla liderlik elde etti ve Speech‑to‑Speech Index'te birinci sırada yer aldı.",
+    "Gemini Live 1, 70+ dil ve 2000+ ses desteğiyle üretim ölçeğinde ses ajanlarını güçlendiriyor, görev tamamlama oranını %88.0'e çıkardı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gerçek zamanlı ses‑video etkileşimlerinde tam çift yönlü AI modeli ilk kez sunuluyor; hem geliştiriciler hem de son kullanıcılar için yeni bir etkileşim paradigmaları oluşturuyor.",
+  "etiketler": [
+    "Gemini",
+    "AI",
+    "real-time conversation",
+    "full-duplex",
+    "voice agents"
+  ],
+  "anilan_modeller": [
+    "Gemini Live 1",
+    "Gemini Live Duplex 1"
+  ],
+  "yorum_tr": "Bu modeller, ses‑video tabanlı AI asistanlarının doğal akışını ve çok‑dilli erişilebilirliğini artırarak, özellikle müşteri hizmetleri ve yaratıcı iş birliği senaryolarında devrim yaratabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Live Duplex 1",
+      "benchmark": "Full-Duplex-Bench v1.5",
+      "skor": 88.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "four-task average",
+      "kaynak_metinden_alinti": "Gemini Live Duplex 1 leads Full-Duplex-Bench v1.5 — which measures how models handle interruptions, listening cues, and background chatter—with an 88.4% average."
+    },
+    {
+      "model": "Gemini Live 1",
+      "benchmark": "Tau-Bench 3.0 Voice",
+      "skor": 88,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "task completion rate",
+      "kaynak_metinden_alinti": "Gemini Live 1 lifts Tau-Bench 3.0 Voice task completion rate to 88.0% (up from 79.2% for our previous model)."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-16T20:00:00.000Z",
+  "slug": "pushing-the-frontier-of-natural-conversations-with-gemini-li-2"
+}

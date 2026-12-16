@@ -1,0 +1,61 @@
+{
+  "baslik_tr": "Meta, Muse Image 2 ve Muse Video 2 Modellerini Yayına Aldı",
+  "ozet_tr": "Meta, yeni nesil görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi hem Muse platformunda hem de Meta Model API üzerinden kullanıma sundu. Modeller, metin ve referans görsellerle yüksek gerçekçilikte içerik üretirken, çok adımlı düzenleme ve sesli video oluşturma yetenekleriyle yaratıcı akışı hızlandırıyor.",
+  "detayli_icerik_tr": "Meta, Muse Image 2 ve Muse Video 2 adlı iki yeni yapay zeka modelini resmi olarak duyurdu ve bu modelleri Muse uygulaması ile Meta Model API'ye entegre etti. Muse Image 2, önceki Muse Image 1'in üzerine inşa edilerek daha yüksek gerçekçilik, infografiklerde doğruluk ve karakter tutarlılığı sağlıyor. Metinden görsele dönüşümün yanı sıra, birden fazla referans görseli (isteğe bağlı 10 adede kadar) kullanarak stil, kompozisyon ve konu uyumu sağlanabiliyor; ayrıca kullanıcı talimatlarıyla ince ayar yapılabiliyor.\n\nMuse Video 2 ise metin, görsel, video ve ses referanslarından 4‑30 saniyelik, 720p çözünürlükte videolar üretmek üzere tasarlandı. Model, altı farklı en‑boy oranını destekliyor ve karakter, ürün ve stil tutarlılığını koruyarak mevcut videoları da kamera açıları, hareket ya da ses gibi unsurlarla düzenleyebiliyor. API üzerinden bir istek içinde en fazla 20 referans görsel, 5 referans video ve 5 ses/kısa müzik klibi gönderilebiliyor; bu sayede ses tutarlılığı da sağlanıyor.\n\nMeta, bu iki modelin birlikte çalışarak bir fikri önce görsele, ardından hareketli ve sesli bir hikayeye dönüştürme sürecini tek bir akışta sunmasını vurguladı. Muse Code gibi kodlama ajanları da bu modelleri kullanarak tek paragraf bir brifingden tam bir video üretme yeteneğine sahip olacak. Runway ve Adobe gibi platformların da modelleri entegrasyon yoluyla hizmetlerine eklemesi bekleniyor.\n\nArena.ai tarafından yapılan benchmark testlerinde Muse Video 2, Video Arena sıralamasında 1595 puanla birinci sırada yer alarak Gemini Omni 1.2 Flash'tan 56 puan farkla önde. Aynı zamanda Image‑to‑Video (1580 puan) ve Video Edit (1451 puan) kategorilerinde de birinci olarak listelendi. Ortalama 36 saniyelik üretim süresiyle, model %90'lık bir hız avantajı sunuyor ve Meta'yı video laboratuvarı lideri konumuna taşıyor.",
+  "onemli_maddeler": [
+    "Muse Image 2, 10 giriş görseliyle aynı istekte birden fazla çıktı üretebiliyor ve karakter tutarlılığı sağlıyor.",
+    "Muse Video 2, 4‑30 saniyelik 720p videoları ses ve referanslarla birlikte oluşturabiliyor, ayrıca mevcut videoları düzenleyebiliyor.",
+    "Arena.ai benchmark sonuçları Muse Video 2'yi Text‑to‑Video, Image‑to‑Video ve Video‑Edit kategorilerinde bir numara yaptı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Meta'nın yeni nesil görsel ve video üretim modelleri, çok adımlı içerik yaratma ve düzenleme yetenekleriyle sektördeki üretken AI akışını köklü biçimde değiştirecek potansiyele sahip.",
+  "etiketler": [
+    "Meta",
+    "Muse Image 2",
+    "Muse Video 2",
+    "AI",
+    "Video Generation"
+  ],
+  "anilan_modeller": [
+    "Muse Image 2",
+    "Muse Video 2"
+  ],
+  "yorum_tr": "Muse Image 2 ve Muse Video 2, yaratıcı profesyoneller ve geliştiriciler için tek bir platformda metin‑görsel‑video entegrasyonu sunarak üretim süresini kısaltıyor ve içerik kalitesini artırıyor. Bu modellerin API üzerinden erişilebilir olması, üçüncü parti uygulamaların da hızlıca yeni görsel‑video deneyimleri sunmasını mümkün kılıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Muse Video 2",
+      "benchmark": "Video Arena – Text-to-Video",
+      "skor": 1595,
+      "birim": "pts",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Big news: There is a new #1 in the Video Arena, Muse Video 2 ... #1 in Text-to-Video with 1595 pts: +56 ahead of Gemini Omni 1.2 Flash at #2"
+    },
+    {
+      "model": "Muse Video 2",
+      "benchmark": "Video Arena – Image-to-Video",
+      "skor": 1580,
+      "birim": "pts",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "#1 in Image-to-Video with 1580 pts: +72 ahead of Gemini Omni 1.2 Flash at #2"
+    },
+    {
+      "model": "Muse Video 2",
+      "benchmark": "Video Arena – Video Edit",
+      "skor": 1451,
+      "birim": "pts",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "#1 in Video Edit with 1451 pts: +27 ahead of…"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Model-API-12-16-2026_11_40_PM.jpg",
+  "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-16T22:43:33.000Z",
+  "slug": "meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis"
+}
