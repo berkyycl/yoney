@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "Google, Gemini Decision 2 modelini daha hızlı ve daha doğru olarak duyurdu",
+  "ozet_tr": "Google, Gemini Decision 2 adlı yeni karar modelini kullanıma sundu. Model, aynı fiyat seviyesinde %13 puanlık artışla Artificial Analysis Decision Index'te lider konuma yükselirken, 120‑170 ms arasındaki düşük gecikme süresi ve 256 K tokenlık bağlam penceresiyle çok modlu görevlerde belirgin iyileşmeler sağlıyor.",
+  "detayli_icerik_tr": "Google, Gemini Decision 2'yi Gemini Decisions API üzerinden ve Google AI Studio'da kamu önizlemesi olarak erişime açtı. Yeni model, metin, görüntü, ses, video ve PDF gibi çoklu veri türlerini yerel olarak işleyebiliyor ve sabit sorulara tek adımda olasılık puanları döndürüyor. Bu sayede yüzlerce evet/hayır, çoktan seçmeli ya da rubrik‑puanlama sorusu aynı girdi üzerinde milisaniyeler içinde yanıtlanabiliyor.\n\nPerformans açısından Gemini Decision 2, Artificial Analysis Decision Index'te 79 puanla (Gemini Decision 1'den +13 puan) en üst sıraya yerleşti. Ayrıca uç‑uç API gecikmesi 120‑170 ms seviyelerine düşürülürken, 256 K tokenlık bağlam penceresi sayesinde uzun belgeler, sözleşmeler ve çok sayfalı PDF'ler tek istekle değerlendirilebiliyor. Google, modelin çok adımlı akıl yürütme, uzun bağlamlı değerlendirme, rubrik puanlama, çok dilli anlama ve yerel çok modlu görevlerde büyük kazançlar sağladığını vurguluyor.\n\nMaliyet açısından Gemini Decision 2, Gemini Decision 1 ile aynı fiyatlandırma modelini koruyor: 1 M giriş tokeni başına 0,10 USD ve çıktı tokeni ücretsiz. Ücretsiz bir katman da prototipleme için sunuluyor; paylaşılan girdi her istek için yalnızca bir kez faturalandırılıyor, sorulan soru sayısı ne olursa olsun. Google, YouTube'un içerik kalite sinyallerini değerlendirmek, Google Shopping'in teklif kalitesini ölçmek ve operasyon ekiplerinin sesli müşteri görüşmelerini doğrudan puanlamak gibi üretim senaryolarında bu API'yi kullandığını belirtti.\n\nLyria 4 adlı bir müzik üretim modeliyle aynı anda tanıtılan Gemini Decision 2, Google Cloud Platform Quotas sayfasında da yer alıyor. İlk ay içinde geliştiriciler ve Google içi ekipler API üzerinden 30 milyar karara ulaşmış durumda. Modelin hızlı ve çok modlu doğası, sözleşme uyumluluğu, içerik denetimi ve müşteri hizmetleri gibi alanlarda otomasyonu hızlandırarak iş akışlarını sadeleştirmeyi hedefliyor.",
+  "onemli_maddeler": [
+    "120‑170 ms e2e gecikme süresiyle önceki modele göre çok daha hızlı karar üretimi",
+    "256 K token bağlam penceresi sayesinde uzun belgeler tek istekte işlenebiliyor",
+    "Metin, görüntü, ses, video ve PDF desteğiyle tam çok modlu karar yeteneği",
+    "Artificial Analysis Decision Index'te 79 puanla (+13) lider konuma yükseldi",
+    "Fiyatlandırma aynı: 1 M giriş tokeni başına 0,10 USD, çıktı ücretsiz"
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gemini Decision 2, Google'ın karar modelleri pazarındaki liderliğini pekiştirirken, çok modlu ve uzun bağlamlı görevlerdeki performans artışı, kurumsal AI uygulamalarının ölçeklenebilirliğini ve maliyet etkinliğini doğrudan etkileyen kritik bir gelişmedir.",
+  "etiketler": [
+    "Gemini Decision 2",
+    "Google AI",
+    "Decision Models",
+    "Multimodal AI",
+    "API"
+  ],
+  "anilan_modeller": [
+    "Gemini Decision 2",
+    "Gemini Decision 1",
+    "Lyria 4"
+  ],
+  "yorum_tr": "Gemini Decision 2'nin düşük gecikme süresi ve geniş bağlam kapasitesi, özellikle uyumluluk, içerik denetimi ve müşteri hizmetleri gibi yüksek hacimli karar gerektiren iş akışlarında geliştiricilere ve işletmelere büyük verimlilik kazancı sağlayacak. Aynı fiyat seviyesindeki iyileştirme, modelin benimsenmesini hızlandırarak rekabetçi bir avantaj sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Decision 2",
+      "benchmark": "Artificial Analysis Decision Index",
+      "skor": 79,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Google says Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79, up 13 points from Gemini Decision 1."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/keyart.png",
+  "url": "https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-16T10:31:29.000Z",
+  "slug": "google-releases-gemini-decision-2-with-faster-scoring"
+}

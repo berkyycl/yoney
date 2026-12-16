@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "Anthropic, Fable 5.2 Kullanıcılarını Henüz Açıklanmayan Fable Next Modeline Yönlendiriyor",
+  "ozet_tr": "Anthropic'in Claude platformunda Fable 5.2 sürümünü kullanan bazı test kullanıcıları, modelin artık henüz duyurulmamış bir checkpoint olan Fable Next'e yönlendirildiğini rapor etti. Testçiler, Fable Next'in önceki Opus Next checkpoint'lerine benzer bir tarzda fakat genel olarak daha üstün çıktılar ürettiğini belirtiyor.",
+  "detayli_icerik_tr": "TestingCatalog tarafından derlenen raporlara göre, @legit_api adlı testçi, \"Fable Next (b01fd)\" etiketiyle 32 saniyelik bir örnek video paylaştı. Bu örnek, 24‑25 Kasım tarihli Opus Next checkpoint'ine benzer bir \"vibe\" taşısa da, genel kalite ve detay bakımından daha iyi olduğu iddia edildi. Görselde neon ışıklı bir Japon sokak ortamında kırmızı parlayan bir kılıç tutan boynuzlu, samuray tarzı bir meç gösteriliyor; aynı sahne daha önce Opus Next karşılaştırmalarında da kullanılmıştı.\n\nLegit, Fable'ın Claude Code uygulamasında yeni bir yönlendirme (routing) başlattığını ve çıktının Kasım 24 Opus Next checkpoint'ine çok benzediğini, ancak daha yeni denemelerle bu çıktının daha üstün olduğunu belirtti. Diğer testçiler de benzer gözlemlerini paylaştı; @synthwavedd, Fable 5.2'nin son saatlerde Fable Next'e yönlendirildiğini ve bunun Anthropic'in şimdiye kadarki en geniş kapsamlı yönlendirme deneyi olduğunu söyledi. Ayrıca Claude Code güncellemesindeki \"/code-review\" notlarının \"Opus 5.5 ve Fable\" yerine \"Fable ve Opus 5.5 or later\" şeklinde değiştiğine dikkat çekildi.\n\nKullanıcılar, modelin hangi checkpoint'e yönlendirildiğini anlamak için \"reasoning effort\" değerini sorguluyor. @AiBattle_ bir ekran görüntüsü paylaşarak, Claude Code'da xHigh modunda Fable 5.2'nin 80, olası Fable Next'in ise 25 değerini verdiğini gösterdi. Bu değerlerin, xHigh modunda 25'in Fable Next yönlendirmesini, 80'in ise standart Fable 5.2'yi işaret ettiğini testçiler doğruladı. Anthropic'in resmi bir duyurusu olmamasına rağmen, iç model 7'nin önceki Model 4'ten 5 AECI puan daha yüksek olduğu ve görev uzunluğunu Opus 5.5'ten 3.5 kat, Mythos 5.2'den 2.5 kat artırabildiği bilgileri de bu yönlendirme deneyinin potansiyel etkisini gösteriyor.\n\nBu gelişmeler, Anthropic'in model geliştirme sürecinde büyük bir adım attığını ve Fable Next'in yakın gelecekte resmi olarak kullanıma sunulabileceğini işaret ediyor. Test toplulukları, yeni checkpoint'in performansını izlemeye devam ederken, geliştiriciler ve kurumsal kullanıcılar da olası performans artışlarından faydalanmak için hazırlık yapıyor.",
+  "onemli_maddeler": [
+    "Testçiler, Claude Code içinde Fable 5.2'nin artık Fable Next (b01fd) checkpoint'ine yönlendirildiğini tespit etti.",
+    "Fable Next'in çıktıları, Kasım 2024 Opus Next checkpoint'ine benzer ama genel olarak daha yüksek kalite sunuyor.",
+    "Claude Code güncellemesindeki not değişikliği, yönlendirme deneyiminin kapsamını genişlettiğini gösteriyor.",
+    "Reasoning effort değeri (xHigh 25) yeni checkpoint'in tespitinde kritik bir gösterge olarak kullanılıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Anthropic'in en büyük ölçekli yönlendirme deneyi, yeni bir model checkpoint'inin erken erişimini gösteriyor ve potansiyel performans artışı sektörde geniş yankı uyandırabilir.",
+  "etiketler": [
+    "Anthropic",
+    "Fable",
+    "Claude",
+    "model routing",
+    "AI testing"
+  ],
+  "anilan_modeller": [
+    "Fable Next",
+    "Claude Fable 5.2",
+    "Opus Next"
+  ],
+  "yorum_tr": "Fable Next'in erken erişimi, geliştiricilere daha uzun ve karmaşık görevlerde performans artışı vaat ediyor; ancak modelin resmi duyurusu ve erişim politikaları netleşene kadar belirsizlik devam edecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/5c81f45ec52d199f96519d29280f99fdcf4db283.jpg",
+  "url": "https://www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-16T10:16:32.000Z",
+  "slug": "testers-say-anthropic-is-routing-fable-5-2-to-fable-next"
+}

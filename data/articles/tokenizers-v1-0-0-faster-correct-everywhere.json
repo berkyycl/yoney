@@ -1,0 +1,55 @@
+{
+  "baslik_tr": "Tokenizers 1.0.0 Sürümü: 50 Kat Hızlı, %99.99 Doğruluk ve Her Yerde Çalışabilir",
+  "ozet_tr": "Hugging Face, tokenizers kütüphanesinin 1.0.0 sürümünü duyurdu. Yeni sürüm, önceki kararlı 0.23 sürümüne kıyasla tek iş parçacığında 50 kat daha hızlı ve %99.99 aynı token kimliklerini koruyor. Ayrıca WebAssembly bağlamaları sayesinde tarayıcı ve kenar cihazlarda da çalışabiliyor.",
+  "detayli_icerik_tr": "Hugging Face, tokenizers kütüphanesinin bir yıllık yoğun geliştirme sürecinin ardından 1.0.0 sürümünü yayınladı. Bu sürüm, önceki 0.23 sürümüne göre tek iş parçacığında encode hızını 50 kat artırarak, büyük ölçekli veri işleme ve gerçek zamanlı uygulamalarda performans sınırlarını zorlamayı hedefliyor. Hız artışı, SIMD tabanlı \"bitcannon\" ön‑tokenizasyon, perfect‑hash tabanlı kelime sözlüğü ve SIMD tabanlı ek‑token taraması gibi bir dizi düşük seviyeli optimizasyonla sağlandı.\n\nDoğruluk açısından, ekip 3.611 farklı tokenizer'ı 4 milyon FineWeb ve FineWeb‑2 belgesi üzerinde test ederek, yeni sürümün %99.99 oranında aynı token kimliklerini ürettiğini kanıtladı. Farklılıklar yalnızca nadir dillerdeki (Newa, Cree, Telugu vb.) BERT‑stili tokenizer'larda, Unicode tablolarının güncellenmesinden kaynaklandı ve bu durum GitHub üzerindeki #2728‑#2730 numaralı sorunlarla izleniyor.\n\nYeni sürüm, WebAssembly bağlamaları ve daha küçük ikili dosyalar sayesinde tarayıcılar, mobil ve kenar cihazlar gibi sınırlı kaynaklı ortamlarda da çalışabiliyor. Python, Rust, JavaScript ve Node.js için önceden derlenmiş paketler sunulurken, paket boyutu Linux ve macOS'ta %2.1, Windows'ta %1.7 ve musl tabanlı sistemlerde %5 oranında küçültüldü. Bellek tüketimi ise Rust API'de %2.7 azalarak, Llama 3 tokenizer'ı için 27.1 MiB'den 9.8 MiB'ye düştü.\n\nGelecek planları arasında eğitim API'sinin yeniden tasarlanması, eksik özelliklerin (pencereleme, token byte offsetleri) eklenmesi ve Transformers entegrasyonunun 0.23'ten 1.0.0'a geçişinin sağlanması bulunuyor. Topluluk katkılarına açık bir yol haritası sunan Hugging Face, bu açık kaynak projenin ilerlemesinde diğer tokenizasyon projelerinin (gigatoken, fastokens, tokie vb.) deneyimlerinden faydalandığını vurguluyor.",
+  "onemli_maddeler": [
+    "Tek iş parçacığında encode hızı önceki sürümden 50 kat artırıldı.",
+    "50.000 en çok indirilen modelin tokenizer'larıyla yapılan testlerde %99.99 aynı token kimlikleri sağlandı.",
+    "WebAssembly bağlamaları sayesinde tarayıcı ve kenar cihazlarda çalışabilirlik eklendi.",
+    "Perfect‑hash tabanlı sözlük yapısı sayesinde kütüphane boyutu %2.1‑%5, bellek tüketimi %2.7 azaldı.",
+    "SIMD tabanlı ön‑tokenizasyon, ek‑token taraması ve BPE önbellekleme gibi düşük seviyeli optimizasyonlar uygulandı."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Tokenizasyon, büyük dil modellerinin temel ön işleme adımıdır; performans ve doğruluk iyileştirmeleri, hem araştırma hem de üretim ortamlarında maliyet ve gecikmeyi önemli ölçüde azaltır.",
+  "etiketler": [
+    "tokenization",
+    "performans",
+    "SIMD",
+    "WebAssembly",
+    "open-source"
+  ],
+  "anilan_modeller": [
+    "Llama 3",
+    "GPT-2",
+    "BERT‑style tokenizer"
+  ],
+  "yorum_tr": "Bu güncelleme, tokenizasyon sürecinin darboğazını ortadan kaldırarak LLM uygulamalarının ölçeklenebilirliğini artırıyor. Geliştiriciler daha düşük gecikme ve bellek ayak iziyle modellerini dağıtabilir, kullanıcılar ise daha hızlı yanıt süreleri deneyimleyecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "tokenizers v1.0.0",
+      "benchmark": "single-thread encode throughput",
+      "skor": 50,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "tek iş parçacığı",
+      "kaynak_metinden_alinti": "With the v1.0.0 release, huggingface tokenizers got up to 50x faster than the previous stable release (0.23)."
+    },
+    {
+      "model": "tokenizers v1.0.0",
+      "benchmark": "token id parity with 0.23.3",
+      "skor": 99.99,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "v1 gives exactly the same ids as 0.23 in 99.99% of encodes (one encode is one document through one tokenizer)."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-16T00:00:00.000Z",
+  "slug": "tokenizers-v1-0-0-faster-correct-everywhere"
+}
