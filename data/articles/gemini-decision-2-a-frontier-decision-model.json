@@ -1,0 +1,42 @@
+{
+  "baslik_tr": "Google DeepMind, Gemini Decision 2 Modelini Tanıttı",
+  "ozet_tr": "Google DeepMind, çok modlu ve uzun bağlamlı görevlerde daha hızlı ve daha doğru sonuçlar sunan yeni karar modeli Gemini Decision 2'yi duyurdu. Model, aynı maliyetle (1M giriş tokeni başına 0,10 $) çıktı token ücreti almadan çalışıyor ve Artificial Analysis Decision Index'te 79 puanla lider konumda yer alıyor.",
+  "detayli_icerik_tr": "Google DeepMind, Gemini Decision 2'yi resmi blog yazısıyla duyurdu. Yeni karar modeli, metin, görsel, ses, video ve PDF gibi çeşitli veri tiplerini aynı anda işleyebilen bir yapıya sahip ve önceki sürüm Gemini Decision 1'e kıyasla API gecikmesini 120‑170 ms'ye düşürerek yanıt süresini önemli ölçüde kısaltıyor. Model, 1 M giriş tokeni başına 0,10 $ sabit fiyatla sunuluyor; çıktı tokenleri için ek bir ücret alınmıyor, bu da yüksek hacimli karar verme senaryolarında maliyet avantajı sağlıyor.\n\nGemini Decision 2, karar modellerinin temel farkını ortaya koyuyor: Girdi (metin, görsel, ses, video, PDF) ve önceden tanımlı sorular verildiğinde, model tek bir adımda her seçenek için olasılık skorlarını döndürüyor. Bu sayede yüzlerce evet/hayır, çoktan seçmeli ya da rubrik puanlama sorusu aynı anda milisaniyeler içinde yanıtlanabiliyor. Lansmandan bu yana Google içindeki ekipler ve dış geliştiriciler API üzerinden 30 milyar karar işlemeyi aşmış durumda.\n\nModel, uzun bağlam (256 K token) değerlendirmelerinde, çok adımlı akıl yürütme, çok dilli anlama ve yerel çok modlu görevlerde kayda değer iyileşmeler gösteriyor. Özellikle sözleşme, PDF ve çok yönlü sohbet geçmişi gibi büyük belgelerde compliance ve rubrik kontrolleri tek istekle yapılabiliyor. Görsel ve video analizinde ise daha güçlü görsel yerleştirme ve hareket algısı sayesinde ekran durumunu doğrulama ve video karelerini puanlama gibi görevler mümkün hâle geliyor.\n\nGoogle, Gemini Decision 2'nin YouTube öneri sisteminde içerik kalitesi sinyallerini, Google Shopping'de teklif değerlendirmelerinde ve müşteri destek çağrılarının sesli analizinde kullanılacağını belirtiyor. Model, OpenRouter, LangChain, Vercel, LiteLLM gibi popüler geliştirme çerçeveleriyle uyumlu ve Google AI Studio üzerinden ücretsiz prototipleme katmanı sunuyor. İşletmeler, Gemini for Business üzerinden kamu önizlemesiyle modeli test edebilir ve mevcut Gemini Decision kullanıcıları sadece model adını \"gemini-decision-2\" olarak güncelleyerek geçiş yapabilir.",
+  "onemli_maddeler": [
+    "Gemini Decision 2, aynı fiyatla (0,10 $/1M token) çıktı token ücreti almadan çalışıyor.",
+    "Artificial Analysis Decision Index'te 79 puanla lider konumda ve API gecikmesi 120‑170 ms'ye düşürüldü.",
+    "256 K token uzunluğunda çok modlu belgeler, video ve ses analizleri tek istekle paralel olarak değerlendirilebiliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Karar modelleri, üretken AI'nın yüksek maliyetli çıktı tokenlerine alternatif sunarak büyük ölçekli kurumsal uygulamalarda maliyet ve hız avantajı sağlıyor; Gemini Decision 2'nin çok modlu ve uzun bağlam yetenekleri sektörde yeni kullanım senaryolarını mümkün kılıyor.",
+  "etiketler": [
+    "AI",
+    "karar modeli",
+    "çok modlu",
+    "Google",
+    "API"
+  ],
+  "anilan_modeller": [
+    "Gemini Decision 2"
+  ],
+  "yorum_tr": "Gemini Decision 2, yüksek hacimli sınıflandırma ve uyumluluk kontrolleri için maliyet etkin bir çözüm sunarak geliştiricilerin ve işletmelerin üretken AI yerine karar modellerine yönelmesini hızlandırabilir. Özellikle uzun bağlam ve çok modlu veri işleme ihtiyacı olan sektörlerde operasyonel verimlilik artışı bekleniyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Decision 2",
+      "benchmark": "Artificial Analysis Decision Index",
+      "skor": 79,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "Google DeepMind",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T09:55:26.000Z",
+  "slug": "gemini-decision-2-a-frontier-decision-model"
+}

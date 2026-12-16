@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Dynamic Weird Machine Programming ile AI destekli sıfır-gün exploitler",
+  "ozet_tr": "OpenAI, GPT‑6 Cyber modelinin dinamik olarak hedef sistemin hafıza durumunu okuyup, anlık olarak payload ve exploit adımlarını uyarlayabildiği yeni bir saldırı tekniği olan Dynamic Weird Machine Programming'i tanıttı. NGINX HTTP/2 açıkları üzerinde yapılan testlerde model, geleneksel exploitlerin başarısız olduğu koşullarda dahi her denemede kod yürütme başarısı elde etti.",
+  "detayli_icerik_tr": "Güvenlik araştırmacısı Dave Aitel, dinamik weird machine programming (DWMP) tekniğinin, bir modelin canlı hedefin heap içeriğini analiz ederek, o anki duruma göre farklı exploit yolları seçebildiğini açıkladı. Geleneksel exploit geliştirme sürecinin haftalarca hatta aylarca sürebildiği, farklı konfigürasyonlar, işletim sistemleri ve heap düzenlemeleri gibi değişkenleri hesaba katmanın zor olduğu vurgulandı. DWMP sayesinde model, hedefin çalışma anındaki bellek durumunu okuyup, uygun nesneyi tespit ederek, önceden tanımlı bir payload yerine dinamik olarak yeni bir yol oluşturdu.\n\nOpenAI ekibi, Rocky Linux tabanlı bir test sunucusunda, aynı NGINX HTTP/2 açığına karşı sabit bir exploitin her çalıştırmada durduğunu, ancak GPT‑6 Cyber tabanlı bir ajan‑ikili exploitin aynı koşullarda %100 başarı oranı gösterdiğini raporladı. Model, NGINX kaynak kodunu da referans alarak, hafıza okuyucu primitive'ını kullanıp, hedef sistemin AVX‑512 desteğini tespit etti ve buna göre farklı bir yürütme yolu seçti.\n\nBu bulgular, güvenlik ekiplerinin zafiyet değerlendirme süreçlerini yeniden gözden geçirmesi gerektiğini ortaya koyuyor. Açıkların sadece varlığı değil, aynı zamanda AI destekli modellerin bu açıkları ne kadar güvenilir bir şekilde istismar edebileceği de CVSS puanlamalarında ve önceliklendirme kararlarında dikkate alınmalı. OpenAI, bu teknikle ilgili daha fazla bilgi ve test ortamı paylaşmayı, ayrıca savunma ekiplerine AI‑yardımlı test araçları sunmayı planlıyor.\n\nOpenAI ayrıca, bu tür dinamik exploitlerin yaygınlaşmasını önlemek amacıyla, güvenlik araştırmacılarına ve açık kaynak bakımcılarına Daybreak ve Codex Security gibi platformlar üzerinden destek sağlamayı sürdüreceklerini duyurdu. CVE‑2026‑123007 numaralı NGINX HTTP/2 açığı için F5, 1.31.9 ve 1.30.7 sürümlerinde yamalar yayınladı; kullanıcıların bu sürümlere geçmesi önerildi.",
+  "onemli_maddeler": [
+    "GPT‑6 Cyber, NGINX HTTP/2 açığını her denemede kod yürütme başarısıyla istismar etti.",
+    "Dynamic Weird Machine Programming, modelin hedefin canlı hafıza durumuna göre exploit adımlarını dinamik olarak uyarlamasını sağlıyor.",
+    "Geleneksel exploit geliştirme sürecinin uzun ve karmaşık olması, AI destekli dinamik yaklaşımla büyük ölçüde kısalıyor.",
+    "CVE‑2026‑123007 için F5, NGINX 1.31.9 ve 1.30.7 sürümlerinde güvenlik yamaları yayınladı."
+  ],
+  "kategori": "arastirma",
+  "onem": 5,
+  "onem_gerekce": "AI modellerinin gerçek zamanlı olarak exploit geliştirebilmesi, güvenlik tehdit modelini kökten değiştirerek savunma önceliklerini ve CVSS değerlendirmelerini yeniden şekillendirecek kadar kritik bir gelişmedir.",
+  "etiketler": [
+    "AI güvenliği",
+    "exploit",
+    "GPT-6",
+    "NGINX",
+    "heap overflow"
+  ],
+  "anilan_modeller": [
+    "GPT-6 Cyber"
+  ],
+  "yorum_tr": "Dinamik weird machine programming, saldırı yüzeyini genişleterek savunma ekiplerinin zafiyetleri daha hızlı ve kesin bir şekilde değerlendirmesini zorunlu kılıyor. Geliştiriciler, kodlarını bellek güvenliği açısından yeniden gözden geçirirken, güvenlik araştırmacıları AI destekli test süreçlerini entegre etmeye başlayacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T18:00:00.000Z",
+  "slug": "dynamic-weird-machine-programming"
+}

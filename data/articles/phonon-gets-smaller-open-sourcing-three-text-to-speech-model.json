@@ -1,0 +1,53 @@
+{
+  "baslik_tr": "Phonon daha da küçüldü: 12‑22 MB arasında üç yeni açık kaynak TTS modeli",
+  "ozet_tr": "Gradium, mikrodenetleyiciler, tarayıcılar ve eski akıllı telefonlar gibi sınırlı donanımlarda çalışabilecek üç yeni, çok küçük İngilizce Text-to-Speech modeli yayınladı. En küçük model sadece 11,5 MB indirilebilir boyuta düşürülürken, kalite açısından da önceki 31 M modelin gerisinde kalmadı.",
+  "detayli_icerik_tr": "Ekim 2024'te 31 M parametreli Phonon modeli tanıtıldıktan sonra, kullanıcıların mikrodenetleyici ve giyilebilir cihazlarda hâlâ çok büyük olduğunu belirten geri bildirimleri üzerine Gradium, Phonon 4.5M, Phonon 6.8M ve Phonon 13M olmak üzere üç yeni modelin ağırlıklarını %5'ten az bir boyuta indirdi. En küçük model 11,5 MB (quantized q8) indirme boyutuyla 4,5 M parametreye, diğer iki model ise sırasıyla 14,6 MB ve 22,1 MB boyutlarda sunuluyor. Tüm modeller açık ağırlıklarla Hugging Face Hub'da CC BY‑NC 4.0 lisansı altında dağıtılıyor.\n\nModel mimarisi, önceki Phonon sürümlerindeki causal transformer backbone'inin daha dar ve az katmanlı bir versiyonundan ve yeni bir 2,7 M parametreli codec decoder'ından oluşuyor. Bu codec, eski 10,3 M parametreli versiyona kıyasla dört kat daha küçük, bu da indirme boyutlarının küçülmesinde büyük rol oynuyor. Phonon 4.5M modelinde dokuz yerleşik ses ağırlıklara gömülü, 6.8M ve 13M modellerinde ise Gradium Studio üzerinden metin tanımıyla ya da kısa bir kayıtla oluşturulmuş özelleştirilebilir sesler kullanılabiliyor.\n\nKalite açısından yapılan değerlendirmelerde, Phonon 13M modeli zor cümlelerde (sayısallar, tarih, para birimi vb.) %1,83 kelime hata oranı (WER) elde ederken, Ekim 2026'da yayınlanan 31 M model %2,08 WER gösterdi. Ayrıca kör dinleme testinde 152 çift karşılaştırmada 89 kez tercih edildi ve Elo skoru 1563 (31 M modelin 1512 skoru) olarak kaydedildi. Gerçek‑zaman faktörü (RTF) ve ilk ses süresi (TTFA) ölçümleri ise Mac M5 Pro, iPhone 16 Pro, CUDA tabanlı GPU ve Raspberry Pi 5 gibi çeşitli platformlarda 9,6x‑288x arasında değişen performans gösterdi.\n\nGradium, bu modelleri sadece araştırma amaçlı değil, otomotiv, oyun, robotik ve IoT gibi sektörlerde de özelleştirerek müşterilerine sunuyor. Örneğin, FORVIA ile birlikte araç içi asistanlar ve navigasyon uyarıları için tamamen cihaz içinde çalışan, internet bağlantısına ihtiyaç duymayan ses çözümleri geliştirildi. Kullanıcılar, tek bir komutla modeli indirme, WAV dosyası üretme ve farklı programlama dilleriyle entegrasyon sağlama imkanına sahip.",
+  "onemli_maddeler": [
+    "Phonon 4.5M, 6.8M ve 13M modelleri %5'ten az boyuta (11,5‑22,1 MB) indirildi.",
+    "Phonon 13M, zor cümlelerde %1,83 WER ve 1563 Elo skoru ile önceki 31 M modelini geride bıraktı.",
+    "Yeni codec decoder'ı 2,7 M parametreye düşürülerek indirme boyutu ve gerçek‑zaman performansı artırıldı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Microcontroller ve tarayıcı gibi sınırlı donanımlarda gerçek‑zamanlı konuşma sentezi sağlayan çok küçük, açık kaynaklı TTS modelleri, sektördeki bulut‑ağırlıklı çözümlere alternatif sunarak yeni kullanım senaryolarını mümkün kılıyor.",
+  "etiketler": [
+    "text-to-speech",
+    "on-device",
+    "open-source",
+    "Phonon",
+    "Gradium"
+  ],
+  "anilan_modeller": [
+    "Phonon 4.5M",
+    "Phonon 6.8M",
+    "Phonon 13M"
+  ],
+  "yorum_tr": "Bu modeller, düşük güç tüketimli cihazlarda yerel ses sentezi ihtiyacını karşılayarak geliştiricilere daha fazla esneklik ve gizlilik sunuyor; aynı zamanda açık ağırlıkların bulunması, akademik araştırma ve özelleştirme çalışmalarını hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Phonon 13M",
+      "benchmark": "Elo",
+      "skor": 1563,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "in our blind listening test, listeners preferred it over the 31M model in 89 of 152 head-to-head comparisons (Elo 1563 vs 1512)."
+    },
+    {
+      "model": "Phonon 13M",
+      "benchmark": "Word Error Rate (hard sentences)",
+      "skor": 1.83,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "hard sentences",
+      "kaynak_metinden_alinti": "Phonon 13M makes fewer errors than the October Phonon 31M (1.83% vs 2.08% word error rate)."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T00:00:00.000Z",
+  "slug": "phonon-gets-smaller-open-sourcing-three-text-to-speech-model"
+}

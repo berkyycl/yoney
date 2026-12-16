@@ -1,0 +1,65 @@
+{
+  "baslik_tr": "AI kullanımı hızlanıyor, şirketler arasındaki fark da büyüyor",
+  "ozet_tr": "OpenAI'nin 2026 yılına ait kurumsal AI raporu, şirketlerin AI kullanımının çarpıcı bir şekilde arttığını, ancak en ileri %10'luk firmalar ile ortalama firmalar arasındaki farkın Mayıs'tan Kasım'a %65 oranında genişlediğini gösteriyor. Agentik ürünler (Codex, ChatGPT Work, Dots) artık tüm sektörlerde iş üretiminin büyük bir kısmını oluşturuyor.",
+  "detayli_icerik_tr": "OpenAI, 2026 yılında AI kullanımının tüm ölçeklerdeki işletmelerde hızla arttığını ve tipik firmaların (medyanın etrafındaki %10) geçen yıl kullanımını iki katına çıkardığını raporladı. Ancak bu büyüme, en ileri %10'luk \"frontier\" firmalar ile tipik firmalar arasındaki farkı da derinleştirdi; Mayıs ayında 4.9 kat olan fark, Kasım 2026'da 8.1 kata yükseldi.\n\nAgentik ürünlerin (Codex, ChatGPT Work ve Dots) token üretimindeki payı, Kasım 2026'da %76'ya çıkarak bir önceki altı ayda %38'den ikiye katlandı. Bir yıl önce bu oran sadece %3 idi ve tamamen Codex'ten geliyordu. Finans, sigorta ve üretim gibi sektörlerde bile agentik ürünler toplam token üretiminin %62‑%82'sini oluşturuyor.\n\nÖrnek olaylar, bu farkın somut etkilerini gösteriyor. Asana, dört paralel Codex ajanı kullanarak beş yıl sürecek bir test sistemini iki haftada tamamladı. BNY ise bir AI ajanı sayesinde 3.000'den fazla tedarikçi sözleşmesinin yasal inceleme süresini %75 azalttı. Bu tür uygulamalar, AI ajanlarının sadece mühendislik değil, hukuk ve iş süreçlerinde de kritik rol oynadığını ortaya koyuyor.\n\nOpenAI, 2027'yi \"agentic enterprise\" yılı olarak tanımlıyor ve şirketlerin iş akışlarını AI ajanları etrafında yeniden tasarlamaları gerektiğini vurguluyor. Çalışanların AI ajanlarıyla iş birliği yapabilmesi için sürekli eğitim, güvenlik ve yönetişim çerçevelerinin kurulması, kalıcı ajanların (Dots) dağıtılması ve mevcut iş süreçlerinin AI dostu hale getirilmesi öneriliyor.",
+  "onemli_maddeler": [
+    "AI kullanımının tüm işletmelerde çarpıcı bir şekilde artması, tipik firmaların kullanımını iki katına çıkarması.",
+    "Frontier firmalar ile tipik firmalar arasındaki AI kullanım farkının Mayıs'tan Kasım'a %65 artması (4.9× → 8.1×).",
+    "Agentik ürünlerin token üretimindeki payının %38'den %76'ya yükselmesi ve tüm sektörlerde hâkim olması.",
+    "Asana ve BNY gibi örneklerde AI ajanlarının iş süreçlerini haftalar yerine günlere indirgeyerek verimlilikte büyük sıçrama yaratması."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Rapor, AI kullanımının kurumsal düzeydeki yayılımını ve şirketler arasındaki rekabet farkını nicel verilerle ortaya koyarak stratejik kararlar için kritik bir referans sağlıyor.",
+  "etiketler": [
+    "kurumsal AI",
+    "AI ajanları",
+    "verimlilik",
+    "benchmark",
+    "teknoloji"
+  ],
+  "anilan_modeller": [
+    "Codex",
+    "ChatGPT Work",
+    "Dots",
+    "ChatGPT",
+    "Skydive"
+  ],
+  "yorum_tr": "Bu rapor, AI ajanlarının işletme verimliliğini dönüştürme potansiyelini gösterirken, şirketlerin bu teknolojiyi benimseme hızını artırması gerektiğini ve rekabet avantajı elde etmek için altyapı ve yönetişim yatırımlarına odaklanması gerektiğini işaret ediyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Enterprise AI usage",
+      "benchmark": "Frontier vs Typical output tokens per active user (Nov 2026)",
+      "skor": 8.1,
+      "birim": "×",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "By November 2026, frontier firms generated 8.1× as many output tokens per active user as typical firms, up from 4.9× in May."
+    },
+    {
+      "model": "Enterprise AI usage",
+      "benchmark": "Agentic product token share (Nov 2026)",
+      "skor": 76,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "By the end of November 2026, the share of tokens from agentic products ... doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months."
+    },
+    {
+      "model": "Enterprise AI usage",
+      "benchmark": "Frontier vs Typical output tokens per active user (May 2026)",
+      "skor": 4.9,
+      "birim": "×",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T06:00:00.000Z",
+  "slug": "ai-use-is-accelerating-so-is-the-gap-between-companies"
+}

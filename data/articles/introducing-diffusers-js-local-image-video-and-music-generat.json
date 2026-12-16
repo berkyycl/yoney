@@ -1,0 +1,41 @@
+{
+  "baslik_tr": "Diffusers.js ile Tarayıcıda Yerel Görüntü, Video ve Müzik Üretimi",
+  "ozet_tr": "Hugging Face, Diffusion modellerini doğrudan tarayıcıda çalıştıran yeni JavaScript kütüphanesi Diffusers.js'i duyurdu. Kullanıcılar, GPU destekli WebGPU çekirdekleri sayesinde hiçbir sunucuya bağlanmadan görüntü, kısa video ve müzik üretebilecek.",
+  "detayli_icerik_tr": "Hugging Face, 15 Aralık 2026 tarihinde Diffusers.js adlı JavaScript kütüphanesini yayınladı. Kütüphane, sekiz farklı diffusion model ailesini (Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, Kandinsky ImageSR 2.0, Wan 2.1 ve ACE-Step 1.5) yerel olarak, tarayıcı içinde çalıştırarak görüntü, video ve müzik üretimine olanak tanıyor. Model ağırlıkları Hugging Face Hub'dan doğrudan, safetensors, GGUF, MLX ve bitsandbytes NF4 gibi orijinal formatlarda yükleniyor; dönüşüm adımı gerekmiyor.\n\nDiffusers.js, @huggingface/kernels projesiyle birlikte geliştirilen özelleştirilmiş WebGPU çekirdeklerini kullanıyor. Bu çekirdekler, Chromium tabanlı tarayıcılarda (Chrome, Edge vb.) GPU'nun tam potansiyelini kullanarak yüksek hızda inference sağlıyor. Performansın en üst düzeye çıkarılması için chrome://flags/#enable-unsafe-webgpu bayrağının etkinleştirilmesi öneriliyor, ancak bu opsiyonel ve devre dışı bırakıldığında da çalışıyor.\n\nAPI, Python Diffusers kütüphanesiyle büyük ölçüde uyumlu; from_pretrained, LoRA yükleme, scheduler ayarları, CPU offload ve seed'li generator gibi özellikler JavaScript'te aynı isimlerle bulunuyor. Kullanıcılar npm üzerinden preview sürümünü kurabilir ya da CDN üzerinden doğrudan import ederek örnek kodları çalıştırabilir. Her bir pipeline tek bir üretim yapar, işlem tamamlandığında pipe.dispose() ile GPU belleği serbest bırakılabilir.\n\nBu ilk sürüm, model ağırlıklarının tarayıcıda önceden indirilip önbelleğe alınması, model uygunluğunun kontrol edilmesi ve örnek kodların detaylı açıklamalarıyla geliştiricilere hızlı bir başlangıç sunuyor. Diffusers.js, web tabanlı yaratıcı uygulamalar, eğitim platformları ve kişisel projeler için sunucu maliyetlerini ortadan kaldırarak yeni bir kullanım senaryosu yaratıyor.",
+  "onemli_maddeler": [
+    "Diffusers.js, sekiz diffusion model ailesini tarayıcıda yerel olarak çalıştırıyor.",
+    "WebGPU tabanlı özelleştirilmiş çekirdeklerle yüksek performans ve düşük gecikme sağlanıyor.",
+    "Model ağırlıkları doğrudan Hugging Face Hub'dan, orijinal formatlarıyla (safetensors, GGUF, MLX, NF4) yükleniyor; dönüşüm gerekmez.",
+    "Python Diffusers ile uyumlu API, LoRA, scheduler, CPU offload ve seed'li generator gibi özellikleri sunuyor.",
+    "İlk sürüm preview olduğu için sadece WebGPU destekli Chromium tarayıcıları (Chrome, Edge) öneriliyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Tarayıcı içinde doğrudan diffusion modellerinin çalıştırılması, sunucu maliyetlerini ortadan kaldırarak geliştiricilere ve son kullanıcılara yeni, gizlilik odaklı yaratıcı uygulama fırsatları sunuyor.",
+  "etiketler": [
+    "Diffusers.js",
+    "WebGPU",
+    "JavaScript",
+    "Diffusion Models",
+    "Hugging Face"
+  ],
+  "anilan_modeller": [
+    "Qwen-Image 2.1",
+    "FLUX.3 Klein",
+    "Ideogram 4.6",
+    "DreamLite",
+    "Bonsai Image",
+    "Kandinsky ImageSR 2.0",
+    "Wan 2.1",
+    "ACE-Step 1.5"
+  ],
+  "yorum_tr": "Diffusers.js, web geliştiricilerine yüksek kaliteli görsel ve ses üretimini sunucu bağımlılığı olmadan gerçekleştirme imkanı tanıyarak yaratıcı ekosistemi genişletecek. Gizlilik ve düşük gecikme gerektiren uygulamalarda özellikle etkili olacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T00:00:00.000Z",
+  "slug": "introducing-diffusers-js-local-image-video-and-music-generat"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Meesho, GPT‑6.1 Sol ve Codex SDK ile düşük riskli PR'ları otomatik onaylıyor",
+  "ozet_tr": "Hindistan merkezli e‑ticaret platformu Meesho, GPT‑6.1 Sol ve Codex SDK ile geliştirdiği mReview sistemi sayesinde düşük riskli pull request'leri yapay zekâ ile otomatik olarak temizliyor ve insan incelemesine yalnızca yüksek riskli değişiklikleri bırakıyor.",
+  "detayli_icerik_tr": "Meesho, yeni müşterileri büyük şehir dışından çevrimiçi alışverişe yönlendiren bir pazar yeri olarak, kod kalitesini ve hizmet sürekliliğini korumak için yapay zekâ destekli bir kod inceleme akışı geliştirdi. Şirket, GPT‑6.1 Sol modelini ve OpenAI Codex SDK'sını kullanarak mReview adlı bir sistem inşa etti; bu sistem, bir değişikliğin etrafındaki kodu tarayarak hataları, güvenlik açıklarını ve performans düşüşlerini tespit ediyor. \n\nmReview, bulduğu potansiyel sorunları iki aşamalı bir kontrol sürecine tabi tutuyor. İlk ajanlar olası hataları işaretlerken, ikinci ajan bulguları kodun çağırdığı diğer servislerle ilişkilendiriyor; desteklenemeyen bulgular yorum olarak eklenmiyor. Böylece yalnızca bloklayıcı ve uyarı niteliğindeki sorunlar pull request'e yansıyor. \n\nSistem, her pull request'in risk seviyesini de değerlendiriyor. Risk seviyesi düşük ve tüm yorumlar çözüldüğünde, PR otomatik olarak onaylanıyor; riskli değişiklikler ise insan müfettişlerine yönlendiriliyor. Bu yaklaşım, düşük riskli değişikliklerin daha hızlı ilerlemesini sağlarken, mühendislerin kritik kod bölümlerine odaklanmasına imkan tanıyor. \n\nMeesho'nun mühendislerinden Vibin Reddy, GPT‑6.1 Sol'un büyük kod tabanları üzerinde mantıksal çıkarım yapabilme yeteneğinin maliyet etkin olduğunu vurguluyor. Örneğin, bir PR'da fiyatların analitik rapora eklenmesi sırasında testin tüm öğelere aynı fiyatı ataması hatasını mReview tespit etti; mühendis sadece birkaç saniye içinde hatayı düzeltti ve değişiklik sorunsuz bir şekilde birleştirildi. Bu örnek, otomatik testlerin gözden kaçırabileceği \"kör noktaları\" yapay zekâ sayesinde yakalamanın önemini gösteriyor.",
+  "onemli_maddeler": [
+    "Meesho, GPT‑6.1 Sol ve Codex SDK ile düşük riskli PR'ları otomatik onaylayan mReview sistemini hayata geçirdi.",
+    "mReview, kod değişikliğinin çevresindeki kodu analiz ederek hataları, güvenlik risklerini ve performans sorunlarını tespit ediyor.",
+    "Risk değerlendirmesi sayesinde yalnızca yüksek riskli değişiklikler insan incelemesine yönlendiriliyor, böylece geliştirme hızı artıyor.",
+    "Gerçek bir örnekle, testteki fiyat eşleştirme hatası yapay zekâ tarafından tespit edilip saniyeler içinde düzeltildi."
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "AI destekli kod inceleme sistemlerinin büyük ölçekli e‑ticaret platformlarında benimsenmesi, yazılım geliştirme süreçlerinde verimlilik ve güvenliği artırarak sektördeki diğer firmalar için bir örnek teşkil ediyor.",
+  "etiketler": [
+    "AI kod inceleme",
+    "GPT-6.1",
+    "Codex SDK",
+    "Meesho",
+    "düşük riskli PR"
+  ],
+  "anilan_modeller": [
+    "GPT-6.1 Sol"
+  ],
+  "yorum_tr": "Meesho'nun mReview uygulaması, yapay zekânın kod kalitesi ve risk yönetiminde pratik bir fayda sağlayabileceğini gösteriyor; geliştiriciler daha az tekrarlayan inceleme işiyle yüksek riskli görevlere odaklanabilecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T08:00:00.000Z",
+  "slug": "how-meesho-lets-ai-clear-low-risk-pull-requests"
+}

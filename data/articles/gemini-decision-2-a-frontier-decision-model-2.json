@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "Google Gemini Decision 2: Çok Modelli Karar Modeli Yayında",
+  "ozet_tr": "Google, Gemini Decision 2 modelini duyurdu; metin, görsel, ses, video ve PDF gibi çoklu veri tiplerini milisaniyeler içinde değerlendirerek karar puanları üretiyor. Model, önceki sürümden daha hızlı ve Artificial Analysis Decision Index’te 79 puanla en üst seviyeye ulaştı.",
+  "detayli_icerik_tr": "Google DeepMind ekibi, Gemini Decision 2'yi bugün Google AI Studio ve Gemini for Business üzerinden erişime açtı. Karar modelleri, gelen girdiyi (metin, görsel, ses, video veya PDF) önceden tanımlanmış sorularla eşleştirerek her seçenek için olasılık puanı döndürür; bu sayede çıktı token ücreti alınmaz. API üzerinden aynı girişe binlerce evet/hayır, çoktan seçmeli ya da rubrik puanlama sorusu sorulabilir ve yanıtlar milisaniyeler içinde alınır.\n\nModel, Gemini Decision 1’e kıyasla 120‑170 ms aralığında düşük gecikme süresi sunuyor ve 256 K token uzunluğundaki belgelerle tek istek içinde çalışabiliyor. Çok adımlı akıl yürütme, uzun bağlam değerlendirmesi, çok dilli anlama ve yerel çok modalli görevlerde kayda değer iyileşmeler sağladı. Özellikle sözleşme ve PDF incelemelerinde uzun bağlamlı değerlendirme, görsel ve video analizinde nesne tanıma, bilgi yoğun görevlerde AA‑Omniscience‑Decision ve MMLU‑Pro gibi benchmarklarda artan puanlar öne çıkıyor.\n\nGoogle içindeki ekipler, bu modeli YouTube öneri sisteminde içerik kalitesi sinyallerini hızlandırmak, Google Shopping’de teklif seçimlerini iyileştirmek ve müşteri destek ses kayıtlarını doğrudan ses üzerinden sınıflandırmak gibi üretim ortamlarında kullanıyor. Dış geliştiriciler de API Playground ve çeşitli SDK’lar (LangChain, LiteLLM vb.) aracılığıyla Gemini Decision 2’yi prototipleme ve ölçekli uygulamalara entegre etme fırsatı buluyor.\n\nFiyatlandırma ise 1 M giriş tokeni başına 0,10 USD ve çıktı tokeni ücreti yok. Google AI Studio’da prototipleme için ücretsiz bir katman da sunuluyor. Modeli kullanmak isteyenler API anahtarını alıp, karar API’sini güncelleyerek “gemini-decision-2” modelini seçebilir ve mevcut belgeler, videolar ya da ses dosyaları üzerinde tek bir istekle çoklu sorular sorabilirler.",
+  "onemli_maddeler": [
+    "Gemini Decision 2, Artificial Analysis Decision Index’te 79 puanla en üst seviyeye ulaştı.",
+    "120‑170 ms gecikme süresiyle Gemini Decision 1’den daha hızlı ve 256 K token uzunluğunda tek istek desteği.",
+    "Metin, görsel, ses, video ve PDF gibi çoklu modalitelerde aynı anda yüzlerce karar sorusuna milisaniyeler içinde yanıt veriyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google’ın çok modelli karar modeli, üretim ortamlarında sınıflandırma ve değerlendirme maliyetlerini düşürürken hız ve doğruluk artışı sağlıyor; sektörde yeni bir API paradigması sunması nedeniyle kritik bir çıkış olarak değerlendiriliyor.",
+  "etiketler": [
+    "AI",
+    "multimodal",
+    "decision-model",
+    "Google",
+    "API"
+  ],
+  "anilan_modeller": [
+    "Gemini Decision 2",
+    "Gemini Decision 1"
+  ],
+  "yorum_tr": "Gemini Decision 2, geliştiricilere ve işletmelere yüksek doğruluklu, düşük gecikmeli karar hizmetleri sunarak geleneksel sınıflandırma akışlarını basitleştiriyor; bu da AI‑tabanlı otomasyon ve risk yönetimi uygulamalarının yaygınlaşmasını hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Decision 2",
+      "benchmark": "Artificial Analysis Decision Index",
+      "skor": 79,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T21:00:00.000Z",
+  "slug": "gemini-decision-2-a-frontier-decision-model-2"
+}

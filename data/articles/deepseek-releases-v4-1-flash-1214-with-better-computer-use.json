@@ -1,0 +1,102 @@
+{
+  "baslik_tr": "DeepSeek, V4.1-Flash-1214 Modelini Daha Hızlı Bilgisayar Kullanımıyla Yayınladı",
+  "ozet_tr": "DeepSeek, V4.1-Flash-1214 güncellemesiyle modelin hızını ve otonom ajan yeteneklerini artırdı. Açık ağırlıklar MIT lisansı altında sunulurken, paralel araç çağrıları sayesinde görev tamamlama süresi önemli ölçüde kısaldı. Model, Terminal‑Bench 4.1, OSWorld V2.1 ve SWE‑sweep gibi kritik benchmarklarda önceki sürümüne göre kayda değer ilerleme kaydetti.",
+  "detayli_icerik_tr": "DeepSeek, V4.1-Flash-1214 sürümünü hem web, mobil uygulama hem de API üzerinden erişime açtı. Modelin ağırlıkları Hugging Face ve ModelScope platformlarında MIT lisansı ile yayınlanıyor, bu da topluluk tarafından özgürce kullanılabilir ve geliştirilebilir anlamına geliyor. Güncellemenin temel odak noktası hız; paralel araç çağrıları sayesinde araç sonuçları için bekleme süresi büyük ölçüde azalıyor ve aynı çıktı uzunluğunda daha hızlı görev tamamlama sağlanıyor.\n\nYeni sürüm, özellikle otonom ajan çalışmaları ve bilgisayar kullanım senaryoları için tasarlandı. DeepSeek Harness, Codex, Claude Code ve OpenCode gibi çerçevelerle entegrasyon sunuluyor; 1214 ve sonrası modeller ekranı okuyup arka planda masaüstü uygulamalarını kontrol edebiliyor. Bu özellik macOS 14 ve Windows 11 x64 üzerinde varsayılan olarak kapalı gelmekte ve kullanıcıların açıkça etkinleştirmesi gerekiyor.\n\nBenchmark sonuçları, V4.1-Flash-1214'ün önceki 1017 sürümüne göre önemli ilerlemeler kaydettiğini gösteriyor. Terminal‑Bench 4.1 puanı 61.1'e yükselirken, OSWorld V2.1'de 83.3 puana (önceki 74.9) ulaştı ve SWE‑sweep'te 13.1 puan (önceki 4.9) elde etti. İç benchmarklar ise %48.1 Internal‑RSI‑Infra‑Bench ve %65.3 Internal‑Ascend‑Kernel‑Bench skorlarıyla %3.57'lik geometrik ortalama hız artışı sağladı.\n\nDeepSeek, modelin eğitiminde NVIDIA GPU'ları ve Ascend 950DT hızlandırıcılarını ortak kullanarak donanım çeşitliliğini artırdığını vurguluyor. Modelin 1M token bağlam penceresi ve fiyatlandırması (off‑peak $0.15/1M giriş, $0.60/1M çıktı) da açıkça belirtilmiş. Ancak Terminal‑Bench Science ve THU‑ResearchMath gibi bilimsel benchmarklarda hâlâ büyük ticari modellerin gerisinde kalıyor, bu da gelecekteki iyileştirmeler için bir yol haritası sunuyor.",
+  "onemli_maddeler": [
+    "Paralel araç çağrıları sayesinde görev tamamlama süresi önemli ölçüde azaldı.",
+    "Bilgisayar kullanım yeteneği eklenerek model, ekranı okuyup masaüstü uygulamalarını kontrol edebiliyor.",
+    "MIT lisansı altında açık ağırlıklar sunularak topluluk katkısına açık hale getirildi.",
+    "Terminal‑Bench 4.1, OSWorld V2.1 ve SWE‑sweep gibi benchmarklarda önceki sürümden belirgin performans artışı sağlandı.",
+    "Model, NVIDIA GPU'ları ve Ascend 950DT hızlandırıcılarıyla ortak eğitim yaparak donanım çeşitliliğini artırdı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "V4.1-Flash-1214, hız ve otonom ajan yeteneklerinde kayda değer iyileştirmeler sunarak açık kaynak AI modelleri arasında rekabeti artırıyor ve yeni kullanım senaryolarını mümkün kılıyor.",
+  "etiketler": [
+    "DeepSeek",
+    "Flash",
+    "AI Agent",
+    "Benchmark",
+    "Open Source"
+  ],
+  "anilan_modeller": [
+    "GPT 6.2 Sol",
+    "Claude Opus 5.5",
+    "Kimi K3.1 Pro",
+    "MiniMax M4",
+    "DeepSeek V4.1 Flash 1017"
+  ],
+  "yorum_tr": "Bu güncelleme, açık kaynak topluluğu için daha hızlı ve daha yetenekli bir ajan modeli sunarak geliştirme sürecini hızlandıracak ve yeni uygulama alanlarını açacaktır. Ancak bilimsel benchmarklarda hâlâ geride kalması, ticari rakiplerle tam rekabet için ek iyileştirmelere ihtiyaç olduğunu gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 61.1,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On DeepSeek's own numbers, Terminal-Bench 4.1 rises to 61.1"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "OSWorld V2.1",
+      "skor": 83.3,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "OSWorld V2.1 to 83.3 (from 74.9)"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "SWE-sweep",
+      "skor": 13.1,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "SWE-sweep to 13.1 (from 4.9)"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "Terminal-Bench Science",
+      "skor": 46.5,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gaps remain on Terminal-Bench Science, where it scores 46.5"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "THU-ResearchMath",
+      "skor": 65.7,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "THU-ResearchMath, 65.7 against 86.2 for Sol"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "Internal-RSI-Infra-Bench",
+      "skor": 48.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "model scores 48.1% on Internal-RSI-Infra-Bench against 41.5% for 1017"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "benchmark": "Internal-Ascend-Kernel-Bench",
+      "skor": 65.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "65.3% on Internal-Ascend-Kernel-Bench against 50.0%"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-35.webp",
+  "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-14T21:03:27.000Z",
+  "slug": "deepseek-releases-v4-1-flash-1214-with-better-computer-use"
+}

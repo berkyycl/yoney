@@ -1,0 +1,65 @@
+{
+  "baslik_tr": "Deepseek V4.1 Flash 1214, siber güvenlik testlerinde rakiplerini geride bıraktı",
+  "ozet_tr": "Deepseek'in yeni açık ağırlıklı modeli V4.1 Flash 1214, Blackbox Arena tarafından yapılan siber güvenlik testlerinde 100 görevden 37'sini çözüp birincilik elde etti. Çözüm başına sadece 1,08 $ maliyetle en düşük fiyatı sunarken, 228,2 token/sn hızla da en hızlı model konumunda yer alıyor.",
+  "detayli_icerik_tr": "Deepseek, V4.1 Flash 1214 adlı yeni modelini Blackbox Arena'nın siber güvenlik odaklı test ortamında sergilediği performansla duyurdu. 100 görevden 37'sini çözen model, bu görevlerin 28'ini ilk denemede tamamlayarak rakiplerine göre daha yüksek başarı oranı gösterdi. Ayrıca model, hiçbir güvenlik temelli isteği reddetmedi ve özellikle erişim kontrolü ile kimlik doğrulama ve oturum yönetimi alanlarında güçlü sonuçlar elde etti.\n\nMaliyet açısından da dikkat çekici olan Flash 1214, bir çözüm başına 1,08 $ maliyetle test edilen tüm modeller arasında en ucuz seçenek oldu. Hız performansı da öne çıkıyor; model saniyede 228,2 token işleyerek hem maliyet hem de performans açısından optimum bir denge sağladı. Bu özellikler, modelin daha az güçlü donanımlarda bile çalışabilmesini mümkün kılıyor.\n\nDeepseek'in bu başarısı, Amazon'un Ergo 1.0 ve Anthropic'in Claude Opus 5 gibi büyük isimlerin de dahil olduğu Blackbox Arena sıralamasında birincilik elde etmesiyle teyit edildi. K3.1 Pro, GLM 5.4 ve MiniMax M4 gibi diğer popüler modeller ise Flash 1214'in gerisinde kaldı. Modelin açık ağırlıklı olması, topluluk ve araştırmacıların erişimini kolaylaştırarak yenilikçi güvenlik çözümlerinin geliştirilmesine katkı sağlıyor.\n\nBu gelişmenin sektörel etkileri tartışılıyor. Modelin düşük maliyet ve yüksek performansı, saldırganların daha erişilebilir araçlara sahip olmasını sağlayarak savunma tarafının yeni güvenlik önlemleri geliştirmesini zorunlu kılıyor. Ancak aynı zamanda güvenlik ekiplerine, açık ağırlıklı modelleri test ve güçlendirme fırsatı sunarak savunma stratejilerini güncelleme imkanı da tanıyor.",
+  "onemli_maddeler": [
+    "Deepseek V4.1 Flash 1214, Blackbox Arena testinde 100 görevden 37'sini çözüp birincilik elde etti.",
+    "Model, bir çözüm başına sadece 1,08 $ maliyetle en düşük fiyatı sunuyor.",
+    "228,2 token/sn hızla test edilen modeller arasında en hızlı olarak belirlendi."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Yeni bir açık ağırlıklı modelin siber güvenlik performansında rakiplerini geride bırakması, hem maliyet hem de hız açısından sektörde önemli bir rekabet avantajı yaratıyor.",
+  "etiketler": [
+    "Deepseek",
+    "siber güvenlik",
+    "benchmark",
+    "Blackbox Arena",
+    "AI modelleri"
+  ],
+  "anilan_modeller": [
+    "Deepseek V4.1 Flash 1214",
+    "Amazon Ergo 1.0",
+    "Anthropic Claude Opus 5",
+    "K3.1 Pro",
+    "GLM 5.4",
+    "MiniMax M4"
+  ],
+  "yorum_tr": "Bu sonuçlar, açık ağırlıklı modellerin siber güvenlik alanındaki erişilebilirliğini artırarak hem saldırı hem de savunma tarafı için yeni dinamikler oluşturuyor. Geliştiriciler, düşük maliyetli yüksek performanslı modelleri daha hızlı test edip iyileştirme fırsatı bulacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Deepseek V4.1 Flash 1214",
+      "benchmark": "Blackbox Arena Cybersecurity Test",
+      "skor": 37,
+      "birim": "tasks",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "100 tasks",
+      "kaynak_metinden_alinti": "The model solved 37 of 100 tasks in a neutral test environment, including 28 on its first try."
+    },
+    {
+      "model": "Deepseek V4.1 Flash 1214",
+      "benchmark": "Blackbox Arena Cost per Solution",
+      "skor": 1.08,
+      "birim": "$",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "per solution",
+      "kaynak_metinden_alinti": "At $1.08 per solution, Flash-1214 also had the lowest cost."
+    },
+    {
+      "model": "Deepseek V4.1 Flash 1214",
+      "benchmark": "Blackbox Arena Throughput",
+      "skor": 228.2,
+      "birim": "tokens/s",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "tokens per second",
+      "kaynak_metinden_alinti": "At $1.08 per solution and 228.2 tokens per second, the model also leads on cost and speed."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
+  "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-15T18:47:30.000Z",
+  "slug": "deepseek-s-newest-model-beat-rivals-on-hacking-performance-a"
+}

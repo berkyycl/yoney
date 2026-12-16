@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "NVIDIA Kumo-Labs Tabular Language Prediction Model, LLM'lerde Tabular In-Context Learning'i Gerçekleştiriyor",
+  "ozet_tr": "NVIDIA, Kumo-Labs Tabular Language Prediction (TLP) modelini duyurdu. Model, tablo verilerini metin açıklamalarıyla birleştirerek büyük ölçekli tablolarda sınıflandırma yapabiliyor ve yalnızca birkaç örnekle yüksek doğruluk sağlıyor. Açık kaynak kodlu ve ticari kullanım için OpenMDW‑1.1 lisansı altında sunuluyor.",
+  "detayli_icerik_tr": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) modeli, tabular veri setlerini doğrudan LLM'lerin bağlamına alabilen yeni bir multimodal büyük dil modeli olarak tanıtıldı. Model, NVIDIA Kumo Tabular adlı tabular temel model (TFM) kodlayıcısını ve Nemotron 3 Nano LLM'yi birleştirerek, tabloyu ve sütun açıklamalarını aynı anda işliyor. Bu sayede, 71.000 satırlık bir tabloyu metne dönüştürmeden, sadece birkaç token ile LLM'in bağlamına ekleyebiliyor; bu da 262 K tokenlık bağlam penceresinin 80 katı büyüklükteki veriyi verimli bir şekilde kullanmasını sağlıyor.\n\nModelin mimarisi, TFM'nin temsilini bir projeksiyon katmanı aracılığıyla LLM'in token gömme alanına dönüştürüyor. Bu tokenlar, tablo satır sayısına bakılmaksızın sabit bir uzunlukta kalıyor, böylece büyük tabloların işlenmesi sırasında bağlam sınırı aşılmıyor. Eğitim aşamasında hem TFM hem de LLM düşük‑rank adaptörler (LoRA) ile ince ayar yapılırken, projeksiyon katmanı tam olarak eğitiliyor. Ayrıca model, tablo açıklamaları, sütun notları ve görev tanımları gibi metinsel bilgilerle birlikte çalışarak, yalnızca tablo verisinden elde edilemeyen dünyaya dair bilgileri de karar sürecine dahil ediyor.\n\nKumo-Labs TLP, sentetik verilerden oluşturulan bir hizalama veri kümesi (WorldSCM) üzerinde 10.000 adım ve 1 M+ örnekle eğitildi. Değerlendirme, TabArena, BeyondArena ve STRABLE gibi popüler tabular benchmark setlerinden 31 veri seti kullanılarak yapıldı. Sonuçlar, düşük örnek sayısında (2‑4 satır) modelin AUROC performansının, aynı koşullarda TFM'nin %22, LLM'nin ise %12 daha iyi olduğunu gösterdi. Çok sınıflı sınıflandırmalarda ise negatif log‑likelihood ölçümünde TLP, her iki bileşenin de önünde yer alarak, bağlam satır sayısı arttıkça farkın azaldığını ortaya koydu. Çalışma süresi açısından ise, TLP düşük satır sayılarında LLM'in öne çıktığı, ancak satır sayısı arttıkça TFM'nin hız avantajını yakaladığı ve en yüksek bağlamda %15 daha hızlı olduğu rapor edildi.\n\nModel, NVIDIA'nın yeni GPU‑yerel kütüphanesi structured-data-models üzerinden kullanılabiliyor. Kütüphane, model ağırlıklarını Hugging Face hub'ından otomatik indiriyor, ön işleme, prompt oluşturma ve çıkarım adımlarını tek bir API ile sunuyor. Örnek kod, klasik iris veri seti üzerinde tablo tensörü oluşturup, 15 örnekle eğitim bağlamı ve 32 örnekle sorgu bağlamı sağlayarak sınıflandırma olasılıklarını döndürüyor. Kumo-Labs TLP, sadece sınıflandırma görevleri için tasarlanmış olup, en fazla 10 sınıf ve 262 K token bağlam limitine sahip; gelecekte regresyon ve daha geniş sınıf sayısı için genişletilmesi planlanıyor.",
+  "onemli_maddeler": [
+    "Kumo-Labs TLP, tablo verilerini metin açıklamalarıyla birleştirerek büyük ölçekli tablolarda sadece birkaç örnekle yüksek doğruluk sağlıyor.",
+    "Model, 71.000 satırlık tabloyu 21 M token yerine sabit bir token uzunluğunda LLM bağlamına ekleyebiliyor, bu da bağlam penceresi sınırlamalarını aşmasını mümkün kılıyor.",
+    "Sentetik WorldSCM veri kümesiyle 1 M+ örnek üzerinden eğitilen model, AUROC performansında TFM'ye göre %22, LLM'ye göre %12 iyileşme gösterdi ve en yüksek bağlamda %15 daha hızlı çalışıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Tabular veri, işletmelerin en kritik veri kaynağıdır; bu model, LLM'lerin tablo üzerindeki sınırlamalarını aşarak yeni nesil çok-modelli AI uygulamalarının önünü açıyor.",
+  "etiketler": [
+    "tabular data",
+    "LLM",
+    "multimodal",
+    "in-context learning",
+    "open-source"
+  ],
+  "anilan_modeller": [
+    "Kumo-Labs Tabular Language Prediction Model"
+  ],
+  "yorum_tr": "Kumo-Labs TLP, tablo tabanlı iş akışlarında LLM'lerin kullanılabilirliğini artırarak veri bilimcilerin model geliştirme süresini kısaltabilir; aynı zamanda açık kaynak lisansı sayesinde geniş bir geliştirici topluluğunun katkısına açık bir platform sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T18:00:53.000Z",
+  "slug": "nvidia-kumo-labs-tabular-language-prediction-model-brings-ta"
+}

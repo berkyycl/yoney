@@ -1,0 +1,61 @@
+{
+  "baslik_tr": "Google DeepMind, Gemini 4 ile Bilim İnsanlarının Araştırma Süreçlerini Hızlandırıyor",
+  "ozet_tr": "Google DeepMind, Gemini 4 modelini Google Antigravity platformunda sunarak kuantum fiziği, protein yapısı tahmini ve açık kaynak simülasyonları gibi alanlarda bilim insanlarının araştırma süresini haftalardan günlere indirdi. Model, kanıt doğrulama, enzim tasarımı ve büyük ölçekli simülasyonların hızlandırılması gibi görevlerde otomatize ajan akışlarıyla çalışıyor.",
+  "detayli_icerik_tr": "Google DeepMind, Gemini 4'ün Antigravity adlı AI ajan platformu üzerinden bilimsel çalışmalara nasıl entegre edildiğini gösteren bir dizi vaka çalışması yayınladı. Stanford Üniversitesi'nden Prof. Patrick Hayden, Gemini ile birlikte 3D pasif kuantum bellek modellerinin kanıtını Lean 4'te formal olarak doğrulayarak, üç boyutlu uzayda pasif kuantum hafızanın matematiksel olarak mümkün olduğunu kanıtladı.\n\nProtein yapısı tahmininde, Gemini ajanları AlphaFold 3'ün girdilerini zenginleştirerek CASP17 yarışmasında 15 hedef protein için ortalama TM‑score'u 0.66'dan 0.84'e yükseltti ve 0.90 üzerindeki tahmin sayısını 5'ten 10'a çıkardı. Bu, zorlu ve az evrimsel bilgiye sahip proteinlerin yapısal modellemesinde belirgin bir ilerleme sağladı.\n\nEnzim mühendisliğinde, Gemini modelleri 800'den fazla tasarım üretti; bir esterase enzimi için en hızlı tasarım %1.6 daha yüksek aktivite gösterdi, DEHP parçalanma enzimlerinde %92 aktif kalma ve ölçüm gürültüsünde 6 kat azalma sağlandı. Ayrıca, bakteriyel Rubisco enziminde %1.37 daha hızlı CO₂ dönüşümü elde edildi.\n\nAçık kaynak simülasyon motorları üzerinde yapılan optimizasyonlarla, Gemini destekli yamalar 10 popüler simülatörün çalışma süresini ortalama %54, bazı durumlarda ise %96 oranında kısalttı. Bu iyileştirmeler, yıllık milyarlarca CPU çekirdeği saatine eşdeğer ek araştırma kapasitesi yaratıyor ve laboratuvarların daha büyük kimyasal kütüphaneleri taramasına, daha yüksek doğruluklu yöntemler kullanmasına olanak tanıyor.\n\nPilot program kapsamında, ücretsiz erişim bekleme listesine 50.000 başvuru gelmiş ve şu ana kadar 10.000'den fazla akademik ve sivil toplum araştırmacısı 100'den fazla kurumda Gemini 4'ü kullanmaya başladı. DeepMind, bu araçların güvenilir, şeffaf ve sorumlu bir şekilde geliştirilmesi için üç önceliği vurguluyor: bilim insanlarını güçlendirmek, güvene odaklanmak ve toplulukla birlikte sorumlu bir ekosistem inşa etmek.",
+  "onemli_maddeler": [
+    "Gemini 4, kuantum bellek kanıtı, protein yapısı tahmini ve enzim tasarımı gibi alanlarda kanıtlanmış performans artışı sağladı.",
+    "CASP17 yarışmasında ortalama TM‑score %27 artarak 0.84'e yükseldi, yüksek doğruluklu tahmin sayısı iki katına çıktı.",
+    "Açık kaynak simülasyon motorlarında çalışma süresi ortalama %54, bazı durumlarda %96 azaldı; bu, yıllık milyarlarca CPU saatine eşdeğer ek araştırma kapasitesi demek."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Gemini 4'ün bilimsel araştırmalarda otomatize ajan akışlarıyla sağladığı zaman ve doğruluk kazancı, akademik ve endüstriyel AI kullanımını genişleterek araştırma verimliliğini köklü biçimde artırıyor.",
+  "etiketler": [
+    "Yapay Zeka",
+    "Bilim",
+    "Protein Tasarımı",
+    "Kuantum Fizik",
+    "Simülasyon"
+  ],
+  "anilan_modeller": [
+    "Gemini 4",
+    "AlphaFold 3"
+  ],
+  "yorum_tr": "Gemini 4'ün Antigravity platformunda sunulan ajan temelli iş akışları, araştırmacıların rutin hesaplamaları otomatikleştirerek daha yaratıcı sorulara odaklanmasını sağlıyor; bu da hem akademik hem de endüstriyel inovasyonu hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini 4",
+      "benchmark": "CASP17 protein structure prediction (TM-score)",
+      "skor": 0.84,
+      "birim": "TM-score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "average across 15 targets",
+      "kaynak_metinden_alinti": "Across 15 CASP17 targets with newly released experimental structures, Gemini lifted average 3D accuracy (TM-score) when using AlphaFold 3 from 0.66 to 0.84, doubling the number of targets with near-experimental predictions (TM-score ≥ 0.90) from 5 to 10."
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "Open‑source simulation engine runtime reduction",
+      "skor": 54,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "average across representative workflows",
+      "kaynak_metinden_alinti": "Across representative workflows, runs take up to 54% less time on average, and individual cases take up to 96% less time."
+    },
+    {
+      "model": "Gemini 4",
+      "benchmark": "xTB workflow runtime reduction",
+      "skor": 44,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "average",
+      "kaynak_metinden_alinti": "With standard xTB workflows taking 44% less time on average, turning a two-week conformer search into roughly a week."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "source": "Google DeepMind",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T17:53:30.000Z",
+  "slug": "how-gemini-4-is-helping-scientists-accelerate-their-research"
+}

@@ -1,0 +1,72 @@
+{
+  "baslik_tr": "RAD-TFM ile Tabular Foundation Modellerinde Dayanıklılık ve Alan Uyumu Artırıldı",
+  "ozet_tr": "IBM Research, NeurIPS 2026'da tanıttığı RAD‑TFM çerçevesiyle tabular foundation modellerinin zayıf noktalarını sentetik veriyle tespit edip hedefli bir şekilde iyileştiriyor. Bu yöntem, TabPFN V2 ve TabICL V2 gibi modellerde normalleştirilmiş AUC'yi %10,8'e kadar artırırken, sadece %0,1'lik bir veri hacmi kullanıyor ve zorlu görevlerde kazanma oranını %12'den %92'ye çıkarıyor.",
+  "detayli_icerik_tr": "Tabular foundation modelleri (TFM'ler), sağlık, finans ve mühendislik gibi alanlarda tek bir genel amaçlı modelle yüzlerce özel modelin yerini alabilecek potansiyele sahip. Ancak mevcut modeller hâlâ sistematik zayıflıklar ve kör noktalar taşıyor. IBM Research, bu eksikleri sistematik olarak ortaya çıkarmak ve sentetik veriyle hedefli eğitimle gidermek amacıyla RAD‑TFM (Robust and Domain‑Adapted Tabular Foundation Models) adlı bir çerçeve geliştirdi.\n\nRAD‑TFM, sentetik veri üretim dağılımını bir optimizasyon problemi olarak ele alıyor. Bir adversary, modelin en çok gelişme potansiyeli gösterdiği öğrenme görevlerini bulmak için optimalite boşluğunu (modelin kaybı ile Bayes‑optimal kayıp arasındaki fark) maksimize ediyor. Bu boşluk, güçlü temel algoritmalar (XGBoost gibi) ile karşılaştırılarak tahmin ediliyor; böylece sadece zor ama öğrenilebilir görevler seçiliyor. Ardından, dağıtım‑dayanıklı optimizasyon (DRO) ile bu görevler gerçek dünya veri setlerinin meta‑özelliklerine yakın tutularak modelin hem dayanıklılığı hem de alan‑spesifik performansı artırılıyor.\n\nDeneyler, TabPFN V2 ve TabICL V2 gibi mimarilerde belirgin kazançlar sağladı. Altı farklı genel‑amaç ve alan‑spesifik benchmarkta, RAD‑TFM, en iyi rakip modele göre ortalama normalleştirilmiş ROC‑AUC skorunu %10,8 puan artırdı ve sadece 100 000'den az ek sentetik veri seti (orijinal ön‑eğitim verisinin %0,1'i) kullanıldı. TabPertNet benchmarkunda, TabPFN V2, RAD‑TFM sayesinde 70 veri setinden 18'inde daha önce daha güçlü geleneksel bir algoritmayı geride bıraktı. TabICL V2 ise 177 veri setinde ortalama normalleştirilmiş AUC'yi 0.837'den 0.868'e yükseltti.\n\nNVIDIA'nın Kumo‑large modeli üzerinde yapılan ek testlerde, değer‑bağımlı eksik veri (missingness) durumunda modelin log‑loss farkı +0.022'den -0.016'ya düştü; yani Kumo, TabPFN‑3.5'i %12'den %92'ye yükselen kazanma oranıyla geride bıraktı. Gerçek veri setlerine aynı eksik veri mekanizması enjekte edildiğinde, Kumo'nun AUC'si %1,7 artış gösterdi ve modelin dayanıklılığı önemli ölçüde iyileşti.\n\nBu bulgular, tabular foundation modellerinin daha az veriyle, daha akıllı veri tasarımı sayesinde nasıl daha güvenilir ve alan‑özel hale getirilebileceğini gösteriyor ve gelecekteki model geliştirme stratejileri için yeni bir paradigma öneriyor.",
+  "onemli_maddeler": [
+    "RAD‑TFM, sentetik veri dağılımını modelin zayıflıklarına göre dinamik olarak optimize ederek %10,8'lik AUC artışı sağladı.",
+    "Kumo‑large modelindeki değer‑bağımlı eksik veri zayıflığı, adaptif sentetik eğitimle %12'den %92'ye kazanma oranı artışıyla giderildi.",
+    "Sadece %0,1'lik ek veri hacmiyle, TabPFN V2 ve TabICL V2 modellerinde anlamlı performans iyileştirmeleri elde edildi."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "NeurIPS 2026'da sunulan yeni bir çerçeve, tabular foundation modellerinin veri verimliliği ve alan uyumu konularında kayda değer ilerleme sağlıyor; bu da hem akademik hem de endüstriyel uygulamalarda geniş etkiler yaratma potansiyeline sahip.",
+  "etiketler": [
+    "tabular foundation models",
+    "synthetic data",
+    "domain adaptation",
+    "RAD-TFM",
+    "NeurIPS 2026"
+  ],
+  "anilan_modeller": [
+    "TabPFN V2",
+    "TabICL V2",
+    "Kumo-large",
+    "TabPFN-3.5"
+  ],
+  "yorum_tr": "RAD‑TFM, model geliştirme sürecinde veri miktarından ziyade veri kalitesine odaklanarak, tabular AI uygulamalarının maliyetini düşürüp performansını artırma yolunda kritik bir adım sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "TabPFN V2",
+      "benchmark": "mean normalized ROC-AUC improvement",
+      "skor": 10.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "less than 0.1% of original pretraining data",
+      "kaynak_metinden_alinti": "We outperform leading predictive models by up to 10.8 percentage points in normalized AUC using less than 0.1% of the original pretraining data"
+    },
+    {
+      "model": "TabPFN V2",
+      "benchmark": "win rate on challenging prediction tasks",
+      "skor": 92,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "targeted synthetic training can increase a frontier model's win rate from 12% to 92% on previously challenging prediction tasks"
+    },
+    {
+      "model": "TabICL V2",
+      "benchmark": "mean normalized AUC",
+      "skor": 0.868,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "across 177 datasets",
+      "kaynak_metinden_alinti": "Applying the same pipeline to TabICL V2 improves mean normalized AUC from 0.837 to 0.868 across 177 datasets"
+    },
+    {
+      "model": "Kumo-large",
+      "benchmark": "AUC improvement on real datasets with value‑dependent missingness",
+      "skor": 1.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "injecting value‑dependent missingness up to 77% cells missing",
+      "kaynak_metinden_alinti": "Adaptation improves AUC by 1.7 percentage points"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T15:13:08.000Z",
+  "slug": "building-robust-and-domain-adapted-tabular-foundation-models"
+}

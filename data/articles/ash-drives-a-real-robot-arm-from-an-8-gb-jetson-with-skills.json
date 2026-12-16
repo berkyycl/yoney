@@ -1,0 +1,72 @@
+{
+  "baslik_tr": "Ash-Droid, 8 GB Jetson Orin Nano Super’da Simülasyondan Öğrenilen Becerilerle Gerçek Robot Kolunu Sürüyor",
+  "ozet_tr": "Multiverse Computing, Ash-Droid modelini 8 GB Jetson Orin Nano Super üzerinde çalıştırarak, simülasyonda öğrenilen iki görevi gerçek bir SO-101 robot kolunda başarıyla gerçekleştirdi. Model, sadece iki kamera görüntüsü ve metin komutuyla, bulut veya harici GPU olmadan, ortalama 78 ms karar süresiyle hareket ediyor.",
+  "detayli_icerik_tr": "Multiverse Computing, Ash adlı fiziksel yapay zeka modelinin kenar (edge) versiyonu Ash-Droid'i, düşük maliyetli açık kaynak SO-101 robot kolu üzerinde çalıştırdığını duyurdu. Jetson Orin Nano Super (8 GB) üzerinde çalışan model, bir kalemi kupaya koyma ve bir atıştırmalık çubuğu kullanıcıya verme gibi iki görevi, tamamen simülasyonda üretilen veri setiyle öğrenerek gerçek dünyada uyguladı. Görevler, MuJoCo tabanlı özel bir simülasyonda bir uzman programı ve NVIDIA Cosmos ile fotogerçekçi olarak yeniden işlenmiş videolar aracılığıyla oluşturuldu; gerçek kolda hiçbir teleoperasyon veya gerçek veri kaydı kullanılmadı.\n\nModelin donanım gereksinimleri kritik bir avantaj sağladı. Orijinal π0.5 modelinin 3.62 Milyar parametresi Jetson'un 8 GB belleğine sığmazken, Ash-Droid 1.51 Milyar parametreye indirgenerek hem bellek hem de enerji tüketiminde büyük tasarruf sağladı. TensorRT ile optimize edilen model, Jetson üzerinde bir karar (karar verme döngüsü) başına 230 ms gecikme ve yaklaşık 21 W güç tüketimi (≈5 Joule/karar) ile çalışıyor. RTX 5080 üzerinde yapılan karşılaştırmalı testlerde ise Ash-Droid, orijinal π0.5'e kıyasla karar süresinde %70 daha hızlı (median 78 ms vs 131 ms) ve bellek kullanımında %57 daha az (3.3 GB vs 7.6 GB) oldu.\n\nBu sonuçlar, robotik sistemlerde veri toplama maliyetlerini azaltma potansiyelini gösteriyor. Fizik motoru, programlanmış uzman ve video modelinin bir araya gelerek gerçek robot kolu için yeterli eğitim verisi üretmesi, ekiplerin kendi donanımlarına uygun, kompakt bir politika modeli yerleştirmesini mümkün kılıyor. Multiverse Computing, gelecekte başarı oranlarını artırmak, hareket akışını yumuşatmak ve kavrama dayanıklılığını geliştirmek için daha fazla deneme ve iyileştirme çalışması planlıyor.\n\nModel ve veri setleri Hugging Face platformunda yayınlandı; Ash-Droid ve Ash-Libero temel modelleri erişime açık, ancak SO-101 için ince ayar yapılan checkpoint'ler henüz paylaşılmadı. İlgilenen geliştiriciler ve araştırmacılar, iş birliği ve daha fazla bilgi için şirketin iş birimiyle iletişime geçebilir.",
+  "onemli_maddeler": [
+    "Ash-Droid, 1.51 B parametreyle Jetson Orin Nano Super’da çalışarak gerçek robot kolunu kontrol ediyor.",
+    "Simülasyondan elde edilen veri setiyle teleoperasyon olmadan iki farklı görev başarıyla gerçekleştirildi.",
+    "RTX 5080 testlerinde Ash-Droid, orijinal π0.5’e göre karar süresinde %70, bellek kullanımında %57 daha verimli.",
+    "Jetson üzerindeki enerji tüketimi 21 W, karar başına yaklaşık 5 Joule enerji harcıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Küçük bir kenar cihazında yüksek performanslı bir robotik politika modeli çalıştırılması, robotik uygulamalarda veri toplama ve bulut bağımlılığını azaltarak sektörde önemli bir adım teşkil ediyor.",
+  "etiketler": [
+    "robotik",
+    "edge AI",
+    "simülasyon",
+    "Jetson",
+    "MuJoCo"
+  ],
+  "anilan_modeller": [
+    "Ash-Droid",
+    "π0.5",
+    "Ash-Libero"
+  ],
+  "yorum_tr": "Bu gelişme, robotik sistemlerin bulut bağımlılığını azaltıp yerel olarak yüksek verimlilikle çalışmasını mümkün kılıyor; geliştiriciler daha düşük maliyetli donanımla karmaşık görevleri gerçekleştirebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Ash-Droid",
+      "benchmark": "Decision latency (median) on NVIDIA RTX 5080",
+      "skor": 78,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median of 340 timed decisions",
+      "kaynak_metinden_alinti": "Ash-Droid Time per decision, median 78 ms"
+    },
+    {
+      "model": "π0.5",
+      "benchmark": "Decision latency (median) on NVIDIA RTX 5080",
+      "skor": 131,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "median of 340 timed decisions",
+      "kaynak_metinden_alinti": "Original π0.5 Time per decision, median 131 ms"
+    },
+    {
+      "model": "Ash-Droid",
+      "benchmark": "Decision latency per inference on Jetson Orin Nano Super (TensorRT)",
+      "skor": 230,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "per decision",
+      "kaynak_metinden_alinti": "Ash-Droid on that board takes 230 ms per decision with TensorRT."
+    },
+    {
+      "model": "Ash-Droid",
+      "benchmark": "Power consumption on Jetson Orin Nano Super",
+      "skor": 21,
+      "birim": "W",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The whole board draws about 21 W while doing it, roughly 5 joules per decision."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-15T15:47:52.000Z",
+  "slug": "ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills"
+}
