@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "GPT-6.3 Astra’nın gözetim yetenekleri viral videolarda gündemde",
+  "ozet_tr": "OpenAI’nin yeni flagship modeli GPT‑6.3 Astra, sosyal medyada lip‑okuma, şifre tahmini ve parçalanmış belgeleri yeniden birleştirme gibi gözetim odaklı iddialarla gündeme geldi. The Verge’in yaptığı testlerde bu iddiaların bir kısmı doğrulanırken, birçoğu ise tutarsız ve şüpheli çıktı.",
+  "detayli_icerik_tr": "OpenAI, GPT‑6.3 Astra modelini birkaç hafta önce piyasaya sürdü ve modelin çok‑modelli görsel akıl yürütme yetenekleri hızla viral videoların odağında yer aldı. Kullanıcılar, modelin sessiz video kliplerde dudak hareketlerini okuyarak konuşmayı metne dökebildiğini, ekranı tamamen gizleyerek telefon şifrelerini tahmin edebildiğini ve çapraz kesimli bir makinede parçalanmış belgeleri saniyeler içinde yeniden birleştirebildiğini iddia ediyor. Bu iddialar, modelin gizlilik ve güvenlik açısından ne kadar tehlikeli olabileceği sorusunu gündeme taşıdı.\n\nLip‑okuma videoları, özellikle Indiana Pacers ve Georgia Tech maçlarındaki çiftlerin tartışmalarını, Donald Trump ile Jeffrey Epstein arasındaki konuşmayı ve hatta bazı politikacılarla ilgili iddiaları içeriyordu. The Verge ekibi, aynı görüntüleri modelle denediğinde, otomatik bir arayüzün ortaya çıkmadığını ve üretilen transkriptlerin konuşmayla tam olarak örtüşmediğini gördü. Bazı kullanıcılar, modelin düşük güven puanı (\"very low\" confidence) ile tamamen alakasız bir konu (örneğin \"pasta\" ya da \"belirsiz bir proje benchmarkı\") önerdiğini rapor etti.\n\nŞifre tahmini iddiaları da benzer bir karışıklık gösterdi. Kullanıcılar, modelin ekranı tamamen gizlenmiş bir video üzerinden şifreyi %80 oranında doğru tahmin ettiğini iddia etse de, The Verge’in denemelerinde model önce isteği reddetti, ardından \"özel bir erişim kodu\" olmadığını belirten bir uyarı sonrası denemeyi kabul etti. Ancak verilen iki örnekten birinde model rastgele bir tahmin sundu, diğerinde ise %5'lik bir güvenle tahmin yapabildiği bildirildi.\n\nModelin en başarılı olduğu alan, kalem hareketlerinden yazıyı çözümlemesiydi. Yüksek çaba (\"high\" effort) modunda, model video kaydındaki kalem hareketlerini analiz ederek kısa cümleleri kelimesi kelimesine doğru bir şekilde çıkardı. Orta çaba (\"medium\" effort) modunda ise sonuçlar çok düşük seviyedeydi ve neredeyse hiç bir şey üretmedi.\n\nParçalanmış belge yeniden birleştirme iddiası ise en çok izlenme sayısına sahip videolardan biriydi. Stanford öğrencisi ve eski OpenAI stajyeri Thijs Simonian, dört belgeyi (bir sosyal güvenlik kartı taraması ve bir köpek fotoğrafı dahil) 20 dakikada tamamen geri kazandığını iddia etti. Ancak Simonian, bu sürecin bir buçuk saatlik manuel parçaları düzenleme ve telefonla tarama aşamalarını içerdiğini kabul etti. Modelin bu görevi tek başına, önceden bir bağlam olmadan tamamlayıp tamamlamadığı hâlâ belirsiz.\n\nBu karışık sonuçlar, GPT‑6.3 Astra gibi çok‑modelli modellerin gizlilik ve güvenlik politikalarının ne kadar etkili olduğu sorusunu gündeme taşıyor. OpenAI, modelin bu tür istekleri nasıl ele aldığı ve hangi guardrail'lerin devrede olduğu konusunda yorum yapmadı. Görsel akıl yürütme yeteneklerinin artması, hem geliştiricileri daha sıkı denetim mekanizmaları geliştirmeye zorlayacak hem de kullanıcıların kişisel verilerinin korunması konusunda yeni endişeler yaratacak.",
+  "onemli_maddeler": [
+    "Sosyal medyada GPT‑6.3 Astra’nın dudak okuma, şifre tahmini ve parçalanmış belge yeniden birleştirme iddiaları viral oldu.",
+    "The Verge’in testleri, lip‑okuma ve şifre tahmini gibi iddiaların büyük ölçüde tutarsız ve düşük güvenilirlikte olduğunu gösterdi.",
+    "Model, yüksek çaba modunda kalem hareketlerinden yazıyı doğru bir şekilde çözümleyebildi; bu, görsel‑metinsel entegrasyonun bir göstergesi.",
+    "Parçalanmış belge yeniden birleştirme iddiası, önemli ölçüde manuel hazırlık gerektirdi ve modelin tek başına başarısı kesin değil."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Yeni bir modelin beklenmedik gözetim yetenekleri iddiaları, gizlilik ve güvenlik tartışmalarını alevlendirdiği için sektörde yüksek öneme sahip.",
+  "etiketler": [
+    "gizlilik",
+    "görsel akıl yürütme",
+    "AI güvenliği",
+    "OpenAI",
+    "GPT-6.3 Astra"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Modelin görsel ve çok‑modelli yeteneklerinin bu denli genişlemesi, geliştiricileri daha sıkı güvenlik kontrolleri ve etik kullanım çerçeveleri geliştirmeye zorlayacak; aynı zamanda kullanıcıların veri gizliliği konusunda artan bir endişe yaşamalarına yol açabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-17T18:53:08.000Z",
+  "slug": "people-are-going-viral-turning-gpt-6-3-astra-into-a-surveill"
+}

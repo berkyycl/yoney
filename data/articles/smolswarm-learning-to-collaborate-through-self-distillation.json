@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "SmolSwarm-9B ile Küçük Swarm'lar Daha Verimli ve Hızlı İşbirliği Sağlıyor",
+  "ozet_tr": "Hugging Face, Qwen3.5-9B modelini kendi başarılı işbirliği örnekleriyle öz-öğretim (self‑distillation) yöntemiyle ince ayarlayarak SmolSwarm‑9B'yi tanıttı. Dört ajanlık bir swarm, aynı görevde on altı ajanlık orijinal modelden daha yüksek doğruluk elde ederken token tüketimini %80'in üzerinde azaltıyor ve gecikmede 2,4 kat hız kazanıyor.",
+  "detayli_icerik_tr": "Hugging Face araştırmacıları, çoklu ajanların aynı hedefe paralel çalıştığı \"agent swarm\" konseptinin token maliyetinin hızla artabileceğini gösterdi. Örneğin, PyBot projesi 1.000 ajanla yarım trilyon token harcayarak SmolLM‑360M seviyesinde bir sohbet botu oluşturmuştu. Bu soruna yanıt olarak, SmolSwarm adlı basit bir eğitim tarifesi geliştirildi. Tarifede, Qwen3.5‑9B modeli kendi başarılı işbirliği örneklerinden ince ayarlandı; bu süreç öz‑öğretim (self‑distillation) olarak adlandırılıyor.\n\nFine‑tuning sonrası ortaya çıkan SmolSwarm‑9B, dört ajanlık bir swarmda AoC Bench (Art of Problem Solving) benchmarkinde %76.0 doğruluk elde etti. Aynı görevde 16 ajanlık orijinal Qwen3.5‑9B swarmı %74.6 doğruluk sağlarken yaklaşık 360.000 çıkış tokeni tüketiyordu; SmolSwarm‑9B ise sadece 75.600 token harcayarak aynı ya da daha iyi performans gösterdi. Bu, token tüketiminde 4,8 kat azalma demek. En zor AoC problemlerinde ise iki model arasındaki fark 11,2 yüzde puana kadar çıktı.\n\nİşbirliği aynı zamanda doğruluk‑gecikme dengesini de iyileştiriyor. Dört ajan aynı token bütçesiyle tek bir ajanın tek başına çalışmasına kıyasla %2,4'ten fazla bir gecikme (latency) hızlanması sağladı. Araştırmacılar, yalnızca bireysel çözümler üzerine ince ayar yapmanın takım performansını düşürdüğünü, işbirliği yoluyla oluşturulan trajektörlerin hem tek ajan hem de takım doğruluğunu artırdığını belirtti.\n\nSmolSwarm projesi, sadece matematik problemlerine özgü değil; herhangi bir görevde ajanların çözümlerinin doğrulanabilir olduğu sürece uygulanabilir. Hugging Face, SmolSwarm‑9B modelini, eğitim veri setlerini (FineSwarms‑Math), kod tabanını ve Pi Swarm uzantısını açık kaynak olarak yayınladı; böylece araştırmacılar ve geliştiriciler kendi çok‑ajanlı sistemlerini kolayca kurabilir.",
+  "onemli_maddeler": [
+    "SmolSwarm‑9B, dört ajanlık bir swarmda %76.0 doğruluk elde ederken token tüketimini %80'in üzerinde azaltıyor.",
+    "Öz‑öğretim (self‑distillation) sayesinde daha küçük swarmlar, 16 ajanlık orijinal modellerin performansına eşdeğer sonuçlar veriyor.",
+    "İşbirliği, aynı token bütçesinde tek ajan performansını aşarak gecikmede 2,4 kat hızlanma sağlıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Yeni bir modelin (SmolSwarm‑9B) çok‑ajanlı işbirliğinde verimlilik ve hız kazancı sağlaması, hem araştırma topluluğu hem de endüstri için maliyet ve performans açısından kritik bir gelişmedir.",
+  "etiketler": [
+    "self-distillation",
+    "agent swarm",
+    "math benchmark",
+    "open-source",
+    "collaboration"
+  ],
+  "anilan_modeller": [
+    "Qwen3.5-9B",
+    "SmolSwarm-9B"
+  ],
+  "yorum_tr": "SmolSwarm, çok‑ajanlı sistemlerde işbirliğini model seviyesinde öğretmenin mümkün olduğunu gösteriyor; bu, geliştiricilerin daha az kaynak harcayarak yüksek doğruluklu çözümler üretmesini ve bulut maliyetlerini düşürmesini sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "SmolSwarm-9B",
+      "benchmark": "AoPS Bench",
+      "skor": 76,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Team@4",
+      "kaynak_metinden_alinti": "On AoPS Bench, four SmolSwarm-9B agents achieve 76.0% accuracy using an average of 75,600 output tokens per problem, outperforming sixteen base-model agents (74.6%) that consume approximately 360,000 output tokens"
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "benchmark": "AoPS Bench",
+      "skor": 74.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Team@16",
+      "kaynak_metinden_alinti": "sixteen base-model agents (74.6%) that consume approximately 360,000 output tokens"
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-17T00:00:00.000Z",
+  "slug": "smolswarm-learning-to-collaborate-through-self-distillation"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Molmo 3'ün vLLM Entegrasyonu: Segmentasyon ve Metinsiz Pointing Desteği Eklendi",
+  "ozet_tr": "AllenAI, Molmo 3 modelinin dikkat tabanlı point ve segmentasyon başlıklarını vLLM çerçevesine entegre ettiğini duyurdu. Bu entegrasyon, görsel-işitsel modellerin metin dışı konumlama ve maske üretimini daha verimli hâle getirerek VLM altyapısının esnekliğini artırıyor.",
+  "detayli_icerik_tr": "Molmo 3, önceki Molmo 2 modeline kıyasla yeni bir mimari yaklaşım getiriyor; model, dikkat tabanlı point ve segmentasyon başlıklarıyla doğrudan görüntü koordinatları ve maske tahminleri üretebiliyor. Bu başlıklar, üç seviyede (patch, sub‑patch, location) anahtar vektörleri oluşturup, dot‑product attention ile en yüksek skorlu konumu seçerek konum kimliklerini (location ID) döndürüyor. Model, <|PATCH|>, <|SUBPATCH|>, <|LOCATION|> ve <|MASK|> gibi özel grounding token'larıyla çalışıyor ve bu token'lar aracılığıyla hem nokta hem de maske çıktıları sağlanıyor.\n\nvLLM, tipik bir VLM akışını (pre_process, embed_multimodal, embed_input_ids, forward, compute_logits, post_process) basit bir pipeline olarak sunuyor. Molmo 3'ün ek başlıkları, bu pipeline'a yeni bağımlılıklar ve veri akışları eklediği için vLLM içinde bir dizi hack ve yan kanal (side‑channel) yöntemi geliştirildi. Örneğin, konum kimlikleri token dizisine sahte token'lar (<|PATCH_591|> gibi) eklenerek taşınıyor; ViT özellikleri ise genişletilmiş tensörlerde saklanıyor ve bf16 formatında base‑256 digitlerine bölünerek tam sayı değerleri korunuyor.\n\nEntegrasyonun kritik adımları arasında pre_process aşamasında metadata'nın (patch‑to‑visual‑token haritalaması, pixel koordinatları, orijinal görüntü boyutu) saklanması, embed_multimodal fonksiyonunun ViT özelliklerini ve konum haritasını genişletilmiş tensörle geri döndürmesi, embed_input_ids fonksiyonunun bu yan kanalları çözerek gerçek token ve görüntü gömme vektörlerini oluşturması yer alıyor. forward aşamasında ise grounding state (önceki grounding token, seçilen location ID vb.) vLLM‑Omni sözlüğü içinde tutuluyor; bu sayede çoklu istek ve ön‑bellek (KV cache) senaryolarında tutarlılık sağlanıyor. compute_logits, geçerli grounding token sırasını denetleyerek geçersiz token'ların logitlerini maskeliyor, post_process ise location ID'leri gerçek pixel koordinatlarına ve segmentasyon maskelerine dönüştürüyor.\n\nBu entegrasyon, vLLM'in çok‑aşamalı modelleri (görsel‑dil, ses‑dil vb.) destekleme kapasitesini genişletirken, Molmo 3 gibi ileri seviye VLM'lerin performansını da altyapı sınırlamalarından bağımsız hâle getiriyor. Geliştiriciler artık Molmo 3'ün point ve mask yeteneklerini yüksek verimlilikle sunan bir sunucu ortamında çalıştırabiliyor, bu da araştırma ve ürün geliştirme süreçlerini hızlandırıyor.",
+  "onemli_maddeler": [
+    "Molmo 3, dikkat tabanlı point ve segmentasyon başlıklarıyla metin dışı konumlama ve maske üretimini destekliyor.",
+    "vLLM entegrasyonu, konum kimliklerini sahte token'lar ve genişletilmiş tensörlerle yan kanal (side‑channel) yöntemiyle taşıyor.",
+    "vLLM‑Omni uzantısı, grounding state'in istek bazında saklanmasını ve KV cache içinde verimli yönetilmesini sağlıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Molmo 3'ün yeni grounding yeteneklerinin popüler vLLM altyapısına entegre edilmesi, VLM topluluğu için performans ve esneklik kazandırarak araştırma ve ürün geliştirme süreçlerini hızlandırıyor.",
+  "etiketler": [
+    "Molmo 3",
+    "vLLM",
+    "vision-language model",
+    "pointing",
+    "segmentation"
+  ],
+  "anilan_modeller": [
+    "Molmo 3",
+    "Molmo 2"
+  ],
+  "yorum_tr": "Bu entegrasyon, VLM'lerin metin dışı görevlerde daha verimli çalışmasını sağlayarak geliştiricilere yeni kullanım senaryoları sunuyor. Aynı zamanda altyapı katmanının esnekliğini artırarak gelecekteki model yeniliklerine de zemin hazırlıyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-17T19:24:18.000Z",
+  "slug": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo"
+}

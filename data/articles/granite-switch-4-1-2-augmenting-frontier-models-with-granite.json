@@ -1,0 +1,83 @@
+{
+  "baslik_tr": "Granite Switch 4.1.2 Güncellemesi: Karar Adaptörü Performansı ve Frontier Modellerle Entegrasyon",
+  "ozet_tr": "IBM'in Granite Switch projesi, 4.1.2 sürümüyle karar adaptörünün doğruluk ve hız açısından büyük bir sıçrama yakaladı. Yeni sürüm, düşük kaynak tüketimiyle frontier modellerin yönlendirme görevlerini geride bırakmasını sağlıyor.",
+  "detayli_icerik_tr": "Granite Switch projesi, modüler bir model geliştirme yaklaşımı sunarak karar, koruma ve konuşma yeteneklerini temel modelin yeniden eğitilmesine gerek kalmadan birleştirmeyi hedefliyor. Ekim ayında 4.1.0 ve 4.1.1 sürümleriyle bu konsept gösterildikten sonra, 17 Aralık 2026'da yayınlanan 4.1.2 sürümü, özellikle Decision adaptörünün performansını iyileştiriyor ve küçük bir Switch modeli ile kapalı frontier modellerin birlikte çalışmasını mümkün kılıyor.\n\nYeni Decision adaptörü, Granite 4.1 8B ve 30B modelleri için yeniden eğitildi ve doğru seçeneği ilk sırada sıralamayı, modelin gerçek güvenine uygun olasılık dağılımları üretmeyi ödüllendiren bir hedefle geliştirildi. Sonuç olarak Jev Decision Index'te tüm kategorilerde büyük artışlar elde edildi; 30B LoRA skoru %53.8'den %67.6'ya, 8B LoRA ise %48.2'den %64.4'e yükseldi. Ayrıca adaptör, vLLM'in yeni /v1/systemone uç noktasını kullanarak tek bir istekle birden fazla soruya kalibre edilmiş olasılıkları döndürebiliyor.\n\nAskIBM adlı kurumsal AI ajanı, bu yeni adaptörü bir yönlendirici olarak test etti. Claude Sonnet 5'in 8.5 saniyelik ortalama yönlendirme süresine karşı, Granite Switch 4.1.2 tabanlı üç adaptör (quick‑action, router ve guardrail) tek GPU üzerinde çalıştırıldığında bir tur ortalama 3.65 saniye sürdü; bu, iki kat daha hızlı bir işlem demek. 1.000 gerçek sohbet turunda router adaptörü Claude ile aynı yanıt‑yönlendirme kararını %85 oranında verirken, quick‑action adaptörü %69 doğrulukla (veri setiyle ince ayar sonrası %87) çalıştı.\n\nGranite Switch 4.1.2 ayrıca sorgu açıklama, yanıtlanabilirlik kontrolü, halüsinasyon tespiti ve alıntı üretimi gibi ajan fonksiyonlarını MCP sunucusu olarak sunuyor. Bu fonksiyonlar, herhangi bir modelin (ör. Claude Opus) araç‑çağırma yeteneğiyle entegre edilerek \"arkadaşını arama\" mantığıyla kullanılabiliyor. MT‑RAG‑UN benchmarkunda, Granite Switch destekli ajan 78 belirsiz sorudan 67'sinde açıklama sorusu sorarak, yalnızca modelin kendi başına 31 soruya açıklama sormasından çok daha yüksek bir performans gösterdi.",
+  "onemli_maddeler": [
+    "Decision adaptörü Jev Decision Index'te 30B modelde %13.8, 8B modelde %16.2 puan artışı sağladı.",
+    "AskIBM'de yönlendirme süresi 8.5 saniyeden 3.65 saniyeye düşerek iki kat hız kazandı.",
+    "Router adaptörü gerçek dünyada Claude Sonnet 5 ile aynı kararı %85 oranında verirken, quick‑action adaptörü %87 doğruluk elde etti.",
+    "Granite Switch, MCP sunucusu aracılığıyla herhangi bir modelin sorgu açıklama, halüsinasyon tespiti ve alıntı üretimi gibi görevleri dışarıdan çağırmasını mümkün kılıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Karar adaptörünün doğruluk ve hız kazanımları, büyük ölçekli kurumsal AI sistemlerinde maliyet ve yanıt süresini önemli ölçüde azaltarak sektördeki rekabeti etkileyebilir.",
+  "etiketler": [
+    "Granite Switch",
+    "Decision Adapter",
+    "AI Routing",
+    "Model Update",
+    "Enterprise AI"
+  ],
+  "anilan_modeller": [
+    "Granite Switch 4.1.2",
+    "Granite 4.1 8B",
+    "Granite 4.1 30B",
+    "Claude Sonnet 5",
+    "Claude Opus"
+  ],
+  "yorum_tr": "Granite Switch 4.1.2'nin sunduğu hız ve doğruluk iyileştirmeleri, büyük dil modellerinin yönlendirme ve kontrol görevlerinde daha verimli bir alternatif sunarak geliştiricilerin ve kurumsal kullanıcıların işlem maliyetlerini düşürürken yanıt kalitesini artırabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Granite 4.1 30B LoRA",
+      "benchmark": "Jev Decision Index",
+      "skor": 67.6,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The 30B LoRA improves from 53.8 to 67.6 overall"
+    },
+    {
+      "model": "Granite 4.1 8B LoRA",
+      "benchmark": "Jev Decision Index",
+      "skor": 64.4,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "the 8B LoRA from 48.2 to 64.4"
+    },
+    {
+      "model": "AskIBM Router Adapter (Granite Switch 4.1.2)",
+      "benchmark": "Claude Sonnet 5 Decision Match",
+      "skor": 85,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On 1,000 real turns ... the router adapter made the same answer-or-route call as Claude 85% of the time"
+    },
+    {
+      "model": "Granite Switch 4.1.2 Full Turn",
+      "benchmark": "Median Latency",
+      "skor": 3.65,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "a full turn with all three adapters took 3.65 seconds at the median"
+    },
+    {
+      "model": "Granite Switch aided Claude Opus",
+      "benchmark": "MT-RAG-UN Ambiguous Clarifications",
+      "skor": 67,
+      "birim": "count",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "out of 78 ambiguous conversations",
+      "kaynak_metinden_alinti": "it asked a clarifying question in 67 of the 78 ambiguous conversations, compared with 31 on its own"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-17T17:52:43.000Z",
+  "slug": "granite-switch-4-1-2-augmenting-frontier-models-with-granite"
+}

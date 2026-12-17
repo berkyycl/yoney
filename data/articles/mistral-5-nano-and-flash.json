@@ -1,0 +1,60 @@
+{
+  "baslik_tr": "Mistral AI, Nano ve Flash modelleriyle açık ağırlıklı yapay zekâda verimlilik ve güvenliği artırıyor",
+  "ozet_tr": "Mistral AI, NVIDIA iş birliğiyle geliştirdiği Mistral 5 Nano ve Mistral 5 Flash modellerini ön izleme aşamasında duyurdu. Nano, 95 M parametre (7 M aktif) boyutunda, tek bir Hopper GPU’da çalışabilecek şekilde tasarlanırken, Flash 422 M parametre (24 M aktif) ile frontier‑class performansı daha küçük bir ayak izinde sunuyor. Her iki model de siber savunma yetenekleri ve kötüye kullanım reddetme oranlarıyla öne çıkıyor.",
+  "detayli_icerik_tr": "Mistral AI, resmi blog gönderisinde \"NemoChonks\" adıyla anılan Mistral 5 ailesinin iki yeni üyesi olan Nano ve Flash modellerini tanıttı. Nano, ortalama frontier modelinin yaklaşık on katı boyutunda (95 M parametre) olup, tek bir NVIDIA Hopper GPU’da çalıştırılabiliyor ve API üzerinden de erişilebiliyor. Model, özellikle ajan tabanlı siber savunma ve zafiyet yamalama testlerinde üstün performans sergileyerek, kötü niyetli görevleri %97.7‑%100 oranında reddediyor.\n\nFlash modeli ise 422 M parametre (24 M aktif) büyüklüğünde ve DeepSeek, GLM ve Qwen gibi en yeni modellerin performansına eşdeğer bir zeka seviyesi sunuyor. AA Intelligence Index'te 40.4 puan alarak, açık ağırlıklı modeller arasında maliyet‑verimlilik açısından en iyi dengeyi sağlıyor ve ABD‑Avrupa pazarlarını Çin'e karşı daha rekabetçi konuma getiriyor. Her iki model de Mistral'ın DSX AI Factory Platformu ve Nemotron Koalisyonu ortaklığıyla, ön‑eğitim ve son‑eğitim süreçlerini birleştirerek geliştirildi.\n\nMistral, bu modelleri esnek bir \"Open‑Weight 5\" lisansı altında sunuyor; temel olarak ücretsiz kullanım sağlarken, büyük ölçekli ticari kazanç elde eden şirketler ve model barındırıcıları için ücretlendirme uygulanıyor. Fiyatlandırma, Nano için giriş token başına $0.105, önbellekli giriş $0.0125 ve çıktı $0.30; Flash için ise giriş $0.21, önbellekli giriş $0.025 ve çıktı $0.60 olarak belirlendi. Kullanıcılar model ağırlıklarını Hugging Face üzerinden indirebilir, OpenRouter ya da Mistral platformu üzerinden anında çalıştırabilir.\n\nGüvenlik açısından, Mistral 5 serisi en yüksek reddetme oranlarını (97.7‑100 %) sunarak, siber savunma görevlerinde bağımsız ve kesintisiz bir çözüm vaat ediyor. Nano'nun tek GPU’da aynı performansı vermesi, kaynak kısıtlı ekiplerin de frontier‑class savunma yeteneklerine erişmesini mümkün kılıyor. Şirket, dış kırmızı ekip testlerini Ocak ayı başında tamamlayarak güvenlik sonuçlarını güncellemeyi planlıyor ve KYC ortaklarıyla güvenli bir şekilde dual‑use görevlerin kaldırılmasına izin veriyor.",
+  "onemli_maddeler": [
+    "Mistral 5 Nano, 95 M parametre (7 M aktif) ile tek bir NVIDIA Hopper GPU’da çalıştırılabiliyor.",
+    "Mistral 5 Flash, 422 M parametre (24 M aktif) ve AA Intelligence Index'te 40.4 puan alarak maliyet‑verimlilikte lider.",
+    "Her iki model de siber savunma görevlerinde %97.7‑%100 reddetme oranı sağlayarak güvenlikte yeni bir çıta koyuyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Açık ağırlıklı büyük dil modellerinde boyut‑verimlilik ve siber güvenlik performansını artıran iki yeni modelin duyurulması, hem araştırma topluluğunu hem de endüstriyel uygulamaları derinden etkileyebilir.",
+  "etiketler": [
+    "Mistral AI",
+    "Nano",
+    "Flash",
+    "open-weight",
+    "cyber defense"
+  ],
+  "anilan_modeller": [
+    "Mistral 5 Nano",
+    "Mistral 5 Flash",
+    "Mistral 7B",
+    "DeepSeek V4.1 Flash",
+    "GLM",
+    "Qwen",
+    "Kimi K3.1 Pro",
+    "Claude Haiku5.5",
+    "Amazon Ergo",
+    "Tencent Hy4"
+  ],
+  "yorum_tr": "Mistral'ın Nano ve Flash modelleri, açık kaynak AI ekosisteminde boyut‑verimlilik ve güvenlik standartlarını yükselterek, özellikle sınırlı altyapıya sahip kuruluşların frontier‑class yapay zekâya erişimini kolaylaştırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "AA Intelligence Index",
+      "skor": 40.4,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "With a score of 40.4 on the AA Intelligence Index, it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads"
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Artificial Analysis Cyber Index refusal rate",
+      "skor": 97.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "preliminary",
+      "kaynak_metinden_alinti": "Nano’s efficiency, in particular, puts frontier cyber defense within reach of compute-constrained teams... with preliminary refusal rates of 97.7% to 100% across several cyber benchmarks"
+    }
+  ],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "url": "https://mistral.ai/news/mistral-5",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-17T12:00:06.000Z",
+  "slug": "mistral-5-nano-and-flash"
+}

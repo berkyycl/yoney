@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "Meta, Geliştiriciler İçin Muse Realtime Voice Modelini Yayınladı",
+  "ozet_tr": "Meta, geliştiricilerin mevcut ajanlarına doğal ses ekleyebilecekleri yeni bir konuşma‑tan‑konuşma modeli Muse Realtime Voice'ı duyurdu. Model, Meta Model API üzerinden dakikada 0,02 $ ücretle sunuluyor ve LiveKit ile Pipecat gibi ortak platformlarda da kullanılabiliyor.",
+  "detayli_icerik_tr": "Meta, Muse Realtime Voice adlı konuşma‑tan‑konuşma modelini geliştiricilere açtı. muse-realtime-voice-1.0 kod adıyla Meta Model API'de dakikada 0,02 $ ücretle erişilebilen bu model, aynı zamanda LiveKit ve Pipecat ortakları aracılığıyla da kullanılabiliyor. Model, sesli bir konuşmayı gerçek zamanlı olarak işleyip, arka planda çalışan metin tabanlı bir ajan ya da Muse modeliyle iş birliği yaparak yanıtları üretiyor; böylece ses modeli, kullanıcı konuşurken düşünme sürecini sürdürerek ara yanıtlar vermeden akıcı bir deneyim sağlıyor.\n\nGeliştiriciler, istemci tarafı delegasyonu ile kendi ajanlarını bağlayabilir ya da sunucu tarafı delegasyonu sayesinde Muse modeline araçlar ve politikalar ekleyebilir. Ses modelinin doğrudan yanıtlayacağı sorgular ile arka plana devredilecek sorgular (ör. hesap sorgulamaları, çok kısıtlı planlama) arasında seçim yapma imkanı da bulunuyor. Kullanıcılar 200'ün üzerindeki önceden tanımlı ses arasından seçim yapıp, talimatlarla kişilik, konuşma stili ve uygulama politikalarını belirleyebiliyor.\n\nModel, 70'ten fazla dilde eğitilmiş; bunların içinde 11 dil (İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Mandarin, Japonca, Korece, Hintçe ve Malayca) kapsamlı doğrulama geçirmiş. Gerçek zamanlı AI çıkarım platformu sayesinde yanıt süresi birkaç yüz milisaniyeye düşürülmüş ve WebSocket üzerinden oturumlar yönetiliyor. Oturum süresi en fazla 60 dakika ve bağlantı süresi saniye bazında, sessizlik dahil, faturalandırılıyor.\n\nMeta, Muse Realtime Voice'ı EVA‑Bench, τ‑Voice 2.0 ve Artificial Analysis Speech‑to‑Speech Index gibi ölçütlerle test etti. Artificial Analysis raporuna göre model, saatlik 1,41 $ maliyetle (ses kısmı 1,20 $, Ember 1.0 tokenları 0,21 $) Speech‑to‑Speech Index'te 87 puan alarak Gemini 4 Live (High) ile aynı seviyede yer alıyor. Bu sonuç, modelin uzun bağlam talimat takibi, çok dilli akıl yürütme ve basit mantıksal çıkarım konularında önceki deneylerle elde edilen iyileştirmeleri yansıtıyor.",
+  "onemli_maddeler": [
+    "Muse Realtime Voice, dakikada 0,02 $ fiyatla gerçek zamanlı konuşma‑tan‑konuşma hizmeti sunuyor.",
+    "Model, 200'ün üzerindeki ses seçeneği ve talimatlarla kişiselleştirilebilir persona imkanı sağlıyor.",
+    "Delegasyon mimarisi sayesinde ses modeli, arka planda çalışan metin tabanlı ajanlara soruları devredebiliyor.",
+    "Artificial Analysis Speech‑to‑Speech Index'te 87 puan alarak Gemini 4 Live (High) ile eşdeğer performans gösterdi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Meta’nın gerçek zamanlı konuşma‑tan‑konuşma modeli, geliştiricilere sesli asistanlar oluşturma yeteneği kazandırarak sektördeki rekabeti artırıyor ve fiyatlandırması da erişilebilir seviyede.",
+  "etiketler": [
+    "Meta",
+    "Muse Realtime Voice",
+    "speech-to-speech",
+    "AI",
+    "real-time"
+  ],
+  "anilan_modeller": [
+    "Muse Realtime Voice",
+    "Muse Ember 1.0 Max",
+    "Gemini 4 Live"
+  ],
+  "yorum_tr": "Muse Realtime Voice, düşük gecikme süresi ve geniş ses yelpazesiyle sesli etkileşim uygulamalarının geliştirilmesini hızlandıracak. Geliştiriciler, modelin delegasyon yetenekleri sayesinde metin tabanlı akıllı ajanlarını sesli ortama taşıyabilir, bu da kullanıcı deneyimini zenginleştirecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Muse Realtime Voice",
+      "benchmark": "Artificial Analysis Speech-to-Speech Index",
+      "skor": 87,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "per hour of input audio",
+      "kaynak_metinden_alinti": "According to Artificial Analysis, Muse Realtime Voice scored 87 on that index at $1.41 per hour of input audio, with a Muse Ember 1.0 Max backend, of which $1.20 covers the voice and $0.21 covers Ember 1.0 tokens."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-metafordevs.webp",
+  "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-17T18:10:20.000Z",
+  "slug": "meta-releases-muse-realtime-voice-for-developers"
+}
