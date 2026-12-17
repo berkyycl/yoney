@@ -1,0 +1,36 @@
+{
+  "baslik_tr": "2026'da Açık Ağırlıklı Modellerin Yükselişi ve Endüstri Üzerindeki Etkileri",
+  "ozet_tr": "2026 yılı, açık kaynak AI modellerinin hem maliyet hem de performans açısından ana akım ticari çözümlere ciddi bir alternatif sunduğu bir dönüm noktası oldu. Çin laboratuvarlarından çıkan açık‑ağırlıklı modeller, büyük şirketlerin bulut tabanlı token maliyetlerinden kaçınarak yerel dağıtım ve özelleştirme imkanı sağladı.",
+  "detayli_icerik_tr": "2025'in son çeyreğinde yaşanan birkaç kırılma anının ardından, 2026 yılında birçok şirket ve bağımsız geliştirici, Anthropic ve OpenAI gibi büyük sağlayıcıların pahalı modellerini büyük ölçekli ajan tabanlı iş akışlarında kullandı. Ancak yıl ortasına gelindiğinde, token başına yüksek ücretlerin kâr marjlarını erittiği ortaya çıktı; Uber ve Salesforce gibi devler, tek başına Anthropic hizmetlerine yıllık yüz milyon dolar harcama riskiyle karşı karşıya kaldı.\n\nBu mali baskı, açık‑ağırlıklı modellerin popülerliğini artırdı. Red Hat, GLM‑5.3 modelini Nvidia H100 GPU'ları üzerinde çalışan llm‑d adlı Kubernetes tabanlı yığınıyla devreye alarak aylık sadece 300 dolar bir kota ile %70'ten fazla trafiği bu modele yönlendirdi. Benzer şekilde, Nvidia'nın Nemotron ve Cosmos platformları, kod, eğitim scriptleri ve distilasyon araçlarıyla birlikte büyük ölçüde açık bir ekosistem sundu; bu sayede kurumlar kendi donanımlarında modelleri eğitip dağıtabiliyor.\n\nAçık model kavramı sadece ağırlıkların (weights) paylaşılmasıyla sınırlı değil; veri setleri, eğitim kodu, çerçeveler (PyTorch, TensorFlow) ve model çalıştırma altyapısı da tartışma konusudur. Ancak pratikte çoğu proje yalnızca ağırlıkları açar; veri setlerinin tamamını paylaşmak, özellikle büyük ölçekli modellerde, hem teknik hem de yasal açıdan zorlayıcıdır. Bu durum, açık kaynak yazılımın yeniden üretilebilirlik ilkesinin AI modellerinde tam anlamıyla uygulanamamasına yol açıyor.\n\nGeleceğe bakıldığında, sektördeki uzmanlar açık ve kapalı modellerin bir karışımını öngörüyor. Agentic AI Foundation CTO'su Manik Surtani, iş yüklerinin %80'inin kenar (edge) cihazlarda, %20'sinin ise merkezi bulut hizmetlerinde çalışacağını belirtiyor. Açık modeller, özellikle ulusal güvenlik ve veri egemenliği kaygılarıyla hareket eden hükümet‑ilişkili laboratuvarlar için cazip bir seçenek olarak öne çıkıyor.",
+  "onemli_maddeler": [
+    "2026 ortasında büyük şirketler, Anthropic ve OpenAI gibi frontier modellerin token maliyetlerinden kaçınmak için açık‑ağırlıklı modellere yöneldi.",
+    "Red Hat, GLM‑5.3 modelini yerel GPU altyapısında çalıştırarak aylık 300 dolar bütçeyle %70'ten fazla trafiği bu modele kaydırdı.",
+    "Nvidia, Nemotron ve Cosmos gibi modelleri kod, eğitim scriptleri ve distilasyon araçlarıyla birlikte açık kaynak olarak sundu, böylece kurumların kendi donanımlarında model eğitip dağıtması mümkün hale geldi."
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "Açık‑ağırlıklı modellerin maliyet avantajı ve yerel dağıtım imkanı, büyük ölçekli AI kullanımının sürdürülebilirliğini etkileyerek sektörde stratejik bir kaymaya yol açıyor.",
+  "etiketler": [
+    "open-source AI",
+    "open-weight models",
+    "AI economics",
+    "Nvidia",
+    "China"
+  ],
+  "anilan_modeller": [
+    "Claude Code",
+    "Opus 4.5",
+    "GLM-5.3",
+    "Nemotron",
+    "Cosmos"
+  ],
+  "yorum_tr": "Açık modellerin yükselişi, yüksek maliyetli bulut hizmetlerine bağımlılığı azaltarak daha fazla kuruluşun AI'yı kendi altyapısına entegre etmesini sağlayacak. Bu durum, hem inovasyonu hızlandıracak hem de veri egemenliği ve güvenlik konularında yeni tartışmaları beraberinde getirecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+  "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+  "source": "Ars Technica AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-17T12:00:05.000Z",
+  "slug": "open-models-had-a-moment-this-year-here-s-what-you-need-to-k"
+}

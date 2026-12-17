@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI'nin 'Dinamik Garip Makine Programlaması' AI'ların siber saldırıları gerçek zamanlı uyarlamasını sağlıyor",
+  "ozet_tr": "OpenAI, yapay zeka modellerinin bir hedef sistemin anlık bellek durumuna göre exploit'leri adapte etmesini sağlayan 'Dinamik Garip Makine Programlaması' (Dynamic Weird Machine Programming) adlı yeni bir teknik tanıttı. Bu yöntem, sabit kodlu saldırı betiklerinin karşılaştığı beklenmedik bellek verileri nedeniyle durmasını önleyerek, GPT‑6 Cyber'un saldırıyı kesintisiz sürdürebilmesini mümkün kılıyor.",
+  "detayli_icerik_tr": "OpenAI, araştırmacı Dave Aitel'in de katkısıyla hazırladığı blog gönderisinde, geleneksel sabit exploit betiklerinin hedef sunucunun bellek içeriğinde beklenmedik baytlarla karşılaştığında çalışmayı durdurduğunu, bunun ise saldırının başarısız olmasına yol açtığını açıkladı. Yeni teknik, AI modelinin canlı bellek verilerini okuyarak, bu verileri kaynak kodla karşılaştırmasını ve bir engelle karşılaştığında farklı bir bellek nesnesine geçiş yapmasını sağlıyor.\n\nBu yaklaşım, OpenAI'nin NGINX güvenlik açığı (CVE‑2026‑123007) üzerinde gerçekleştirdiği testlerde denendi. Aynı koşullarda sabit bir scriptin başarısız olduğu durumlarda, GPT‑6 Cyber her denemede başarı gösterdi. Sonuç olarak, daha önce zor veya imkânsız olarak değerlendirilen güvenlik açıkları, AI destekli dinamik exploit'lerle daha güvenilir bir şekilde kullanılabilir hale geliyor.\n\nOpenAI, bu gelişmenin güvenlik ekipleri için bir uyarı niteliğinde olduğunu belirterek, AI destekli saldırıların artması durumunda zafiyetlerin yeniden değerlendirilmesi gerektiğini vurguladı. Şirket, bu amaçla Daybreak adlı siber güvenlik programını ve insan uzmanlarıyla iş birliği içinde AI kullanım rehberliğini sunuyor. Rakip firmalar da benzer hizmetler geliştiriyor; Anthropic'in Glasswing ve Google'ın Fairwind platformları, Gemini Titanium gibi özel siber güvenlik modelleriyle müşterilerine AI destekli savunma çözümleri sağlıyor.",
+  "onemli_maddeler": [
+    "Dinamik Garip Makine Programlaması, AI modellerinin exploit'leri hedef sistemin anlık bellek durumuna göre uyarlamasını sağlıyor.",
+    "GPT‑6 Cyber, test edilen NGINX CVE‑2026‑123007 açığını her denemede başarıyla istismar etti; sabit scriptler ise başarısız oldu.",
+    "OpenAI, güvenlik ekiplerine AI destekli saldırıların artmasıyla zafiyetleri yeniden değerlendirmelerini öneriyor ve Daybreak programı ile bu süreci destekliyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "AI destekli dinamik exploit'lerin ortaya çıkışı, siber güvenlik tehdit modelini kökten değiştirebilir ve savunma stratejilerinin yeniden şekillenmesini gerektirir.",
+  "etiketler": [
+    "OpenAI",
+    "GPT-6 Cyber",
+    "siber güvenlik",
+    "dinamik exploit",
+    "yapay zeka"
+  ],
+  "anilan_modeller": [
+    "GPT-6 Cyber",
+    "Gemini Titanium"
+  ],
+  "yorum_tr": "Bu teknik, saldırı otomasyonunda yeni bir seviyeye işaret ediyor; geliştiriciler daha esnek savunma mekanizmaları tasarlamak zorunda kalacak, kullanıcılar ise AI destekli tehditlere karşı daha bilinçli bir yaklaşım benimsemeli.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_altman.png",
+  "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-17T12:03:01.000Z",
+  "slug": "openai-s-dynamic-weird-machine-programming-lets-ai-adapt-cyb"
+}
