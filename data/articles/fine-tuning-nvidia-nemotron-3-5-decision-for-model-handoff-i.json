@@ -1,0 +1,70 @@
+{
+  "baslik_tr": "Nemotron 3.5 Decision Modeli İnce Ayarlandı, Kodlama Ajanlarında Maliyetli Model Devirlerini Optimize Ediyor",
+  "ozet_tr": "NVIDIA, Nemotron 3.5 Decision modelini kodlama ajanları için bir devir (handoff) karar mekanizması olarak ince ayarladı. Yeni model, Terminal-Bench 2.1 ve DeepSWE 1.1 gibi benchmarklarda API harcamasını %44,2 ve %39,0 oranında azaltırken, çözüm oranını da koruyarak ya da hafifçe artırarak maliyet etkinliğini kanıtladı.",
+  "detayli_icerik_tr": "Hugging Face blogunda yayımlanan detaylı bir raporda, NVIDIA araştırmacıları Nemotron 3.5 Decision modelini, bir kodlama ajanının daha büyük, yetenekli bir modelden daha verimli bir modele ne zaman devredileceğini tahmin edecek şekilde ince ayarladı. Bu \"hazır\" (READY) skoru, her araç turunda mevcut görev ve geçmişi değerlendirerek iki olasılık (READY / NOT_READY) arasında karar veriyor ve belirli bir eşik aşılırsa Switchyard, sonraki isteği verimli modele yönlendiriyor.\n\nEğitim sürecinde, 1.727 kodlama trajektörü üzerinden 98.000'den fazla etiketli karar örneği oluşturuldu. Öğretmen model, her bir turda daha küçük bir modelin devralabileceği ilk anı işaretleyerek veri setini etiketledi. Sonuçta 52.260 örnek (yarı READY, yarı NOT_READY) içeren bir eğitim seti elde edildi ve LoRA adaptasyonu (rank 16, alpha 32, öğrenme oranı 1e-5) ile modelin karar doğruluğu %10,9 puan artırıldı.\n\nBenchmark testlerinde, Switchyard'ın yeni devir politikası Terminal-Bench 2.1'de API maliyetini $51,58'den $28,79'a (%44,2) düşürürken, çözüm oranını %74,16'dan %78,65'e yükseltti. DeepSWE 1.1'de ise aynı politika API harcamasını %39,0 azaltarak %66,08 çözüm oranı elde etti; verimli model, isteklerin %72,9'unu karşılayıp sadece %15,4 API maliyeti oluşturdu. Bu sonuçlar, devir zamanlamasının doğru ayarlanmasıyla yüksek doğruluk korunurken maliyetin ciddi ölçüde azaltılabileceğini gösteriyor.\n\nAraştırmacılar, gelecekte bu karar mekanizmasını pekiştirmeli öğrenme (RL) ile geliştirerek gerçek yürütme sonuçlarına dayalı daha dinamik bir devir politikası oluşturmayı planlıyor. Ayrıca, geliştiricilerin kendi iş yüklerine uygun READY eşiklerini test etmeleri ve en düşük maliyetli, hedeflenen çözüm oranını sağlayan ayarı seçmeleri öneriliyor.",
+  "onemli_maddeler": [
+    "Nemotron 3.5 Decision modelinin ince ayarı, API harcamasını Terminal-Bench 2.1'de %44,2, DeepSWE 1.1'de %39,0 azaltıyor.",
+    "Fine-tuned model, Terminal-Bench 2.1'de çözüm oranını %74,16'dan %78,65'e yükseltti.",
+    "Devir (handoff) zamanlaması, verimli modelin %72,9 istek üstlenmesi ve sadece %15,4 API maliyeti oluşturmasıyla maliyet etkinliğini maksimize ediyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Mevcut bir büyük dil modelinin karar mekanizmasının ince ayarı, hem maliyet hem de performans açısından önemli tasarruflar sağladığı için sektörde geniş çaplı uygulama potansiyeli taşıyor.",
+  "etiketler": [
+    "Nemotron 3.5 Decision",
+    "Switchyard",
+    "Model Handoff",
+    "Coding Agents",
+    "API Cost Reduction"
+  ],
+  "anilan_modeller": [
+    "Nemotron 3.5 Decision (base)",
+    "Nemotron 3.5 Decision (fine-tuned)"
+  ],
+  "yorum_tr": "Bu güncelleme, büyük modellerin yüksek maliyetli API kullanımını azaltırken, kodlama ajanlarının verimliliğini korumasına olanak tanıyor; geliştiriciler daha düşük bütçeyle aynı ya da daha yüksek başarı oranları elde edebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Nemotron 3.5 Decision (fine-tuned)",
+      "benchmark": "Terminal-Bench 2.1",
+      "skor": 44.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "actor API spend per pass",
+      "kaynak_metinden_alinti": "Actor API spend per pass fell 44.2%, from $51.58 to $28.79."
+    },
+    {
+      "model": "Nemotron 3.5 Decision (fine-tuned)",
+      "benchmark": "Terminal-Bench 2.1",
+      "skor": 78.65,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "solve rate",
+      "kaynak_metinden_alinti": "Fine-tuning raised Switchyard’s solve rate from 74.16% to 78.65%."
+    },
+    {
+      "model": "Nemotron 3.5 Decision (fine-tuned)",
+      "benchmark": "DeepSWE 1.1",
+      "skor": 39,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "actor API spend reduction",
+      "kaynak_metinden_alinti": "cut actor API spend by 39.0%."
+    },
+    {
+      "model": "Nemotron 3.5 Decision (fine-tuned)",
+      "benchmark": "DeepSWE 1.1",
+      "skor": 66.08,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "solve rate",
+      "kaynak_metinden_alinti": "It solved 66.08% of tasks versus 69.03% for the capable model alone."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-17T22:51:03.000Z",
+  "slug": "fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-i"
+}

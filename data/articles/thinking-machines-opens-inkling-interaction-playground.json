@@ -1,0 +1,64 @@
+{
+  "baslik_tr": "Thinking Machines, Inkling Interaction oyun alanını açtı",
+  "ozet_tr": "Thinking Machines Lab, gerçek zamanlı çok modlu Inkling Interaction modelini ABD'de ücretsiz bir oyun alanı olarak kullanıma sundu. Kullanıcılar ses, video ve araç entegrasyonuyle 6 dakikalık oturumlar gerçekleştirebiliyor; aynı zamanda geliştiriciler API bekleme listesine katılabiliyor.",
+  "detayli_icerik_tr": "Thinking Machines Lab, Mayıs ayında duyurduğu gerçek zamanlı çok modlu modellerin üzerine Inkling Interaction'ı ekleyerek ABD'de 18 yaş ve üzeri herkesin ücretsiz olarak erişebileceği bir oyun alanı (playground) açtı. Kullanıcılar Tinker hesabı ile giriş yapıp bir ödeme yöntemi doğrulaması sağlayarak günde 15 oturuma, her biri en fazla 6 dakikaya kadar erişebiliyor. Oturumlar sırasında ses, kamera ve araçlar varsayılan olarak kapalı; ancak konuşma sırasında model aynı anda dinleyip video izleyebiliyor, araçları çağırabiliyor ve yanıt üretebiliyor.\n\nOyun alanı, Inkling 2 Small adlı 594 milyar parametreli bir arka uçla eşleştirilmiş; bu düşük akıl yürütme maliyetli model, diyagram, slayt, elektronik tablo, 3B model ve tek dosyalı HTML sayfalarını kullanıcıların konuşmasıyla anında oluşturabiliyor. Toplamda Inkling Interaction ailesi 410 milyar parametreye sahip ve aktif olarak 11.6 milyar parametre kullanıyor. Model, video için Perception Encoder ve ses için encoder‑free dMel tokenları kullanarak ses token oranını %50 azaltıyor, bu da çıkarım maliyetini düşürürken eğitim verisini %1.5 kat artırıyor.\n\nModel, paralel kodlama (parallel decoding) sayesinde konuşmayı kesintiye uğratmadan araç çağrıları ve arka uç görevlerini yürütüyor; bir token harcayarak kısa ömürlü dallar oluşturup sonuçları ana akışa geri birleştiriyor. Uzun oturumlar için asenkron bağlam sıkıştırma (asynchronous context compaction) ve SGLang'e katkı sağlanan fork‑tabanlı akış teknolojileri de entegre edildi. Şu an API ön izleme aşamasında ve tasarım ortaklarıyla test ediliyor; ilerleyen aylarda özel araçlar, MCP erişimi, özelleştirilmiş istemler ve daha uzun oturumlar gibi özellikler eklenerek geniş kitleye açılması planlanıyor.\n\nPerformans açısından Inkling Interaction, Artificial Analysis Speech‑to‑Speech Index testinde tek başına 86.9 puan, Inkling 2 arka uçlu sürümde ise 87.4 puan alarak Gemini 4 Live (86.6) ve Grok Voice 3 (85.5) gibi rakiplerinin önüne geçti. Big Bench Audio testinde ise ilk ses üretme süresi 0.55 saniye olarak ölçüldü; bu, yalnızca Gemini 4 Live'ın 0.41 saniyesinin gerisinde kalıyor. Model hâlâ konuşmacının bitmesini bekleyerek araçları çağırma, uzun bağımlı araç zincirlerini tek başına yönetmede zorluklar ve gerçek kişileri taklit etmeyen sabit referans sesleri gibi sınırlamalara sahip.",
+  "onemli_maddeler": [
+    "Inkling Interaction, gerçek zamanlı ses, video ve araç entegrasyonu sağlayan 410B parametreli bir model.",
+    "ABD'de 18+ kullanıcılar için ücretsiz bir oyun alanı sunuluyor; günlük 15 oturum, her biri 6 dakikaya kadar.",
+    "Artificial Analysis Speech‑to‑Speech Index testinde 86.9 (standalone) ve 87.4 (Inkling 2 backend) puanla rakiplerini geride bıraktı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Gerçek zamanlı çok modlu etkileşim ve araç entegrasyonu sunan yeni bir modelin halka açık bir platformda sunulması, geliştiriciler ve son kullanıcılar için yeni uygulama alanları yaratıyor.",
+  "etiketler": [
+    "Inkling Interaction",
+    "multimodal AI",
+    "real-time AI",
+    "API",
+    "Thinking Machines"
+  ],
+  "anilan_modeller": [
+    "Inkling Interaction",
+    "Inkling 2 Small",
+    "Inkling 2",
+    "Gemini 4 Live",
+    "Grok Voice 3"
+  ],
+  "yorum_tr": "Inkling Interaction, gerçek zamanlı çok modlu etkileşimde önemli bir adım atarak geliştiricilere ve son kullanıcılara yeni yaratıcı iş akışları sunuyor; ancak araç zinciri yönetimi ve ses taklidi konularındaki sınırlamalar, ilerideki iyileştirmeler için bir odak noktası olacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Inkling Interaction",
+      "benchmark": "Artificial Analysis Speech-to-Speech Index",
+      "skor": 86.9,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "standalone",
+      "kaynak_metinden_alinti": "Inkling Interaction scored 86.9 standalone and 87.4 with an Inkling 2 backend, ahead of Gemini 4 Live at 86.6 and Grok Voice 3 at 85.5."
+    },
+    {
+      "model": "Inkling Interaction (with Inkling 2 backend)",
+      "benchmark": "Artificial Analysis Speech-to-Speech Index",
+      "skor": 87.4,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "with Inkling 2 backend",
+      "kaynak_metinden_alinti": "Inkling Interaction scored 86.9 standalone and 87.4 with an Inkling 2 backend, ahead of Gemini 4 Live at 86.6 and Grok Voice 3 at 85.5."
+    },
+    {
+      "model": "Inkling Interaction",
+      "benchmark": "Big Bench Audio time to first audio",
+      "skor": 0.55,
+      "birim": "seconds",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Artificial Analysis measured its standalone time to first audio at 0.55 seconds on Big Bench Audio, behind only Gemini 4 Live at 0.41 seconds."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Interaction-Playground-12-17-2026_10_58_PM.jpg",
+  "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-17T22:02:23.000Z",
+  "slug": "thinking-machines-opens-inkling-interaction-playground"
+}
