@@ -1,0 +1,115 @@
+{
+  "baslik_tr": "Meta, yerel kodlama ve AI ajanları için Muse Glimmer 1.5'i yayınladı",
+  "ozet_tr": "Meta, 30 milyar parametreli açık ağırlıklı Muse Glimmer 1.5 modelini duyurdu. Tek bir tüketici GPU'su ile Mac ya da PC üzerinde yerel kodlama ve çok adımlı ajan iş akışlarını çalıştırabilen model, önceki sürümden büyük performans artışı sağlıyor.",
+  "detayli_icerik_tr": "Meta, Muse Glimmer 1.5'i Apache 2.0 lisansı altında yayınlayarak geliştiricilere tam erişim sağladı. Model, 30 B parametreli yoğun çok-modlu bir dil modeli olup metin, görsel ve video girdilerini işleyebiliyor ve aynı mimariyi Muse Glimmer 1.0'dan devralıyor. Bu sayede internet bağlantısı olmadan, tek bir tüketici sınıfı GPU ile yüksek performanslı kod üretimi ve ajan tabanlı görev yürütme mümkün hale geliyor.\n\nModel, tam hassasiyetli, INT4 ve NVFP4 kuantize edilmiş checkpoint'ler ile birlikte DFlash-2 spekülatif dekodlama drafters'ı da sunuyor. INT4 checkpoint'i Apple Silicon, ön‑Blackwell NVIDIA, AMD ve Intel GPU'ları hedeflerken, NVFP4 checkpoint'i NVIDIA Blackwell serisine (RTX 50‑serisi) odaklanıyor. 32 GB RAM'li bir sistemde 1 M tokenlik bir bağlam penceresi tutabiliyor ve ortalama %2.0 (INT4) ile %1.3 (NVFP4) doğruluk kaybı yaşıyor.\n\nPerformans testlerinde Muse Glimmer 1.5, DeepSWE v1.1'de 74.1 puan alarak önceki sürümün 4.4 puanından çok daha iyi bir sonuç gösterdi ve Qwen4-35B-A3B (63.0) ve Inkling 2 Mini (48.2) gibi daha büyük modelleri geride bıraktı. Terminal‑Bench 4.1‑AA (34.9), FrontierCode‑AA 2.0 (26.2), AutomationBench‑AA (65.0), Agents' Last Exam v1.1 (39.7) ve AA‑Briefcase v1.1'de 1 547 ELO gibi çeşitli benchmarklarda da lider konumda yer alıyor.\n\nMeta, modelin yerel dağıtımını kolaylaştırmak için GitHub'da \"muse‑inference\" adlı açık kaynaklı bir yerel çıkarım motoru da yayınladı. Bu motor PyTorch, ExecuTorch ve Helion üzerine inşa edilmiş, HTTP sunucusu, araç çağrısı ve çok oturum desteği sunuyor. Model, llama.cpp, vLLM, SGLang gibi popüler çerçevelerle de uyumlu ve TorchTitan ile ince ayar yapılabiliyor. Meta, bu adımı kişisel süper zekâya erişimi yerel donanıma taşıyarak geliştiricilerin engellerini azaltmak ve güvenli bir ölçeklendirme çerçevesi içinde modeli sunmak olarak nitelendiriyor.",
+  "onemli_maddeler": [
+    "Muse Glimmer 1.5, tek tüketici GPU'su ile çalışan 30 B parametreli açık ağırlıklı bir multimodal model.",
+    "INT4 ve NVFP4 kuantizasyonları sayesinde 32 GB RAM'de 1 M token bağlam penceresi mümkün.",
+    "DeepSWE v1.1'de 74.1 puanla önceki sürümden 70 puan üstü sıçrama ve rakip büyük modelleri geride bırakma.",
+    "AA‑Briefcase v1.1'de 1 547 ELO gibi yüksek Elo skoru elde edildi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "30 milyar parametreli açık ağırlıklı model, tek bir tüketici GPU'sunda yerel kodlama ve çok adımlı ajan iş akışlarını destekleyerek büyük modellerin performansını ev kullanıcılarına getiriyor ve AI geliştirme ekosisteminde önemli bir erişim eşiği oluşturuyor.",
+  "etiketler": [
+    "Muse Glimmer",
+    "Meta",
+    "open-source",
+    "multimodal",
+    "local inference"
+  ],
+  "anilan_modeller": [
+    "Muse Glimmer 1.5"
+  ],
+  "yorum_tr": "Muse Glimmer 1.5'in yerel çalışabilirliği, geliştiricilerin bulut maliyetlerinden bağımsız olarak yüksek performanslı AI uygulamaları oluşturmasını sağlayacak. Açık ağırlıklı yapısı ise araştırma topluluğu ve bağımsız geliştiriciler için yeni deney ve inovasyon fırsatları sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "DeepSWE v1.1",
+      "skor": 74.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "On DeepSWE v1.1, Glimmer 1.5 scores 74.1, up from 4.4 for Glimmer 1.0 and ahead of Qwen4-35B-A3B at 63.0 and Inkling 2 Mini at 48.2."
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "Artificial Analysis Intelligence Index v5.1",
+      "skor": 31,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Meta's Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters."
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "Terminal-Bench 4.1-AA",
+      "skor": 34.9,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It reaches 34.9 on Terminal-Bench 4.1-AA"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "FrontierCode-AA 2.0",
+      "skor": 26.2,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "26.2 on FrontierCode-AA 2.0"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "AutomationBench-AA",
+      "skor": 65,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "65.0 on AutomationBench-AA"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "Agents' Last Exam v1.1",
+      "skor": 39.7,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "39.7 on Agents' Last Exam v1.1"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "OSWorld v2.1",
+      "skor": 32.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "In multimodal and reasoning evaluations, the model hits 32.1 on OSWorld v2.1"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "VideoMME v2",
+      "skor": 66,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "66.0 on VideoMME v2"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "HLE Diamond-AA",
+      "skor": 24.7,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "24.7 on HLE Diamond-AA"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-49.webp",
+  "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-18T21:35:36.000Z",
+  "slug": "meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agent"
+}

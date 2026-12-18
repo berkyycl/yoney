@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "OpenAI, tam çift yönlü video desteğiyle GPT-Live-1.2'yi piyasaya sürdü",
+  "ozet_tr": "OpenAI, sesli asistan modeline yerleşik tam çift yönlü video yeteneği ekleyerek GPT-Live-1.2'yi duyurdu. Model, aynı anda dinleme, konuşma ve canlı kamera ya da ekran paylaşımı izleme yetisini sunuyor ve ChatGPT, Codex ve Dots gibi hizmetlerde varsayılan ses modeli haline geliyor.",
+  "detayli_icerik_tr": "OpenAI, GPT-Live-1.2 adlı yeni ses modelini tanıttı. Model, önceki GPT-Live-1'in tam çift yönlü ses tasarımını genişleterek canlı video akışını da işleyebiliyor; bir telefon kamerası ya da paylaşılan ekran görüntüsüyle eşzamanlı olarak ses algılayıp yanıt verebiliyor. Kullanıcılar, sesli sohbet sırasında video simgesine dokunarak bitki, anıt ya da sokak işaretleri gibi görsel içerikleri sorabiliyor, cihaz arızalarını adım adım çözebiliyor ya da yoga seansında gerçek zamanlı geri bildirim alabiliyor.\n\nGPT-Live-1.2, ChatGPT, Codex ve Dots platformlarında Plus, Pro, Business ve Enterprise aboneleri için varsayılan ses modeli olarak hizmet veriyor. Ücretsiz ve Go kullanıcıları ise GPT-Live-1.2 Quip'i alıyor; bu sürüm, GPT-Live-1.1'e kıyasla daha güçlü akıl yürütme, ses algısı ve talimat takibi sağlıyor ancak canlı video özelliği bulunmuyor. Model aynı zamanda 15 yeni ses seçeneğiyle geliyor; İngiliz İngiltere, Hindistan, Avustralya, İrlanda, Mısır Arapçası, Mandarin, İspanyol (İspanya) ve Türkçe gibi dillerde toplam 41 ses sunuluyor.\n\nGeliştiriciler için API üzerinden GPT-Live-1.2 ile canlı video girişi mümkün hâle getirildi; yeni \"speech_eagerness\" parametresi sayesinde bir ajanın konuşmaya ne kadar çabuk katılacağı ayarlanabiliyor. API ses havuzu da 10 yeni ses eklenerek toplam 40 ses sunacak şekilde genişletildi. Model, beş video benchmark'ının dörtünde diğer tüm değerlendirilen modelleri geride bıraktı ve ProactiveVideoQA veri setinin WEB+EGO alt kümesinde %50.6 başarı elde etti. Ses benchmark'larında da dört üzerinden beş modelin birinde lider konumda.\n\nErken API testçileri, GPT-Live-1.2'nin performans artışını raporladı: Fin uygulaması %20 daha yüksek yanıt güvenilirliği, HubSpot 80 konuşmalı CRM isteğinden 79'unu Breeze'a devretti, Sable canlı tarayıcı eylemlerini %94 doğrulukla gerçekleştirdi ve noon E‑Commerce Arapça sayı doğruluğu ve kesinti yönetiminde iyileşmeler gördü. OpenAI ayrıca, görme engelli kullanıcılar için Be My Eyes gibi erişilebilirlik araçlarıyla entegrasyon sağladığını ve video güvenlik eğitimleriyle hassas konu ve genç sohbetlerinde güvenliği artırdığını duyurdu.",
+  "onemli_maddeler": [
+    "GPT-Live-1.2, tam çift yönlü video desteğiyle aynı anda dinleme, konuşma ve görsel analiz yapabiliyor.",
+    "Model, ChatGPT, Codex ve Dots'ta Plus ve üstü aboneler için varsayılan ses modeli olarak sunuluyor; ücretsiz kullanıcılar da Quip sürümünden faydalanıyor.",
+    "15 yeni ses seçeneği eklenerek toplam 41 ses, 11 dilde destek sağlandı ve API'ye \"speech_eagerness\" parametresi getirildi.",
+    "ProactiveVideoQA WEB+EGO alt kümesinde %50.6 başarı elde ederek video benchmark'larında lider konuma çıktı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Tam çift yönlü video yeteneği, sesli asistanların görsel bağlamda da etkileşim kurmasını sağlayarak hem tüketici deneyimini hem de geliştirici ekosistemini köklü şekilde genişletiyor.",
+  "etiketler": [
+    "GPT-Live-1.2",
+    "tam çift yönlü video",
+    "ses modeli",
+    "API",
+    "erişilebilirlik"
+  ],
+  "anilan_modeller": [
+    "GPT-Live-1.2",
+    "GPT-Live-1.1",
+    "Advanced Voice",
+    "GPT-Live-1"
+  ],
+  "yorum_tr": "Bu güncelleme, görsel ve işitsel girdileri aynı anda işleyebilen çok modlu asistanların yaygınlaşmasını hızlandırarak geliştiricilere yeni uygulama senaryoları sunuyor ve kullanıcıların günlük görevlerde daha doğal bir etkileşim deneyimi yaşamalarını sağlıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "ProactiveVideoQA (WEB+EGO alt kümesi)",
+      "skor": 50.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "video",
+      "kaynak_metinden_alinti": "model beat or tied every other evaluated model on four of five video benchmarks, including 50.6% on the WEB+EGO subset of ProactiveVideoQA"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-48.webp",
+  "url": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-18T17:32:57.000Z",
+  "slug": "openai-launches-gpt-live-1-2-with-full-duplex-video"
+}

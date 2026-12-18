@@ -1,0 +1,113 @@
+{
+  "baslik_tr": "Google, günlük işler ve AI ajanları için hızlı Gemini Helium modelini duyurdu",
+  "ozet_tr": "Google, 1 milyon token'lık bağlam penceresi ve düşük maliyetli işlem ücretleriyle Gemini Helium'ı piyasaya sürdü. Model, rutin iş akışları, kod geliştirme ve paralel çalışan AI alt‑ajanlar için tasarlandı ve bir dizi benchmark testinde rakiplerine göre daha yüksek performans gösterdi.",
+  "detayli_icerik_tr": "Google, Gemini Helium'ı dünya çapında geliştiricilere, işletmelere ve son kullanıcılara sunarak AI model döngüsünü hızlandırmayı hedefliyor. 1 milyon token'lık bağlam penceresine sahip Helium, giriş token başına 1,50 $, çıkış token başına 7,50 $ ücretle çalışıyor ve bu maliyet, aynı fiyatlandırma yapısına sahip yeni Gemini 4 Hydrogen modelinden daha düşük bir işlem süresi vaat ediyor. Helium, varsayılan \"high\" ayarında Hydrogen'ın en yüksek ayarındaki zekâ puanını %40 daha az çıkış token'ı kullanarak eşleştiriyor.\n\nModel, özellikle yazılım geliştirme ve araç çağrıları gibi yüksek hacimli ve düşük gecikmeli görevlerde kullanılmak üzere tasarlandı. Google, Helium'ın büyük modellerle paralel çalışan alt‑ajanlar olarak araştırma, dosya arama ve kod üretimi gibi işleri aynı anda yürütebileceğini belirtiyor. Bu sayede Gemini 4 Neon gibi daha karmaşık görevleri yöneten modeller, Helium'ın hızlı ve ucuz alt‑ajan desteğiyle daha verimli çalışabilecek.\n\nHelium, çeşitli benchmark testlerinde dikkat çeken sonuçlar elde etti. Artificial Analysis Intelligence Index v5.1'de \"xhigh\" ayarında 55 puan alarak Claude Opus 5.5 ile eşleşti ve görev başına maliyeti sadece 3,80 $ oldu. Kodlama odaklı Code Arena: WebDev testinde 1.755 puan, SWE‑sweep mini‑SWE testinde %9,1 başarı oranı ve Antigravity CLI testinde %18,9 başarı oranı elde etti. Uzun bağlamlı GraphWalks benchmark'inde %86,8 başarı yakalayan Helium, büyük belgelerin işlenmesinde de üstün performans sergiledi.\n\nHelium'ın bazı sınırlamaları da mevcut; AA‑Omniscience testinde \"xhigh\" ayarında %18 sahtecilik oranı, düşük ayarlarda ise %30‑59 arasında artış gösterdi. Ancak bu oranlar, Claude Opus 5.5'in %50 ve GPT‑6.2 Sol'un %55 sahtecilik oranlarından hâlâ daha düşük. Google, geliştiriciler için \"minimal\" akıl yürütme ayarını geri getirerek yüksek hacimli ve gecikmeye duyarlı iş akışlarını Helium'a taşıma imkanı sundu.",
+  "onemli_maddeler": [
+    "Helium, 1 milyon token'lık bağlam penceresi ve düşük maliyetli token fiyatlarıyla rutin iş akışları ve kod geliştirme için optimize edildi.",
+    "Artificial Analysis Intelligence Index v5.1'de 55 puan alarak Claude Opus 5.5 ile eşleşti, ancak görev başına maliyeti sadece %33'ü kadar.",
+    "GraphWalks benchmark'inde %86,8 başarıyla uzun metin işleme yeteneği gösterdi, bu da büyük belge analitiği için kritik bir avantaj."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın hızlı, düşük maliyetli ve geniş bağlam yeteneğine sahip yeni bir LLM'i piyasaya sürmesi, AI ajanları ve kurumsal uygulamalarda rekabeti yeniden şekillendirecek ölçekli bir gelişmedir.",
+  "etiketler": [
+    "Gemini Helium",
+    "AI ajanları",
+    "kodlama",
+    "benchmark",
+    "Google AI"
+  ],
+  "anilan_modeller": [
+    "Gemini Helium",
+    "Gemini 4 Hydrogen",
+    "Gemini 4 Neon",
+    "Claude Opus 5.5",
+    "GPT-6.2 Sol",
+    "GPT-6.1 Terra",
+    "Claude Sonnet 5.5",
+    "Kimi K3.1 Pro",
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Helium, yüksek bağlam kapasitesi ve düşük işlem maliyetiyle geliştiricilerin ve işletmelerin AI entegrasyonunu hızlandıracak; aynı zamanda büyük modellerle paralel çalışan alt‑ajan mimarileri sayesinde daha karmaşık görevlerde verimliliği artıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Helium",
+      "benchmark": "Artificial Analysis Intelligence Index v5.1",
+      "skor": 55,
+      "birim": "point",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "At its highest reasoning setting (\"xhigh\"), Helium scored 55 points on the Artificial Analysis Intelligence Index v5.1, the same as Claude Opus 5.5..."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "SWE‑sweep mini‑SWE",
+      "skor": 9.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "Using the mini‑SWE harness on \"xhigh,\" Helium scored 9.1 percent, compared with 5.3 percent for Hydrogen..."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "SWE‑sweep Antigravity CLI",
+      "skor": 18.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "In the command-line interface of Google Antigravity, with subagents working in parallel, Helium's score rose to 18.9 percent, versus 13.5 percent for Hydrogen."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "HLE‑Diamond",
+      "skor": 64.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On HLE‑Diamond, a reasoning test that spans multiple disciplines, Helium scored 64.7 percent to Hydrogen's 58.8 percent."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "Agents’ Last Exam v1.1",
+      "skor": 74.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On Agents' Last Exam, a multistep benchmark for AI agents, Helium reached 74.3 percent, while Hydrogen scored 67.3 percent."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "GraphWalks (256k‑1M tokens)",
+      "skor": 86.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On GraphWalks, with inputs between 256,000 and 1 million tokens, Helium scored 86.8 percent, up from Hydrogen's 58.5 percent."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "AA‑Omniscience hallucination rate",
+      "skor": 18,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "Helium hallucination rate on \"xhigh\" more than doubled, from 8 percent for Gemini 4 Hydrogen to 18 percent."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "Terminal‑Bench 4.1",
+      "skor": 62,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On terminal-based coding tasks, Helium beat Claude Opus 5.5 on Terminal‑Bench 4.1 (62 percent versus 59 percent)."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+  "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-18T18:34:29.000Z",
+  "slug": "google-launches-gemini-helium-a-fast-new-ai-model-for-everyd"
+}

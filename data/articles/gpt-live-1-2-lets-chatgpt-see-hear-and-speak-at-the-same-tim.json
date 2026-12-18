@@ -1,0 +1,128 @@
+{
+  "baslik_tr": "OpenAI, GPT-Live-1.2 ile ChatGPT'ye gerçek zamanlı video ve ses işleme yeteneği kazandırdı",
+  "ozet_tr": "OpenAI, sesli sohbetlerde kamera ve ekran paylaşımını anlık işleyebilen yeni GPT-Live-1.2 modelini duyurdu. Model, ses ve görüntüyü aynı anda analiz ederek daha doğal bir diyalog deneyimi sunuyor ve Plus, Pro, Business ve Enterprise planlarındaki kullanıcıların varsayılan ses modeli haline geliyor.",
+  "detayli_icerik_tr": "OpenAI, Advanced Voice Mode'u geride bırakarak GPT-Live-1.2 adlı yeni bir ses modelini tanıttı. Bu model, bir akıllı telefon kamerası ya da paylaşılan ekran üzerinden gelen canlı video akışını gerçek zamanlı olarak işler ve sesli sohbet sırasında hem dinleyip hem de konuşabiliyor. Daha karmaşık akıl yürütme gerektiren sorular için ise OpenAI'nin daha büyük frontier modellerine devrediyor.\n\nGPT-Live-1.2, Plus, Pro, Business ve Enterprise aboneliklerinde varsayılan ses modeli olarak kullanılacak; ücretsiz ve Go kullanıcıları ise ölçeklendirilmiş bir sürüm olan GPT-Live-1.2 Quip'i kullanacak. Model, kamera açık olduğunda çevredeki nesneleri tanımlama, yazılı metinleri çevirme, mobilya montajı ya da cihaz arızası gibi adım adım rehberlik sağlama gibi senaryolarda aktif olarak yardımcı olabiliyor. Kullanıcı ekranını paylaşarak yeni uygulamaları, ayarları ya da formları da model üzerinden yönlendirebilecek.\n\nSes kalitesinde iyileştirmeler ve çoklu dil desteği de GPT-Live-1.2'nin öne çıkan özellikleri arasında. Model, gürültülü ortamlarda birden fazla konuşmacıyı ayırt edebiliyor, kimin ne dediğini takip edebiliyor ve daha doğal aksanlarla konuşabiliyor. Ayrıca 15 yeni ses eklenerek toplamda 41 ses, 11 dilde hizmet veriyor; Türkçe, Mısır Arapçası, Mandarin, İspanyolca ve diğerleri bu listede yer alıyor.\n\nGeliştiriciler de API üzerinden tam çift yönlü video desteğiyle GPT-Live-1.2'yi entegre edebilecek. OpenAI, bu modeli kullanan bir müşteri hizmetleri örneği olarak Fin'i gösteriyor; model, kamera üzerinden yönlendirme yaparak kullanıcıların router kurulumundan yazılım kullanımına kadar çeşitli görevlerde yardımcı olabiliyor. Güvenlik açısından ise model, görsel ipuçlarını analiz ederek riskli durumları tespit etmeye çalışıyor ve hem video hem de ses girdileri için yeni güvenlik testleri uygulanmış.",
+  "onemli_maddeler": [
+    "GPT-Live-1.2, sesli sohbetlerde aynı anda video ve ses işleyerek gerçek zamanlı görsel‑ses etkileşimi sağlıyor.",
+    "Model, Plus, Pro, Business ve Enterprise planlarında varsayılan ses modeli; ücretsiz kullanıcılar için ölçeklendirilmiş Quip sürümü mevcut.",
+    "15 yeni ses eklenerek toplamda 41 ses, 11 dilde sunuluyor; Türkçe dahil çeşitli aksan ve diller destekleniyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gerçek zamanlı video ve ses işleme yeteneği, yapay zekâ asistanlarının kullanım senaryolarını genişleterek hem tüketici hem de kurumsal uygulamalarda devrim yaratma potansiyeline sahip.",
+  "etiketler": [
+    "GPT-Live-1.2",
+    "gerçek-zamanlı",
+    "ses",
+    "video",
+    "API"
+  ],
+  "anilan_modeller": [
+    "GPT-Live-1.2",
+    "GPT-Live-1.2 Quip",
+    "GPT-Live-1.1",
+    "Advanced Voice Mode",
+    "Gemini Live Duplex 1",
+    "Gemini 4 Live",
+    "Inkling Interaction",
+    "ProactiveVideoQA",
+    "Charades",
+    "RepCount-A",
+    "OmniInteract",
+    "AV-SpeakerBench",
+    "τ-Voice 2.0",
+    "τ-Entity",
+    "Full-Duplex-Bench 1.5"
+  ],
+  "yorum_tr": "GPT-Live-1.2, çoklu modalite desteğiyle geliştiricilere ve son kullanıcılara daha doğal ve etkileşimli bir deneyim sunarak sesli asistan pazarını ileriye taşıyacak. Ancak görsel algılamadaki hatalar, modelin güvenilirliğini artırmak için sürekli iyileştirme gerektirecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "ProactiveVideoQA – PAUC@0.5",
+      "skor": 52.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "PAUC@0.5",
+      "kaynak_metinden_alinti": "ProactiveVideoQA² — PAUC@0.5 52.3"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "Charades – mean temporal IoU",
+      "skor": 37.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "mean temporal IoU",
+      "kaynak_metinden_alinti": "Charades² — mean temporal IoU 37.7"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "RepCount-A – accuracy within ±1",
+      "skor": 44.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "accuracy within ±1",
+      "kaynak_metinden_alinti": "RepCount-A² — accuracy within ±1 44.7"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "OmniInteract – global IA-QTF1",
+      "skor": 61.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "global IA-QTF1",
+      "kaynak_metinden_alinti": "OmniInteract — global IA-QTF1 61.5"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "AV-SpeakerBench – multiple-choice accuracy",
+      "skor": 80,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "multiple-choice accuracy",
+      "kaynak_metinden_alinti": "AV-SpeakerBench⁴ — multiple-choice accuracy 80.0"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "τ-Voice 2.0 (English)",
+      "skor": 91.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "τ-Voice 2.0 (English) 91.3"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "τ-Entity (multilingual, pass)",
+      "skor": 60.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "pass",
+      "kaynak_metinden_alinti": "τ-Entity (multilingual, pass³) 60.8"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "Full-Duplex-Bench 1.5 – interruptions and backchannels",
+      "skor": 95.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "interruptions and backchannels",
+      "kaynak_metinden_alinti": "Full-Duplex-Bench 1.5 (interruptions and backchannels)⁷ 95.5"
+    },
+    {
+      "model": "GPT-Live-1.2",
+      "benchmark": "Full-Duplex-Bench 1.5 – side conversations and background speech",
+      "skor": 94,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "side conversations and background speech",
+      "kaynak_metinden_alinti": "Full-Duplex-Bench 1.5 (side conversations and background speech)⁸ 94.0"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+  "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-18T17:43:37.000Z",
+  "slug": "gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-tim"
+}
