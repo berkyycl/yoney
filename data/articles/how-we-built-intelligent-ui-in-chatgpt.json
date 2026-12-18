@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "ChatGPT'de Intelligent UI: Görsel ve Etkileşimli Yanıtların Yeni Sistemi",
+  "ozet_tr": "OpenAI, ChatGPT'nin yanıtlarını sadece metinle sınırlı kalmayacak şekilde, her soruya özgü görsel ve etkileşimli arayüzler sunan Intelligent UI sistemini tanıttı. Yeni yanıt formatı, JSX ve JavaScript tabanlı bileşenlerle modelin zengin UI oluşturmasını sağlarken, sunucu tarafı derleyici ve platform‑yerel renderlar sayesinde hız ve yerel his korunuyor.",
+  "detayli_icerik_tr": "ChatGPT'nin ilk yıllarında yanıt formatı olarak kullanılan Markdown, metin odaklı ve token‑verimli bir yapı sunmuştu; ancak görsel ve etkileşimli içerik ihtiyacını karşılamada sınırlı kaldı. OpenAI, bu eksikliği gidermek için önce modelin doğrudan HTML üretmesine izin verdi, fakat HTML'in yüksek token maliyeti ve mobil WebView performans sorunları nedeniyle geniş çapta kullanılabilirliği sınırlıydı.\n\nÖnceden tasarlanmış cevap kartları (answer cards) ise belirli senaryolar için hızlı ve şık bir çözüm sundu; fakat kullanıcı isteğinde küçük bir değişiklik olduğunda kartların esnekliği yetersiz kaldı ve her yeni senaryo için kart tasarlamak maliyetli oldu. Bu iki yaklaşımın da sınırlamalarını aşmak amacıyla OpenAI, Intelligent UI adlı yeni bir yanıt formatı geliştirdi.\n\nIntelligent UI, modelin yanıtını hem görsel hem de etkileşimli bir arayüz olarak tanımlamasına olanak tanıyan bir derleme süreci içeriyor. Model, düşük seviyeli JSX bileşenleri ve JavaScript kodu yazarak, örneğin diyagramlar, karşılaştırma tabloları, interaktif quizler veya dinamik tarif ölçekleyicileri gibi çeşitli UI öğeleri oluşturabiliyor. Bu bileşenler, OpenAI'nin sunucu tarafı derleyicisi tarafından derlenip, istemci tarafındaki runtime ve platform‑yerel renderlar aracılığıyla anlık ve akıcı bir şekilde sunuluyor.\n\nSonuç olarak, Intelligent UI, HTML'in ifade gücünü, önceden hazırlanmış kartların şıklığını ve Markdown'ın hızını birleştirerek, ChatGPT'nin yanıtlarını daha zengin, etkileşimli ve platforma özgü bir deneyime dönüştürüyor. Bu güncelleme, ChatGPT'nin yalnızca metin tabanlı bir sohbet asistanı olmaktan çıkıp, gerçek zamanlı görsel ve etkileşimli çözümler sunabilen bir araç haline gelmesini sağlıyor.",
+  "onemli_maddeler": [
+    "Intelligent UI, ChatGPT'nin yanıtlarını görsel ve etkileşimli arayüzlerle sunmasını sağlıyor.",
+    "Yeni yanıt formatı JSX ve JavaScript tabanlı, düşük token tüketimiyle zengin UI oluşturabiliyor.",
+    "Sunucu tarafı derleyici ve platform‑yerel renderlar sayesinde yanıt hızı ve yerel his korunuyor.",
+    "Markdown ve HTML sınırlamaları aşılmış, önceden hazırlanmış kartların esnekliği artırılmış."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "ChatGPT'nin yanıt yeteneklerini görsel ve etkileşimli bir seviyeye taşıyarak kullanıcı deneyimini ve uygulama senaryolarını genişletmesi, sektördeki sohbet botları için yeni bir standart oluşturabilir.",
+  "etiketler": [
+    "ChatGPT",
+    "Intelligent UI",
+    "OpenAI",
+    "UX",
+    "Yapay Zeka"
+  ],
+  "anilan_modeller": [
+    "ChatGPT"
+  ],
+  "yorum_tr": "Intelligent UI, geliştiricilerin ve son kullanıcıların ChatGPT'den daha zengin ve etkileşimli bilgi almasını mümkün kılıyor; bu da uygulama entegrasyonlarını ve ürün deneyimini önemli ölçüde iyileştirebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T08:00:00.000Z",
+  "slug": "how-we-built-intelligent-ui-in-chatgpt"
+}

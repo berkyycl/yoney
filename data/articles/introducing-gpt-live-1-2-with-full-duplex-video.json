@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "OpenAI, GPT‑Live‑1.2'yi Tam Çift Yönlü Video Desteğiyle Tanıttı",
+  "ozet_tr": "OpenAI, en yeni ses modeli GPT‑Live‑1.2'yi duyurdu. Model, aynı anda dinleme, konuşma ve canlı video akışı yapabilen tam çift yönlü (full‑duplex) bir mimariye sahip ve ChatGPT içinde varsayılan ses modeli olarak Plus, Pro, Business ve Enterprise planlarında kullanılacak.",
+  "detayli_icerik_tr": "OpenAI, 18 Aralık 2026 tarihinde GPT‑Live‑1.2 modelini tanıttı. Yeni model, önceki GPT‑Live‑1'in tam çift yönlü ses mimarisini genişleterek canlı video akışını da destekliyor; yani model aynı anda sesli komutları dinleyebiliyor, yanıt verebiliyor ve kamera görüntülerini işleyebiliyor. Bu yetenek, mobilya montajı, sokak tabelalarının çevirisi ya da adım adım teknik destek gibi senaryolarda gerçek zamanlı görsel geri bildirim sağlıyor.\n\nModel, ChatGPT içinde Plus, Pro, Business ve Enterprise kullanıcıları için varsayılan ses modeli olarak sunulurken, ücretsiz ve Go planları için GPT‑Live‑1.2 Quip kullanılacak. OpenAI, ChatGPT'e iOS ve Android uygulamalarında canlı video ve ekran paylaşımı özelliklerini ekledi ve Codex ile Dot uygulamalarında da ses desteğini bu model üzerinden sağladı. Ayrıca, İngilizce (UK, Hindistan, Avustralya, İrlanda), Mısırlı Arapça, Mandarin, İspanyolca (İspanya) ve Türkçe dillerinde toplam 15 yeni ses, API üzerinden ise 10 yeni ses tanıtıldı; bu da API ses seçeneklerini 40’a çıkardı.\n\nGeliştiriciler, OpenAI API'si aracılığıyla GPT‑Live‑1.2'yi tam çift yönlü video yeteneğiyle kullanabilecek. Yeni \"speech_eagerness\" parametresi sayesinde modelin yanıt hızı ayarlanabiliyor; daha yüksek değerler daha hızlı diyalog akışı, düşük değerler ise kullanıcıya daha fazla düşünme süresi tanıyor. Model, hem ses hem de video benchmark'larında rakiplerini geride bıraktı; beş video benchmark'tan dördünde ve beş ses benchmark'tan dördünde en yüksek puanı elde etti. Özellikle ProactiveVideoQA testinde %50.6'lık bir başarı oranı gösterdi.\n\nGüvenlik açısından da iyileştirmeler yapıldı. GPT‑Live‑1.2, video girdilerindeki risk sinyallerini tanıyarak yanıtlarını filtreliyor ve ses güvenliği değerlendirmelerinde önceki sürümden daha iyi performans sergiliyor. Modelin sınırlamaları arasında hızlı hareketleri kaçırma, küçük metinleri yanlış okuma ve adım atlamaları gibi hatalar bulunuyor; OpenAI bu sorunları zaman içinde gidermeyi hedefliyor.",
+  "onemli_maddeler": [
+    "Tam çift yönlü video desteği sayesinde model aynı anda dinleme, konuşma ve görsel analiz yapabiliyor.",
+    "GPT‑Live‑1.2, Plus, Pro, Business ve Enterprise planlarında varsayılan ses modeli; ücretsiz ve Go planları için Quip sürümü mevcut.",
+    "15 yeni ses ChatGPT'de, 10 yeni ses API'de tanıtıldı; toplamda 41 ses 11 dilde, API'de 40 ses.",
+    "API'de \"speech_eagerness\" parametresi ile yanıt hızı ayarlanabiliyor.",
+    "Model, video benchmark'larında %50.6 puanla öne çıktı ve güvenlik iyileştirmeleri getirildi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Tam çift yönlü video yeteneği, sesli yapay zeka asistanlarının etkileşim biçimini kökten değiştirerek hem tüketici hem de kurumsal uygulamalarda yeni kullanım senaryoları yaratıyor; bu, sektördeki rekabeti ve inovasyonu önemli ölçüde etkileyen bir gelişmedir.",
+  "etiketler": [
+    "GPT‑Live‑1.2",
+    "full‑duplex video",
+    "OpenAI",
+    "ses modeli",
+    "API"
+  ],
+  "anilan_modeller": [
+    "GPT‑Live‑1.2",
+    "GPT‑Live‑1.2 Quip"
+  ],
+  "yorum_tr": "GPT‑Live‑1.2'nin tam çift yönlü video yeteneği, geliştiricilere görsel‑ses entegrasyonu sunarak daha doğal ve etkileşimli AI asistanlar yaratma imkanı tanıyor; kullanıcılar ise gerçek zamanlı görsel rehberlik ve çeviri gibi yeni hizmetlerden faydalanabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT‑Live‑1.2",
+      "benchmark": "ProactiveVideoQA (WEB+EGO subset)",
+      "skor": 50.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "WEB+EGO alt kümesi",
+      "kaynak_metinden_alinti": "On the same subset, GPT‑Live‑1.2 scores 50.6%."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T08:00:00.000Z",
+  "slug": "introducing-gpt-live-1-2-with-full-duplex-video"
+}

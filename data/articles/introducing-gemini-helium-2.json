@@ -1,0 +1,73 @@
+{
+  "baslik_tr": "Google Gemini Helium: Hız ve Verimlilik Odaklı Yeni Model",
+  "ozet_tr": "Google, yüksek hacimli iş akışları ve çok adımlı görevler için tasarlanmış yeni Gemini Helium modelini duyurdu. Helium, önceki Gemini Hydrogen modeline göre %40 daha az çıktı tokeni kullanırken aynı zekâ seviyesini koruyor ve kodlama maliyetlerini %20‑30 azaltıyor.",
+  "detayli_icerik_tr": "Google, 18 Aralık 2026 tarihinde Gemini Helium'ı tanıttı. Yeni model, düşük gecikme süresi, düşük maliyet ve yüksek hacimli görevlerde üstün performans sunmak üzere geliştirilmiş. Helium, Gemini Hydrogen'a kıyasla aynı düşünme seviyesinde %40 daha az çıktı tokeni tüketiyor ve orta seviyedeki düşünme ayarında kodlama maliyetlerini %20‑30 düşürüyor. Ayrıca, yüksek düşünme (xhigh) seviyesinde kodlama turlarını iki kat daha hızlı tamamlayabiliyor.\n\nHelium, çok adımlı iş akışları ve paralel alt ajan (subagent) yürütmelerinde sınıfının en iyisi konumunda. Zapier'in AutomationBench v1.5 testinde %52.0 skor elde ederek daha büyük modelleri geride bıraktı. Aynı zamanda Artificial Analysis Intelligence Index v5.1'de 55 puanla (Hydrogen 50) liderliği sürdürdü. Kodlama kalitesi açısından, Arena’nın Code Arena: WebDev lider tablosunda 1.755 puanla Hydrogen’ın 1.699 puanını geçti ve en hızlı 10 model arasında yer aldı.\n\nİş dünyası ve kurumsal kullanımda da etkili olan Helium, AA‑Briefcase testinde 1.753 Elo puan (xhigh) alarak #4 sırada yer aldı ve sunum ile analiz görevlerinde büyük farklar yarattı. HLE‑Diamond benchmark'ında %64.7 başarı oranı (Hydrogen %58.8) ve Agents’ Last Exam testinde %74.3 skor (Hydrogen %67.3) elde etti. Uzun bağlamlı görevlerde GraphWalks (256k‑1M token) testinde %86.8 başarı (Hydrogen %58.5) gösterdi.\n\nGüvenlik ve uyumluluk da Helium’un öncelikleri arasında. Gray Swan’ın güncellenmiş Prompt Injection Benchmark 2.0 testinde %1.3 başarı oranı (Hydrogen %3.7) ile sınıfının en güvenli modeli oldu. Biyolojik risk değerlendirmelerinde ise saldırı başarı oranını üç kat azaltarak güvenlik seviyesini yükseltti. Helium, geliştiriciler, işletmeler ve son kullanıcılar için Gemini API, Google AI Studio, Gemini uygulaması ve Google Search üzerinden erişime açıldı; fiyatlandırma ise milyon giriş tokeni başına 1,50 $, milyon çıktı tokeni başına 7,50 $ olarak belirlendi.",
+  "onemli_maddeler": [
+    "Helium, aynı zekâ seviyesinde %40 daha az çıktı tokeni kullanarak maliyet ve gecikmeyi önemli ölçüde düşürüyor.",
+    "AutomationBench v1.5 ve Artificial Analysis Intelligence Index v5.1 gibi benchmark'larda sınıfının en iyisi olarak öne çıkıyor.",
+    "Kodlama kalitesi, paralel alt ajan yürütmeleri ve uzun bağlamlı görevlerde Gemini Hydrogen'ı geride bırakıyor.",
+    "Güvenlik testlerinde (Prompt Injection ve biyolojik red‑team) en düşük başarısızlık oranlarını elde ederek güvenlik standartlarını yükseltiyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gemini Helium, düşük maliyetli ve yüksek hızlı bir LLM sunarak hem geliştiricilerin hem de kurumsal kullanıcıların çok adımlı ve yüksek hacimli iş akışlarını daha verimli yürütmesini sağlıyor; bu, sektördeki rekabeti ve yapay zeka uygulamalarının yaygınlaşmasını önemli ölçüde etkileyen bir gelişmedir.",
+  "etiketler": [
+    "AI",
+    "large language model",
+    "Google",
+    "Gemini",
+    "model release"
+  ],
+  "anilan_modeller": [
+    "Gemini Helium",
+    "Gemini Hydrogen",
+    "Gemini Neon",
+    "Gemini Argon"
+  ],
+  "yorum_tr": "Gemini Helium, yüksek verimlilik ve güvenlik odaklı tasarımıyla geliştiricilerin maliyetlerini azaltırken, kurumsal kullanıcıların karmaşık iş akışlarını daha hızlı tamamlamasını mümkün kılıyor; bu da yapay zeka ekosisteminde yeni bir performans ve güvenlik standardı oluşturuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Helium",
+      "benchmark": "AutomationBench v1.5",
+      "skor": 52,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "default",
+      "kaynak_metinden_alinti": "It leads its class for multi-step business workflows, as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%, even ahead of some larger frontier models."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "Artificial Analysis Intelligence Index v5.1",
+      "skor": 55,
+      "birim": "score",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "Helium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "Agents’ Last Exam",
+      "skor": 74.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "xhigh",
+      "kaynak_metinden_alinti": "It reaches 74.3% on Agents’ Last Exam (up from 67.3% for Hydrogen), matching or beating larger frontier models at a lower cost."
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "Gray Swan Indirect Prompt Injection Benchmark 2.0",
+      "skor": 1.3,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On Gray Swan's updated Indirect Prompt Injection Benchmark 2.0, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen)."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T16:00:00.000Z",
+  "slug": "introducing-gemini-helium-2"
+}

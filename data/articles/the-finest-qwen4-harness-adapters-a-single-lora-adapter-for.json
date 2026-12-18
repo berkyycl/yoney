@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "Qwen4-35B-A3B için Tek LoRA Adaptörü, Tüm Akıl Yürütme Seviyelerinde Verimli Kodlama Sağlıyor",
+  "ozet_tr": "Hugging Face, Qwen4-35B-A3B modeline tek bir LoRA adaptörü ekleyerek düşük, yüksek ve ultra yüksek akıl yürütme seviyelerinde aynı anda verimliliği artıran bir çözüm sundu. Yeni harness adaptörü, SWE-bench Pro Hard testinde %69.3'lük çözüm oranı elde ederken, yüksek çaba seviyesinde çıktıda %21 daha az token harcıyor.",
+  "detayli_icerik_tr": "Hugging Face, Qwen4-35B-A3B modeline yönelik yeni bir harness adaptörü tanıttı. Bu adaptör, LoRA (Low‑Rank Adaptation) yöntemiyle eğitilerek temel modeli dondururken, modelin çıktısındaki token sayısını ve araç çağrılarını azaltmayı hedefliyor. Özellikle SWE-bench Pro Hard benchmark'ında yüksek akıl yürütme çabası (high) seviyesinde, temel modelin düşük (low) seviyesindeki çıktısına kıyasla %21 daha az token harcayarak aynı %69.3 çözüm oranını (avg@3) koruyor.\n\nAdaptörün eğitimi, TRL'nin AsyncGRPOTrainer'ı kullanılarak UltraTerminal veri setindeki yazılım mühendisliği ve terminal görevleri üzerinde gerçekleştirildi. Önceki sürümlerde tek bir akıl yürütme seviyesine göre GRPO (Group Relative Policy Optimization) ile eğitilen adaptörlerin, diğer seviyelere geçişte performans kaybı yaşadığı gözlemlendi. Bu sorunu aşmak için yeni adaptör, düşük, yüksek ve ultra yüksek (xhigh) seviyelerini aynı anda kapsayan bir çok‑seviyeli kayıp fonksiyonu (Lmulti) ile eğitildi.\n\nAraştırmacılar, avantaj (advantage) hesaplamasında standart GRPO normalizasyonunun verimlilik sinyallerini aşırı büyütmesinin, yüksek çaba seviyesindeki uzunluk cezasının etkisini azaltabileceğini gösterdi. Bunun üzerine, \"Dr. GRPO\" adı verilen bir varyantta standart sapma bölücüsü kaldırılarak, verimlilik farklarının daha tutarlı bir şekilde ödüllendirilmesi sağlandı. Ayrıca, her akıl yürütme seviyesine özgü token ve araç çağrı limitleri belirlenerek, yüksek seviyelerde cezanın ağırlığı azaltıldı.\n\nSonuç olarak, yeni tek LoRA adaptörü sadece performans iyileştirmesi sunmakla kalmadı, aynı zamanda geliştiricilere açık bir eğitim tarifi ve GGUF formatında yerel çalıştırma imkanı sağladı. Topluluk, bu adaptörü Hugging Face Hub'da \"harness-adapter\" etiketi altında bulabilir ve kendi modelleri için benzer adaptörler geliştirebilir.",
+  "onemli_maddeler": [
+    "Adaptör, yüksek akıl yürütme seviyesinde çıktıda %21 daha az token harcayarak aynı %69.3 çözüm oranını koruyor.",
+    "SWE-bench Pro Hard benchmark'ında avg@3 ölçütüyle %69.3'lük çözüm oranı elde edildi.",
+    "Tek LoRA adaptörü, düşük, yüksek ve ultra yüksek (xhigh) seviyelerini aynı anda kapsayan bir GRPO‑temelli çok‑seviyeli eğitimle geliştirildi.",
+    "Dr. GRPO varyantı, standart sapma bölücüsünü kaldırarak verimlilik ödüllerinin daha tutarlı olmasını sağladı.",
+    "Eğitim tarifi ve GGUF dosyası açık kaynak olarak Hugging Face Hub'da paylaşıldı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Tek bir adaptörle çoklu akıl yürütme seviyelerinde verimlilik ve performans artışı sağlanması, kodlama ajanları ve terminal görevleri için önemli bir gelişme teşkil ediyor.",
+  "etiketler": [
+    "Qwen4",
+    "LoRA",
+    "SWE-bench",
+    "Terminal-Bench",
+    "RL"
+  ],
+  "anilan_modeller": [
+    "Qwen4-35B-A3B",
+    "Qwen3.8-27B"
+  ],
+  "yorum_tr": "Bu adaptör, yüksek akıl yürütme çabası gerektiren kodlama görevlerinde hem maliyet hem de performans açısından geliştiricilere önemli bir avantaj sunuyor; aynı zamanda açık kaynak eğitim yöntemi, topluluk katkılarını ve model özelleştirmesini hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen4-35B-A3B-pi-adapted",
+      "benchmark": "SWE-bench Pro Hard",
+      "skor": 69.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "avg@3",
+      "kaynak_metinden_alinti": "Both models achieve a solve rate of 69.3% (avg@3, the mean solve rate over three attempts per task)."
+    }
+  ],
+  "gorsel_url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T00:00:00.000Z",
+  "slug": "the-finest-qwen4-harness-adapters-a-single-lora-adapter-for"
+}

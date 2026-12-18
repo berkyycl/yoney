@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "FlashProve Güncellemesi: Mimari Gizleme, 30 Kat Hız ve Uzun Bağlam Desteği",
+  "ozet_tr": "Anthropic, açık kaynaklı FlashProve prototipini mimari gizleme, güvenlik önlemleri ve %30'a varan hız artışıyla güncelledi. Yeni sürüm, 1 000 token'lık isteklerde 3 680 token/sn, mimari gizleme ile 2 900 token/sn üretirken, 8 k‑256 k token'lık bağlamları da kanıtlayabiliyor.",
+  "detayli_icerik_tr": "Anthropic ve ortak araştırmacılar, Kasım 2023'te yayınladıkları FlashProve prototipine büyük bir güncelleme getirdi. Bu sürümde, bir hizmet sağlayıcının yanıtlarının önceden taahhüt ettiği modelle tutarlı olduğunu kanıtlayan kriptografik kanıtların, gerçek dünya iş yüklerine uygun hâle gelmesi hedeflendi. Özellikle mimari gizleme özelliği sayesinde, modelin ağırlıklarıyla birlikte mimarisi de bir sınıf içinde saklanıyor; sağlayıcı yalnızca \"attention\", \"mixture of experts\" ve \"state‑space\" gibi blokları içeren bir DSL (domain‑specific language) tanımlıyor. Prototip, Llama 4 Maverick ve NVIDIA Nemotron 3 Super gibi iki farklı modeli bu sınıf içinde gizleyebildi.\n\nYeni sürümde üç ana protokol varyantı sunuluyor: hızlı (10‑bit tam sayılar, mimari açık), mimari‑gizleme (12‑bit tam sayılar) ve bf16 (16‑bit kayan nokta) varyantı. Hızlı varyant, 1 k token'lık isteklerde H100 başına 3 680 token/sn kanıt üretirken, mimari‑gizleme varyantı 2 900 token/sn performans gösteriyor. bf16 versiyonu ise 852 token/sn hızla, orijinal ağırlıkların bf16 formatında kanıtlanmasını sağlıyor. Kanıt üretim maliyeti, vLLM prefill maliyetinin 3‑5 katı (mimari gizleme ile 4‑7 kat) olarak tahmin ediliyor; doğrulama ise tek bir CPU çekirdeğinde 0,3‑0,6 saniye sürüyor.\n\nBağlam uzunluğu da önemli ölçüde genişletildi. Önceki sürüm 1 k token'ı kanıtlayabilirken, yeni sürüm kısa‑bağlam modunda 8 k token'a, uzun‑bağlam modunda ise 256 k token'a kadar kanıt üretebiliyor. Uzun‑bağlamda istekler birden fazla GPU'ya dağıtılıyor ve bir kanıt yaklaşık 128 k token'ı kapsıyor. Performans grafikleri, uzun isteklerde de önceki sürümün 1 k token seviyesinden daha hızlı olduğunu gösteriyor.\n\nGüvenlik açısından, protokol yalnızca BLAKE2b hash fonksiyonuna dayanıyor ve post‑kuantum varsayımıyla tasarlanmış. Ayrıca, Lean ile resmi olarak doğrulanmış bir yürütülebilir doğrulayıcı ve Rust ile yazılmış, WebAssembly'e derlenebilen hızlı bir doğrulayıcı sunuluyor. Rust doğrulayıcı, Lean doğrulayıcısının mantığını formal olarak kanıtlıyor; düşük seviyeli optimizasyonlar ise test edilerek güvenlik garantisi dışına çıkmıyor. Bu güncelleme, kriptografik kanıtların AI hizmetlerinde pratik kullanımına bir adım daha yaklaştırıyor.",
+  "onemli_maddeler": [
+    "Mimari gizleme: Modelin mimarisi de ağırlıklarla birlikte gizleniyor, sadece bir DSL sınıfı yayınlanıyor.",
+    "30 kat hız artışı: 1 k token isteklerde 3 680 token/sn (mimari gizleme ile 2 900 token/sn) üretilebiliyor.",
+    "Uzun bağlam desteği: Kısa‑modda 8 k, uzun‑modda 256 k token kanıtlanabiliyor.",
+    "Formel doğrulanmış hızlı doğrulayıcı: Lean ve Rust tabanlı iki doğrulayıcı sunuluyor.",
+    "bf16 desteği: Orijinal ağırlıkların 16‑bit kayan nokta formatında kanıtlanması mümkün."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "FlashProve'un performans ve gizlilik iyileştirmeleri, AI hizmet sağlayıcılarının model bütünlüğünü kanıtlamasını pratik bir seviyeye taşıyarak sektörde güvenlik standartlarını yükseltecek.",
+  "etiketler": [
+    "kriptografik kanıt",
+    "zero-knowledge",
+    "AI güvenliği",
+    "performans",
+    "FlashProve"
+  ],
+  "anilan_modeller": [
+    "Llama 4 Maverick",
+    "NVIDIA Nemotron 3 Super"
+  ],
+  "yorum_tr": "Bu güncelleme, AI sağlayıcılarının model sahteciliğini önleme ve veri sızdırma riskini azaltma konusunda güçlü bir araç sunuyor; geliştiriciler daha güvenli hizmetler sunabilirken, kullanıcılar da yanıtların doğruluğu konusunda artan bir güven elde edecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "FlashProve bf16 variant",
+      "benchmark": "tokens per second per H100",
+      "skor": 852,
+      "birim": "tokens/sec",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "1k-token requests",
+      "kaynak_metinden_alinti": "bf16 variant … up to 852 tokens/sec"
+    }
+  ],
+  "gorsel_url": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
+  "url": "https://www.anthropic.com/research/progress-on-flashprove",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-17T00:00:00.000Z",
+  "slug": "progress-on-flashprove-new-features-and-improved-efficiency"
+}

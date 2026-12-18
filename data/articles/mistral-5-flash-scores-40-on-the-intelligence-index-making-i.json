@@ -1,0 +1,122 @@
+{
+  "baslik_tr": "Mistral 5 Flash, 40 puanla Çin dışı en iyi açık model oldu",
+  "ozet_tr": "Mistral, yeni açık‑ağırlıklı modelleri Mistral 5 Flash ve Nano ile yapay zeka performans haritasında önemli bir sıçrama yaptı. Flash, Artificial Analysis Intelligence Index'te 40 puan alarak Çin dışındaki en güçlü açık model konumuna yükseldi; Nano da 36 puanla ikinci sırada yer aldı. Hem parametre verimliliği hem de işlem maliyeti açısından rekabet avantajı sunan bu modeller, Avrupa’nın bağımsız AI altyapısı hedeflerine de hizmet ediyor.",
+  "detayli_icerik_tr": "Mistral, geçen ay Large 4'ün lansmanından sadece on hafta sonra iki yeni açık‑ağırlıklı modelin ön izlemelerini duyurdu. 5 Flash, 422 milyar parametreye sahipken sadece 24 milyarını token başına aktif olarak kullandığı bir mimariye sahip; Nano ise 95 milyar parametreli olup, her token için yaklaşık 7 milyar aktif parametre çalıştırıyor. Her iki model de tek bir Nvidia H100/H200 GPU üzerinde çalışabiliyor ve 1 milyon tokenlık bir bağlam penceresi sunuyor.\n\nArtificial Analysis tarafından hazırlanan Intelligence Index testinde Flash 40 puan, Nano 36 puan alarak en yüksek puanları elde etti. Tek rakipleri Kimi K3.1 Pro (47 puan) ve Deepseek V4.1 Flash 1214 (41 puan) gibi Çin merkezli modellerdi; Amazon Ergo ise 38 puanla geride kaldı. Flash, sadece 24 milyar aktif parametreyle Ergo'nun 55 milyar aktif parametresine kıyasla daha düşük bir maliyetle (görev başına 0,83 $) daha iyi performans gösterdi.\n\nKodlama yetenekleri de test edildi; Mistral'ın kendi iç kod deposundan seçilen 200 çekme isteği üzerinden yapılan bağımsız kodlama testinde Flash %77 başarı oranı yakalarken Large 4 %60 oranındaydı. Ayrıca Flash, Coding Agent Index'te 43 puan alarak Nano'nun 31 puanının çok üzerinde bir skor elde etti. Siber güvenlik indeksinde ise Flash 65 puan, Nano 64 puan alarak Kimi K3.1 Pro ve diğer açık modelleri geride bıraktı ve hem model hem de maliyet bazında en verimli seçenek olarak öne çıktı.\n\nMistral, modellerin ağırlıklarını Hugging Face üzerinden değiştirilmiş MIT lisansı ile sunuyor; ancak yıllık geliri 1 milyar $'ı aşacak şirketler ve bulut hizmeti sağlayıcıları ayrı bir anlaşma yapmalı. Şirket, Avrupa veri merkezlerine odaklanarak veri gizliliği ve ABD dışı bağımsızlık vurgusunu artırıyor ve bu strateji, Avrupa’nın AI altyapısına olan talebini karşılamayı hedefliyor.",
+  "onemli_maddeler": [
+    "Mistral 5 Flash, Intelligence Index'te 40 puan alarak Çin dışındaki en iyi açık model oldu.",
+    "Flash ve Nano, tek bir H100/H200 GPU üzerinde çalışıp 1 M token bağlam penceresi sunuyor.",
+    "Flash, görev başına 0,83 $ maliyetle en düşük fiyatlı yüksek performanslı açık model konumunda.",
+    "Kodlama testinde Flash %77 başarı, Cyber Index'te 65 puan alarak liderliği pekiştirdi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Avrupa merkezli bir şirketin, Çin dışındaki en güçlü açık model konumuna yükselmesi, bölgesel AI bağımsızlığı ve rekabeti açısından kritik bir gelişmedir.",
+  "etiketler": [
+    "Mistral",
+    "AI",
+    "open-source",
+    "benchmark",
+    "Europe"
+  ],
+  "anilan_modeller": [
+    "Mistral 5 Flash",
+    "Mistral 5 Nano",
+    "Large 4",
+    "Kimi K3.1 Pro",
+    "Deepseek V4.1 Flash 1214",
+    "Amazon Ergo",
+    "Claude Opus 5.5",
+    "Claude Haiku 5.5"
+  ],
+  "yorum_tr": "Mistral'ın yeni modelleri, yüksek performans ve düşük işletme maliyetiyle Avrupa pazarında bağımsız AI çözümlerine yönelen şirketler için cazip bir alternatif sunuyor; ancak hâlâ ABD ve Çin'in kapalı sistemlerinin kodlama ve ajan görevlerindeki üstünlüğünü kapatmak için daha fazla araştırma ve altyapı yatırımı gerekiyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "Intelligence Index",
+      "skor": 40,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Flash scored 40 points on the Artificial Analysis Intelligence Index"
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Intelligence Index",
+      "skor": 36,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Nano scored 36 points"
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "Coding Agent Index",
+      "skor": 43,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Flash scored 43 points on the Coding Agent Index"
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Coding Agent Index",
+      "skor": 31,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Nano earned 31 points, roughly on par with Claude Haiku 5.5"
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "Cyber Index",
+      "skor": 65,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Flash scored 65 points on the Artificial Analysis Cyber Index"
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Cyber Index",
+      "skor": 64,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Nano and Kimi K3.1 Pro ... scored 64 points each"
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "Independent coding test (pull requests)",
+      "skor": 77,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "pass@1",
+      "kaynak_metinden_alinti": "Flash solved 77 percent of them"
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "Cost per task",
+      "skor": 0.83,
+      "birim": "$",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Flash costs $0.83 per task"
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Cost per task",
+      "skor": 0.48,
+      "birim": "$",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Nano costs $0.48 per task"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
+  "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-18T11:49:29.000Z",
+  "slug": "mistral-5-flash-scores-40-on-the-intelligence-index-making-i"
+}
