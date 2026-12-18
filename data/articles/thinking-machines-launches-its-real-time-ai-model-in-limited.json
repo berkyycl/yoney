@@ -1,0 +1,52 @@
+{
+  "baslik_tr": "Thinking Machines, gerçek zamanlı AI modeli Inkling Interaction'ı sınırlı ön izleme ile piyasaya sürdü",
+  "ozet_tr": "Thinking Machines Lab, 410 milyar parametreli yeni gerçek zamanlı yapay zeka modeli Inkling Interaction'ı ABD'de sınırlı bir web demosu olarak kullanıma açtı. Model, aynı anda ses, video ve ekran paylaşımını işleyerek konuşma sırasında bağlamı analiz edip gerektiğinde arka plan ajanlarına görev devredebiliyor ve şirketin kendi benchmark testinde Google Gemini 4 Live'ı hafifçe geride bırakıyor.",
+  "detayli_icerik_tr": "Mira Murati liderliğindeki Thinking Machines Lab (TML), bahar aylarında vaat ettiği gerçek zamanlı AI modelini nihayet sınırlı bir ön izleme olarak sunarak sözünü tuttu. Inkling Interaction adı verilen bu model, ses, video ve ekran paylaşımını aynı anda dinleyip yanıt verebiliyor; kullanıcı konuşurken sessiz kalıp, bağlam değiştiğinde otomatik olarak devreye giriyor ve daha karmaşık görevleri arka plan ajanlarına yönlendiriyor. Şirket blogundaki video örneklerinde, Brilliant platformunun bir öğretmeni, öğrencinin (Brilliant çalışanı) bir matematik denklemini adım adım çözmesini izlerken nazikçe ara verip yönlendiriyor; ayrıca bir konuşma girdisi aynı anda bir grafik, 3D model ve web sayfasına dönüştürülüyor.\n\nModelin teknik boyutu Mayıs ayında duyurulan 276 milyar parametreden artarak yaklaşık 410 milyar parametreye yükseltilmiş. Kullanıcılar ABD içinde ücretsiz web demosunu deneyimleyebiliyor, ancak geliştiricilerin entegrasyon yapabilmesi için bekleme listesine kaydolması gerekiyor ve şirket önümüzdeki aylarda erişimi genişletmeyi planlıyor. Demo oturumları kişi başına en fazla altı dakika, günde 15 kez sınırlı.\n\nPerformans açısından Inkling Interaction, şirketin kendi ölçümlerine göre Google Gemini 4 Live'ı konuşmadan konuşmaya (speech-to-speech) indeksinde 86.9 puanla, Gemini'nin 86.6 puanını geçerek hafif bir üstünlük sağladı. Ancak konuşma başlatma gecikmesi açısından 0.55 saniye ile Gemini'nin 0.41 saniyesine kıyasla daha yavaş bulunuyor. Model ayrıca, kullanıcının konuşmayı durdurmasını bekleyip ardından görev başlatması ve video akışını saniyede bir kez kontrol etmesi gibi sınırlamalara sahip.\n\nŞirket, şu anda 40 milyar dolar değerleme ile yeni bir finansman turu yürütüyor; bu rakam, önceki 50 milyar dolar hedefinin altında olsa da iki yaşındaki bir girişim için hâlâ yüksek. Kurucu ortakların bir kısmının bu yıl şirketten ayrılması Murati tarafından \"çok acı verici\" olarak nitelendirildi. Inkling Interaction'ın tam erişimi ve daha büyük modellerin yıl sonuna kadar gelmesi bekleniyor, bu da TML'in AI pazarındaki konumunu güçlendirebilir.",
+  "onemli_maddeler": [
+    "Inkling Interaction, ses, video ve ekran paylaşımını aynı anda işleyebilen gerçek zamanlı bir AI modeli.",
+    "Model, şirketin kendi benchmark testinde Google Gemini 4 Live'ı speech-to-speech indeksinde 86.9 ile 86.6 puanla geçiyor.",
+    "410 milyar parametreye sahip olan Inkling Interaction, Mayıs ayında duyurulan 276 milyar parametrelik sürümden önemli ölçüde büyütülmüş."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Yeni bir gerçek zamanlı AI modeli, büyük parametre sayısı ve rekabetçi benchmark sonuçlarıyla sektörde dikkat çekiyor; ancak henüz sınırlı erişim ve performans kısıtlamaları nedeniyle tam bir dönüm noktası değil.",
+  "etiketler": [
+    "yapay zeka",
+    "gerçek zamanlı",
+    "speech-to-speech",
+    "Inkling Interaction",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Inkling Interaction",
+    "Gemini 4 Live"
+  ],
+  "yorum_tr": "Inkling Interaction, çoklu modalite desteği ve anlık etkileşim yeteneğiyle geliştiricilere yeni bir araç sunuyor; ancak erişim sınırlamaları ve başlangıç gecikmesi gibi teknik kısıtlamalar, geniş çaplı benimsenmeden önce iyileştirilmesi gereken alanlar olarak öne çıkıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Inkling Interaction",
+      "benchmark": "speech-to-speech index",
+      "skor": 86.9,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "By the company’s own benchmarks, it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6"
+    },
+    {
+      "model": "Inkling Interaction",
+      "benchmark": "speech start latency",
+      "skor": 0.55,
+      "birim": "s",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "though it’s slower to start speaking, at about 0.55 seconds versus 0.41"
+    }
+  ],
+  "gorsel_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source": "TechCrunch AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-18T01:32:25.000Z",
+  "slug": "thinking-machines-launches-its-real-time-ai-model-in-limited"
+}

@@ -1,0 +1,70 @@
+{
+  "baslik_tr": "Nemotron 3.5 Transcribe’da Arapça ASR: Prompt Dili WER’i %11.3 Azalttı",
+  "ozet_tr": "NVIDIA’nın Nemotron 3.5 Transcribe modeli, aynı ses verisi üzerinde sadece talimat dilini değiştirerek %11,3 puanlık bir Word Error Rate (WER) düşüşü sağladı. Arapça talimat, İngilizce talimatın aksine çıktıyı büyük ölçüde Arap alfabesine çevirerek hatalı script kullanımını azalttı. Bu bulgu, ses‑metin modellerinde talimat dilinin performans üzerindeki kritik etkisini ortaya koyuyor.",
+  "detayli_icerik_tr": "NVIDIA Nemotron 3.5 Transcribe, ses kodlayıcı ve bir dil modeli kombinasyonu ile çalışan bir talimat‑takipli ASR sistemidir. Araştırmacılar, 6.189 kliplik SADA test setinde aynı ses, model ağırlıkları ve çözümleme ayarları kullanılarak iki farklı talimat (İngilizce ve Arapça) ile karşılaştırma yaptı. İngilizce talimat \"Use Arabic script only\" ifadesine rağmen model, 2.317 klipte Tamil, Devanagari, Latin gibi farklı alfabelerle çıktı üretirken, Arapça talimat sadece 422 klipte hatalı script kullandı ve toplam WER %56,55'ten %45,27'ye geriledi.\n\nİki‑yönlü bir deneyde, talimat içeriği aynı tutulup sadece dil değiştirildiğinde de benzer bir iyileşme gözlendi. İngilizce talimatın Arapçaya çevrilmesi WER'i 10,47 puan, Arapça talimatın İngilizceye çevrilmesi ise 5,90 puan düşürdü. Bu, hem talimat dilinin hem de ifadenin model çıktısını etkilediğini gösteriyor. Modelin mimarisi, ses kodlayıcıdan gelen gömme vektörlerinin dil modeline bir \"audio placeholder\" olarak eklenmesiyle çalışıyor; farklı talimatlar bu yerleştirme konumlarını ve dil modeli gizli durumlarını değiştirerek script seçiminde fark yaratıyor.\n\nArapça talimatın etkisi sadece SADA setiyle sınırlı kalmadı. Altı farklı Open Universal Arabic ASR Leaderboard test setinde (Common Voice 18, MASC temiz ve gürültülü, MGB‑2, Casablanca) de WER ve CER değerleri her zaman daha düşük çıktı. Ortalama olarak, altı setin birleşik WER'i %36,01'den %30,89'a, CER ise %19,09'dan %13,32'ye düştü. Bölgesel analizlerde, örneğin Casablanca setinde Mısır etiketli 825 klipte WER %43,97 iken genel ortalama %63,32 olarak yüksek kaldı; bu, veri çeşitliliğinin ve lehçe farklılıklarının hâlâ zorluk yarattığını gösteriyor.\n\nAraştırmacılar, talimatın sadece dilini değiştirmenin yanı sıra, talimatın konumunu (kullanıcı mesajı vs. sistem mesajı) ve lehçe ipuçlarını da test etti. Sistem mesajına taşındığında Tamil‑script çıktısı 172'den 32'ye düşse de WER hafifçe yükseldi. Ayrıca, sadece Arapça harfleri izin veren bir kodlama kısıtlaması WER'i %75,85'e çıkararak performansı bozdu. Bu bulgular, talimatın içeriği ve konumunun model davranışını şekillendirdiğini, ancak kodlama kısıtlamalarının tek başına çözüm olmadığını ortaya koyuyor.",
+  "onemli_maddeler": [
+    "Arapça talimat, aynı veri ve model koşullarında WER'i %11,28 puan (11,3%) düşürdü.",
+    "Talimat dili ve ifadesi birlikte etkili; dil değişikliği tek başına da %5‑10 arası iyileşme sağladı.",
+    "Altı farklı Arapça test setinde hem WER hem de CER tüm setlerde azaldı; ortalama WER %30,89, CER %13,32.",
+    "Modelin script seçimi, dil modeli içinde ilk script‑taşıyan token seviyesinde farklılaşıyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Araştırma, çokdilli ASR modellerinde talimat dilinin performans üzerindeki büyük etkisini sayısal olarak kanıtlayarak, prompt mühendisliğinin ses‑metin sistemlerinde kritik bir parametre olduğunu gösteriyor.",
+  "etiketler": [
+    "ASR",
+    "Arapça",
+    "Nemotron 3.5",
+    "Prompt Engineering",
+    "Benchmark"
+  ],
+  "anilan_modeller": [
+    "Nemotron 3.5 Transcribe"
+  ],
+  "yorum_tr": "Bu bulgu, geliştiricilerin ASR sistemlerini yerelleştirirken sadece veri ve model değil, talimat diline de özen göstermeleri gerektiğini işaret ediyor. Prompt tasarımı, özellikle çokdilli ve lehçe‑zengin dillerde doğruluk artışı sağlayabilecek düşük maliyetli bir iyileştirme yolu sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Nemotron 3.5 Transcribe",
+      "benchmark": "SADA test set",
+      "skor": 45.27,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "WER",
+      "kaynak_metinden_alinti": "Arabic prompt WER 45.27% (English prompt 56.55%) on the 6,189‑clip SADA test set"
+    },
+    {
+      "model": "Nemotron 3.5 Transcribe",
+      "benchmark": "SADA test set",
+      "skor": 24.85,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "CER",
+      "kaynak_metinden_alinti": "Arabic prompt CER 24.85% on the SADA test set"
+    },
+    {
+      "model": "Nemotron 3.5 Transcribe",
+      "benchmark": "Unweighted six-set mean",
+      "skor": 30.89,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "WER",
+      "kaynak_metinden_alinti": "Mean WER across six Arabic test sets 30.89% with Arabic instruction"
+    },
+    {
+      "model": "Nemotron 3.5 Transcribe",
+      "benchmark": "Unweighted six-set mean",
+      "skor": 13.32,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "CER",
+      "kaynak_metinden_alinti": "Mean CER across six Arabic test sets 13.32% with Arabic instruction"
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T05:00:13.000Z",
+  "slug": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp"
+}
