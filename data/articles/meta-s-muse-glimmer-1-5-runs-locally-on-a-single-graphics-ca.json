@@ -1,0 +1,64 @@
+{
+  "baslik_tr": "Meta'nın Muse Glimmer 1.5 Tek GPU’da 24 GB Bellek ile Çalışıyor",
+  "ozet_tr": "Meta, 30 milyar parametreli Muse Glimmer 1.5 modelini 24 GB VRAM’e sahip tek bir grafik kartı üzerinde yerel olarak çalıştırılabilir hâle getirdi. Model, önceki sürümüne göre kodlama ve uzun zincirli akıl yürütme görevlerinde büyük sıçramalar yaparken, hâlâ gerçek bilgi alanında zorluklar yaşıyor.",
+  "detayli_icerik_tr": "Meta, açık kaynaklı Muse Glimmer 1.5 modelini duyurdu. 30 milyar parametreli bu model, Glimmer 1.0'in mimarisini korurken kodlama görevlerinde çok daha yüksek performans sunuyor ve daha kısa akıl yürütme zincirleriyle sorunları çözüyor. Model, 4‑bit kuantize edilmiş sürümleriyle en az 24 GB VRAM (RTX 4090, RX 7900 XTX gibi) ya da 32 GB belleğe sahip bir Mac (M4/M5 çip) gerektiriyor; 32 GB bellekte bir milyon token, 24 GB bellekte ise 512 000 token bağlam penceresi sağlanıyor.\n\nModel, Hugging Face üzerinden Apache 2.0 lisansı ile indirilebilir ve yerel çalıştırma için Meta'nın muse‑inference aracı, llama.cpp ya da vLLM gibi popüler çerçeveler kullanılabilir. Glimmer 1.5, Glimmer 1.0, Inkling 2 Mini ve iki Qwen modeliyle karşılaştırıldığında AI ajanları, kodlama, çok‑modal, çok‑dilli ve akıl yürütme benchmarklarının neredeyse tamamında üstünlük sağladı; sadece ScreenSpot Pro ve AA‑Omniscience v1.1 testlerinde diğer modeller öne çıktı.\n\nArtificial Analysis tarafından hazırlanan Intelligence Index v5.1'de 31 puan toplayarak 50 milyar parametrenin altında kalan tüm açık modellerin ve daha büyük Mistral Large 4'ün önüne geçti. Ancak model hâlâ gerçek bilgiye dayalı sorularda zayıf; AA testlerine göre en zor soruların %51'ine yanıt vermeyi reddediyor, bu da halüsinasyon oranını %84'ten %34'e düşürüyor.\n\nMeta, bu adımla hem araştırmacıların hem de geliştiricilerin büyük ölçekli modelleri daha erişilebilir bir donanımda deneyimlemesini hedefliyor. Açık lisans ve geniş topluluk desteği, modelin ekosistemde hızlı bir şekilde benimsenmesini ve yeni uygulama senaryolarının ortaya çıkmasını sağlayabilir.",
+  "onemli_maddeler": [
+    "Muse Glimmer 1.5, 30 B parametreyle kodlama ve akıl yürütme görevlerinde Glimmer 1.0'ı geride bıraktı.",
+    "Model, 24 GB VRAM'li tek bir GPU ya da 32 GB belleğe sahip bir Mac üzerinde yerel olarak çalıştırılabiliyor.",
+    "Intelligence Index v5.1'de 31 puan alarak 50 B altındaki tüm açık modelleri ve daha büyük Mistral Large 4'ü geçti."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Meta'nın büyük bir açık modelin tek bir GPU’da çalıştırılabilir hâle gelmesi, araştırma ve geliştirme ekosisteminde erişilebilirliği artırarak sektörde önemli bir dönüşüm yaratıyor.",
+  "etiketler": [
+    "Meta",
+    "Muse Glimmer 1.5",
+    "Açık Model",
+    "Kodlama",
+    "Yerel Çalıştırma"
+  ],
+  "anilan_modeller": [
+    "Glimmer 1.0",
+    "Inkling 2 Mini",
+    "Qwen",
+    "Mistral Large 4",
+    "ScreenSpot Pro"
+  ],
+  "yorum_tr": "Muse Glimmer 1.5'in tek GPU’da çalıştırılabilir olması, özellikle sınırlı donanıma sahip araştırmacılar ve geliştiriciler için büyük bir fırsat sunuyor; aynı zamanda hâlâ bilgi doğruluğu konusunda iyileştirme gerektirdiği görülüyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "Intelligence Index v5.1",
+      "skor": 31,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The model scored 31 points on the Intelligence Index v5.1 from Artificial Analysis."
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "Hallucination Rate (AA)",
+      "skor": 34,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It declines to answer 51 percent of the toughest test questions, which helps bring its hallucination rate down from 84 percent to 34 percent."
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "benchmark": "Non-response Rate (AA)",
+      "skor": 51,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It declines to answer 51 percent of the toughest test questions, which helps bring its hallucination rate down from 84 percent to 34 percent."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+  "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-19T10:00:53.000Z",
+  "slug": "meta-s-muse-glimmer-1-5-runs-locally-on-a-single-graphics-ca"
+}
