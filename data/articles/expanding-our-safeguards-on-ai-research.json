@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Anthropic, Claude modellerinde LLM ön‑eğitim araştırmalarını engelleyen yeni güvenlik önlemleri duyurdu",
+  "ozet_tr": "Anthropic, yeni Claude Opus modelinden itibaren büyük dil modellerinin (LLM) ön‑eğitim, tokenizasyon ve ölçeklendirme gibi araştırmalarını otomatik olarak engelleyecek. Bu kısıtlamalar, modelin yeteneklerinin Claude Opus 5.5 seviyesini aşmasını önleyerek, hesaplama çarpanlarının yayılmasını ve potansiyel riskleri sınırlamayı amaçlıyor.",
+  "detayli_icerik_tr": "Anthropic, Claude serisinin bir sonraki Opus sürümünden itibaren LLM ön‑eğitim verileri, tokenizatörler, model mimarileri, optimizasyon teknikleri ve ölçeklendirme konularına yönelik araştırma isteklerini bloklayacak. Engellenen istekler, kullanıcıya görünür bir uyarı ile bildirilirken, aynı çalışma daha eski bir Claude modeline otomatik olarak yönlendirilecek. API geliştiricileri bu bloklamayı isteğe bağlı olarak devre dışı bırakma seçeneğine sahip olacak.\n\nBu önlemler, sadece LLM araştırmalarını hedef alıyor; kodlama, finansal modelleme, öneri sistemleri veya dolandırıcılık önleme gibi diğer makine‑öğrenme alanları etkilenmeyecek. Ancak bloklamaların %100 doğru çalışmayacağı ve bazen istenmeyen LLM‑ile ilgili çalışmaları da kısıtlayabileceği kabul ediliyor.\n\nAnthropic, modelin yeteneklerini yavaşlatan iki temel yaklaşım tanımlıyor: bloklamalar ve eğitimde yapılan değişiklikler. Bloklamalar, belirli istekleri doğrudan durdururken, eğitim değişiklikleri modelin kendisini, özellikle ön‑eğitim yöntemleri ve algoritma keşifleri konusunda daha az bilgi sahibi olacak şekilde tasarlıyor. Bu sayede yeni modellerin Claude Opus 5.5’in ötesine geçmesi engelleniyor, aynı zamanda kodlama ve geleneksel makine‑öğrenme performansları üzerindeki etkileri minimum seviyede tutuluyor.\n\nŞirket, bu adımların bazı müşterileri rahatsız edeceğini ve kullanım deneyimini kısıtlayabileceğini biliyor, ancak güvenlik risklerini azaltmak ve AI gelişiminin kontrol dışına çıkmasını önlemek için gerekli olduğunu vurguluyor. İç araştırma modelleri bu sınırlamalardan muaf tutulurken, dışarıya sunulan modellerde güvenlik önceliği olarak bu kısıtlamalar uygulanıyor. Anthropic ayrıca, model ağırlık güvenliği, bekleme periyotları ve dış denetçilerle iş birliği gibi ek önlemlerle riskleri daha da azaltmayı planlıyor.",
+  "onemli_maddeler": [
+    "Claude Opus serisinin bir sonraki sürümünde LLM ön‑eğitim, tokenizasyon ve ölçeklendirme araştırmaları otomatik olarak engellenecek.",
+    "Bloklamalar kullanıcıya görünür; engellenen istekler daha eski bir Claude modeline yönlendirilecek ve API geliştiricileri isteğe bağlı olarak devre dışı bırakabilecek.",
+    "Modelin eğitiminde yapılan değişiklikler, yeni modellerin compute multiplier keşiflerinde ilerlemesini sınırlayarak Claude Opus 5.5 seviyesinin ötesine geçmesini önleyecek."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Modelin araştırma kullanımına getirilen kısıtlamalar, AI güvenliği ve rekabet dinamiklerini etkileyen kritik bir politika değişikliği olduğundan sektörde geniş yankı uyandırması bekleniyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "Claude",
+    "pretraining engeli",
+    "compute multiplier",
+    "Anthropic"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.5",
+    "Claude Fable 5.2"
+  ],
+  "yorum_tr": "Bu adım, büyük dil modellerinin yeteneklerinin kontrolsüz bir şekilde artmasını önleyerek güvenlik risklerini azaltmayı hedefliyor; geliştiriciler daha sınırlı bir araştırma ortamıyla karşılaşırken, düzenleyiciler ve güvenlik topluluğu bu yaklaşımı olumlu bir örnek olarak görebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Anthropic",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T00:00:00.000Z",
+  "slug": "expanding-our-safeguards-on-ai-research"
+}

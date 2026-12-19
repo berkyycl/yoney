@@ -1,0 +1,65 @@
+{
+  "baslik_tr": "Qodo, GPT-5.6 ile kod incelemelerinde %50 token tasarrufu ve %50 daha hızlı sonuç elde etti",
+  "ozet_tr": "OpenAI'nin GPT-5.6 modeli, Qodo'nun kod inceleme benchmark'ında GPT-5.5'e kıyasla token tüketimini yarı yarıya azaltarak incelemeleri %1.5 kat hızlandırdı. GPT-6 Sol ise kullanıcıların hataları düzeltme oranını %20 artırarak kaliteyi yükseltti. Bu gelişmeler, büyük ölçekli işletmelerde yıllık yüz binlerce mühendislik saatinin tasarruf edilmesini sağlıyor.",
+  "detayli_icerik_tr": "OpenAI'nin yeni GPT-5.6 modeli, Qodo'nun gerçek dünya pull request'leri üzerindeki testlerinde token kullanımını %50 azaltırken inceleme süresini %1.5 oranında kısalttı. Qodo'nun kurucu ortaklarından Itamar Friedman, \"Benchmark'ımızda GPT-5.6, GPT-5.5'e göre hem maliyet hem de hız açısından belirgin bir üstünlük sağladı\" dedi.\n\nQodo, GPT-6 ailesinin Sol ve Luna modellerini üretim ortamında kullanıyor. Özellikle GPT-6 Sol, hataları ve kural ihlallerini tespit etmede en yüksek recall değerine ulaşırken, Luna modeli en yüksek precision ve en düşük maliyeti sunuyor. GPT-6 Sol'a geçiş, kullanıcıların bulduğu hataları düzeltme oranını %20 artırdı.\n\nŞirket, bu iyileştirmelerin işletmelere sağladığı somut faydaları da vurguluyor. Dünyanın en büyük perakendecilerinden biri, Qodo ve OpenAI modelleri sayesinde yılda 450.000 saat, bir küresel finansal yazılım firması ise 100.000 saatten fazla mühendislik zamanı tasarrufu sağladı. Ayrıca bir iş yönetimi şirketi, ayda 800'den fazla potansiyel sorunu üretime girmeden yakalıyor.\n\nQodo'nun mimarisi, OpenAI modellerinin sunduğu akıl yürütmeyi, şirketin kendi bağlam motoru, çoklu ajan yapısı ve doğrulama katmanlarıyla birleştiriyor. Bu sayede kod değişiklikleri, sistem bağlamı ve geçmişiyle birlikte inceleniyor, risk ve kapsamına göre farklı derinlikte incelemeler uygulanıyor. Azure üzerinden sağlanan API erişimi ve OpenAI'nin sıfır veri saklama politikası, kurumsal güvenlik ve uyumluluk gereksinimlerini karşılamada kritik rol oynuyor.",
+  "onemli_maddeler": [
+    "GPT-5.6, Qodo'nun kod inceleme benchmark'ında token kullanımını %50 azaltarak maliyet tasarrufu sağladı.",
+    "GPT-5.6, aynı benchmark'ta inceleme hızını %1.5 kat artırdı.",
+    "GPT-6 Sol, kullanıcıların hataları düzeltme oranını %20 yükseltti.",
+    "Büyük ölçekli işletmeler, Qodo ve OpenAI modelleri sayesinde yılda yüz binlerce mühendislik saatini tasarruf ediyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "OpenAI modellerinin performans ve maliyet iyileştirmeleri, kurumsal yazılım geliştirme süreçlerinde büyük verimlilik artışı sağladığı için sektörel etkisi yüksek.",
+  "etiketler": [
+    "code review",
+    "AI governance",
+    "OpenAI",
+    "GPT-6",
+    "software engineering"
+  ],
+  "anilan_modeller": [
+    "GPT-5.5",
+    "GPT-5.6",
+    "GPT-6 Sol",
+    "GPT-6 Luna",
+    "GPT-6 Astra"
+  ],
+  "yorum_tr": "Bu gelişmeler, AI destekli kod inceleme araçlarının hem hız hem de doğruluk açısından olgunlaştığını gösteriyor; geliştiriciler daha az maliyetle daha güvenli kod üretebilirken, işletmeler de mühendislik verimliliğini önemli ölçüde artırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-5.6",
+      "benchmark": "Qodo code review benchmark",
+      "skor": 50,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "token usage per review",
+      "kaynak_metinden_alinti": "On our benchmark, OpenAI’s GPT‑5.6 cut token usage per review by roughly half ..."
+    },
+    {
+      "model": "GPT-5.6",
+      "benchmark": "Qodo code review benchmark",
+      "skor": 1.5,
+      "birim": "x",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "review latency",
+      "kaynak_metinden_alinti": "GPT‑5.6 delivered reviews 1.5 times as fast as GPT‑5.5 ..."
+    },
+    {
+      "model": "GPT-6 Sol",
+      "benchmark": "Qodo bug‑finding effectiveness benchmark",
+      "skor": 20,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "share of bug findings acted on",
+      "kaynak_metinden_alinti": "When we moved from GPT‑5.6 Sol to GPT‑6 Sol, we saw an increase in the share of bug findings that our users acted on by about 20%."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T00:00:00.000Z",
+  "slug": "qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens"
+}

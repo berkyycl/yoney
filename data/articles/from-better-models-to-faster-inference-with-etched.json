@@ -1,0 +1,90 @@
+{
+  "baslik_tr": "OpenAI ve Etched İşbirliğiyle Yeni Donanımda İnferans Saatler İçinde %97 Roofline Performansa Ulaştı",
+  "ozet_tr": "OpenAI, Etched'in yeni nesil donanımı için otomatik kernel geliştirme ve optimizasyon yeteneğini gösterdi. Modeller, sadece belgelerden yola çıkarak Kimi‑K3 Gated MLA çekirdeğini %97 roofline verimliliğine ve çeşitli büyük modellerde %14‑116 arasındaki performans artışlarına ulaştırdı.",
+  "detayli_icerik_tr": "OpenAI ve Etched, yeni bir silikon mimarisi için kernel geliştirme sürecini otomatikleştirerek geleneksel mühendislik sürecinin haftalarca süren aşamasını saatler içinde tamamladı. Etched'in programlama modeli ve mimari dokümantasyonu sağlandığında, OpenAI modelleri sayısal olarak doğru bir Kimi‑K3 Gated MLA çekirdeği oluşturdu ve bunu 28 saat içinde donanımın teorik performans sınırının %97'sine (roofline) yaklaştırdı.\n\nBu otomatikleştirilmiş süreç, sadece yeni bir çekirdek üretmekle kalmadı, aynı zamanda mevcut optimize edilmiş modellerin performansını da artırdı. Kimi‑K3‑2.8T modelinin ön doldurma (prefill) verimliliği çip başına %14,21 oranında yükseltilirken, çıktı kalitesi %0,999 üzerindeki kosinüs benzerliğiyle korundu. DeepSeek‑V3.1 671B modeli ise farklı eşzamanlılık seviyelerinde (C=1, C=16, C=256) sırasıyla %27, %49 ve %116 oranında çözümleme (decode) hızı kazandı; bu artışların her biri KL divergence değerinin 0,015'in altında kalmasıyla doğrulandı.\n\nKimi KDA decode çekirdeği de benzer bir iyileştirme gördü; 8 eşzamanlılıkta mühendis‑optimize bazına göre %21,25 daha hızlı çalıştı. Bu sonuçlar, OpenAI modellerinin eğitim verilerinde yer almayan heterojen donanım platformlarına hızlıca uyum sağlayabildiğini ve ölçülen geribildirimle optimum değişiklikleri keşfedebildiğini gösteriyor. Şirket, Etched'in ilk nesil sisteminde bu yetenekleri daha da geliştirerek, kitlesel üretime geçişte performans sınırlarını zorlamayı hedefliyor.",
+  "onemli_maddeler": [
+    "OpenAI modelleri, Etched'in yeni donanımı için sadece 28 saat içinde %97 roofline verimliliğine ulaşan bir kernel geliştirdi.",
+    "Kimi‑K3‑2.8T modelinde ön doldurma throughput'u %14,21 artırıldı; DeepSeek‑V3.1'de decode hızı eşzamanlılıkta %27‑116 arasında yükseltildi.",
+    "Optimizasyon süreci, modellerin eğitim verilerinde bulunmayan mimarilerde bile yüksek doğruluk (%0,999 kosinüs benzerliği) ve düşük KL divergence (≤0,015) ile çalışabildiğini kanıtladı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Yeni bir donanım platformunda otomatik kernel geliştirme ve optimizasyon yeteneği, AI altyapı geliştirme süresini dramatik şekilde kısaltarak sektörde rekabet avantajı sağlıyor.",
+  "etiketler": [
+    "OpenAI",
+    "Etched",
+    "inference",
+    "kernel optimization",
+    "hardware acceleration"
+  ],
+  "anilan_modeller": [
+    "Kimi-K3",
+    "Kimi-K3-2.8T",
+    "DeepSeek-V3.1",
+    "Kimi KDA"
+  ],
+  "yorum_tr": "Bu gelişme, AI araştırmacıları ve mühendisleri için yeni donanım entegrasyonunu hızlandırarak ürün geliştirme döngülerini kısaltıyor; aynı zamanda kullanıcılar daha düşük gecikme ve yüksek verimlilikle hizmet alabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Kimi-K3 Gated MLA kernel",
+      "benchmark": "Roofline Utilization",
+      "skor": 97,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "97% of roofline on Kimi K3 MLA kernel for Etched, with >0.999 cosine similarity."
+    },
+    {
+      "model": "Kimi-K3-2.8T",
+      "benchmark": "Prefill Throughput Increase",
+      "skor": 14.21,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "30 saat içinde",
+      "kaynak_metinden_alinti": "14.21% increased prefill throughput for engineer-optimized Kimi K3 2.8T, with >0.999 cosine similarity."
+    },
+    {
+      "model": "DeepSeek-V3.1 671B",
+      "benchmark": "Decode Throughput Increase (C=1)",
+      "skor": 27,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Concurrency 1",
+      "kaynak_metinden_alinti": "Improved decode performance across concurrencies C=1 (27%)."
+    },
+    {
+      "model": "DeepSeek-V3.1 671B",
+      "benchmark": "Decode Throughput Increase (C=16)",
+      "skor": 49,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Concurrency 16",
+      "kaynak_metinden_alinti": "Improved decode performance across concurrencies C=16 (49%)."
+    },
+    {
+      "model": "DeepSeek-V3.1 671B",
+      "benchmark": "Decode Throughput Increase (C=256)",
+      "skor": 116,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Concurrency 256",
+      "kaynak_metinden_alinti": "Improved decode performance across concurrencies C=256 (116%)."
+    },
+    {
+      "model": "Kimi KDA",
+      "benchmark": "Decode Throughput Increase (Concurrency 8)",
+      "skor": 21.25,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Concurrency 8",
+      "kaynak_metinden_alinti": "21.25% improvement in Kimi KDA decode performance at concurrency 8, relative to the engineer baseline."
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-18T00:00:00.000Z",
+  "slug": "from-better-models-to-faster-inference-with-etched"
+}
