@@ -1,0 +1,70 @@
+{
+  "baslik_tr": "OpenAI, Anthropic'in Uyardığı AI Öz-Optimizasyon Potansiyelini Gösterdi",
+  "ozet_tr": "OpenAI, Etched'in yeni ASIC Sohu çipine yönelik hızlı çıkarım kodunu sadece 28 saat içinde model tabanlı bir yaklaşımla geliştirdi. Üretilen compute kernel, tahmini performans tavanının %97'sine ulaştı ve Kimi K3 modelinin çip başına işleme verimliliğini %14,21 artırdı. Bu sonuçlar, Anthropic'in uyardığı gibi yapay zekânın kendi geliştirme sürecini hızlandırdığına dair güçlü bir kanıt sunuyor.",
+  "detayli_icerik_tr": "OpenAI, Etched firmasıyla iş birliği içinde, daha önce hiç görmediği bir çip mimarisi için hızlı çıkarım (inference) kodu üretmek amacıyla mevcut büyük dil modellerini kullandı. Şirket, teknik dokümantasyonu eğitim verilerinin dışında olan Etched'in donanımına dair belgelerden yararlanarak, Kimi K3 dil modeli için bir compute kernel'i 28 saat içinde oluşturdu. Bu kernel, tek bir işlem için tahmini performans tavanının %97'sine ulaşarak, çipin teorik kapasitesine çok yakın bir sonuç elde etti.\n\nKodun performansı, çip başına giriş işleme verimliliğinde %14,21'lik bir artış sağladı; bu artış, uzmanların daha önce optimize ettiği bir sürümün üzerine eklenerek elde edildi ve aynı zamanda kodun kosinüs benzerliği %0,999'un üzerinde tutularak doğruluk kaybı yaşanmadı. OpenAI ayrıca, aynı çip üzerinde önceden optimize edilmiş sistemlerde de iyileştirmeler kaydetti; Deepseek‑V3.1 modelinin çıktı üretim hızı, paralel istek sayısına bağlı olarak %27 ile %116 arasında bir hız artışı gösterdi.\n\nBu gelişmeler, Anthropic'in uzun süredir uyardığı \"AI'nin kendi kendini optimize etme\" geri besleme döngüsünün pratik bir örneği olarak görülüyor. Anthropic, dış kullanıcıların modelleri bu tür görevlerde kullanmasını sınırlamayı tercih ediyor; ancak OpenAI'nin gösterdiği sonuçlar, yapay zekânın kendi geliştirme süreçlerini hızlandırma potansiyelinin artık teorik bir tartışma olmaktan çıkıp somut bir performans kazancına dönüştüğünü işaret ediyor. Bu durum, çip tasarımcıları ve AI araştırmacıları için yeni bir rekabet alanı yaratırken, donanım‑yazılım entegrasyonunun gelecekte daha fazla otomatikleştirileceğine işaret ediyor.",
+  "onemli_maddeler": [
+    "OpenAI, Etched'in Sohu ASIC çipi için 28 saat içinde %97 performans tavanına ulaşan bir compute kernel geliştirdi.",
+    "Kimi K3 modelinin çip başına giriş işleme verimliliği %14,21 artırıldı ve doğruluk %0,999'un üzeri korundu.",
+    "Deepseek‑V3.1 modelinin çıktı üretim hızı, paralel istek sayısına göre %27‑%116 arasında hızlandı."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "OpenAI'nin modelleriyle yeni donanım için otomatik kod üretimi, AI'nin kendi geliştirme döngüsünü hızlandırması anlamına geliyor ve çip tasarım/optimizasyon süreçlerinde devrim yaratma potansiyeli taşıyor.",
+  "etiketler": [
+    "AI self-optimization",
+    "Etched",
+    "Kimi K3",
+    "OpenAI",
+    "AI hardware"
+  ],
+  "anilan_modeller": [
+    "Kimi K3",
+    "Deepseek-V3.1"
+  ],
+  "yorum_tr": "Bu gelişme, AI araştırmacılarının donanım tasarımını hızlandırma ve maliyetleri düşürme konusunda yeni bir araç kazandığını gösteriyor; aynı zamanda model güvenliği ve kontrol politikaları üzerine yeni tartışmaları da tetikleyebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "OpenAI modelleri",
+      "benchmark": "Performans tavanına ulaşma",
+      "skor": 97,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "tek işlem",
+      "kaynak_metinden_alinti": "the resulting code reached 97 percent of the estimated performance ceiling for that single operation"
+    },
+    {
+      "model": "Kimi K3",
+      "benchmark": "Çip başına giriş işleme throughput artışı",
+      "skor": 14.21,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "28 saat içinde",
+      "kaynak_metinden_alinti": "OpenAI's models steadily raised per-chip input processing throughput for Kimi K3 2.8T on Etched chips by 14.21 percent"
+    },
+    {
+      "model": "Deepseek-V3.1",
+      "benchmark": "Çıktı üretim hızı artışı (düşük paralellik)",
+      "skor": 27,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "paralel istek sayısına bağlı",
+      "kaynak_metinden_alinti": "they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel"
+    },
+    {
+      "model": "Deepseek-V3.1",
+      "benchmark": "Çıktı üretim hızı artışı (yüksek paralellik)",
+      "skor": 116,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "paralel istek sayısına bağlı",
+      "kaynak_metinden_alinti": "they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+  "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-20T13:58:05.000Z",
+  "slug": "openai-shows-the-ai-self-optimization-potential-anthropic-wa"
+}
