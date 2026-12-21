@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "Huawei’nin Atlas 950 AI Makinesi, Nvidia’ya Alternatif Olma Yolunda",
+  "ozet_tr": "Huawei, ABD yaptırımlarına rağmen 300 dönümlük Ox Horn kampüsünde Atlas 950 adlı devasa bir AI süper bilgisayarını tanıttı. Çeşitli Ascend 950DS çiplerinden oluşan bu sistem, tek bir çipte Nvidia H100'ün yarısı kadar performans sunsa da, binlerce çipin bir araya gelmesiyle ölçeklenebilirlik avantajı elde etmeyi hedefliyor.",
+  "detayli_icerik_tr": "Huawei, Çin'in AI yarışında öne çıkmak için geliştirdiği Atlas 950 sistemini Ox Horn kampüsündeki bir sergi salonunda gösterdi. Sistem, birkaç buzdolabı büyüklüğündeki siyah kutulardan oluşan bir dizi sunucu rafı içeriyor; her sunucu içinde sekiz Ascend 950DS çipi bulunuyor. ABD yaptırımları nedeniyle Huawei, çiplerini daha eski bir üretim süreciyle SMIC üzerinden üretiyor ve bu çipler Nvidia’nın H100 serisine göre daha az transistör barındırıyor. Ancak şirket, çip sayısını artırarak toplam işlem gücünü yükseltmeyi planlıyor.\n\nBernstein araştırma firmasına göre Huawei, Çin AI çip pazarının %50'sini elinde tutuyor ve bu oran 2025'te %40'tan yükselmiş durumda. Çin hükümetinin yerli çiplere öncelik vermesi ve Nvidia çiplerinin kıtlığı, Huawei’nin pazar payını artırdı. Şirket, AI modellerinin kodunu çiplerine uyarlamayı otomatikleştiren özel bir AI modeli geliştirdi ve CUDA'ya alternatif olarak CANN (Compute Architecture for Neural Networks) yazılımını sundu.\n\nAtlas 950’nin mimarisi, “SuperPoD” adı verilen üç kabin içinde sunucu blade'lerinden oluşuyor ve bir SuperPoD içinde 8.192 Ascend çipi barındırıyor. 64 SuperPoD birleştirilerek bir Atlas 950 SuperCluster oluşturulabiliyor; bu yapı 524.288 çip ve 10.240 optik olarak bağlanmış kabinle bir futbol sahasını aşan bir alana yayılıyor. Huawei, bu sistemin önceki nesillere göre işlem gücünde 20 kat artış sağladığını iddia ediyor, ancak hâlâ batıdaki en üst düzey sistemlerin gerisinde kalıyor.\n\nÜretim kapasitesi ve yazılım olgunluğu, Huawei’nin karşılaştığı başlıca zorluklar. SMIC, TSMC gibi ileri teknoloji fabları kadar çok çip üretemiyor ve binlerce çipin senkronize çalışması sırasında hata riski yüksek. Bununla birlikte, Huawei Atlas 960 adlı bir sonraki nesil sistemi duyurdu; bu sistemin 10 trilyon parametreli modelleri eğitebileceği söyleniyor. Uzmanlar, Huawei’nin ölçeklenebilirlik sorunlarını çözmesi durumunda, AI donanım ekosisteminde Doğu‑Batı ayrımının daha da derinleşebileceğini belirtiyor.",
+  "onemli_maddeler": [
+    "Huawei, Ascend 950DS çiplerinden oluşan Atlas 950 süper bilgisayarını tanıttı; tek bir çip Nvidia H100'ün %50 performansında, ancak binlerce çiple ölçeklenebilirlik sağlanıyor.",
+    "Atlas 950, SuperPoD ve SuperCluster yapılandırmasıyla 524.288 çipe kadar çıkabiliyor ve önceki sistemlere göre işlem gücünde 20 kat artış vaat ediyor.",
+    "Huawei, Çin AI çip pazarının %50'sini kontrol ediyor ve yerli CANN yazılımı ile Nvidia CUDA'ya alternatif bir ekosistem oluşturuyor.",
+    "SMIC'in sınırlı üretim kapasitesi ve CANN'in henüz olgunlaşmamış yazılım ekosistemi, sistemin geniş ölçekli eğitimlerde karşılaşabileceği başlıca engeller.",
+    "Huawei, Atlas 960 ile 10 trilyon parametreli modelleri eğitmeyi hedefleyerek uzun vadeli bir Nvidia rakibi olma stratejisini sürdürüyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Huawei’nin Atlas 950’i, ABD yaptırımları altında yerli AI donanımı üretme çabalarının en büyük göstergelerinden biri ve Çin‑ABD teknoloji rekabetinde yeni bir dönüm noktası oluşturabilir.",
+  "etiketler": [
+    "Huawei",
+    "AI donanımı",
+    "Atlas 950",
+    "Nvidia",
+    "ABD yaptırımları"
+  ],
+  "anilan_modeller": [
+    "GLM-Image",
+    "DeepSeek"
+  ],
+  "yorum_tr": "Atlas 950, Huawei’nin çip sayısını artırarak performans farkını kapatma stratejisinin bir göstergesi. Başarılı bir ölçeklenebilirlik ve olgun bir yazılım ekosistemi oluşturulursa, Çin pazarında Nvidia’ya ciddi bir alternatif sunabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+  "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T10:45:00.000Z",
+  "slug": "i-saw-the-wacky-huawei-ai-machine-taking-on-nvidia-it-just-m"
+}

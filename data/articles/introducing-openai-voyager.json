@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "OpenAI Voyager Programı ve GPT‑Ada Modeli Tanıtıldı",
+  "ozet_tr": "OpenAI, şirket ve araştırma kurumlarını AI sınırına yaklaştıracak yeni Voyager programını duyurdu. Program kapsamında ilk olarak GPT‑Ada modeli sunuluyor; model, çip tasarımından oyun geliştirmeye, robotik kontrolünden yazılım optimizasyonuna kadar geniş bir yelpazede çığır açıcı performans gösterdi.",
+  "detayli_icerik_tr": "OpenAI, resmi blog gönderisiyle Voyager adlı yeni iş ortaklığı programını tanıttı. Program, seçkin şirket ve araştırma kuruluşlarına erken aşama AI yeteneklerine erişim sağlayarak, bu organizasyonların en kritik projelerinde dönüşüm yaratmayı hedefliyor. Voyager, iteratif dağıtım prensibiyle çalışıyor; ortaklıklardan elde edilen geri bildirimler, modellerin daha hızlı ve güvenli bir şekilde herkesin kullanımına sunulmasını sağlayacak.\n\nVoyager programının ilk modeli GPT‑Ada olarak belirlendi. OpenAI, GPT‑Ada'nın tek bir prompt ile karmaşık video üretimi, yüksek performanslı çip tasarımı, GPU kernel optimizasyonu, tam düzenlenebilir 3D sahneler ve robotik kontrol gibi alanlarda önceki nesil modelleri geride bıraktığını vurguladı. AMD, Shopify, Epic Games, Higgsfield ve Diode Computers gibi önde gelen firmalar, modelin mühendislik problemlerine iki saat içinde önceki nesillerin günler süren çabalarına eşdeğer ilerleme sağladığını belirtti.\n\nTeknik olarak, GPT‑Ada 64‑bit out‑of‑order RISC‑V CPU çekirdeği tasarımında %90 başarı oranı elde ederek referans çekirdeği üzerinde %5.0 kat daha yüksek tahmini işlem hacmi sağladı; bu oran GPT‑6.3 Astra'nın %2.1 ve GPT‑6.2 Astra'nın %1.6 katıydı. Ayrıca, SemiAnalysis tarafından geliştirilen GDPx çip‑tasarım benchmark'unda model 37.1 puan alarak Claude Fable 5.2'nin 15.6 puanının iki katından fazlasını elde etti. Yazılım tarafında ise GPT‑Ada, GPU kernellerini yeniden yazarak aynı trafik seviyesinde donanım maliyetini $100 M'den $28 M'ye düşürmeyi gösterdi.\n\nVoyager modelleri, Blender ve Unreal Engine gibi araçlarla tam düzenlenebilir 3D dünyalar yaratabiliyor; bir örnek olarak bir rally arabasının yağmurlu orman yolunda fiziksel simülasyonu ve ses tasarımı tamamen kodla üretildi. Robotik alanında ise model, bir robotun 3D yazıcı kapağını açıp bir vazoyu düzeltmesi gibi karmaşık görevleri gerçek ve simülasyon ortamlarında başarıyla tamamladı. OpenAI, bu yeteneklerin bilim, mühendislik ve yaratıcı endüstrilerde prototipleme süresini kısaltarak yenilik hızını artıracağını vurguluyor.",
+  "onemli_maddeler": [
+    "Voyager programı, şirket ve araştırma kurumlarına erken aşama AI yeteneklerine erişim sağlayarak iş birliğine dayalı bir inovasyon ekosistemi oluşturuyor.",
+    "GPT‑Ada, çip tasarımında %90 başarı oranı ve referans çekirdeğe göre 5 kat daha yüksek tahmini işlem hacmi gibi çığır açıcı performans gösterdi.",
+    "GDPx benchmark'ında 37.1 puan alarak Claude Fable 5.2'nin puanının iki katından fazla bir skor elde etti.",
+    "Model, GPU kernel optimizasyonu sayesinde aynı iş yükünde donanım maliyetini %72 oranında azaltarak büyük ölçekli hizmetlerde maliyet verimliliği sağladı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Voyager programı ve GPT‑Ada modeli, AI’nın çip tasarımı, yazılım optimizasyonu, 3D içerik üretimi ve robotik gibi kritik alanlarda önceki nesil modelleri geride bırakan performans sunmasıyla sektörde büyük bir dönüşüm potansiyeli taşıyor.",
+  "etiketler": [
+    "AI",
+    "chip tasarımı",
+    "robotik",
+    "3D animasyon",
+    "yazılım optimizasyonu"
+  ],
+  "anilan_modeller": [
+    "GPT-Ada",
+    "GPT-6.3 Astra",
+    "GPT-6.2 Astra",
+    "Claude Fable 5.2"
+  ],
+  "yorum_tr": "Voyager ve GPT‑Ada’nın sunduğu çok yönlü yetenekler, mühendislik ve yaratıcı süreçlerde prototipleme süresini kısaltarak inovasyon hızını artıracak; aynı zamanda yüksek performanslı çip ve yazılım geliştirmede maliyet verimliliği sağlayarak sektörde rekabet dinamiklerini yeniden şekillendirebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-Ada",
+      "benchmark": "GDPx",
+      "skor": 37.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "persistent mode",
+      "kaynak_metinden_alinti": "GPT‑Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6."
+    }
+  ],
+  "gorsel_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+  "url": "https://openai.com/index/voyager",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-21T14:00:00.000Z",
+  "slug": "introducing-openai-voyager"
+}
