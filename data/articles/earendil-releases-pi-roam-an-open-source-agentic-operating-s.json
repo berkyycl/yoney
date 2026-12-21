@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "Earendil, Pi Roam’u Açık Kaynaklı Agentik İşletim Sistemi Olarak Tanıttı",
+  "ozet_tr": "Avusturya merkezli Earendil, çoklu kullanıcıların AI ajanları oluşturup paylaşabileceği yeni bir platform olan Pi Roam’u duyurdu. Şirket aynı zamanda USV, Accel ve Balderton liderliğinde 25 milyon dolarlık bir tohum yatırımı aldı.",
+  "detayli_icerik_tr": "Earendil, popüler açık kaynak AI modeli Pi’nin arkasındaki ekip, Pi Roam adlı yeni bir platformu piyasaya sürdü. Bu sistem, birden fazla kullanıcının aynı anda AI ajanlarını inşa etmesine, paylaşmasına ve çalıştırmasına olanak tanıyan bir \"agentic operating system\" olarak tanımlanıyor. Şirket, platformun uzun‑çalışan ajanları uzaktan ve işbirlikçi bir şekilde erişilebilir kıldığını, farklı roller ve izinler tanımlanarak güvenli bir ortam sağladığını belirtiyor.\n\nŞirket, bu duyuruyla birlikte 25 milyon dolarlık bir tohum turu tamamladı; yatırımcılar arasında USV, Accel ve Balderton yer alıyor. Fon, ekibi genişletmek ve açık kaynak yazılımı etrafında sürdürülebilir bir iş modeli kurmak için kullanılacak. Earendil ayrıca, ücretli bir altyapı hizmeti olan Radius’u tanıttı; bu hizmet, ödeme yapan müşterilere ölçeklenebilir çıkarım ve ilgili bulut hizmetleri sunuyor.\n\nPi Roam, geçen yıl tanıtılan Pi Durable’ın üzerine inşa edildi. Pi Durable, uzun süren ajanları destekleyerek haftada 2,4 milyon indirme alıyordu. Pi Roam ise bu ajanların uzaktan koordine edilmesini ve anlık olarak yeni araçların (ör. bir glif editörü veya bir FPS oyunu) ortaya çıkarılmasını sağlıyor. Şirket içi örneklerde, ekip üyelerinin bir font üzerinde ortak çalışması ve bir web sayfası geliştirmesi gibi senaryolar Pi Roam sayesinde gerçek zamanlı olarak gerçekleşti.\n\nEarendil’in kurucularından Armin Ronacher, platformun esnekliğinin büyük işletmeler için kritik olduğunu vurguladı. Bir Databricks çalışması, Pi’nin çeşitli LLM’ler için en etkili harness’lerden biri olduğunu ve Claude Code’a kıyasla aynı kodlama görevlerini iki kat daha düşük maliyetle tamamladığını gösterdi. Bu maliyet avantajı, özellikle büyük ölçekli kurumsal müşterilerin model ve satıcı bağımlılığından kaçınarak özelleştirilebilir çözümler tercih etmesinde önemli bir faktör olarak öne çıkıyor.",
+  "onemli_maddeler": [
+    "Pi Roam, çoklu kullanıcıların AI ajanlarını oluşturup paylaşabileceği açık kaynaklı bir agentic işletim sistemi olarak tanıtıldı.",
+    "Earendil, USV, Accel ve Balderton liderliğinde 25 milyon dolarlık tohum yatırımı aldı.",
+    "Geçen yıl tanıtılan Pi Durable haftada 2,4 milyon indirme alırken, Pi Roam uzun‑çalışan ajanların uzaktan koordine edilmesini sağlıyor.",
+    "Databricks araştırması, Pi’nin aynı kodlama görevlerini Claude Code’a göre iki kat daha düşük maliyetle tamamladığını gösterdi.",
+    "Şirket, ücretli altyapı hizmeti Radius’u sunarak açık kaynak yazılımını sürdürülebilir bir iş modeline dönüştürmeyi hedefliyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Yeni bir açık kaynak AI ajan işletim sistemi, geliştiricilerin ve büyük işletmelerin AI entegrasyonunu yeniden şekillendirebilir; aynı zamanda önemli bir fonlama turu şirketin büyüme potansiyelini gösteriyor.",
+  "etiketler": [
+    "AI",
+    "open source",
+    "agentic",
+    "Earendil",
+    "Pi Roam"
+  ],
+  "anilan_modeller": [
+    "Pi",
+    "Claude Code",
+    "ChatGPT Codex"
+  ],
+  "yorum_tr": "Pi Roam, AI ajanlarının ortak kullanımını ve hızlı prototiplemeyi kolaylaştırarak geliştiricilerin üretkenliğini artırabilir. Maliyet avantajı ve açık kaynak doğası, büyük işletmelerin vendor kilitlenmesinden kaçınarak daha esnek çözümler benimsemesine olanak tanıyacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Code",
+      "benchmark": "Maliyet (aynı kodlama görevleri)",
+      "skor": 2,
+      "birim": "x",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "aynı görevde iki kat daha yüksek maliyet",
+      "kaynak_metinden_alinti": "Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate."
+    }
+  ],
+  "gorsel_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source": "TechCrunch AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T17:00:00.000Z",
+  "slug": "earendil-releases-pi-roam-an-open-source-agentic-operating-s"
+}

@@ -1,0 +1,121 @@
+{
+  "baslik_tr": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6’yı piyasaya sürdü",
+  "ozet_tr": "Anthropic, flagship modeli Claude Opus 5.6 ve günlük kullanım modeli Claude Sonnet 5.6’yı duyurdu. Yeni sürümler kodlama, analiz ve görsel‑tasarım yeteneklerinde kayda değer performans artışı sağlarken fiyatlandırma aynı kaldı. Modeler, API, bulut platformları ve Claude Duet üzerinden erişime açıldı.",
+  "detayli_icerik_tr": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6’yı resmi olarak tanıttı. Opus 5.6, yüksek‑riskli alanlarda güçlü güvenlik önlemleriyle birlikte kodlama, veri analizi ve görsel tasarımda önceki sürümlerden çok daha akıllı bir performans sunuyor. Sonnet 5.6 ise yüksek hacimli görevlerde daha net yanıtlar vererek özellikle denetim ve UI tasarım hatalarını tespit etmede %94 başarı yakaladı. Her iki model de Claude uygulamaları, Claude Platformu, AWS, Google Cloud ve Microsoft Foundry üzerinden kullanılabilir hâle getirildi ve Claude Duet içinde proaktif bir asistan olarak yer alıyor.\n\nFiyatlandırma politikası değişmedi; Opus 5.6 için giriş tokeni başına 4 $, çıkış tokeni başına 20 $, Sonnet 5.6 ise sırasıyla 2 $ ve 10 $ olarak sabitlenmiş. Google Cloud, Opus 5.6 için \"Fast mode\" adı altında token başına 8 $ giriş ve 40 $ çıkış fiyatıyla %2.5'e kadar hız artışı sağlıyor. Ücretsiz planın varsayılan modeli de Sonnet 5.6 olarak güncellendi.\n\nBenchmark sonuçları, Opus 5.6’nın birçok testte rakiplerini geride bıraktığını gösteriyor. Artificial Analysis Intelligence Index v5.1'de maksimum çaba altında 65 puan alırken FrontierCode 2.0 Main'de %57.6, Terminal‑Bench 4.1'de %73.0 ve Terminal‑Bench‑Science 0.1'de %79.3 gibi yüksek skorlar elde etti. Görsel‑mekansal yeteneklerde ise BenchCAD 2.1'de %91.4, RoboDojo Sim'de %82.2 gibi çarpıcı artışlar kaydedildi. Opus 5.5'in aynı testlerde çok daha düşük performans gösterdiği vurgulandı.\n\nGüvenlik açısından Anthropic, Opus 5.6’nın sorumlu ölçeklendirme politikası CB‑2 biyolojik risk eşiğini karşıladığını belirtti ve yeni sınıflandırıcılar sayesinde biyoloji, kriptografi ve siber güvenlik istekleri daha düşük riskli modellere yönlendiriliyor. Ayrıca, hem Opus 5.6 hem de Sonnet 5.6 için güncellenen Claude Anayasası ve sistem kartı, şeffaflık ve uyum çerçevesini genişletiyor. Kullanıcılar, tatil döneminde geçerli olacak şekilde, uygun ücretli planlarda kullanım limitlerinin iki katına çıkarılmasından da faydalanabilecek.",
+  "onemli_maddeler": [
+    "Opus 5.6 ve Sonnet 5.6, fiyat değişikliği olmadan piyasaya sürüldü; Opus 5.6 $4/$20, Sonnet 5.6 $2/$10 token fiyatları sabit kaldı.",
+    "Opus 5.6, FrontierCode, Terminal‑Bench, BenchCAD ve RoboDojo gibi benchmarklarda %57.6‑%91.4 arasında yüksek skorlar elde ederek rakiplerini geride bıraktı.",
+    "Görsel‑mekansal yeteneklerde büyük sıçrama; Opus 5.6 jigsaw bulmacasını 13‑17 dakikada tamamlayarak Opus 5.5'in başarısızlığını gösterdi.",
+    "Yeni güvenlik sınıflandırıcıları, biyoloji, kriptografi ve siber güvenlik isteklerini düşük riskli modellere yönlendirerek sorumlu ölçeklendirme politikası CB‑2'yi karşıladı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Yeni nesil LLM’ler, önemli benchmark iyileştirmeleri ve fiyatlandırma değişikliği olmadan sunulması sektörde büyük rekabet ve inovasyon etkisi yaratıyor.",
+  "etiketler": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "Anthropic",
+    "LLM",
+    "Benchmark"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Sonnet 5.5",
+    "Gemini 4 Neon",
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Opus 5.6 ve Sonnet 5.6’nın yüksek performans ve aynı fiyat politikası, geliştiricilerin maliyet etkin çözümler bulmasını kolaylaştırırken, güvenlik iyileştirmeleri de kurumsal kullanımda güveni artırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Artificial Analysis Intelligence Index v5.1",
+      "skor": 65,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Max effort",
+      "kaynak_metinden_alinti": "Opus 5.6 scoring 65 on the Artificial Analysis Intelligence Index v5.1"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "FrontierCode 2.0 Main",
+      "skor": 57.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Xhigh effort",
+      "kaynak_metinden_alinti": "Opus 5.6 scores 57.6% on FrontierCode 2.0 Main at Xhigh effort"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "benchmark": "FrontierCode 2.0 Main",
+      "skor": 52.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Xhigh effort",
+      "kaynak_metinden_alinti": "Sonnet 5.6 at 52.1% on FrontierCode 2.0 Main"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 73,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Opus 5.6 also leads Terminal-Bench 4.1 at 73.0%"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Terminal-Bench-Science 0.1",
+      "skor": 79.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Opus 5.6 also leads ... Terminal-Bench-Science 0.1 at 79.3%"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Harvey LAB 2.0",
+      "skor": 2219,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Opus 5.6 ... Harvey LAB 2.0 at 2219 Elo"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "BenchCAD 2.1 with tools",
+      "skor": 91.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "BenchCAD 2.1 with tools climbed ... to 91.4% on Opus 5.6"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "benchmark": "BenchCAD 2.1 with tools",
+      "skor": 82,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "BenchCAD 2.1 with tools ... 82.0% on Sonnet 5.6"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "RoboDojo Sim",
+      "skor": 82.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Opus 5.6 reached 82.2% on RoboDojo Sim"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-52.webp",
+  "url": "https://www.testingcatalog.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T21:22:07.000Z",
+  "slug": "anthropic-launches-claude-opus-5-6-and-sonnet-5-6"
+}

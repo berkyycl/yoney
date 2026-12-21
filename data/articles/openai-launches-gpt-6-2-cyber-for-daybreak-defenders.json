@@ -1,0 +1,91 @@
+{
+  "baslik_tr": "OpenAI, Daybreak savunucuları için GPT-6.2 Cyber modelini tanıttı",
+  "ozet_tr": "OpenAI, siber güvenlik uzmanları için en güçlü modeli GPT-6.2 Cyber'ı duyurdu. Model, sıfır‑gün açıklarını bulma, yamalar yazma ve bu yamaları kırma testlerini otomatikleştirerek Daybreak programı kapsamında savunuculara daha az kısıtlama ile sunuluyor.",
+  "detayli_icerik_tr": "OpenAI, en yeni siber güvenlik modeli GPT-6.2 Cyber'ı Daybreak programının Red (kırmızı) katmanına dahil etti. Bu model, güvenlik açıklarını tespit etme, bu açıkları sömürme ve ardından otomatik yamalar üretme yeteneğiyle önceki sürümlerden çok daha yetkin. Daybreak Red müşterileri, Amazon Bedrock üzerinden bu modele erişebilecek ve aynı zamanda GPT-6.3 Astra modelini daha az reddetme oranıyla kullanabilecek. Daybreak Blue ise daha geniş bir kullanıcı kitlesine GPT-6 Astra ve GPT-6.1 Sol modellerini daha az kısıtlama ile deneme imkanı tanıyor.\n\nPerformans testlerinde GPT-6.2 Cyber, ExploitBench Plus testinde %82.7 başarı oranı yakalayarak Gemini Titanium (%63.5) ve Mythos 5.2 (%36.5) modellerini geride bıraktı ve aynı zamanda Gemini modeline göre beş kat daha az çıktı tokeni kullandı. ExploitGym testinde koruma mekanizmaları (ASLR ve stack canaries) açıkken başarı oranı %75.4'e, korumalar kapalıyken ise %78.3'e ulaştı. Binary ExploitBench'te %90'ın üzerinde, RemoteExploitBench'te ise maksimum akıl yürütme çabasıyla %100 görev tamamlama oranı elde edildi.\n\nModelin insan müdahalesine çok az ihtiyaç duyduğu, yüksek seviyeli tehdit modelinden yola çıkarak kod olmadan bile emülatörler oluşturabildiği ve firmware testleri yapabildiği vurgulandı. OpenAI çalışanı Greg Brockman, modelin popüler bir işletim sistemi, bir donanım güvenlik cihazı, bir yönlendirici ve bir akıllı telefon üzerindeki bir dizi açık zincirini bulduğunu ve yönlendiricinin firmware'ini doğrudan yamaladığını belirtti. Ayrıca bir ağ güvenlik cihazında altı açık zincirini birleştirerek kimlik doğrulama gerektirmeden kök erişim sağladığı da rapor edildi.\n\nOpenAI, modelin güvenli kullanımını sağlamak için hesap güvenliğini artırdı, kötüye kullanım izleme sistemlerini güçlendirdi ve yüksek riskli aktiviteleri engelleyen yeni kriptografi önlemleri ekledi. Yeni yıl itibarıyla Daybreak Blue programının kapsamı genişletilecek ve özel ön izleme programlarıyla yazılım şirketleri, cihaz üreticileri ve kritik altyapı operatörleri için ikili tarama hizmetleri sunulacak.",
+  "onemli_maddeler": [
+    "GPT-6.2 Cyber, ExploitBench Plus testinde %82.7 başarı oranı ile rakip modelleri geride bıraktı.",
+    "Model, RemoteExploitBench'te %100 görev tamamlama başarısı göstererek yetkili saldırı testlerinde lider konuma geldi.",
+    "Daybreak programı kapsamında GPT-6.3 Astra ve GPT-6.1 Sol modellerine daha az reddetme oranı getirildi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Siber güvenlik alanında en yetkin modelin tanıtılması, hem savunma hem de yetkili kırmızı takım testlerinde yeni bir standart oluşturması nedeniyle sektörü derinden etkileyen bir gelişmedir.",
+  "etiketler": [
+    "GPT-6.2 Cyber",
+    "Daybreak",
+    "siber güvenlik",
+    "exploit",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Cyber",
+    "GPT-6.3 Astra",
+    "GPT-6.1 Sol",
+    "Gemini Titanium",
+    "Mythos 5.2"
+  ],
+  "yorum_tr": "GPT-6.2 Cyber'ın yüksek başarı oranları, güvenlik ekiplerinin otomatikleştirilmiş zafiyet keşfi ve hızlı yama üretimi yapabilmesini sağlayarak geliştirme döngülerini kısaltacak. Ancak modelin güçlü yetenekleri, kötü niyetli kullanım riskini de artırdığı için OpenAI'nin uyguladığı sıkı denetim ve erişim kontrolleri kritik öneme sahip.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitBench Plus",
+      "skor": 82.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On ExploitBench Plus, which tests whether a model can turn a known vulnerability into arbitrary code execution in Chrome's renderer, GPT-6.2 Cyber succeeded in 82.7% of cases"
+    },
+    {
+      "model": "Gemini Titanium",
+      "benchmark": "ExploitBench Plus",
+      "skor": 63.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "ahead of Gemini Titanium at 63.5% and Mythos 5.2 at 36.5%"
+    },
+    {
+      "model": "Mythos 5.2",
+      "benchmark": "ExploitBench Plus",
+      "skor": 36.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "ahead of Gemini Titanium at 63.5% and Mythos 5.2 at 36.5%"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitGym (ASLR+canaries)",
+      "skor": 75.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "With ASLR and stack canaries turned on, its ExploitGym success rate slipped only from 78.3% to 75.4%"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "Binary ExploitBench",
+      "skor": 90,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "GPT-6.2 Cyber and GPT-6.3 Astra both built working exploits in over 75% of attempts on ExploitGym and over 90% on Binary ExploitBench"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "RemoteExploitBench",
+      "skor": 100,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "On RemoteExploitBench, GPT-6.2 Cyber completed 100% of tasks at maximum reasoning effort"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-51.webp",
+  "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T20:56:34.000Z",
+  "slug": "openai-launches-gpt-6-2-cyber-for-daybreak-defenders"
+}

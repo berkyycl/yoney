@@ -1,0 +1,53 @@
+{
+  "baslik_tr": "OpenAI, Voyager programı kapsamında yeni GPT‑Ada modelini tanıttı",
+  "ozet_tr": "OpenAI, sınırlı sayıda şirket ve araştırma kuruluşuna erken erişim sağlayacak Voyager programını duyurdu ve bu programın ilk modeli olarak GPT‑Ada'yı tanıttı. Model, çip tasarımı, kernel optimizasyonu, robotik ve yazılım mühendisliği gibi alanlarda çarpıcı performans göstererek sektörde yeni bir kilometre taşı oluşturdu.",
+  "detayli_icerik_tr": "OpenAI, Voyager adlı yeni bir iş birliği programı başlatarak seçkin şirket ve araştırma kurumlarına en gelişmiş yapay zeka yeteneklerine erken erişim imkanı sunuyor. Program, ortakların çözmek istediği spesifik problemler üzerine odaklanıyor; bazı ortaklar modeli doğrudan kullanırken, diğerlerinde OpenAI araştırmacıları model üzerinde deneyler yürütüyor. GPT‑Ada, Voyager müşterilerine Codex, OpenAI API ve partner platformları aracılığıyla sunulacak ve ilgilenen kuruluşlar çevrimiçi kayıt yapabilecek.\n\nGPT‑Ada, OpenAI içinde çip tasarımı, kernel optimizasyonu, robotik, fizik mühendisliği, tahmin, animasyon, oyun geliştirme ve yazılım mühendisliği gibi çok çeşitli görevlerde değer yarattığını iddia ediyor. Özellikle bir 64‑bit out‑of‑order RISC‑V CPU çekirdeği tasarımında, maksimum akıl yürütme çabasıyla %90 tasarım kriterleri karşılayarak referans çekirdeğin 5,0 katı verimlilik sağladı; aynı görevde GPT‑6.3 Astra ise 2,1 kat verimlilik gösterdi. SemiAnalysis tarafından sağlanan GDPx çip tasarım benchmark'ında GPT‑Ada, Persistent modda 37,1 puan alarak Claude Fable 5.2’nin 15,6 puanının iki katından fazla bir skor elde etti.\n\nModelin diğer çarpıcı başarıları arasında, bir Codex mühendisi tarafından sadece iki günde güvenli Rust ile yazılmış bir JavaScript motoru (jillclimb) oluşturulması ve bu motorun %98'lik bir uyumluluk testi geçmesi yer alıyor; bu motor açık kaynak olarak yayınlanacak. Ayrıca GPT‑Ada, Diode'un PCB Gym benchmark'ında en zor problemler için tarihindeki en yüksek skoru elde ederken, bir Voyager adayı model ForecastBench geri testinde tahmin hatasını %14,5 oranında azaltarak piyasa konsensüsünün çok gerisinde bir performans sergiledi. Erken ortaklar arasında AMD, Shopify, Higgsfield, Epic Games ve Diode Computers bulunuyor.\n\nGPT‑Ada, adını matematikçi Ada Lovelace'ten alıyor ve OpenAI'nin tam güvenlik, güvenilirlik ve uyum testlerinden geçmiş durumda. Model, GPT‑6.3 Astra gibi kritik siber güvenlik, biyolojik ve kimyasal yetenekler ve AI öz‑geliştirme kriterlerinde yüksek eşik değerlerini karşılıyor. OpenAI, bu programdan elde edeceği geri bildirimleri daha geniş kitlelere sunacağı modelleri geliştirmek için kullanacak ve jillclimb gibi deneysel araçları toplulukla paylaşarak ekosistemi zenginleştirmeyi hedefliyor.",
+  "onemli_maddeler": [
+    "Voyager programı, seçkin ortaklara GPT‑Ada gibi frontier AI modellerine erken erişim sağlıyor.",
+    "GPT‑Ada, GDPx benchmark'ında 37,1 puan alarak rakip modellerin iki katı performans gösterdi.",
+    "Model, bir JavaScript motorunu iki günde güvenli Rust ile geliştirerek %98 uyumluluk testi geçişi sağladı."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "GPT‑Ada, çoklu teknik alanda çığır açan performansları ve Voyager programı aracılığıyla sınırlı ortaklarla erken dağıtımı sayesinde yapay zeka ekosisteminde büyük bir etki yaratma potansiyeline sahip.",
+  "etiketler": [
+    "OpenAI",
+    "GPT-Ada",
+    "Voyager",
+    "AI",
+    "Benchmark"
+  ],
+  "anilan_modeller": [
+    "GPT-Ada",
+    "GPT-6.3 Astra",
+    "Claude Fable 5.2"
+  ],
+  "yorum_tr": "Voyager programı, OpenAI'nin frontier modellerini kontrollü bir ortamda test edip iyileştirmesine olanak tanırken, erken ortakların elde ettiği verimlilik artışları sektörde yeni uygulama senaryolarının ortaya çıkmasını hızlandıracak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-Ada",
+      "benchmark": "GDPx",
+      "skor": 37.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Persistent mode",
+      "kaynak_metinden_alinti": "On the chip design portion of the GDPx benchmark from SemiAnalysis, GPT-Ada scored 37.1 in Persistent mode, more than twice the 15.6 of Claude Fable 5.2."
+    },
+    {
+      "model": "GPT-Ada",
+      "benchmark": "ForecastBench",
+      "skor": 14.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "backtest",
+      "kaynak_metinden_alinti": "a candidate Voyager model cut forecast error by 14.5% against prediction market consensus in a ForecastBench backtest"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-50.webp",
+  "url": "https://www.testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T14:59:12.000Z",
+  "slug": "openai-launches-voyager-program-with-new-gpt-ada-model"
+}

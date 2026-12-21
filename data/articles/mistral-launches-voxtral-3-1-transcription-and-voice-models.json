@@ -1,0 +1,75 @@
+{
+  "baslik_tr": "Mistral, Voxtral 3.1 Transkripsiyon ve Ses Modellerini Tanıttı",
+  "ozet_tr": "Mistral AI, çok dilli transkripsiyon ve ses üretiminde yeni nesil Voxtral 3.1 model ailesini duyurdu. Model, Avrupa, ABD ve özel sunucularda veri konumlandırma seçenekleriyle aynı fiyat politikasıyla API üzerinden sunuluyor.",
+  "detayli_icerik_tr": "Mistral AI, Voxtral 3.1 serisini hem transkripsiyon hem metinden sese (TTS) hem de gerçek zamanlı ses işleme yetenekleriyle tanıttı. Yeni modeller, AI odaklı geliştiriciler ve veri konumlandırması gerektiren kurumsal ekipler için Avrupa, ABD veri merkezlerinde ya da müşterinin kendi sunucularında çalışacak şekilde tasarlandı ve fiyatları önceki sürümle aynı tutuldu.\n\nTranskripsiyon tarafında Voxtral Small Transcribe 3.1, ElevenLabs Scribe v3'ten %37 daha az hata yapıyor ve 21 dilde Scribe v3'ten daha yüksek doğruluk sağlıyor. David AI'nin DAIS-2 benchmark'ında %8.84 ortalama hata oranı ile üçüncü sırada yer alırken, Voxtral Mini Transcribe 3.1 %8.95 hata oranıyla dördüncü sırada bulunuyor. Önceki nesil modellerin %15 civarında hata oranına kıyasla bu, büyük bir performans sıçraması.\n\nSes üretiminde de benzer bir atılım gerçekleşti. Voxtral Mini TTS 3.1, Artificial Analysis Provider Voice Arena'da Elo 1344 puanla üçüncü sırada yer alarak ElevenLabs'ın Eleven v4 modeliyle eşdeğer bir performans gösteriyor, ancak maliyet olarak sadece yaklaşık %16'sını (yani bir altının bir altısı) talep ediyor. Voxtral 3 TTS ise aynı liderlik tablosunda 1212 Elo puanıyla listeleniyor. Model, bir dilde klonlanan sesi başka bir dile aktararak, dil değişiminde bile aynı kişinin sesini koruma yeteneğine sahip.\n\nGerçek zamanlı konuşma deneyimi ise Voxtral Realtime ile 200 milisaniyelik gecikme süresi sunuyor; konuşmacı bitirdiğinde son kelimeler anında işleniyor. Kullanıcılar bir ajana müdahale edip, düzeltme yapabilir ya da fikirlerini değiştirebilir ve sistem anlık olarak yanıt veriyor. Voice Agent SDK ile birleştiğinde geliştiriciler, transkripsiyon, akıl yürütme ve yanıt üretimini tek bir Mistral yığını üzerinde birleştiren sesli ajanlar oluşturabiliyor. Bu adım, Mistral'ı veri yerelliği ve yüksek kalite ses çözümleri sunan Avrupa merkezli bir sağlayıcı olarak konumlandırıyor.",
+  "onemli_maddeler": [
+    "Voxtral Small Transcribe 3.1, DAIS-2 benchmark'ında %8.84 hata oranı ile üçüncü sırada yer alıyor ve ElevenLabs Scribe v3'ten %37 daha az hata yapıyor.",
+    "Voxtral Mini TTS 3.1, Provider Voice Arena'da Elo 1344 puanla üçüncü sırada, Eleven v4 ile eşdeğer kalite sunarken maliyeti sadece yaklaşık %16'sına düşürüyor.",
+    "Voxtral Realtime, konuşmacı bitince 200 ms içinde son kelimeleri işleyerek kesintiye izin veren, anlık yanıt verebilen ses ajanları oluşturulmasını sağlıyor.",
+    "Fiyatlar aynı kalırken modeller Avrupa ve ABD veri merkezlerinde barındırılıyor, böylece veri konumlandırma ihtiyacı olan şirketler için güvenli bir seçenek sunuluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Voxtral 3.1, çok dilli ses ve transkripsiyon alanında önemli performans iyileştirmeleri ve veri konumlandırma seçenekleriyle hem geliştiricileri hem de kurumsal müşterileri doğrudan etkileyen büyük bir model çıkışıdır.",
+  "etiketler": [
+    "speech AI",
+    "multilingual",
+    "transcription",
+    "text-to-speech",
+    "voice agents"
+  ],
+  "anilan_modeller": [
+    "Voxtral Small Transcribe 3.1",
+    "Voxtral Mini Transcribe 3.1",
+    "Voxtral Mini TTS 3.1",
+    "Voxtral 3 TTS",
+    "Voxtral Realtime",
+    "Voice Agent SDK"
+  ],
+  "yorum_tr": "Voxtral 3.1'in yüksek doğruluk ve düşük gecikme performansı, Avrupa veri konumlandırması gerektiren şirketler için güçlü bir alternatif sunuyor; geliştiriciler de aynı fiyat seviyesinde daha iyi kaliteye erişebilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Voxtral Small Transcribe 3.1",
+      "benchmark": "DAIS-2",
+      "skor": 8.84,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "mean error rate",
+      "kaynak_metinden_alinti": "Voxtral Small Transcribe 3.1 ranks third for accuracy on David AI's DAIS-2 benchmark for multilingual conversational speech recognition, with a mean error rate of 8.84%."
+    },
+    {
+      "model": "Voxtral Mini Transcribe 3.1",
+      "benchmark": "DAIS-2",
+      "skor": 8.95,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "mean error rate",
+      "kaynak_metinden_alinti": "Voxtral Mini Transcribe 3.1 lands right behind it in fourth place at 8.95%."
+    },
+    {
+      "model": "Voxtral Mini TTS 3.1",
+      "benchmark": "Provider Voice Arena",
+      "skor": 1344,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Elo",
+      "kaynak_metinden_alinti": "Voxtral Mini TTS 3.1 ranks third in the Artificial Analysis Provider Voice Arena with an Elo of 1344."
+    },
+    {
+      "model": "Voxtral 3 TTS",
+      "benchmark": "Provider Voice Arena",
+      "skor": 1212,
+      "birim": "Elo",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Elo",
+      "kaynak_metinden_alinti": "Voxtral 3 TTS sat at 1212 on the same leaderboard."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/voxtral-mini-cover.png",
+  "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T21:09:26.000Z",
+  "slug": "mistral-launches-voxtral-3-1-transcription-and-voice-models"
+}

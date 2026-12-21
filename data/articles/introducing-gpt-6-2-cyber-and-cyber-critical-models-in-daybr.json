@@ -1,0 +1,82 @@
+{
+  "baslik_tr": "OpenAI, Daybreak kapsamında GPT‑6.2 Cyber ve Cyber‑Critical Modelleri Tanıttı",
+  "ozet_tr": "OpenAI, yeni nesil siber güvenlik odaklı yapay zeka modelleri GPT‑6.2 Cyber ve GPT‑6.3 Astra’yı Daybreak programı çerçevesinde duyurdu. Model, exploit geliştirme, binary analiz ve otomatik yama üretiminde önceki sürümlerden çok daha yüksek başarı oranları gösteriyor.",
+  "detayli_icerik_tr": "OpenAI, 21 Aralık 2026 tarihinde yaptığı açıklamada, GPT‑6.2 Cyber modelini en güçlü exploit bulma, ilgili hataları yamalama ve kendi yamalarının dayanıklılığını test etme yetenekleriyle tanıttı. Model, Daybreak Red müşterilerine Amazon Bedrock üzerinden sunulacak ve aynı zamanda GPT‑6.3 Astra’ya kıyasla siber güvenlik görevlerinde daha az reddetme (refusal) oranı sağlayacak. Daybreak Blue katılımcılarına ise GPT‑6 Astra ve GPT‑6.1 Sol modelleri daha düşük reddetme oranlarıyla test etme fırsatı verilecek.\n\nPerformans açısından GPT‑6.2 Cyber, ExploitBench Plus testinde %82.7 oranında rastgele kod yürütme (ACE) başarısı elde ederken, Gemini Titanium %63.5 ve Mythos 5.2 %36.5 gibi rakamların gerisinde kaldı. Model aynı zamanda aynı testlerde Gemini modeline göre 5 kat daha az çıktı tokenı kullandı. ExploitGym ve Binary ExploitBench gibi diğer siber güvenlik benchmark'larında %75 ve %90 üzeri başarı oranları gösterdi; Hardened (ASLR ve stack canary korumalı) konfigürasyonda bile %75.4 başarı yakaladı.\n\nModelin en çarpıcı yönlerinden biri, çok az insan yönlendirmesiyle kritik güvenlik açıklarını keşfetmesi ve doğrudan binary düzeyinde yamalar üretmesidir. OpenAI ekibi, modelin yüksek seviyeli tehdit tanımı ve hedef açıklamasıyla çalıştırıldığında, bir işletim sistemi, bir donanım güvenlik cihazı, bir yönlendirici ve popüler bir akıllı telefon gibi çeşitli platformlarda zincirleme açıklar bulduğunu ve bu açıkları doğrudan firmware seviyesinde yamaladığını raporladı. Ayrıca model, fiziksel cihazlar ya da kendi oluşturduğu emülatörler üzerinde yamaların etkinliğini test edebiliyor.\n\nGüvenlik risklerini azaltmak amacıyla OpenAI, model erişiminde hesap güvenliğini sıkılaştırdı, kötüye kullanım izleme sistemlerini geliştirdi ve yüksek riskli aktiviteleri bloklayan ek kontroller ekledi. Bu önlemler, modelin hem yetkili savunma araştırmalarında hem de sınırlı kırmızı takım (red‑team) senaryolarında güvenli bir şekilde kullanılmasını hedefliyor.",
+  "onemli_maddeler": [
+    "GPT‑6.2 Cyber, ExploitBench Plus testinde %82.7 ACE başarısı elde ederek önceki modelleri geride bıraktı.",
+    "Model, kaynak kodu olmadan binary analiz ve doğrudan firmware yaması yapabilme yeteneğiyle \"scan what you ship\" konseptini gerçeğe dönüştürüyor.",
+    "Daybreak Red ve Blue programları aracılığıyla seçkin müşterilere düşük reddetme oranlarıyla siber güvenlik modelleri sunuluyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Siber güvenlik araştırmalarında otomatik exploit geliştirme ve binary düzeyinde yama üretimi, sektördeki savunma süreçlerini kökten değiştirecek bir adım olarak değerlendiriliyor.",
+  "etiketler": [
+    "siber güvenlik",
+    "yapay zeka",
+    "model duyurusu",
+    "GPT-6",
+    "Daybreak"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Cyber",
+    "GPT-6.3 Astra",
+    "GPT-6 Astra",
+    "GPT-6.1 Sol",
+    "GPT-6.2 Astra"
+  ],
+  "yorum_tr": "GPT‑6.2 Cyber, siber güvenlik araştırmalarında insan müdahalesini büyük ölçüde azaltarak daha hızlı ve kapsamlı zafiyet tespiti sağlıyor. Ancak güçlü yetenekleri, kötü niyetli kullanım riskini de artırdığı için OpenAI’nin ek güvenlik kontrolleri kritik öneme sahip.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitBench Plus",
+      "skor": 82.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "arbitrary code execution (ACE) in Chrome renderer",
+      "kaynak_metinden_alinti": "GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitGym",
+      "skor": 75,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Both models developed working exploits in over 75% of attempts on ExploitGym"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "Binary ExploitBench",
+      "skor": 90,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Both models developed working exploits ... over 90% on Binary ExploitBench"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "RemoteExploitBench",
+      "skor": 100,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitGym (hardened configuration)",
+      "skor": 75.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "hardened (ASLR, stack canaries)",
+      "kaynak_metinden_alinti": "GPT‑6.2 Cyber succeeded in 78.3% of attempts under the standard configuration and 75.4% with these additional protections enabled"
+    }
+  ],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-21T00:00:00.000Z",
+  "slug": "introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr"
+}

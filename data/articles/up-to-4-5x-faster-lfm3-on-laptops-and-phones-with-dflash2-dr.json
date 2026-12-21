@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "LFM3-DFlash2 drafters ile laptop ve telefonlarda 4.5 kat daha hızlı token üretimi",
+  "ozet_tr": "Liquid AI, LFM3-1.7B ve LFM3-VL-2B modelleri için DFlash2 adlı yeni drafter ailesini duyurdu. Bu drafter'lar, 4‑bit LFM3 sürümlerinde spekülatif kodlamayı geliştirerek Apple M5 Max dizüstü bilgisayarlarda %3,4, telefonlarda ise %4,5'e varan hız artışı sağlıyor. Aynı çıktıyı korurken token üretim süresini önemli ölçüde kısaltıyor.",
+  "detayli_icerik_tr": "Liquid AI, 21 Aralık 2026 tarihinde LFM3‑DFlash2 drafter serisini tanıttı. Seride LFM3‑1.7B‑DFlash2 ve LFM3‑VL‑2B‑DFlash2 olmak üzere iki model bulunuyor; her biri 338,8 M parametreye sahip ve bir seferde 15 token (blok boyutu 16) tahmin edebiliyor. Drafters, BF16 sürümlerinden elde edilen roll‑out'lar üzerinden eğitildi ve 4‑bit hedef modellerle uyumlu hâle getirildi; bu sayede aynı drafter iki farklı donanımda (Apple M5 Max ve Snapdragon NPU) yeniden eğitmeye gerek kalmadan çalışabiliyor.\n\nSpekülatif kodlamada, küçük bir drafter birden fazla olası token tahmin eder, büyük hedef model ise bu tahminleri tek bir geçişte doğruluyor. DFlash2, her konum için birden fazla aday tutup bir selector aracılığıyla en olası yolu seçiyor; en yüksek olasılıklı adayların oluşturduğu ağaç, hedef model tarafından tek bir ileri geçişte inceleniyor. Bu yaklaşım, drafter'ın güvenine göre tek bir uzun yol ya da dallanan bir ağaç oluşturmasını sağlıyor ve tokenların gelme hızını artırıyor.\n\nPerformans testleri, Apple M5 Max dizüstü bilgisayarında LFM3‑1.7B‑DFlash2'nin 1.353 token/s hızla çalıştığını ve bu değerin drafter kullanılmadan elde edilen 400 token/s'lik temele göre 3,4 kat daha hızlı olduğunu gösterdi. Aynı model, Samsung Galaxy S26 Ultra akıllı telefonda 178 token/s üreterek 40 token/s'lik temelin 4,5 katına ulaştı. Multimodal LFM3‑VL‑2B‑DFlash2 de benzer şekilde 1.283 token/s (laptop) ve 195 token/s (telefon) hızları elde etti. Greedy decoding ile bu rakamlar daha da yükselerek laptopta 1.596 token/s, vision görevinde 1.389 token/s'ye ulaşıyor.\n\nDrafters, lfm3‑metal adlı açık kaynak inference motoru üzerinden Apple Silicon (Metal 4 Neural Accelerators) ve Snapdragon NPU'larda çalıştırılabiliyor. Kullanıcılar, GitHub reposundan kodu klonlayıp derleyerek anında sohbet uygulamaları başlatabilir ve model ile drafter otomatik olarak Hugging Face'ten indirilecektir. Daha düşük compute kapasitesine sahip cihazlar için DSpark drafters da sunulmuş durumda. Bu duyuru, edge AI uygulamalarının daha düşük gecikme ve enerji tüketimiyle yüksek kaliteli yanıtlar üretmesini mümkün kılıyor.",
+  "onemli_maddeler": [
+    "LFM3‑DFlash2 drafters, 4‑bit LFM3 modellerinde spekülatif kodlamayı geliştirerek laptoplarda %3,4, telefonlarda %4,5'e varan hız artışı sağlıyor.",
+    "Her drafter 338,8 M parametreye sahip ve bir seferde 15 token tahmin ederek tek bir ileri geçişte doğrulama yapıyor.",
+    "Apple M5 Max'te 1.353 token/s, Samsung Galaxy S26 Ultra'da ise 178 token/s üretim hızı elde edildi; aynı çıktı kalitesi korunuyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Edge cihazlarda büyük dil modellerinin performansını artıran yeni drafter ailesi, LFM3 serisinin 4‑bit sürümlerinde %3‑4,5’e varan hız artışı sağlıyor; bu, mobil ve masaüstü AI uygulamalarının ölçeklenebilirliğini önemli ölçüde yükseltiyor.",
+  "etiketler": [
+    "speculative decoding",
+    "edge AI",
+    "LFM3",
+    "DFlash2",
+    "performans"
+  ],
+  "anilan_modeller": [
+    "LFM3-1.7B-DFlash2",
+    "LFM3-VL-2B-DFlash2"
+  ],
+  "yorum_tr": "Bu geliştirme, geliştiricilerin yüksek kaliteli LFM3 modellerini düşük güçlü cihazlarda gerçek zamanlı olarak çalıştırabilmesini mümkün kılıyor; kullanıcı deneyimi iyileşirken bulut maliyetleri de azalıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "LFM3-1.7B-DFlash2",
+      "benchmark": "Token Generation Speed (Samsung Galaxy S26 Ultra, tree size 34)",
+      "skor": 178,
+      "birim": "tokens/s",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "tree size 34, batch size 1, 4-bit target, temperature 0.1, top‑k 50, repetition penalty 1.1",
+      "kaynak_metinden_alinti": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter."
+    }
+  ],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-21T18:12:39.000Z",
+  "slug": "up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-dr"
+}

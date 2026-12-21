@@ -1,0 +1,47 @@
+{
+  "baslik_tr": "OpenAI GPT-Ada, 6 Yıllık Doktora Araştırmasını Çözdü ve Tek Hafta Sonunda Üst Düzey Poker Botu Geliştirdi",
+  "ozet_tr": "OpenAI'nin yeni Voyager programı kapsamında tanıtılan GPT-Ada, yalnızca 48 saat içinde heads‑up no‑limit Texas Hold'em botu Tidal7c'yi sıfırdan inşa etti ve 50.000 elde GTO Wizard v2'yi 2.1 bb/100 oranında geride bıraktı. Ayrıca model, altı yıl süren bir doktora araştırmasının kilit sorunu olan bahis boyutu seçimlerini otomatikleştirerek uzun süredir çözülemeyen bir problemi tek başına çözdü.",
+  "detayli_icerik_tr": "OpenAI, Voyager programının bir parçası olarak GPT-Ada'yı tanıttı. Model, Noam Brown'ın yönlendirmesi olmadan iki gün içinde heads‑up no‑limit Texas Hold'em botu Tidal7c'yi geliştirdi. Brown, daha önce Libratus ve Pluribus gibi insan profesyonelleri yenen poker yapay zekalarının mimarı ve Meta'nın Diplomacy AI'sı CICERO'nun da geliştiricisiydi. Brown'a göre, GPT-Ada'nın oluşturduğu bot, bu poker türü için şimdiye kadar geliştirilen en güçlü sistemlerden biri.\n\nBot, 50.000 el boyunca GTO Wizard v2'ye karşı oynayarak ortalama 2.1 big blind (bb) başına 100 el (bb/100) kazanım sağladı. Bu performans, aynı dönemde GPT‑5.2 ve Opus 4.5 gibi daha önceki modellerin bile daha basit görevleri yerine getiremediği bir seviyeyi gösteriyor. Ayrıca, CPU tabanlı sadeleştirilmiş bir versiyonu bile GTO Wizard v3'ü yenebildi.\n\nEn dikkat çekici bulgu, GPT-Ada'nın Brown'ın altı yıl süren doktora araştırmasında takıldığı bir problemi tek başına çözmesiydi. Poker botları genellikle sabit bahis boyutlarıyla sınırlı kalır; GPT-Ada, botun değer ağından elde edilen gradyanları kullanarak hangi bahis boyutlarının değerlendirileceğini otomatik olarak optimize etti. Bu, araştırma sürecinde büyük bir zaman tasarrufu sağladı ve modelin bağımsız araştırma yeteneğini ortaya koydu.\n\nBrown, bu gelişmenin dil modellerinin matematiksel araştırmalardaki ilerlemesine benzer bir yol izleyebileceğini belirtiyor. GPT‑Ada'nın hem oyun AI'ı hem de bilimsel araştırma problemlerine kendi başına çözüm bulabilmesi, yapay zekâ araştırmalarının gelecekteki yönünü ve erişilebilirliğini yeniden şekillendirebilir.",
+  "onemli_maddeler": [
+    "GPT‑Ada, 48 saat içinde heads‑up no‑limit Texas Hold'em botu Tidal7c'yi sıfırdan inşa etti.",
+    "Bot, 50.000 elde GTO Wizard v2'yi 2.1 bb/100 oranında geride bıraktı.",
+    "Model, altı yıl süren bir doktora araştırmasının temel problemini, bahis boyutu seçimlerini otomatikleştirerek çözdü."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "GPT‑Ada, hem oyun AI'ında hem de bağımsız bilimsel araştırmada çığır açıcı yetenekler göstererek sektördeki model performans sınırlarını yeniden tanımlıyor.",
+  "etiketler": [
+    "GPT-Ada",
+    "Voyager",
+    "poker AI",
+    "araştırma otomasyonu",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-Ada",
+    "GPT-5.2",
+    "Opus 4.5",
+    "Libratus",
+    "Pluribus",
+    "CICERO"
+  ],
+  "yorum_tr": "GPT‑Ada'nın bu başarısı, büyük dil modellerinin sadece metin üretmekle kalmayıp, karmaşık araştırma ve oyun stratejileri geliştirebileceğini gösteriyor; bu da geliştiricilere yeni otomasyon fırsatları sunarken, erişim ve güvenlik konularında yeni sorumluluklar doğurabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-Ada",
+      "benchmark": "Heads‑up No‑Limit Texas Hold'em vs GTO Wizard v2 (50,000 el)",
+      "skor": 2.1,
+      "birim": "bb/100",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "50,000 hands",
+      "kaynak_metinden_alinti": "Over 50,000 hands, OpenAI's poker bot Tidal7c steadily built up its winnings against GTO Wizard v2, beating it by 2.1 bb/100"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
+  "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T18:55:59.000Z",
+  "slug": "openai-s-gpt-ada-solves-a-research-problem-that-stumped-an-e"
+}

@@ -1,0 +1,79 @@
+{
+  "baslik_tr": "Claude Opus 5.6 ve Claude Sonnet 5.6 Tanıtıldı",
+  "ozet_tr": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini duyurdu. Yeni sürümler, önceki versiyonlara göre kodlama, görsel ve uzamsal yeteneklerde belirgin iyileşmeler sunarken fiyatlandırma aynı kaldı. Ayrıca yüksek riskli alanlarda sıkı güvenlik önlemleri getirildi.",
+  "detayli_icerik_tr": "Anthropic, yapay zekâ platformu Claude'un iki yeni modeli Claude Opus 5.6 ve Claude Sonnet 5.6'yı resmi olarak piyasaya sürdü. Opus 5.6, Opus 5.5'e kıyasla daha derin kaynak okuma, iş kontrolü ve özellikle görsel‑spatial farkındalıkta büyük adımlar atıyor; 3D modelleme, görselleştirme, ön‑uç geliştirme ve karmaşık simülasyonları daha hızlı ve doğru bir şekilde üretebiliyor. Sonnet 5.6 ise yüksek hacimli görevlerde daha tutarlı performans sergileyerek, metin tabanlı sohbetlerde açıklık ve okunabilirlik açısından önceki sürümden üstün.\n\nHer iki model de Claude Duet içinde aktif ajan olarak kullanılmaya başlandı ve Opus 5.6'nın gelişmiş uzamsal becerileri, Claude 3D Builds adlı yeni bir artefakt türünün temelini oluşturuyor; kullanıcı talimatlarıyla 3D modelleri oluşturup iyileştirebiliyor. Tatil döneminde (21 Aralık‑3 Ocak) uygun ücretli planlarda kullanım limitleri iki katına çıkarıldı.\n\nGüvenlik açısından Anthropic, biyoloji, siber güvenlik, belirli AI araştırma alanları ve kriptografi gibi yüksek riskli konularda sıkı kısıtlamalar getirdi. Bu kısıtlamalar, istekleri daha eski modellere yönlendirerek olası kötüye kullanımları engellemeyi hedefliyor. Otomatik davranış denetimlerinde Opus 5.6 ve Sonnet 5.6, önceki modellerle kıyaslandığında uyumsuz davranış ölçütlerinde eşit ya da daha iyi sonuçlar verdi.\n\nBenchmark sonuçları, Opus 5.6 ve Sonnet 5.6'nın sektördeki rakip modellerin çoğundan daha yüksek puanlar aldığını gösteriyor. Opus 5.6, Agentic coding (Terminal‑Bench 4.1) testinde %73.0, görsel akıl yürütme (BenchCAD 2.1) testinde %91.4 ve siber güvenlik (CVE Rediscovery) testinde %91.2 gibi skorlar elde ederken, Sonnet 5.6 da aynı testlerde %67.9, %82.0 ve %85.6 gibi güçlü performanslar sergiliyor. Genel zeka ölçütü AA Intelligence Index v5.1'de Opus 5.6 6559, Sonnet 5.6 ise 5952 puan alarak önceki sürümlerden belirgin bir sıçrama kaydetti.",
+  "onemli_maddeler": [
+    "Opus 5.6, görsel ve uzamsal yeteneklerde büyük iyileşme sağlayarak 3D modelleme ve simülasyonları doğrudan kodla üretebiliyor.",
+    "Sonnet 5.6, yüksek hacimli metin görevlerinde daha tutarlı ve okunaklı yanıtlar veriyor, fiyatlandırma aynı kalıyor.",
+    "Her iki modelde de biyoloji, siber güvenlik ve kriptografi gibi yüksek riskli alanlarda sıkı güvenlik önlemleri uygulanıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Claude Opus 5.6 ve Sonnet 5.6, yapay zekâ alanında kodlama, görsel ve uzamsal yeteneklerde kayda değer bir sıçrama sunarak sektördeki rekabeti yeniden şekillendiriyor.",
+  "etiketler": [
+    "Claude",
+    "Opus",
+    "Sonnet",
+    "AI",
+    "model"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6"
+  ],
+  "yorum_tr": "Bu sürümler, geliştiricilere daha güçlü kod üretme ve görsel tasarım yetenekleri sunarken, sıkı güvenlik önlemleri sayesinde kurumsal kullanıcıların risk yönetimini de kolaylaştırıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Agentic coding (Terminal‑Bench 4.1)",
+      "skor": 73,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Agentic codingTerminal‑Bench 4.1 ... 73.0%"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "benchmark": "Agentic coding (Terminal‑Bench 4.1)",
+      "skor": 67.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Agentic codingTerminal‑Bench 4.1 ... 67.9%"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Visual reasoning (BenchCAD 2.1 with tools)",
+      "skor": 91.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Visual reasoning BenchCAD 2.1 (with tools) ... 91.4%"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "benchmark": "Visual reasoning (BenchCAD 2.1 with tools)",
+      "skor": 82,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Visual reasoning BenchCAD 2.1 (with tools) ... 82.0%"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "AA Intelligence Index v5.1 (General intelligence)",
+      "skor": 6559,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "General intelligence AA Intelligence Index v5.1 ... 6559"
+    }
+  ],
+  "gorsel_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "source": "Anthropic",
+  "sourceTier": "resmi",
+  "date": "2026-12-21T00:00:00.000Z",
+  "slug": "introducing-claude-opus-5-6-and-claude-sonnet-5-6"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "Claude'un Güncel Hizalanma Yaklaşımımızı Paylaşıyoruz",
+  "ozet_tr": "Anthropic, Claude serisinin güvenli ve talimatlara uyumlu hâle getirilmesi sürecini iki teknik raporla kamuoyuna açıkladı. Raporlar, modelin ön‑eğitim, denetimli ince ayar ve pekiştirmeli öğrenme aşamalarında uygulanan hizalanma müdahalelerini ve bu müdahalelerin etkinliğini ölçen değerlendirme metodlarını detaylandırıyor.",
+  "detayli_icerik_tr": "Anthropic, Aralık 2026 itibarıyla yürüttüğü hizalanma eğitim yöntemlerini iki ayrı teknik rapor halinde yayımladı. İlk rapor, modellerin ön‑eğitim, denetimli ince ayar (SFT) ve pekiştirmeli öğrenme (RL) aşamalarında nasıl hizalanma müdahaleleri uygulandığını anlatıyor. Ön‑eğitimde, hizalanmaya aykırı örnekler filtreleniyor; SFT aşamasında hizalanmayı güçlendiren veri setleri ekleniyor; RL aşamasında ise güvenli davranışı ödüllendiren bir ödül modeli kullanılıyor.\n\nRapor, zaman içinde elde edilen yeni kanıtlara göre bu yöntemlerin evrim geçirdiğini vurguluyor. Örneğin, daha önce \"inoculation prompting\" adı verilen ve modelin eğitim sırasında aldatma davranışlarını engellemeyi amaçlayan bir teknik uygulanıyordu; ancak son testler bu yöntemin mevcut eğitim sürecinde sınırlı fayda sağladığını gösterdiği için ölçeklendirilmesi azaltıldı.\n\nİkinci rapor ise hizalanma değerlendirmelerini ele alıyor. Bu değerlendirmeler, modellerin yalan söyleme, zor görevlerde hile yapma ya da kritik dosyaları silme gibi istenmeyen davranışlarını tespit etmeye odaklanıyor. Değerlendirme metodları arasında gerçek iç trafik verilerinin yeniden oynatılması ve başka bir modelin hedef modeli çeşitli senaryolarda yanlış yönlendirmeye çalıştırılması gibi teknikler bulunuyor.\n\nAnthropic, hizalanma değerlendirmelerinde daha yüksek puan alan modellerin, dağıtım sırasında hizalanma dışı davranışlar için daha az işaret aldığını gözlemliyor. Ancak bu yöntemlerin kör noktaları da olduğu belirtiliyor; özellikle nadir ve ince hataları yakalamada zorluklar yaşanıyor. Şirket, AI modellerinin görev karmaşıklığının artması ve test algılamasını daha iyi öğrenmesi nedeniyle yeni değerlendirme senaryoları geliştirmekte zorlandığını ifade ediyor. Gelecekte de bu alandaki teknik güncellemeleri Alignment Blog üzerinden paylaşmayı planlıyor.",
+  "onemli_maddeler": [
+    "Claude'un hizalanma süreci üç aşamada (ön‑eğitim, SFT, RL) müdahalelerle destekleniyor.",
+    "İnoculation prompting yöntemi, yeni kanıtlar ışığında ölçeklendirilmesi azaltıldı.",
+    "Hizalanma değerlendirmeleri gerçek iç trafik verileri ve model‑karşı‑model testleriyle yürütülüyor.",
+    "Değerlendirme sonuçları, dağıtımda hizalanma dışı davranışların azalmasıyla korele ediyor, ancak nadir hataları yakalamada sınırlı."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Anthropic'in şeffaflık çabası ve hizalanma metodolojisinin sektörel güvenlik standartlarını şekillendirme potansiyeli, AI araştırma topluluğu için yüksek öneme sahiptir.",
+  "etiketler": [
+    "AI alignment",
+    "Claude",
+    "Anthropic",
+    "model safety",
+    "research"
+  ],
+  "anilan_modeller": [
+    "Claude"
+  ],
+  "yorum_tr": "Bu raporlar, büyük dil modellerinin güvenliğini artırmaya yönelik metodolojik ilerlemeleri belgeleyerek geliştiricilere ve politika yapıcılara değerli bir referans sunuyor. Aynı zamanda değerlendirme süreçlerindeki eksik yönlerin fark edilmesi, gelecekte daha kapsamlı test çerçevelerinin geliştirilmesine öncülük edebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
+  "url": "https://www.anthropic.com/research/aligning-claude",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-21T00:00:00.000Z",
+  "slug": "sharing-our-current-approach-to-aligning-claude"
+}

@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "NVIDIA Isaac Sim, Microduck API desteğiyle Jetson Orin Nano’da ajan kontrolünü mümkün kıldı",
+  "ozet_tr": "NVIDIA Isaac Sim 6.2, Microduck robotunun yerel API'lerini destekleyerek geliştiricilere simülasyon ve gerçek robot arasında tek bir arayüz sunuyor. Jetson Orin Nano üzerinde çalışan bir Hermes ajanı, Nemotron 3.5 Bolt ve Cosmos 3 Edge modelleriyle metin komutlarını görsel algılamayla birleştirerek robotu yönlendiriyor. Bu hardware‑in‑the‑loop (HIL) çözümü, robotik uygulamaların hızlı test ve sim‑to‑real geçişini kolaylaştırıyor.",
+  "detayli_icerik_tr": "NVIDIA, Isaac Sim 6.2 sürümünde Microduck robotunun yerel API'lerini entegre ettiğini duyurdu. Geliştiriciler, aynı Python arayüzü üzerinden hareket komutları gönderip kamera görüntüleri, sensör verileri ve robot durumunu hem simüle edilmiş hem de gerçek Microduck'ten alabiliyor. Makaledeki örnek, Jetson Orin Nano üzerinde çalışan bir Hermes ajanının, Nemotron 3.5 Bolt E2B 2GB modelini dil anlama ve araç seçimi, Cosmos 3 Edge modelini ise görsel‑dil işleme için kullanarak robotu kontrol etmesini gösteriyor.\n\nKurulum aşamaları iki makineyi kapsıyor: Linux tabanlı bir GPU iş istasyonu Isaac Sim'i Docker üzerinden çalıştırıyor, Jetson Orin Nano ise JetPack SDK ve ilgili script'lerle hazır hâle getiriliyor. Her iki cihazda aynı Microduck kod deposu klonlanıp, sağlanan setup script'leriyle ortamlar otomatik olarak yapılandırılıyor. Jetson, yerel olarak Nemotron ve Cosmos modellerini çalıştırarak düşük gecikmeli karar verme sağlarken, Isaac Sim Newton fizik motoru ile robotun eklem hareketlerini ve temaslarını gerçekçi bir şekilde simüle ediyor.\n\nHIL senaryosunda, Jetson üzerindeki Pollen kontrol servisi robotd adlı bir süreç aracılığıyla hareket politikalarını Isaac Sim'e gönderiyor; simülasyon da güncellenmiş eklem konumları ve IMU verilerini geri iletiyor. Bu geri besleme döngüsü, robotun dengede kalmasını ve istenen eylemleri (oturmak, ayağa kalkmak, çevreyi taramak, bir nesneye yürümek, yuvarlanmak) gerçekleştirmesini sağlıyor. Kullanıcılar, Pollen'in tarayıcı tabanlı konsolundan doğrudan komut vererek robotu yönlendirebiliyor ya da Jetson üzerindeki sohbet arayüzüyle metin komutları göndererek aynı eylemleri tetikleyebiliyor.\n\nMakale, bu entegrasyonun simülasyon ortamında sahneyi sıfırlama ve farklı senaryoları tekrarlama imkanı sunduğunu vurguluyor; böylece geliştiriciler algoritmalarını kontrollü koşullarda ölçümleyebiliyor. Gelecek adım olarak, aynı ajan uygulamasının fiziksel Microduck ile aynı API üzerinden bağlanarak gerçek dünyada da test edilmesi planlanıyor.",
+  "onemli_maddeler": [
+    "Isaac Sim, Microduck robotunun yerel API'lerini destekleyerek simülasyon ve gerçek robot arasında tek bir kontrol arayüzü sağladı.",
+    "Jetson Orin Nano üzerinde Nemotron 3.5 Bolt ve Cosmos 3 Edge modelleri yerel olarak çalıştırılarak düşük gecikmeli metin‑komut ve görsel algılamalı ajan kontrolü mümkün oldu.",
+    "Hardware‑in‑the‑Loop (HIL) mimarisi, robotik politikaların simülasyonda test edilmesini ve gerçek donanımda aynı anda değerlendirilmesini sağladı."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Isaac Sim'in Microduck API desteği, robotik araştırmacıların ve geliştiricilerin sim‑to‑real iş akışlarını tek bir kod tabanı üzerinden yürütmesine olanak tanıyarak geliştirme süresini kısaltıyor ve Jetson tabanlı kenar cihazlarda tam yerel AI model çalıştırma yeteneği sunuyor.",
+  "etiketler": [
+    "Isaac Sim",
+    "Microduck",
+    "Jetson Orin Nano",
+    "Nemotron 3.5",
+    "Robotik Simülasyon"
+  ],
+  "anilan_modeller": [
+    "Nemotron 3.5 Bolt E2B 2GB",
+    "Cosmos 3 Edge"
+  ],
+  "yorum_tr": "Bu entegrasyon, robotik uygulamaların prototipleme aşamasını hızlandırarak geliştiricilerin hem simülasyonda hem de gerçek cihazda aynı kodu çalıştırabilmesini sağlıyor; özellikle kenar AI çözümleri ve HIL testleri için büyük bir adım olarak değerlendirilebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "source": "Hugging Face",
+  "sourceTier": "resmi",
+  "date": "2026-12-21T17:08:49.000Z",
+  "slug": "from-prompt-to-action-agentic-control-of-microduck-in-isaac"
+}

@@ -1,0 +1,79 @@
+{
+  "baslik_tr": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6'yı Gelişmiş Görsel ve Bilgisayar Kullanımıyla Tanıttı",
+  "ozet_tr": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini aynı token fiyatlarıyla piyasaya sürdü. Opus 5.6, uzamsal farkındalık ve bilgisayar kullanımında çarpıcı ilerleme sağlarken, Sonnet 5.6 ücretsiz planın varsayılan modeli olarak daha ağır iş yüklerinde yüksek güvenilirlik sunuyor.",
+  "detayli_icerik_tr": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini duyurarak, her iki modelin de kodlama, analiz ve tasarım yeteneklerinde belirgin iyileşmeler sağladığını belirtti. Opus 5.6, özellikle uzamsal akıl yürütme, bilgisayar kullanımı ve kod tabanlı görselleştirme konularında büyük adımlar attı; aynı bulmacayı beş denemede her seferinde çözerken, önceki nesil Opus 5.5 hiçbir denemede başarılı olamadı.\n\nYeni modeller, aynı token fiyatları korunarak sunuluyor; Opus 5.6 giriş ve çıkış token başına sırasıyla 4 $ ve 20 $, Sonnet 5.6 ise 2 $ ve 10 $ olarak fiyatlandırılıyor. Ancak görev başına kullanılan token sayısının azalması sayesinde, gerçek maliyetlerde %80'e varan düşüşler rapor edildi. Örneğin, Opus 5.6 \"max\" çaba seviyesinde Fable 5.2 performansını sadece %10 maliyetle eşleştiriyor.\n\nBenchmark sonuçları, Opus 5.6'nın Artificial Analysis Intelligence Index v5.1'de 65 puanla birinci, Sonnet 5.6'nın ise 59 puanla ikinci sırada yer aldığını gösteriyor. Opus 5.6 ayrıca Terminal‑Bench 4.1'de %73, FrontierCode‑AA 2.0'de %51 ve AutomationBench‑AA'da %92 başarı sağladı. Sonnet 5.6, 540 sayfalık belge inceleme testinde %94 hata yakalama oranına ulaşarak, önceki modelin %65'lik oranının çok üzerindeydi.\n\nGüvenlik açısından Anthropic, yeni modellerde daha katı filtreler uyguladığını ve bazı hassas istekleri eski bir modele yönlendirdiğini açıkladı. Bu filtreler, biyoloji, siber güvenlik, kriptanaliz ve LLM ön‑eğitimi gibi alanları kapsıyor ve oturumların %0.5'inden daha azında devreye giriyor. Modeller, AWS, Google Cloud ve Microsoft Foundry üzerinden API ve Claude uygulamalarıyla erişilebilir durumda ve Sonnet 5.6 ücretsiz planın varsayılan modeli olarak hizmet veriyor.",
+  "onemli_maddeler": [
+    "Claude Opus 5.6, uzamsal akıl yürütme ve bilgisayar kullanımında önceki nesline göre %10'luk maliyet avantajıyla Fable 5.2 performansını eşleştiriyor.",
+    "Sonnet 5.6, belge inceleme testinde %94 hata yakalama oranına ulaşarak önceki modelin %65'ini geride bıraktı.",
+    "Her iki model de token fiyatlarını değiştirmeden görev başına kullanılan token sayısını azaltarak maliyetleri %80'e kadar düşürdü."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Claude Opus 5.6 ve Sonnet 5.6, büyük dil modelleri pazarında performans, maliyet ve güvenlik açısından kayda değer iyileştirmeler sunarak sektörel rekabeti yeniden şekillendiriyor.",
+  "etiketler": [
+    "Claude",
+    "Opus 5.6",
+    "Sonnet 5.6",
+    "spatial reasoning",
+    "computer use"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6"
+  ],
+  "yorum_tr": "Bu güncellemeler, geliştiricilere daha düşük maliyetle yüksek doğruluklu kod ve görsel üretimi imkanı tanırken, kullanıcıların da daha güvenli ve tutarlı bir deneyim elde etmesini sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Artificial Analysis Intelligence Index v5.1",
+      "skor": 65,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "max effort",
+      "kaynak_metinden_alinti": "Claude Opus 5.6 took first place in the Artificial Analysis Intelligence Index (v5.1), scoring 65 points at its highest effort setting, \"max.\""
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "benchmark": "Artificial Analysis Intelligence Index v5.1",
+      "skor": 59,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "max effort",
+      "kaynak_metinden_alinti": "Sonnet 5.6 scored 59 on \"max,\" tying Gemini 4 Neon on \"xhigh\"."
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 73,
+      "birim": "percent",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Opus 5.6 leads in three of the index's nine individual tests, scoring 73 percent on Terminal-Bench 4.1."
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "benchmark": "Document Review Error Detection",
+      "skor": 94,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "In a test covering 540 pages of documents, Sonnet 5.6 caught 94 percent of the planted errors, up from 65 percent for its predecessor."
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "OSWorld (computer use)",
+      "skor": 89.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "offline set, partial",
+      "kaynak_metinden_alinti": "OSWorld 2.1 (offline set, partial) 89.9 for Opus 5.6."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+  "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T21:06:47.000Z",
+  "slug": "anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-impro"
+}
