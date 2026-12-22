@@ -1,0 +1,46 @@
+{
+  "baslik_tr": "OpenAI, yeni GPT‑Ada araştırma modelini yalnızca seçkin Voyager ortaklarıyla sınırlıyor",
+  "ozet_tr": "OpenAI, geliştirme aşamasındaki GPT‑Ada modelini yalnızca Voyager programı kapsamında seçilmiş şirket ve araştırma ekiplerine sunarak erişimi sınırlıyor. Model, mevcut optimize edilmiş yazılımların performansını yeni nesil donanımdan daha iyi artırırken, güvenlik çerçevesinde en yüksek siber güvenlik uyarı seviyesine ulaşması nedeniyle kontrollü bir dağıtım stratejisi izliyor.",
+  "detayli_icerik_tr": "OpenAI, Voyager programı adı altında yeni bir araştırma modeli olan GPT‑Ada’yı sınırlı bir ortak ağına açtı. Program, hâlâ geliştirme aşamasındaki yapay zeka modellerine erken erişim sağlayarak gerçek dünya uygulamalarından geri bildirim toplama amacını taşıyor. İlk olarak GPT‑Ada’yı sunan OpenAI, modelin iç testlerde yüksek derecede optimize edilmiş yazılımların performansını yeni nesil donanımdan daha iyi artırdığını iddia ediyor.\n\nTeknik açıdan GPT‑Ada, OpenAI’nin kendi geliştirdiği Jalapeño inference çipinde ve GPU kernel’lerinde önemli iyileştirmeler sağladı. AgentX 1.0 benchmark ölçümleri, aynı istek hacmi için donanım maliyetlerini 100 M$'dan 28 M$'a düşürebileceğini gösteriyor. Ayrıca AMD MI355X üzerinde çalışan kodu, Nvidia GB300 NVL72 ve yeni Vera Rubin platformlarıyla karşılaştırıldığında daha yüksek verimlilik sağladı. Robotik alanında da model, 50 ev ve fabrika görevini kapsayan iç benchmark ve BEHAVIOR‑1K 2026 simülasyonunda önceki modellerden üstün performans sergiledi.\n\nGüvenlik açısından OpenAI, GPT‑Ada’yı sistem kartında siber güvenlik için en yüksek uyarı seviyesine (alert level) ve AI‑öz‑geliştirme, biyolojik‑kimyasal yetenekler için yüksek risk puanlarına yerleştirdi. Bu risk profili, modelin geniş çapta dağıtımını sınırlama kararının temelini oluşturuyor. Model, SEC‑Bench Pro güvenlik benchmark’unda %91.44 başarı oranı elde ederek en yüksek skoru kaydetti.\n\nErişim isteyen kuruluşlar, OpenAI’nin iletişim formu üzerinden başvuru yapabiliyor. Seçilen ortaklar, modelle özel çözümler geliştirerek elde edilen deneyimleri halka açık modellerin iyileştirilmesinde kullanacak. OpenAI, bu kontrollü dağıtım sayesinde gerçek dünya uygulamalarında elde edilen güvenlik ve performans verileriyle koruma mekanizmalarını güçlendirmeyi ve ileride daha geniş bir kullanıcı kitlesine açmayı hedefliyor.",
+  "onemli_maddeler": [
+    "GPT‑Ada, Voyager programı kapsamında sadece seçilmiş şirket ve araştırma ekiplerine sunuluyor.",
+    "Model, iç testlerde yüksek optimize edilmiş yazılımların performansını yeni nesil donanımdan daha iyi artırdı; SEC‑Bench Pro’da %91.44 başarı oranı elde etti.",
+    "Güvenlik çerçevesinde en yüksek siber güvenlik uyarı seviyesine ve AI‑öz‑geliştirme, biyolojik‑kimyasal risklerde yüksek puanlara sahip olması nedeniyle dağıtımı kısıtlandı.",
+    "GPT‑Ada, OpenAI’nin Jalapeño çipini ve GPU kernel’lerini optimize ederek donanım maliyetlerini %70’e kadar azaltabiliyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Yeni bir araştırma modeli olan GPT‑Ada, performans ve güvenlik açısından sektörde önemli bir adım temsil ediyor; sınırlı erişim ve yüksek risk değerlendirmeleri AI güvenliği tartışmalarını yeniden şekillendirebilir.",
+  "etiketler": [
+    "OpenAI",
+    "GPT-Ada",
+    "Voyager",
+    "AI güvenliği",
+    "robotik"
+  ],
+  "anilan_modeller": [
+    "GPT-Ada",
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "GPT-5.6 Sol"
+  ],
+  "yorum_tr": "GPT‑Ada’nın sınırlı erişimi, yüksek performans vaatleriyle birlikte güvenlik kaygılarını da ön plana çıkarıyor. Geliştiriciler, modelin sunduğu donanım verimliliği ve robotik yeteneklerinden faydalanabilirken, kullanıcılar güvenlik önlemlerinin olgunlaşmasını beklemek zorunda kalacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-Ada",
+      "benchmark": "SEC-Bench Pro",
+      "skor": 91.44,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "GPT-Ada posts the highest success rate on the SEC-Bench Pro security benchmark, 91.44 percent"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
+  "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-21T17:38:31.000Z",
+  "slug": "openai-is-restricting-its-new-gpt-ada-research-model-to-sele"
+}
