@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "Anthropic, Claude Opus 5.6 için Yeni Prompt Rehberi Yayınladı",
+  "ozet_tr": "Anthropic, Claude Opus 5.6 modelinin daha verimli çalışması için yeni bir prompt kılavuzu yayınladı. Kılavuz, modelin daha büyük görevleri tek seferde almasını, kendi kendini kontrol etmesini ve gereksiz test tekrarlarını azaltmasını öneriyor. Görsel ve kodlama görevlerinde token bütçesinin artırılması ve doğrudan çizim‑ekran görüntüsü eklenmesi gibi pratik ipuçları da yer alıyor.",
+  "detayli_icerik_tr": "Anthropic, Claude Opus 5.6'nın önceki sürümden daha sık kontrol mekanizmaları çalıştırdığını ve bu durumun özellikle küçük görevlerde zaman kaybına yol açtığını belirtti. Yeni rehber, modelin büyük bir görevi tek seferde almasını ve başarı kriterlerini kendisinin belirlemesini öneriyor; örneğin, tamamlanan kodun geçmesi gereken bir test ya da ulaşılması gereken performans hedefi gibi. Bu yaklaşım, modelin yol haritasını kendi başına çizebilmesini ve ara adımlarda kendi çıktısını değerlendirebilmesini sağlıyor.\n\nRehberde, gereksiz test tekrarlarını önlemek için \"CLAUDE.md\" kurallarının eklenmesi tavsiye ediliyor. Sistem promptuna \"Run the tests for what you changed, once. Run the full suite once at the end...\" gibi bir talimat eklemek, modelin çalışma süresini %8 oranında kısaltıyor; bu talimatın görev sırasında tekrar edilmesi ise %15'e kadar hız artışı sağlıyor. Ayrıca, modelin yavaş komutları paralel çalıştırmasını isteyerek aynı oranda performans iyileştirmesi elde edilebileceği belirtiliyor.\n\nGörsel ve kodlama görevlerinde, doğrudan çizim, fotoğraf ya da ekran görüntüsü eklemek, modelin bu materyalleri metinsel açıklamalara göre yorumlamasından daha etkili sonuçlar veriyor. Örneğin, 12 sayfalık inşaat planı üzerinden bir maliyet tahmini sayfası oluşturulurken, Opus 5.6 beş denemede de 31 kontrol detayını doğru bir şekilde yakaladı. Ancak, modelin uzun metinlerde bazen fazla kısaltma yapabildiği ve hukuki incelemeler gibi durumlarda daha ayrıntılı talimatların gerektiği vurgulandı.\n\nAPI kullanıcıları için token bütçesinin artırılması öneriliyor: kodlama ajanları için maksimum 128.000 token, özetleme için en az 16.000 token (\"xhigh\" ve \"max\" ayarlarında 64.000 token) öneriliyor. Opus 5.6, özetleme sırasında Opus 5.5'ten daha uzun çıktılar üretiyor; bu da bütçe dar olduğunda özetin tamamen başarısız olma riskini artırıyor. Son olarak, Anthropic, büyük ekipler ve uzun süreli, gözetimsiz çalışan ajanlar için hâlâ en pahalı model olan Claude Fable 5.2'yi tercih etmeyi öneriyor.",
+  "onemli_maddeler": [
+    "Modelin kendi kendini kontrol etmesini sağlayacak büyük görevler ve başarı kriterleri tanımlayın.",
+    "Gereksiz test tekrarlarını önlemek için CLAUDE.md kurallarını sistem promptuna ekleyin; bu %8‑%15 hız artışı sağlar.",
+    "Görsel ve kodlama görevlerinde doğrudan çizim, fotoğraf ve ekran görüntüsü ekleyin; model bu materyalleri daha doğru işler.",
+    "API kullanımında token bütçesini artırın: kodlama için 128 000, özetleme için en az 16 000 token önerilir."
+  ],
+  "kategori": "guncelleme",
+  "onem": 3,
+  "onem_gerekce": "Prompt rehberi, geliştiricilerin Claude Opus 5.6'yı daha verimli ve maliyet etkin kullanmasını sağlayacak pratik öneriler sunuyor; sektörel etkisi önemli ancak modelin kendisi yeni bir sürüm olmadığı için kritik bir çıkış olarak değerlendirilemez.",
+  "etiketler": [
+    "prompting",
+    "Claude Opus 5.6",
+    "Anthropic",
+    "AI coding",
+    "visual tasks"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.6",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2"
+  ],
+  "yorum_tr": "Yeni rehber, geliştiricilerin Opus 5.6'yı daha az deneme ve daha düşük token tüketimiyle kullanmasını mümkün kılıyor; bu da hem maliyetleri düşürür hem de uygulama performansını artırır.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "İşlem Hızı",
+      "skor": 8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "sistem promptuna CLAUDE.md kuralı eklenmesi",
+      "kaynak_metinden_alinti": "According to Anthropic, putting that instruction in the system prompt made the model about 8 percent faster."
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "İşlem Hızı",
+      "skor": 15,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "kuralın görev sırasında tekrarlanması",
+      "kaynak_metinden_alinti": "Repeating it as a reminder during the task pushed the gain to about 15 percent."
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "benchmark": "Çıktı Token Kullanımı",
+      "skor": 10,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "genel iyileştirme talimatı \"Make visuals look better\"",
+      "kaynak_metinden_alinti": "The generic instruction improved most results in Anthropic's tests, at the cost of 15 to 40 percent more output tokens."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
+  "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-22T11:47:55.000Z",
+  "slug": "how-to-prompt-claude-opus-5-6-according-to-anthropic-s-new-g"
+}

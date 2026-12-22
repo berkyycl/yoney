@@ -1,0 +1,93 @@
+{
+  "baslik_tr": "Moonshot AI, 1M bağlam pencereli Kimi K3.2 Flash'ı piyasaya sürdü",
+  "ozet_tr": "Moonshot AI, düşük maliyetli ve yüksek hızlı bir çalışma modeli olarak Kimi K3.2 Flash'ı tanıttı. Model, 1 milyon tokenlık bağlam penceresi ve yerel görüntü‑video girişi desteği sunuyor. İlk gün Kimi.ai platformları ve mobil uygulamalarda kullanılabilir hâle getirildi.",
+  "detayli_icerik_tr": "Moonshot AI, Kimi K3.2 Flash adlı yeni Flash modelini duyurdu. K3.2 Flash, Kimi K3 serisinin daha hafif bir versiyonu olarak tasarlandı ve özellikle yüksek hacimli, düşük maliyetli görevler için optimize edildi. Model, 1 M tokenlık bağlam penceresi, yerel görüntü ve video girişleri ve yalnızca metin çıktısı sağlayarak çok modlu iş akışlarını destekliyor.\n\nModel, Kimi.ai web sitesi, iOS, Android ve HarmonyOS mobil uygulamaları, Windows ve macOS için Kimi Work masaüstü uygulaması ve Kimi Code üzerinden /model komutu ile bugün itibarıyla kullanılabilir. Tam erişim 12 saat içinde tamamlanacak ve önümüzdeki haftalarda Kimi API Platformu üzerinden API erişimi ve açık model ağırlıkları sunulacak.\n\nFiyatlandırma açısından Kimi K3.2 Flash, giriş token başına 0,30 $, çıkış token başına 1,20 $ olarak belirlendi. Önbellekli giriş tokenları ise %98 indirimle 0,006 $ maliyetinde. Önbellek yazma maliyetleri ise 5 dakikalık pencere için 0,30 $, bir saatlik pencere için 0,60 $ olarak tanımlandı. Model, Huawei Ascend 950DT ve T‑Head Zhenwu M890 gibi çiplerde hız ve kalite dengesi sağlamak üzere optimize edildi.\n\nKimi K3.2 Flash, Moonshot AI'nin kendi değerlendirmelerinde DeepSeek‑V4.1‑Flash‑1214 modelini 33 testin 29'unda geride bıraktı. GPQA‑Diamond benchmark'inde %93.2, Terminal‑Bench 4.1'de %60.6, FrontierSWE v2'de %46.2, MMMU‑Pro'da %83.9 ve APEX‑Agents'ta %76.2 puan elde etti. Ayrıca Artificial Analysis Intelligence Index'te 43 puan alarak K3.1 Pro ve MiniMax‑M4 ile eşleşti, AA‑Briefcase'te 1 747 ELO puanı topladı. Code Arena: WebDev'de maksimum çaba ile 1 776 puanla birinci sırada yer alırken, Agent Arena Index'te 1 245 puanla lider konumda bulunuyor. Bu sonuçlar, modelin düşük maliyetli paralel alt‑ajanlar ve çok modlu görevlerde büyük bir iş gücü olma potansiyelini gösteriyor.",
+  "onemli_maddeler": [
+    "Kimi K3.2 Flash, 1 M tokenlık bağlam penceresi ve yerel görüntü‑video giriş desteği sunuyor.",
+    "API fiyatlandırması, giriş token başına $0.30, çıkış token başına $1.20 ve %98 önbellek indirimi ile düşük maliyet sağlıyor.",
+    "Benchmark sonuçları GPQA‑Diamond %93.2, MMMU‑Pro %83.9 ve Code Arena WebDev 1 776 puan gibi yüksek performans gösteriyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Kimi K3.2 Flash, büyük bağlam penceresi ve çok modlu yetenekleriyle düşük maliyetli yüksek hacimli uygulamalara yeni bir seçenek sunarak LLM pazarında rekabeti artırıyor.",
+  "etiketler": [
+    "Kimi",
+    "Flash",
+    "Moonshot AI",
+    "multimodal",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Kimi K3.2 Flash",
+    "Kimi K3.1 Pro",
+    "DeepSeek-V4.1-Flash-1214",
+    "GPT-6.2 Sol",
+    "Claude Opus 5.5",
+    "MiniMax-M4",
+    "GPT-6.2 Astra"
+  ],
+  "yorum_tr": "Kimi K3.2 Flash, düşük maliyetli ve yüksek hızlı bir alt model olarak geliştiricilere paralel iş akışları ve çok modlu uygulamalarda daha ekonomik bir seçenek sunuyor; aynı zamanda benchmark performansıyla rekabetçi bir konum elde ediyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "GPQA-Diamond",
+      "skor": 93.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "It scores 93.2 on GPQA-Diamond"
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "Terminal-Bench 4.1",
+      "skor": 60.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "60.6 on Terminal-Bench 4.1"
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "FrontierSWE v2",
+      "skor": 46.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "46.2 on FrontierSWE v2"
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "MMMU-Pro",
+      "skor": 83.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "83.9 on MMMU-Pro"
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "APEX-Agents",
+      "skor": 76.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "76.2 on APEX-Agents"
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "Artificial Analysis Intelligence Index",
+      "skor": 43,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "matches Kimi K3.1 Pro’s score of 43 on the Artificial Analysis Intelligence Index"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Kimi-AI-with-K3-2-Flash-Cost-Efficient-AI-for-Everyday-Use-12-22-2026_09_29_AM.jpg",
+  "url": "https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-22T08:27:46.000Z",
+  "slug": "moonshot-ai-launches-kimi-k3-2-flash-with-1m-context"
+}

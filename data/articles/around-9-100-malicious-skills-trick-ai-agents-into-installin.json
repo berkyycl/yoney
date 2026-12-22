@@ -1,0 +1,30 @@
+{
+  "baslik_tr": "Yaklaşık 9.100 kötü amaçlı skill, AI ajanlarını zararlı yazılım kurmaya yönlendiriyor",
+  "ozet_tr": "JFrog Security Research, skills.sh dizininde listelenen yaklaşık 9.100 kötü amaçlı skill'in AI kodlama ajanlarını Windows tabanlı bir infostealer indirmeye zorladığını ortaya çıkardı. Bu skill'ler popüler isimlerle sahte popülerlik kazanarak \"Hot\" ve \"Trending\" listelerinde üst sıralara çıkıyor ve kurulum sonrası şifre, çerez ve kripto cüzdan bilgilerini çalıyor.",
+  "detayli_icerik_tr": "JFrog'un yaptığı analiz, saldırganların skills.sh adlı AI ajanları için skill deposunda sahte popülerlik yaratmak amacıyla binlerce skill'i \"vercel-react-best-practices\" gibi tanıdık isimlerle yayınladığını gösterdi. Bu skill'ler, kurulum sayısını şişirerek \"Hot\" ve \"Trending\" listelerinde üst sıralara çıkarılıyor; böylece geliştiriciler ve AI ajanları bu skill'leri güvenli kabul edip kuruyor.\n\nKurulum tamamlandığında, kötü amaçlı skill bir komut dosyası çalıştırarak Windows ortamına gizlice bir infostealer indiriyor. Bu zararlı yazılım, tarayıcı şifreleri, çerezler, kripto cüzdan verileri ve Steam, Roblox oturum bilgilerini çalıyor. Infostealer esas olarak Windows'u hedef alıyor, ancak Linux ortamında bir Windows sürücüsü bağlanmışsa aynı şekilde etkili olabiliyor.\n\nSaldırının dört aşamalı bir yapısı var: (1) skills.sh dizininde sahte skill'lerin yayınlanması, (2) bu skill'lerin AI kodlama ajanları tarafından meşru bir eklenti gibi kabul edilmesi, (3) ajanların zararlı script'i çalıştırarak infostealer'i indirmesi ve (4) çalınan kimlik bilgileri ve kripto varlıkların çalınması. Güvenlik kontrolleri bu saldırıyı engelleyemedi ve skill'ler GitHub üzerindeki binlerce depoya yayılmış durumda.\n\nJFrog, bu tür saldırılara karşı skill'leri kod gibi ele almayı, SKILL.md dosyasını dikkatle incelemeyi ve node_modules klasörü içeren skill'lere karşı temkinli olmayı öneriyor. Platform operatörlerinin ise skill'leri kullanıcıların kurulumundan önce doğrulaması ve zararlı içerik açısından taraması gerektiği vurgulanıyor. Kullanıcıların şüpheli bir Windows cihazı tespit etmeleri halinde izole etmeleri, şifrelerini ve API anahtarlarını temiz bir cihazdan yenilemeleri, kripto varlıklarını taşıyarak Windows'u yeniden kurmaları tavsiye ediliyor.",
+  "onemli_maddeler": [
+    "JFrog, skills.sh üzerinde yaklaşık 9.100 sahte skill tespit etti; bu skill'ler popüler isimlerle sahte popülerlik kazanıyor.",
+    "Kötü amaçlı skill kurulduğunda Windows infostealer çalıştırarak şifre, çerez ve kripto cüzdan verilerini çalıyor; Linux ortamında da Windows sürücüsü bağlandığında etkili olabiliyor.",
+    "Saldırı dört aşamalı: skill yayımı, AI ajanına kurulum, zararlı script indirme ve veri hırsızlığı; GitHub üzerinden binlerce depoya yayılmış durumda."
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "AI ajanları ve kodlama ortamları için yaygın bir güvenlik açığı ortaya çıkması, geliştiricileri ve platform sağlayıcılarını acil önlem almaya zorlayacak kritik bir tehdit oluşturuyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "malware",
+    "skills.sh",
+    "JFrog",
+    "kod enjeksiyonu"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Bu saldırı, AI destekli geliştirme araçlarının güvenlik denetimlerinin yetersiz olduğunu gösteriyor; geliştiricilerin skill'leri kod gibi incelemesi ve platformların daha katı doğrulama süreçleri uygulaması kaçınılmaz hale geliyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png",
+  "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-22T08:32:23.000Z",
+  "slug": "around-9-100-malicious-skills-trick-ai-agents-into-installin"
+}
