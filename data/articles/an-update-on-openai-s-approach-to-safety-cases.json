@@ -1,0 +1,33 @@
+{
+  "baslik_tr": "OpenAI, Güvenlik Vakaları Yaklaşımını Güncelledi ve Uygulama Süreçlerini Şeffaflaştırdı",
+  "ozet_tr": "OpenAI, yeni araştırma iş yükleri için zorunlu güvenlik vakalarını (safety cases) tüm çıkarım görevlerine genişlettiğini duyurdu. Kontrol Odası (Control Room) sistemiyle entegrasyon sağlayarak onay sürecini otomatikleştiren şirket, bu mekanizmanın araştırma hızını yavaşlattığını kabul edip süreç iyileştirmeleri yaptığını açıkladı.",
+  "detayli_icerik_tr": "OpenAI, Hugging Face olayı sonrasında yeni araştırma iş yükleri için güvenlik vakalarını zorunlu kıldı ve bugün itibarıyla her çıkarım görevinin onaylı bir güvenlik vakasıyla desteklenmesi gerekiyor. Bu gereklilik, araştırma altyapısındaki \"Control Room\" adlı merkezi sistem tarafından otomatik olarak denetleniyor; sistem, model iş yüklerini izleyerek onaylanmamış bir çalışmayı başlatmayı engelliyor.\n\nGüvenlik vakaları, modelin hizalanması, dışarı sızma riskinin sınırlandırılması ve çalışma sırasında izlenebilirlik gibi üç temel soruya yanıt veriyor. Araştırmacılar, vaka dosyalarını kırmızı ekip (red‑teaming) kampanyaları, değerlendirmeler ve diğer gerekli kanıtlarla destekliyor; ardından iç güvenlik danışma grubu (SAG) ve OpenAI Vakfı Güvenlik ve Güvenlik Komitesi (SSC) gibi yönetişim organları incelemeyi tamamlıyor.\n\nUygulama sürecinde ortaya çıkan gecikmeler, özellikle büyük ölçekli deneylerde haftalarca sürebiliyor. Örneğin, GPT‑6.2 Astra’nın iç dağıtım incelemesi birkaç hafta sürdü ve ek güvenlik önlemlerinin geliştirilmesine yol açtı. Benzer şekilde, çoklu ajanların (10.000) ortak bir mesaj panosunda etkileşime girdiği Navier‑Stokes deneyi, yeni bir güvenlik vakası gerektirdi ve bu süreçte araştırma faaliyetleri yaklaşık altı hafta durduruldu.\n\nOpenAI, bu deneyimlerden elde ettiği bulgularla güvenlik vakalarını iyileştirmeye devam ediyor. Veri seti denetimi, zincir düşüncesi (CoT) izleme dışı tutma, ve kritik güvenlik açıklarını kapatma gibi adımlar uygulanıyor. Şirket, gelecekte ortak endüstri standartları geliştirmek ve üçüncü taraf denetimlerinin rolünü artırmak için diğer laboratuvarlarla iş birliği yapmayı hedefliyor.",
+  "onemli_maddeler": [
+    "Tüm çıkarım görevleri için güvenlik vakası zorunluluğu getirildi ve Control Room sistemiyle otomatik denetim sağlandı.",
+    "Güvenlik vakaları üç temel soruya odaklanıyor: hizalanma, dışarı sızma kontrolü ve izlenebilirlik.",
+    "İlk uygulamalarda araştırma hızı haftalarca gecikse de, süreç iyileştirmeleriyle daha hassas ve hızlı kararlar alınabiliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Güvenlik vakalarının zorunlu kılınması, yüksek riskli AI araştırmalarının denetimini artırarak sektördeki risk yönetimi standartlarını yükseltiyor; bu, hem OpenAI’nın hem de genel AI ekosisteminin güvenlik kültürüne büyük bir ivme kazandırıyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "hizalanma",
+    "araştırma yönetimi",
+    "OpenAI",
+    "güvenlik vakaları"
+  ],
+  "anilan_modeller": [
+    "GPT‑6.2 Astra",
+    "Internal Model 2 (IM2)"
+  ],
+  "yorum_tr": "Bu güncelleme, AI laboratuvarlarının riskli araştırma süreçlerini daha şeffaf ve kontrol edilebilir hâle getirmesi açısından kritik bir adım. Geliştiriciler, güvenlik vakaları sayesinde daha net bir çerçevede çalışırken, kullanıcılar da potansiyel tehlikelerin önceden tespit edilip engellendiğine dair güven kazanacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI",
+  "sourceTier": "resmi",
+  "date": "2026-12-22T12:00:00.000Z",
+  "slug": "an-update-on-openai-s-approach-to-safety-cases"
+}

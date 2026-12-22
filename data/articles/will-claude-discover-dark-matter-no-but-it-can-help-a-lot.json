@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Claude, Axion Karanlık Madde Deneyini Yarıya İndirerek Maliyeti Düşürdü",
+  "ozet_tr": "UC Berkeley fizik profesörü Ben Safdi, karanlık madde adaylarından axionları tespit etmeyi amaçlayan CAL (Cal Axion LC) deneyini, Anthropic'in Claude Opus 5.5 modeliyle geliştirdi. Claude, deney tasarımını ve simülasyon kodunu hızla üretip optimize ederek, 100 milyon dolarlık maliyeti yarıya indirmeyi başardı.",
+  "detayli_icerik_tr": "Ben Safdi, UC Berkeley'de karanlık madde doğasını anlamaya çalışan bir teorik parçacık fiziği profesörüdür. Dark matter'in büyük bir kısmını oluşturan bu gizemli maddeyi, henüz keşfedilmemiş ancak teorik olarak öngörülen hafif parçacıklar olan axionların oluşturduğunu düşünüyor. Safdi, bu hipotezi test etmek için CAL (Cal Axion LC) adlı yeni bir deney tasarlamaya karar verdi ve maliyet engelini aşmak için Anthropic'in Claude Opus 5.5 yapay zekasından yardım istedi.\n\nClaude, deneyin temel bileşenlerini modelleyen yüz binlerce satır C++ ve Python kodunu sıfırdan oluşturdu. Açık kaynak MFEM kütüphanesini kullanarak, manyetik alan ve akım etkileşimlerini simüle eden bir sonlu elemanlar (finite element) paketi geliştirdi ve bu paketi Python arayüzü, etkileşimli GUI ve Model Context Protocol (MCP) desteğiyle donattı. Claude'un ürettiği kod, önceki tescilli COMSOL tabanlı çözümlerden çok daha esnek ve paralel çalışabilir olduğundan, tasarım optimizasyonu için binlerce farklı detektör geometrisini hızlıca test etmeye olanak sağladı.\n\nBu yeni kod sayesinde, Safdi ve ekibi, manyetik enerji depolama kapasitesi ve maliyet arasındaki dengeyi yeniden hesaplayarak, deneyin maliyetini yaklaşık %50 oranında düşürdü. Şu an Berkeley'de yarım metrelik bir prototip (CAL-Pathfinder) inşa ediliyor; bu cihaz, 120 MHz civarında bir frekansta axion sinyallerini dinleyebilecek ve daha büyük ölçekli CAL deneyine geçiş için kritik bir adım olacak. Claude, tasarım sürecinde bazı hatalar (örneğin akım yönü işareti) tespit edip düzelttiği için, insan hatasını da azaltmış oldu.\n\nClaude'un bu katkısı, sadece bir deneyin maliyetini düşürmekle kalmadı, aynı zamanda fizik topluluğuna açık kaynak bir simülasyon aracını da sunarak, benzer deneyler geliştirmek isteyen araştırmacıların işini kolaylaştırdı. Safdi, Claude'un yardımıyla elde edilen tasarımın, eğer axionlar bulunursa ekstra boyutlar ve kütleçekim kuantum doğası hakkında yeni pencereler açacağını belirtiyor.",
+  "onemli_maddeler": [
+    "Claude Opus 5.5, deney tasarımı için yüz binlerce satır C++/Python kodunu otomatik olarak üretti.",
+    "Yeni kod paketi, COMSOL'a kıyasla paralel çalışabilir ve maliyeti %50 azalttı.",
+    "CAL-Pathfinder prototipi 2027'de çalışmaya başlayacak ve axionların düşük frekanslı sinyallerini dinleyecek."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Karanlık madde araştırmalarında maliyet engelini yarıya indirerek deneyin hayata geçme olasılığını artırması, yapay zekanın temel fizik araştırmalarında pratik bir araç olarak kullanılabilirliğini gösteriyor.",
+  "etiketler": [
+    "dark matter",
+    "axion",
+    "Claude",
+    "Berkeley",
+    "fizik"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.5"
+  ],
+  "yorum_tr": "Claude'un deney tasarımına entegrasyonu, yüksek maliyetli fizik projelerinde yapay zekanın verimliliği artırabileceğini gösteriyor; geliştiriciler ve araştırmacılar benzer yaklaşımları benimseyerek daha hızlı prototipler oluşturabilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+  "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-22T00:00:00.000Z",
+  "slug": "will-claude-discover-dark-matter-no-but-it-can-help-a-lot"
+}

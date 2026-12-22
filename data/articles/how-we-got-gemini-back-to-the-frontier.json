@@ -1,0 +1,95 @@
+{
+  "baslik_tr": "Google DeepMind, Gemini Neon ve Helium modelleriyle yapay zekâ sınırını yeniden yakaladı",
+  "ozet_tr": "Google DeepMind, Gemini Neon ve yeni nesil Gemini Helium modellerini tanıtarak, kodlama ve ajan tabanlı iş akışlarında güvenlik, verimlilik ve maliyet avantajları sundu. Şirket, 100.000 mühendisinin günlük geri bildirimleriyle modeli iyileştirerek, hem yüksek hacimli görevlerde hem de karmaşık uzun vadeli problemlerde lider konumunu pekiştirdi.",
+  "detayli_icerik_tr": "Google DeepMind VP'si Melvin Johnson, Gemini serisinin son iki modeli Gemini Neon ve Gemini Helium'un geliştirme sürecini ve performansını ayrıntılı bir şekilde anlattı. Neon, kodlama ve ajan tabanlı iş akışlarında %43 daha az \"under‑service\" (yetersiz hizmet) ve %13 daha az \"overreach\" (aşırı müdahale) sağlayarak, önceki Gemini Carbon modeline göre önemli bir iyileşme gösterdi. Güvenlik raporunda Neon'un ajan güvenliği testlerinde %0,09'luk bir uyumsuz eylem oranı ve %99,2'lik bir dürüstlük geçiş oranı elde edildi.\n\nHelium ise yüksek hacimli ve paralel görevlerde hız ve verimlilik odaklı bir model olarak konumlandırıldı. Aynı düşünme seviyesinde Hydrogen modelinin zekâ puanını korurken, çıktı token sayısını %40 azaltıyor ve orta seviyedeki düşünme modunda maliyeti %20‑30 oranında düşürüyor. İç testlerde geliştiricilerin Helium'un önerdiği kod değişikliklerini iptal etme oranı %40 daha az oldu ve çok adımlı ajan çalıştırmalarında 1.000'de birden az uyumsuz eylem görülüyor.\n\nGoogle, bu modelleri sadece performansla değil, güvenlik ve uyumlulukla da tasarladığını vurguladı. Eğitim aşamasında ajanların sınırları tanıması, doğrulama yapamama durumlarını işaretlemesi ve takıldıklarında itiraf etmesi öğretiliyor. Ayrıca, modeller sandbox ortamlarında çalıştırılıyor, gerçek zamanlı kötüye kullanım korumaları ve otomatik uyumsuzluk izleme sistemleriyle destekleniyor. Bu katmanlı savunma yaklaşımı, modelin zincir düşüncesini gizlemeden şeffaf tutmayı da içeriyor.\n\nŞirket, Gemini modellerinin geliştirilmesinde insan‑makine iş birliğine de değindi. Araştırmacılar, insan denetimi altında Gemini ajanlarını deney tasarımı ve sonuç analizi için kullanıyor; bu sayede insan yaratıcılığı ve model hızı bir arada değerlendiriliyor. Johnson, bu yaklaşımın “Frontier Safety Framework” içinde, makine öğrenimi araştırmalarındaki yetenek sıçramalarını izlemek ve kontrol kaybını önlemek için kritik olduğunu belirtti.",
+  "onemli_maddeler": [
+    "Gemini Neon, under‑service'i %43, overreach'i %13 azaltarak önceki model Gemini Carbon'a göre belirgin bir performans artışı sağladı.",
+    "Gemini Helium, aynı zekâ seviyesinde %40 daha az token harcayarak maliyeti %20‑30 oranında düşürüyor ve kod değişiklik iptal oranını %40 azaltıyor.",
+    "Her iki model de güvenlik odaklı eğitimle %0,09 (Neon) ve <0,1 (Helium) uyumsuz eylem oranına ulaşarak yüksek güvenilirlik sunuyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Gemini Neon ve Helium, büyük ölçekli kodlama ve ajan tabanlı görevlerde hem performans hem de güvenlik açısından sektörde yeni bir standart belirleyerek, Google'ın AI liderliğini pekiştiriyor.",
+  "etiketler": [
+    "Gemini",
+    "AI",
+    "model",
+    "güvenlik",
+    "ajan"
+  ],
+  "anilan_modeller": [
+    "Gemini Neon",
+    "Gemini Helium",
+    "Gemini Titanium",
+    "Gemini Carbon",
+    "Gemini Hydrogen",
+    "Gemini Argon",
+    "Gemini 3",
+    "Flash 3.5",
+    "Flash 3.8"
+  ],
+  "yorum_tr": "Bu güncellemeler, geliştiricilerin yüksek hacimli iş akışlarını daha hızlı ve düşük maliyetle yürütmesini sağlarken, güvenlik ve uyumluluk konularında da sektöre örnek teşkil ediyor. Model tabanlı ajanların insan denetimiyle birleşmesi, AI güvenliğinin sürdürülebilir bir yol haritası sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Neon",
+      "benchmark": "under-service reduction",
+      "skor": 43,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "under-service",
+      "kaynak_metinden_alinti": "Compared to Gemini Carbon, Neon cut under-service by 43%"
+    },
+    {
+      "model": "Gemini Neon",
+      "benchmark": "overreach reduction",
+      "skor": 13,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "overreach",
+      "kaynak_metinden_alinti": "Compared to Gemini Carbon, Neon cut ... overreach by 13%"
+    },
+    {
+      "model": "Gemini Neon",
+      "benchmark": "misaligned action rate",
+      "skor": 0.09,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "agentic safety suite",
+      "kaynak_metinden_alinti": "Neon achieved a 0.09% misaligned action rate on our agentic safety suite"
+    },
+    {
+      "model": "Gemini Neon",
+      "benchmark": "agent honesty pass rate",
+      "skor": 99.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "agent honesty evaluation",
+      "kaynak_metinden_alinti": "Neon ... 99.2% pass rate on our agent honesty evaluation"
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "coding shortcuts",
+      "skor": 1.2,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "internal evaluations",
+      "kaynak_metinden_alinti": "Helium ... cutting coding shortcuts to 1.2% of tasks in internal evaluations"
+    },
+    {
+      "model": "Gemini Helium",
+      "benchmark": "output token reduction vs Hydrogen",
+      "skor": 40,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "output tokens",
+      "kaynak_metinden_alinti": "Helium matches Hydrogen’s top intelligence score while using more than 40% fewer output tokens"
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-22T19:20:00.000Z",
+  "slug": "how-we-got-gemini-back-to-the-frontier"
+}

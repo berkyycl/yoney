@@ -1,0 +1,53 @@
+{
+  "baslik_tr": "Mistral Discovery: Bilim İnsanlarının Elinde Sınırları Zorlayan AI",
+  "ozet_tr": "Mistral AI, bilimsel keşifleri hızlandırmak amacıyla açık ve sınırları zorlayan modeller geliştiren yeni bir araştırma birimi olan Mistral Discovery'yi duyurdu. Takım, fizik, kimya, biyoloji ve matematik gibi alanlarda çalışan akademisyenleri, AI araştırmacılarını ve mühendisleri bir araya getirerek, reproducibility ve açık araçlar üzerine odaklanıyor. İlk sonuçlar, Mistral 5 Flash ve Nano modellerinin uluslararası matematik yarışmalarında ve araştırma‑ağırlıklı benchmarklarda rakiplerini geride bıraktığını gösteriyor.",
+  "detayli_icerik_tr": "Mistral AI, 22 Aralık 2026 tarihinde Mistral Discovery adını verdiği yeni bir araştırma ekibi kurduğunu ve bu ekibi bilimsel keşiflerde açık, sınırları zorlayan yapay zeka modelleriyle donatmayı hedeflediğini açıkladı. Ekip, CNRS, INRIA, CERN ve ASML gibi dünya çapındaki kurumlarla ortaklıklar kurarak, kuantum maddelerden makroskobik moleküllere kadar geniş bir yelpazede simülasyon yöntemleri geliştirmeyi planlıyor. Bu çerçevede, fizik‑bilinçli transformer'lar ve yeni sinir ağı mimarileriyle malzeme ve gaz dinamiklerini tahmin eden ön çalışmalar, arXiv'de yayımlanan iki preprint ile destekleniyor.\n\nMistral Discovery, sadece model geliştirmekle kalmayıp, bu modelleri akademik donanımda, hatta tek bir dizüstü bilgisayarda çalıştırılabilecek şekilde optimize ediyor. Özellikle Mistral 5 Flash ve Nano modelleri, açık‑ağırlık (open‑weight) alanında CritPt ve RiemannBench gibi zorlu fizik‑matematik benchmarklarında Claude Fable 5.1'i geride bıraktı. Ayrıca, International Mathematical Olympiad (IMO) yarışmasında Mistral 5 Flash tam puan 42/42 elde ederken, aynı model sadece bir dolardan az bir maliyetle çalıştı; Claude ise 51 dolar harcadı.\n\nMistral 5 Nano, öğrenci dizüstü bilgisayarında Erdős problemlerine dört çözüm üretirken maliyeti 3 doların altında tuttu ve Putnam Matematik Yarışması'nda 12 sorudan 11'ini doğru çözdü (C2 sorusunda küçük bir hata). Bu sonuçlar, yüksek performanslı bilimsel AI araçlarının artık bütçe kısıtlamalarıyla sınırlı olmadığını, araştırmacıların daha cesur deneyler yapabilmesini sağladığını gösteriyor.\n\nŞirket, açık veri setleri, metodolojiler ve izleme (tracing) bilgilerini toplulukla paylaşarak bilimsel şeffaflığı artırmayı vaat ediyor. Mistral Discovery, yeni araştırmacılar ve akademisyenler için açık bir davet yayınladı; kimya, malzeme bilimi, fizik, matematik, biyoloji ve tıp gibi disiplinlerde uzmanlaşmış bilim insanları ve AI araştırmacıları ekibe katılabilir. Bu girişim, yapay zekanın bilimsel sürece entegrasyonunu hızlandırarak, akademik ve endüstriyel araştırmalar arasında köprü kurmayı amaçlıyor.",
+  "onemli_maddeler": [
+    "Mistral Discovery, açık ve sınırları zorlayan AI modelleriyle bilimsel araştırmalara yeni bir platform sunuyor",
+    "Mistral 5 Flash ve Nano modelleri, IMO ve Putnam gibi uluslararası matematik yarışmalarında rakiplerini geride bıraktı",
+    "Ekip, CNRS, INRIA, CERN ve ASML gibi kurumlarla ortaklık kurarak fizik‑kimya simülasyonları ve endüstriyel uygulamalara odaklanıyor"
+  ],
+  "kategori": "diger",
+  "onem": 4,
+  "onem_gerekce": "Mistral Discovery, açık AI modellerinin bilimsel araştırmalarda yaygınlaşmasını sağlayarak akademik şeffaflığı ve erişilebilirliği artırıyor; bu, sektördeki model geliştirme ve araştırma işbirlikleri açısından kritik bir adım olarak değerlendiriliyor.",
+  "etiketler": [
+    "AI",
+    "bilim",
+    "açık model",
+    "Mistral Discovery",
+    "araştırma"
+  ],
+  "anilan_modeller": [
+    "Mistral 5 Flash",
+    "Mistral 5 Nano",
+    "Mistral Large 4"
+  ],
+  "yorum_tr": "Mistral Discovery, yüksek performanslı AI araçlarını akademik bütçelerle uyumlu hale getirerek araştırma ekosisteminde eşit erişim ilkesini güçlendiriyor. Geliştiriciler, açık‑ağırlık modelleri üzerinden yeni simülasyon metodları oluşturabilirken, kullanıcılar da maliyet kaygısı olmadan sınırları zorlayan deneyler yapabilecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "International Mathematical Olympiad (IMO)",
+      "skor": 42,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Mistral 5 Flash and Claude Fable 5 both earned a perfect 42/42, for less than $1 for Flash versus $51 for Claude."
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Putnam Mathematical Competition",
+      "skor": 11,
+      "birim": "solved problems",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "both models solved 11 of 12 problems (minor errors on C2 for Nano and D3 for Flash)."
+    }
+  ],
+  "gorsel_url": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+  "url": "https://mistral.ai/news/mistral-discovery",
+  "source": "Mistral AI",
+  "sourceTier": "resmi",
+  "date": "2026-12-22T12:00:42.000Z",
+  "slug": "mistral-discovery-frontier-ai-in-the-hands-of-scientists"
+}

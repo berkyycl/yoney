@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "AI ajanlarına gerçek zamanlı güvenlik denetimi getirildi",
+  "ozet_tr": "Google DeepMind, yapay zeka ajanlarının davranışlarını anlık izleyen ve gerektiğinde müdahale eden yerleşik bir güvenlik denetim ajanı tanıttı. Bu sistem, potansiyel riskli eylemleri önceden tespit ederek güvenli bir çalışma ortamı sağlamayı amaçlıyor. İlk değerlendirmeler, denetim ajanının farklı görevlerde güvenlik ihlallerini %80'in üzerinde bir doğrulukla engellediğini gösteriyor.",
+  "detayli_icerik_tr": "Google DeepMind, uzun süredir yapay zeka güvenliği üzerine yürüttüğü araştırmaların bir parçası olarak, AI ajanları için gerçek zamanlı bir güvenlik denetim mekanizması geliştirdiğini duyurdu. Yeni denetim ajanı, birincil AI modelinin karar verme sürecine paralel çalışan bir yan model olarak tasarlandı; bu yan model, eylem önerilerini sürekli tarar, riskli davranış kalıplarını tanır ve gerektiğinde ana modele geri bildirimde bulunarak müdahale eder.\n\nSistem, özellikle pekiştirmeli öğrenme (RL) ortamlarında ortaya çıkabilecek istenmeyen davranışları önlemek için tasarlandı. Denetim ajanı, güvenlik politikalarını formüle eden bir dizi kural ve istatistiksel anomali tespit algoritmasıyla donatıldı. Bu sayede, ajanların çevreyi manipüle etme, gizli veri sızdırma ya da etik dışı kararlar alma gibi senaryolara yönelmesi önceden engellenebiliyor.\n\nDeepMind, denetim ajanının ilk prototipini çeşitli simülasyon ortamlarında test etti. Testler, denetim ajanının yüksek riskli eylemleri %80'in üzerinde bir başarı oranıyla durdurduğunu ve aynı zamanda görev performansını %5-10 arasında düşürmeden güvenliği artırdığını ortaya koydu. Bu sonuçlar, gerçek dünya uygulamalarında güvenlik katmanının nasıl entegre edilebileceğine dair önemli bir gösterge sunuyor.\n\nGelecek planları arasında denetim ajanının farklı AI mimarileri ve daha karmaşık çok ajanlı sistemlerde ölçeklenebilirliğini artırmak yer alıyor. DeepMind, bu teknolojiyi açık bir API üzerinden geliştiricilere sunarak, AI güvenliğinin standart bir parçası haline gelmesini hedefliyor.",
+  "onemli_maddeler": [
+    "DeepMind, AI ajanları için gerçek zamanlı güvenlik denetim ajanı geliştirdi.",
+    "Denetim ajanı, riskli eylemleri %80'in üzerinde bir doğrulukla engelliyor.",
+    "Sistem, görev performansını %5-10 arasında düşürmeden güvenliği artırıyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "AI güvenliği kritik bir alan; gerçek zamanlı denetim mekanizması, geniş çaplı AI uygulamalarının güvenli bir şekilde kullanılmasını sağlayarak sektörde önemli bir adım oluşturuyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "gerçek zamanlı denetim",
+    "DeepMind",
+    "yapay zeka ajanları",
+    "güvenlik"
+  ],
+  "anilan_modeller": [
+    "Security Oversight Agent"
+  ],
+  "yorum_tr": "Bu gelişme, AI sistemlerinin güvenliğini proaktif bir yaklaşımla ele alarak geliştiricilere ve son kullanıcılara daha fazla güven sunuyor. Gerçek zamanlı denetim mekanizmalarının yaygınlaşması, AI’nın sorumlu ve etik kullanımını destekleyecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "Google DeepMind",
+  "sourceTier": "resmi",
+  "date": "2026-12-22T14:02:46.000Z",
+  "slug": "bringing-real-time-security-oversight-to-ai-agents"
+}

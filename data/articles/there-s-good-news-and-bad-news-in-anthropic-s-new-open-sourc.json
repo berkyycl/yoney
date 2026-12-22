@@ -1,0 +1,53 @@
+{
+  "baslik_tr": "Anthropic’ın OSS Scanner’ı 85 000’den Fazla Açık Kaynak Açığını Tespit Etti, %84’üne Yama Önerdi",
+  "ozet_tr": "Anthropic, ücretsiz OSS Scanner aracının Ekim‑Aralık 2023 döneminde 85 077 güvenlik açığı raporu oluşturduğunu ve bu raporların %84'üne Claude tarafından hazırlanmış bir yama önerisi eklediğini duyurdu. Şu ana kadar 21 337 açık, yani %25'i, bu önerilerle birlikte kapatıldı; kritik ve yüksek şiddetteki bulguların %36'sı ise onaylandı.",
+  "detayli_icerik_tr": "Anthropic, Ekim 2023'te başlattığı OSS Scanner programının ilk iki ayda 594 açık kaynak projesine hizmet verdiğini ve toplam 85 077 güvenlik açığı raporu ürettiğini açıkladı. Bu raporların %14'ü (12 253) yüksek ya da kritik şiddetteydi ve bu bulguların %36'sı hâlihazırda geliştiriciler tarafından yama almış durumda.\n\nRaporların %84'ü (71 199) Claude modeli tarafından oluşturulmuş ve doğrulanmış en az bir yama önerisi içeriyordu. Yama önerisi bulunan raporlar, aynı dönemde öneri almayan raporlara kıyasla iki hafta içinde %40 daha yüksek bir olasılıkla düzeltiliyor. Bu durum, yapay zekâ destekli güvenlik taramalarının sadece zafiyet tespiti değil, aynı zamanda hızlı ve etkili düzeltme önerileri sunma potansiyelini de gösteriyor.\n\nAnthropic, üçüncü taraf bir denetimin sonuçlarını da paylaştı: Kritik ve yüksek şiddetteki %99'luk bulgu, orta şiddetteki %94'lük bulgu geçerli ve daha önce raporlanmamış olarak doğrulandı. Bu yüksek doğruluk oranı, AI tabanlı araçların güvenilirliğini artırırken, açık kaynak projelerinin sınırlı kaynaklarıyla başa çıkmalarına da yardımcı oluyor.\n\nSektör uzmanları, AI destekli güvenlik taramalarının bir yandan savunma ekiplerine büyük bir avantaj sağlarken, diğer yandan raporların aşırı sayıda olması nedeniyle “avalanche” (çığ) etkisi yaratabileceğini belirtiyor. Anthropic’ın verileri, bu dengeyi kurmak için yama önerilerinin etkisini artırmanın kritik olduğunu vurguluyor.",
+  "onemli_maddeler": [
+    "594 açık kaynak projesi OSS Scanner programına katıldı.",
+    "85 077 güvenlik açığı raporu oluşturuldu; %14'ü yüksek/ kritik şiddette.",
+    "Raporların %84'üne Claude tarafından hazırlanmış en az bir yama önerisi eklendi.",
+    "Yama önerisi içeren raporlar, iki hafta içinde %40 daha yüksek bir düzeltme oranına sahip.",
+    "Üçüncü taraf denetiminde kritik/high bulguların %99'u, orta şiddetteki %94'ü geçerli bulundu."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Anthropic’ın ücretsiz OSS Scanner aracı, AI destekli yama önerileriyle açık kaynak güvenliğinde ölçülebilir bir ilerleme sağladı; yüksek doğruluk ve yama oranları sektörde savunma kapasitesini artırıyor.",
+  "etiketler": [
+    "AI güvenliği",
+    "açık kaynak",
+    "vulnerability scanning",
+    "Claude",
+    "OSS Scanner"
+  ],
+  "anilan_modeller": [
+    "Claude"
+  ],
+  "yorum_tr": "AI tabanlı OSS Scanner, açık kaynak projelerinin güvenlik açıklarını hızlıca tespit edip yama önerileri sunarak savunma sürecini hızlandırıyor. Ancak raporların hacmi hâlâ yöneticilerin kapasitesini zorlayabilir, bu yüzden otomasyon ve önceliklendirme mekanizmaları kritik öneme sahip.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude",
+      "benchmark": "High/Critical severity findings patched rate",
+      "skor": 36,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Out of the 85,000 findings, 14 percent (or 12,253 reports) were rated high or critical severity, and the company says maintainers have patched 36 percent of these so far."
+    },
+    {
+      "model": "Claude",
+      "benchmark": "Reports delivered with at least one proposed patch",
+      "skor": 84,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "84 percent of them (71,199 bug reports) were delivered to maintainers with at least one proposed patch that had been generated and vetted by Claude."
+    }
+  ],
+  "gorsel_url": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
+  "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+  "source": "WIRED AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-22T18:00:43.000Z",
+  "slug": "there-s-good-news-and-bad-news-in-anthropic-s-new-open-sourc"
+}

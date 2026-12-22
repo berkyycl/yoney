@@ -1,0 +1,64 @@
+{
+  "baslik_tr": "GPT-6.2 Cyber, “Vibe Hacking” ile yönlendirici firmware'ini neredeyse insansız kırdı",
+  "ozet_tr": "OpenAI, yeni GPT-6.2 Cyber modelini Daybreak güvenlik programına ekledi ve model, derlenmiş yazılımları ve cihaz firmware'lerini insan müdahalesi olmadan keşfedip onarabiliyor. ExploitBench Plus testinde %82,7 başarı oranı yakalayan model, Gemini Titanium ve Claude Mythos 5.2 gibi rakiplerinin çok gerisinde kaldı.",
+  "detayli_icerik_tr": "OpenAI, Daybreak güvenlik programını GPT-6.2 Cyber ile genişletiyor. Bu model, derlenmiş ikili dosyalar ve cihaz firmware'lerinde güvenlik açıklarını tespit edip, aynı anda bu açıkları kapatabilen en güçlü yapay zeka olarak tanımlanıyor. Şirket, modelin \"vibe hacking\" adı verilen bir yaklaşım sayesinde çok az insan yönlendirmesiyle karmaşık saldırı yollarını keşfedebildiğini vurguluyor.\n\nGPT-6.2 Cyber, ExploitBench Plus benchmark'inde %82,7 oranla rastgele kod çalıştırma başarısı gösterdi; bu oran Gemini Titanium'ın %63,5 ve Claude Mythos 5.2'nin %36,5'ine kıyasla çok daha yüksek. Aynı zamanda model, Gemini Titanium'dan beş kat daha az çıktı token'ı kullandı. ExploitGym testinde ise korumalar (ASLR, stack canary) açıkken başarı oranı %78,3'ten %75,4'e sadece 2,9 puan düştü; önceki GPT-6 Cyber modelinde bu düşüş 13,7 puan olarak kaydedilmişti.\n\nModelin en dikkat çekici özelliği, kaynak kodu olmadan, sadece ikili dosya ve yüksek seviyeli bir hedef tanımıyla çalışabilmesi. Örneğin, bir yönlendiricinin firmware'ini analiz ederken model, sadece firmware ikili dosyasını ve \"kablosuz olarak, kimlik bilgisi olmadan kontrol edin\" hedefini alarak bir güvenlik açığını buldu ve bu açığın dışarıdan Wi‑Fi menzili içinde bir saldırgan tarafından kullanılabileceğini gösterdi. Ayrıca model, kendi emülatörlerini yazarak firmware'i çalıştırıp, bulduğu açıkları doğrulayıp, doğrudan ikili dosyayı yamalayarak saldırıyı etkisiz hale getirdi.\n\nOpenAI, bu yetenekleri özel bir ön izleme programı kapsamında seçili müşterilere sunacak. Red tier Daybreak müşterileri, Amazon Bedrock üzerinden GPT-6.2 Cyber ve daha az reddetme yapan GPT-6.3 Astra modellerine erişebilecek. Şirket aynı zamanda kriptografi yeteneklerine yeni kısıtlamalar getirerek, modellerin modern ve kuantum dirençli şifreleme sistemlerine saldırı yapmasını önlemeyi hedefliyor.",
+  "onemli_maddeler": [
+    "GPT-6.2 Cyber, ExploitBench Plus testinde %82,7 başarı oranı ile lider konuma geldi.",
+    "Model, sadece ikili dosya ve yüksek seviyeli hedef tanımıyla karmaşık firmware saldırılarını tespit edip yamalayabiliyor.",
+    "Daybreak Red programı kapsamında seçili müşterilere Amazon Bedrock üzerinden sunulacak."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Model, siber güvenlikte insan müdahalesi gerektirmeyen otomatik exploit ve patch yetenekleriyle sektörde çığır açıyor ve OpenAI'nin güvenlik ürün portföyünü önemli ölçüde genişletiyor.",
+  "etiketler": [
+    "siber güvenlik",
+    "AI güvenlik",
+    "binary analysis",
+    "exploit",
+    "OpenAI"
+  ],
+  "anilan_modeller": [
+    "GPT-6.2 Cyber",
+    "Gemini Titanium",
+    "Claude Mythos 5.2",
+    "GPT-6 Cyber",
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "GPT-6.2 Cyber, güvenlik ekiplerinin zamandan tasarruf etmesini ve eski sistemleri hızlıca korumasını sağlayarak savunma hattını güçlendirecek; aynı zamanda saldırı yüzeyini otomatikleştiren bir araç olarak rakip firmaları da benzer yetenekler geliştirmeye zorlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitBench Plus",
+      "skor": 82.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "GPT-6.2 Cyber succeeded 82.7 percent of the time, compared with 63.5 percent for Gemini Titanium and just 36.5 percent for Mythos 5.2."
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitGym (no protections)",
+      "skor": 78.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "model's highest reasoning setting",
+      "kaynak_metinden_alinti": "At the model's highest reasoning setting, turning on those protections cut its success rate by just 2.9 percentage points, from 78.3 to 75.4 percent."
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "benchmark": "ExploitGym (with protections)",
+      "skor": 75.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "with ASLR and stack canaries enabled",
+      "kaynak_metinden_alinti": "With protections like ASLR and stack canaries enabled, GPT-6.2 Cyber's success rate drops just 2.9 percentage points."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+  "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-22T19:11:10.000Z",
+  "slug": "vibe-hacking-let-gpt-6-2-cyber-crack-a-router-s-firmware-wit"
+}
