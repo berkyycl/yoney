@@ -1,0 +1,77 @@
+{
+  "baslik_tr": "Moonshot'un Kimi K3.2 Flash Modeli Benchmarklerde Pro ile Eşleşti, Ancak Çok Daha Fazla Token Harcıyor",
+  "ozet_tr": "Moonshot, düşük maliyetli ve yüksek hızlı bir küçük model olan Kimi K3.2 Flash'i tanıttı. Model, Intelligence Index v5.1'de 43 puan alarak K3.1 Pro ile eşleşse de, görev başına ortalama 277 000 çıktı tokeni üretmesiyle maliyet avantajını gölgede bırakıyor.",
+  "detayli_icerik_tr": "Moonshot, Kimi K3.2 Flash'i günlük iş akışlarını hızlandırmak ve maliyetleri düşürmek amacıyla geliştirdi. Model, bir milyon tokenlık bağlam penceresine sahip ve metin, görsel ve video girdilerini işleyebiliyor, ancak yanıtları yalnızca metin olarak veriyor. Şirket, K3.2 Flash'in K3.1 Pro'ya göre daha ucuz bir alternatif olduğunu vurgulasa da, en zor görevlerde hâlâ Pro'nun üstün olduğunu belirtiyor.\n\nBenchmark sonuçları, Flash'in performansını net bir şekilde ortaya koyuyor. Artificial Analysis Intelligence Index v5.1'de 43 puan alarak MiniMax M4 ve K3.1 Pro ile eşleşti; Deepseek V4.1‑Flash‑1214'ün 38 puanının çok üzerindeydi. AA‑Briefcase çok adımlı ofis ve araştırma görevlerinde 1 747 Elo puanı elde etti ve bu puan GPT‑6.3 Astra'nın 1 750 Elo puanına çok yakındı. Ayrıca GDP.pdf testinde %49 başarı, FrontierPhysics testinde %10 (önceki %5'ten iki kat) ve FrontierCode‑AA 2.0 testinde %30 (5 puan artış) gibi yüzde bazlı skorlar da kaydedildi.\n\nAncak Flash'in token tüketimi, maliyet hesaplamalarını zorlaştırıyor. Ortalama 277 000 çıktı tokeni üretmesi, K3.1 Pro'nun tüketiminin 3,4 katı ve Intelligence Index v5.1'deki en yüksek ortalamalardan biri. Moonshot, API erişiminde giriş tokeni başına 0,30 $, çıktı tokeni başına 1,20 $ ücretlendirme planını duyurdu; önbellekli giriş tokeni ise 0,006 $ olarak %98 indirimli. Bu yüksek token tüketimi, yüksek hacimli belge işleme gibi senaryolarda tasarrufu azaltabilir.\n\nKimi K3.2 Flash şu anda Kimi.ai, iOS, Android, HarmonyOS mobil uygulamaları ve Windows/macOS Kimi Work masaüstü uygulaması üzerinden kullanılabilir. Kimi Code geliştirme ortamında da /model komutuyla seçilebilecek. Şirket, modelin ağırlıklarını ve lisansını önümüzdeki haftalarda yayınlamayı, API platformu üzerinden erişim sağlamayı planlıyor. Kullanıcıların modelin uzun yanıtlar vermesini önlemek için istenen uzunluk ya da formatı talep etmeleri, yüksek \"Max\" ayarında aşırı düşünme riskine karşı dikkatli olmaları öneriliyor.",
+  "onemli_maddeler": [
+    "Intelligence Index v5.1'de 43 puan alarak K3.1 Pro ve MiniMax M4 ile eşleşti.",
+    "Görev başına ortalama 277 000 çıktı tokeni üretmesi, K3.1 Pro'nun 3,4 katı token tüketimi anlamına geliyor.",
+    "API fiyatlandırması: giriş tokeni 0,30 $/M, çıktı tokeni 1,20 $/M; önbellekli giriş 0,006 $/M.",
+    "Yüksek hızlı belge işleme, sınıflandırma ve gerçek‑zaman asistanları gibi yüksek hacimli senaryolara öneriliyor.",
+    "Model, mobil, masaüstü ve Kimi Code ortamlarında erişime açıldı; ağırlıklar ve lisans önümüzdeki haftalarda yayınlanacak."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Kimi K3.2 Flash, düşük maliyetli ve hızlı bir küçük model olarak piyasaya sürülmesi ve benchmarklerde Pro seviyesine ulaşması, Çin yapay zeka ekosisteminde yeni bir rekabet unsuru oluşturuyor; ancak yüksek token tüketimi maliyet avantajını sınırlıyor.",
+  "etiketler": [
+    "Kimi",
+    "Moonshot",
+    "AI model",
+    "benchmark",
+    "token verimliliği"
+  ],
+  "anilan_modeller": [
+    "Kimi K3.2 Flash",
+    "Kimi K3.1 Pro",
+    "MiniMax M4",
+    "Deepseek V4.1-Flash-1214",
+    "GPT-6.3 Astra",
+    "Claude Opus 5.5",
+    "GPT-6.2 Sol"
+  ],
+  "yorum_tr": "K3.2 Flash, düşük gecikme ve düşük maliyet gerektiren uygulamalarda cazip bir seçenek sunarken, token tüketimindeki aşırı harcama geliştiricileri maliyet optimizasyonu konusunda daha dikkatli planlama yapmaya zorlayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "Intelligence Index v5.1",
+      "skor": 43,
+      "birim": "puan",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro."
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "GDP.pdf",
+      "skor": 49,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Flash also scored 49 percent on GDP.pdf."
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "FrontierPhysics",
+      "skor": 10,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Its FrontierPhysics score doubled to 10 percent."
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "benchmark": "FrontierCode‑AA 2.0",
+      "skor": 30,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "its FrontierCode‑AA 2.0 score climbed five percentage points to 30 percent."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+  "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-22T14:12:59.000Z",
+  "slug": "moonshot-s-kimi-k3-2-flash-matches-pro-in-benchmarks-but-bur"
+}
