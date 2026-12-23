@@ -1,0 +1,31 @@
+{
+  "baslik_tr": "SpaceXSI, Grok Bot için Linear Entegrasyonunu Test Ediyor",
+  "ozet_tr": "SpaceXSI, Grok Bot'a Linear kanal desteği ekleyerek botların doğrudan issue yönetim sistemine entegre olmasını sağlıyor. Takım yöneticileri, Linear uygulamasını bot için yapılandırıp, görev atamaları ve yorumlar üzerinden botlarla etkileşime geçebilecek. Özellik hâlâ gizli bir aşamada olsa da macOS sürümünde bulunuyor.",
+  "detayli_icerik_tr": "SpaceXSI, henüz yayınlanmamış bir kanal entegrasyonu olan Linear Bots'u Grok Bot'a eklemeyi test ediyor. Bu entegrasyon sayesinde bir takımın botu, Linear içinde kendi uygulama kimliğine sahip olacak; kullanıcılar botu bir issue'ye atayabilir ya da yorumlarda @handle'ı ile iş teslim edebilecek. Kurulum aşamasında yöneticilere, bot için bir Linear uygulaması oluşturulması gerektiği hatırlatılıyor ve bot aktif olduğunda talimatlar bu yönde değişiyor.\n\nLinear Bot'un kurulumu takım seviyesinde kontrol gerektiriyor. Organizasyon yöneticisi, Dashboard üzerinden takımın Linear çalışma alanını yetkilendirmeli ya da yeniden bağlamalı; ayrıca organizasyonlar Linear desteğini tamamen devre dışı bırakma seçeneğine de sahip. Botların takıma eklenebilmesi için öncelikle yayınlanmış olmaları gerekiyor ve bu süreç \"Publish to team to connect Linear\" ibaresiyle belirtiliyor. Erişim izinleri, botun sahibi ve işbirlikçileri tarafından yönetilen izinlerle sınırlı.\n\nHer bot, Linear içinde kendi uygulama kimliğine ve @handle'ına sahip; isim ve avatar bot ayarlarıyla senkronize ediliyor ve marka değişikliklerinde manuel bir senkronizasyon işlemi mevcut. Entegrasyon, bağlanma, bağlanamama, yeniden bağlanma, organizasyon tarafından devre dışı bırakma ve yayınlanmamış gibi çeşitli yaşam döngüsü durumlarını kapsıyor. Bağlantı kesildiğinde Linear uygulaması arşivleniyor ve botun yeni görev atamaları ya da yorumlara yanıt vermeyeceği konusunda uyarı veriliyor.\n\nBu özellik, Grok Bot'un kişisel sohbetten ekip iş akışlarına genişlemesinin bir parçası. SpaceXSI, Slack ve Microsoft Teams için Team Bot desteği sunmuş, iMessage entegrasyonunu yeni yayınlamış ve şimdi Linear üzerinden de aynı işlevselliği sağlamayı hedefliyor. Ayrıca, ortak projeler ve bulut ajanları (Codex, Cursor, Devin vb.) gibi iş birliği özellikleri de test aşamasında, bu da AI ajanlarının kod üretimi ve incelemesi gibi görevlerde Linear issue'larıyla yan yana çalışmasını mümkün kılıyor.",
+  "onemli_maddeler": [
+    "Linear Bots, Grok Bot'un Linear içinde kendi uygulama kimliğine sahip olmasını sağlıyor.",
+    "Kurulum, organizasyon yöneticisinin Dashboard üzerinden Linear çalışma alanını yetkilendirmesini gerektiriyor.",
+    "Botlar, issue atama ve yorumlarda @handle ile etkileşim kurarak takım içinde gerçek bir iş arkadaşı gibi davranıyor.",
+    "Entegrasyon, bağlanma, yeniden bağlanma ve devre dışı bırakma gibi yaşam döngüsü durumlarını kapsıyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Grok Bot'un ekip iş akışlarına entegrasyonu, AI asistanlarının sadece sohbet ortamlarından çıkıp proje yönetim araçlarına doğrudan dahil olmasını sağlayarak iş verimliliğini artıracak önemli bir adım.",
+  "etiketler": [
+    "Linear",
+    "Grok Bot",
+    "SpaceXSI",
+    "AI entegrasyonu",
+    "takım işbirliği"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Linear entegrasyonu, AI botlarının görev yönetimi ve kod inceleme süreçlerine doğrudan katılımını mümkün kılarak geliştiricilerin ve proje yöneticilerinin iş akışlarını hızlandırabilir. Ancak entegrasyonun genel kullanıma açılması ve izin politikalarının netleşmesi, benimsenme oranını belirleyecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/Screenshot-2026-12-23-at-12.42.10.png",
+  "url": "https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-23T16:21:31.000Z",
+  "slug": "spacexsi-testing-linear-bots-support-for-grok-bot"
+}

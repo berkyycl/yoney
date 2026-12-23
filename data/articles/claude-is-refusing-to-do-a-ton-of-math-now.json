@@ -1,0 +1,37 @@
+{
+  "baslik_tr": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6’da Matematik Sınırlamaları Getirdi: Araştırmacılar Modeli Kullanamaz",
+  "ozet_tr": "Anthropic, yeni Claude Opus 5.6 ve Sonnet 5.6 modellerini \"konservatif\" güvenlik önlemleriyle piyasaya sürdü. Bu önlemler, kriptografi ve sayı teorisi gibi alanlarda matematiksel soruları otomatik olarak reddediyor ve matematik camiası modeli neredeyse kullanılamaz buldu.",
+  "detayli_icerik_tr": "Anthropic, 23 Aralık 2026 tarihinde Claude Opus 5.6 ve Claude Sonnet 5.6'yı tanıttı. Modelin önceki sürümlerine göre çok daha yetenekli olduğu iddia edilse de, şirket aynı anda yeni \"cryptanalysis safeguards\" adlı sınırlamaları devreye soktu. Bu sınırlamalar, özellikle modern kriptografinin temelini oluşturan sayı teorisi, karmaşıklık teorisi ve kuantum algoritmaları gibi konularda soruları otomatik olarak engelliyor.\n\nMatematikçiler, yeni modellerin yayınlanmasının ardından saatler içinde Opus 5.6'nın temel matematik sorularını reddettiğini gözlemledi. Toronto Üniversitesi'nden Daniel Litt, bir aritmetik geometri sorusunu sorduğunda modelin kendisini Opus 5.5'e yönlendirdiğini ve bu durumun \"tamamen absürt\" olduğunu belirtti. MIT'den Ryan Williams ise 20'den fazla eski sohbeti denediğini ve hiçbirinin matematiksel içeriğe izin vermediğini söyledi.\n\nETH Zürih'ten bilgisayar bilimleri doktora öğrencisi Jasper Dekoninck, MathArena benchmark'ını çalıştırmaya çalıştı ve Opus 5.6'nın soruların yarısını yanıtlamayı reddettiğini raporladı. Bu reddetmelerin çoğunun kriptografiyle doğrudan bir ilgisi olmadığı, ancak modelin sınıflandırma sisteminin çok geniş ve hatalı bir şekilde çalıştığı iddia edildi. Anthropic, bu durumun kasıtlı olduğunu ve yanlış pozitifleri zamanla azaltacaklarını, ancak şu an için \"çok katı\" bir yaklaşım benimsediklerini blog gönderisinde vurguladı.\n\nŞirket, Opus 5.5 ve Sonnet 5.5 sürümlerinin aynı sınırlama sınıflandırıcılarıyla hâlâ erişilebilir olduğunu hatırlattı. Ancak araştırmacılar, yeni modellerin matematiksel araştırma ve kriptografi alanındaki potansiyel faydasının büyük ölçüde kısıtlandığını ve bu durumun \"araştırma sansürü\" olarak nitelendiğini belirtiyor. OpenAI'nin GPT‑6.3 Astra modelinin benzer sınırlamalara sahip olmaması, Anthropic'in güvenlik politikaları konusunda sektörde bir tutarsızlık yarattığı eleştirilerini güçlendiriyor.",
+  "onemli_maddeler": [
+    "Claude Opus 5.6 ve Sonnet 5.6, önceki sürümlere göre daha yetenekli olsa da yeni \"cryptanalysis safeguards\" ile matematik sorularını reddediyor.",
+    "Matematikçiler, modellerin sayı teorisi, karmaşıklık teorisi ve kriptografi gibi alanlarda sorularını yanıtlamadığını ve bu yüzden araştırmalarını sürdüremediklerini bildiriyor.",
+    "MathArena benchmark testinde Opus 5.6, soruların %50'sini yanıtlamayı reddetti; reddetmelerin çoğu kriptografiyle alakasız.",
+    "Anthropic, yanlış pozitifleri azaltmak için sınırlamaları zamanla daraltacağını söylese de, mevcut durum araştırmacılar tarafından \"araştırma sansürü\" olarak nitelendiriliyor."
+  ],
+  "kategori": "guncelleme",
+  "onem": 4,
+  "onem_gerekce": "Yeni model sürümleri ve bunlara eklenen geniş kapsamlı güvenlik önlemleri, akademik araştırma ve endüstriyel uygulamalarda doğrudan kullanımını engellediği için sektörde önemli bir etki yaratıyor.",
+  "etiketler": [
+    "anthropic",
+    "math",
+    "safeguards",
+    "cryptography",
+    "AI models"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "Claude Opus 5.5",
+    "Claude Sonnet 5.5",
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Güvenlik kaygıları nedeniyle getirilen kısıtlamalar, matematiksel araştırma ve kriptografi alanında Claude'un kullanılabilirliğini ciddi şekilde azaltıyor; geliştiriciler ve araştırmacılar, daha esnek bir sınıflandırma mekanizması beklerken, şirketler de yanlış pozitifleri minimize etme dengesini bulmak zorunda.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "source": "The Verge AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-23T15:13:22.000Z",
+  "slug": "claude-is-refusing-to-do-a-ton-of-math-now"
+}
