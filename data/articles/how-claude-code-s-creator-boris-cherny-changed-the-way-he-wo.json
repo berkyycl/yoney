@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "Claude Code'un yaratıcısı Boris Cherny, iş akışını buluta taşıyarak %95'i bulut projelerinde yürütüyor",
+  "ozet_tr": "Anthropic'in Claude Code aracının kurucusu Boris Cherny, bir yıl içinde geliştirme sürecini yerel makineden tamamen buluta taşıdı. Artık işinin %95'ini Claude Code'un Projects özelliğiyle, kalan %5'ini ise Slack'teki Tag entegrasyonu ile yönetiyor. Otomatik mod sayesinde model, saatlerce hatta haftalarca süren kodlama görevlerini insan müdahalesi olmadan sürdürebiliyor.",
+  "detayli_icerik_tr": "Boris Cherny, Claude Code'u 2024'te piyasaya sürdükten bir yıl sonra, eski tip terminal pencereleri ve yerel checkout'larla dolu bir çalışma ortamından vazgeçti. Şimdi sadece birkaç proje üzerinde Claude Desktop uygulamasının Code sekmesinde çalışıyor ve her birine daha büyük görevler atıyor; model alt ajanları kendi organize edip yalnızca yardıma ihtiyaç duyduğunda geri dönüyor.\n\nAltı ay önce tüm geliştirme sürecini buluta taşıyan Cherny, yerel makinede sadece Wi‑Fi sorunlarını çözmek ya da sabit disk temizliği gibi doğrudan cihaz gerektiren işleri yapıyor. Bulut ortamında Claude Code, auto mode ile güvenlik uyarılarını otomatik geçerek kesintisiz çalışabiliyor; bu özellik Pro, Max, Ultra ve Team planlarında ek ücret olmadan sunuluyor. Gerekirse /permissions komutuyla kararlar geçici ya da kalıcı olarak değiştirilebiliyor.\n\nCherny, modelin yeteneklerine uygun daha büyük iş paketleri vermenin önemini vurguluyor. Örneğin, tek bir test hatasını düzeltmek yerine tüm test setini iyileştirmesini ve haftalık olarak tekrarlamasını istiyor. Bu yaklaşım, Claude'un kod incelemelerini insanlardan daha titiz yapmasını sağlıyor ve CI sistemine entegre edildiğinde otomatik kod incelemeleri, paket boyutu küçültme, dokümantasyon güncelleme gibi rutin görevleri de üstleniyor.\n\nAraçların bağlam ve doğrulama yeteneği de kritik. Cherny, .claude/skills/ dizinine \"verify\" adlı bir beceri ekleyerek modelin kendi değişikliklerini test etmesini sağlıyor. Ayrıca GitHub, Datadog, Slack, BigQuery ve Google Docs gibi hizmetlerle MCP entegrasyonları kurarak Claude'un proje kurallarına (PRODUCT.md, DESIGN.md, SECURITY.md) uymasını garantiliyor. Bu sayede model, güvenlik tehdit modellerini de göz önünde bulundurarak daha temkinli ve tutarlı kararlar alıyor.",
+  "onemli_maddeler": [
+    "Claude Code'un %95'i bulut projelerinde, %5'i Slack Tag entegrasyonu ile yürütülüyor",
+    "Auto mode sayesinde model saatlerce hatta haftalarca kesintisiz çalışabiliyor",
+    "Modelin daha büyük görevler alması kod kalitesini ve güvenilirliğini artırıyor",
+    "Verify becerisi ve MCP entegrasyonlarıyla Claude, bağlam ve güvenlik kurallarına uyum sağlıyor"
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Claude Code'un bulut tabanlı çalışma modeli ve otomatik modun genişletilmesi, geliştiricilerin verimliliğini artırırken AI destekli kod inceleme süreçlerini standartlaştırıyor; bu, sektördeki AI kodlama araçlarının benimsenmesini hızlandırabilir.",
+  "etiketler": [
+    "Claude Code",
+    "AI coding",
+    "auto mode",
+    "cloud development",
+    "Anthropic"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.6",
+    "Claude Opus 5.8",
+    "Claude Code"
+  ],
+  "yorum_tr": "Claude Code'un buluta taşınması ve otomatik modun yaygınlaştırılması, geliştiricilerin rutin görevleri AI'ye devretmesini kolaylaştırarak üretkenliği artırıyor. Aynı zamanda modelin daha büyük sorumluluklar alması, kod kalitesinde tutarlılık ve güvenlik açısından olumlu bir etki yaratıyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
+  "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-24T15:01:33.000Z",
+  "slug": "how-claude-code-s-creator-boris-cherny-changed-the-way-he-wo"
+}

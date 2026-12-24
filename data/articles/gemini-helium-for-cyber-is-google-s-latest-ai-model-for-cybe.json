@@ -1,0 +1,62 @@
+{
+  "baslik_tr": "Gemini Helium for cyber, Google'ın siber savunma için en yeni AI modeli",
+  "ozet_tr": "Google, siber savunma odaklı yeni yapay zeka modeli Gemini Helium for cyber'ı duyurdu. Model, Fairwind Programı kapsamında onaylı hesaplara sunuluyor ve büyük ölçekli güvenlik görevlerini paralel alt ajanlarla hızlıca yürütmek üzere tasarlandı.",
+  "detayli_icerik_tr": "Google, Gemini Helium for cyber adlı yeni AI modelini siber savunma alanına tanıttı. Helium, şirketin yeni Helium altyapısı üzerine inşa edildi ve Fairwind Programı'na dahil onaylı hesaplar tarafından Gemini Platform API'si üzerinden erişilebiliyor. Model, Gemini Neon for cyber ve Gemini Titanium gibi daha karmaşık analizler için geliştirilen modellerin yanına eklenerek güvenlik portföyünü genişletiyor.\n\nHelium, büyük ölçekli güvenlik görevlerini hızlı bir şekilde yerine getirebilmek ve birden fazla alt ajanı paralel olarak koordine edebilmek için optimize edildi. Google, bu yetenek sayesinde güvenlik ekiplerinin zafiyet tespiti, yama taslağı oluşturma ve web güvenlik testlerinden elde edilen bulguları inceleme süreçlerini hızlandırmayı hedefliyor. Model, onaylı ekipler için siber savunma çalışmalarında kısıtlamaları hafifletirken, temel güvenlik önlemleri ve prompt injection korumaları hâlâ aktif tutuluyor; ayrıca kötüye kullanımın izlenebilmesi için 30 günlük log tutma zorunluluğu getirildi.\n\nPerformans açısından Helium, üç siber güvenlik benchmark'ının ikisinde lider konumda. CWE‑Bench v2 testinde %70.5 Pass@1 skoru elde ederken, aynı testte Neon for cyber %70.7 skoru yakaladı; ancak Helium bu sonucu yarı maliyetle başardı. WebExploitBench v1.2'de %47.2 zafiyet hatırlama oranıyla en yüksek değeri gösterdi. Prompt injection saldırılarına karşı ise sadece %1.3 başarı oranıyla test edilen modeller arasında en düşük oranı kaydetti.\n\nModel, sadece onaylı savunma ekiplerine açık olduğu için ticari kullanım sınırlı kalıyor, ancak Google'ın güvenlik yeteneklerini AI ile birleştirme stratejisinin bir parçası olarak sektördeki diğer oyunculara da örnek teşkil ediyor. Helium'un düşük maliyetli ve yüksek performanslı yapısı, güvenlik araştırmacıları ve kurumların AI destekli savunma mekanizmalarını daha geniş bir ölçekte benimsemelerine olanak tanıyabilir.",
+  "onemli_maddeler": [
+    "Gemini Helium for cyber, Fairwind Programı kapsamında onaylı hesaplara sunuluyor ve Gemini Platform API'si üzerinden erişilebiliyor.",
+    "CWE‑Bench v2 testinde %70.5 Pass@1 skoru elde ederken, aynı performansı yarı maliyetle sağladı.",
+    "WebExploitBench v1.2'de %47.2 zafiyet hatırlama oranı ve prompt injection saldırılarına karşı %1.3 başarı oranı ile en düşük risk gösterdi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın siber savunma odaklı yeni modeli, yüksek benchmark performansı ve düşük maliyet avantajıyla sektörde AI destekli güvenlik çözümlerinin standartlarını yükseltiyor.",
+  "etiketler": [
+    "siber güvenlik",
+    "AI modeli",
+    "Google",
+    "Gemini",
+    "benchmark"
+  ],
+  "anilan_modeller": [
+    "Gemini Helium for cyber",
+    "Gemini Neon for cyber",
+    "Gemini Titanium"
+  ],
+  "yorum_tr": "Helium'un yüksek başarı oranları ve maliyet etkinliği, güvenlik ekiplerinin AI tabanlı savunma süreçlerini ölçeklendirmesini kolaylaştıracak. Modelin sınırlı erişim politikası ise güvenlik risklerini kontrol altında tutarken, sektörde benzer çözümlerin geliştirilmesine ilham verebilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Helium for cyber",
+      "benchmark": "CWE-Bench v2",
+      "skor": 70.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "Pass@1",
+      "kaynak_metinden_alinti": "On CWE-Bench v2, which tests how well models generate patches, Helium scored 70.5 percent"
+    },
+    {
+      "model": "Gemini Helium for cyber",
+      "benchmark": "WebExploitBench v1.2",
+      "skor": 47.2,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "vulnerability recall",
+      "kaynak_metinden_alinti": "It achieved 47.2 percent vulnerability recall on WebExploitBench v1.2"
+    },
+    {
+      "model": "Gemini Helium for cyber",
+      "benchmark": "Prompt injection attack success rate",
+      "skor": 1.3,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "success rate",
+      "kaynak_metinden_alinti": "Prompt injection attacks against Helium succeeded just 1.3 percent of the time"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+  "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-24T11:46:27.000Z",
+  "slug": "gemini-helium-for-cyber-is-google-s-latest-ai-model-for-cybe"
+}

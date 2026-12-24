@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-12-24T09:54:16.041Z",
+ "generatedAt": "2026-12-24T18:22:21.644Z",
  "sources": {
   "lmarena-text": {
-   "fetchedAt": "2026-12-24T09:54:16.041Z",
+   "fetchedAt": "2026-12-24T18:22:21.643Z",
    "count": 100,
    "publishDate": "2026-12-23T00:00:00.000Z"
   },
   "lmarena-coding": {
-   "fetchedAt": "2026-12-24T09:54:16.041Z",
+   "fetchedAt": "2026-12-24T18:22:21.643Z",
    "count": 60,
    "publishDate": "2026-12-23T00:00:00.000Z"
   },
   "lmarena-creative": {
-   "fetchedAt": "2026-12-24T09:54:16.041Z",
+   "fetchedAt": "2026-12-24T18:22:21.643Z",
    "count": 60,
    "publishDate": "2026-12-23T00:00:00.000Z"
   },
   "lmarena-hard": {
-   "fetchedAt": "2026-12-24T09:54:16.041Z",
+   "fetchedAt": "2026-12-24T18:22:21.643Z",
    "count": 60,
    "publishDate": "2026-12-23T00:00:00.000Z"
+  },
+  "lmarena-expert": {
+   "fetchedAt": "2026-12-24T18:22:21.643Z",
+   "count": 60,
+   "publishDate": "2026-12-23T00:00:00.000Z"
+  },
+  "swe-bench-verified": {
+   "fetchedAt": "2026-12-24T18:22:21.643Z",
+   "count": 40,
+   "publishDate": "2025-12-05T00:00:00.000Z"
   },
   "lmarena-if": {
    "fetchedAt": "2026-12-24T09:54:16.041Z",
    "count": 60,
    "publishDate": "2026-12-23T00:00:00.000Z"
-  },
-  "lmarena-expert": {
-   "fetchedAt": "2026-12-24T09:54:16.041Z",
-   "count": 60,
-   "publishDate": "2026-12-23T00:00:00.000Z"
-  },
-  "swe-bench-verified": {
-   "fetchedAt": "2026-12-24T09:54:16.041Z",
-   "count": 40,
-   "publishDate": "2025-12-05T00:00:00.000Z"
   },
   "lmarena-vision": {
    "fetchedAt": "2026-12-22T13:33:52.069Z",
@@ -2869,606 +2869,6 @@
    "date": "2026-12-23T00:00:00.000Z"
   },
   {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 4 Carbon (High)",
-   "organization": "google",
-   "score": 1537,
-   "setting": "Arena sırası #1 · 4.708 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-6.3 Astra (Max)",
-   "organization": "openai",
-   "score": 1534,
-   "setting": "Arena sırası #2 · 1.648 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 4 Argon (High)",
-   "organization": "google",
-   "score": 1529,
-   "setting": "Arena sırası #3 · 16.148 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 4 Neon (xHigh)",
-   "organization": "google",
-   "score": 1519,
-   "setting": "Arena sırası #4 · 5.604 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 5.5 (High)",
-   "organization": "anthropic",
-   "score": 1512,
-   "setting": "Arena sırası #5 · 8.785 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.6 (High)",
-   "organization": "anthropic",
-   "score": 1511,
-   "setting": "Arena sırası #6 · 26.939 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Fable 5 (High)",
-   "organization": "anthropic",
-   "score": 1509,
-   "setting": "Arena sırası #7 · 15.864 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.7 (High)",
-   "organization": "anthropic",
-   "score": 1503,
-   "setting": "Arena sırası #8 · 22.217 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Fable 5.2 (Max)",
-   "organization": "anthropic",
-   "score": 1501,
-   "setting": "Arena sırası #9 · 3.452 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Fable 5.1 (Max)",
-   "organization": "anthropic",
-   "score": 1500,
-   "setting": "Arena sırası #10 · 8.549 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Muse Wonder (Max)",
-   "organization": "meta",
-   "score": 1499,
-   "setting": "Arena sırası #11 · 9.443 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.6",
-   "organization": "anthropic",
-   "score": 1498,
-   "setting": "Arena sırası #12 · 29.572 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 5 (High)",
-   "organization": "anthropic",
-   "score": 1496,
-   "setting": "Arena sırası #13 · 25.637 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 4 Hydrogen (xHigh)",
-   "organization": "google",
-   "score": 1496,
-   "setting": "Arena sırası #14 · 5.403 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3.8 Flash (High)",
-   "organization": "google",
-   "score": 1495,
-   "setting": "Arena sırası #15 · 45.024 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.7",
-   "organization": "anthropic",
-   "score": 1493,
-   "setting": "Arena sırası #16 · 22.741 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 5 (Max)",
-   "organization": "anthropic",
-   "score": 1493,
-   "setting": "Arena sırası #17 · 12.247 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.8 (High)",
-   "organization": "anthropic",
-   "score": 1492,
-   "setting": "Arena sırası #18 · 22.044 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Kimi K3 (Max)",
-   "organization": "moonshot",
-   "score": 1491,
-   "setting": "Arena sırası #19 · 17.824 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-5.6 Sol (xHigh)",
-   "organization": "openai",
-   "score": 1490,
-   "setting": "Arena sırası #20 · 15.076 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3.7 Flash (High)",
-   "organization": "google",
-   "score": 1487,
-   "setting": "Arena sırası #21 · 11.714 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Muse Spark 1.3 (Max)",
-   "organization": "meta",
-   "score": 1486,
-   "setting": "Arena sırası #22 · 14.568 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini Helium (xHigh)",
-   "organization": "google",
-   "score": 1484,
-   "setting": "Arena sırası #23 · 2.059 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.5 (High, 32K, 20251101)",
-   "organization": "anthropic",
-   "score": 1483,
-   "setting": "Arena sırası #24 · 9.767 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Kimi K3.1 Pro (Max)",
-   "organization": "moonshot",
-   "score": 1483,
-   "setting": "Arena sırası #25 · 5.062 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Qwen3.8-Max",
-   "organization": "alibaba",
-   "score": 1481,
-   "setting": "Arena sırası #26 · 17.868 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3.1 Pro Preview",
-   "organization": "google",
-   "score": 1479,
-   "setting": "Arena sırası #27 · 44.752 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-6.1 Sol (Max)",
-   "organization": "openai",
-   "score": 1479,
-   "setting": "Arena sırası #28 · 7.061 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GLM-5.3 (Max)",
-   "organization": "zai",
-   "score": 1479,
-   "setting": "Arena sırası #29 · 14.884 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.8",
-   "organization": "anthropic",
-   "score": 1478,
-   "setting": "Arena sırası #30 · 22.623 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-5.5 (High)",
-   "organization": "openai",
-   "score": 1477,
-   "setting": "Arena sırası #31 · 23.371 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Sonnet 5.5 (xHigh)",
-   "organization": "anthropic",
-   "score": 1477,
-   "setting": "Arena sırası #32 · 8.243 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Muse Spark 1.2 (xHigh)",
-   "organization": "meta",
-   "score": 1475,
-   "setting": "Arena sırası #33 · 8.991 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-5.5",
-   "organization": "openai",
-   "score": 1475,
-   "setting": "Arena sırası #34 · 24.160 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-6 Astra (Max)",
-   "organization": "openai",
-   "score": 1474,
-   "setting": "Arena sırası #35 · 8.638 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Sonnet 4.6",
-   "organization": "anthropic",
-   "score": 1474,
-   "setting": "Arena sırası #36 · 23.140 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Opus 4.5 (20251101)",
-   "organization": "anthropic",
-   "score": 1474,
-   "setting": "Arena sırası #37 · 21.490 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "MiMo-V2.6-Pro",
-   "organization": "xiaomi",
-   "score": 1474,
-   "setting": "Arena sırası #38 · 1.374 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GLM-5.3-Flash",
-   "organization": "zai",
-   "score": 1474,
-   "setting": "Arena sırası #39 · 26.814 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3.6 Flash (High)",
-   "organization": "google",
-   "score": 1473,
-   "setting": "Arena sırası #40 · 12.662 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Muse Spark 1.1",
-   "organization": "meta",
-   "score": 1473,
-   "setting": "Arena sırası #41 · 16.136 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3 Pro",
-   "organization": "google",
-   "score": 1473,
-   "setting": "Arena sırası #42 · 11.577 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-5.4 (High)",
-   "organization": "openai",
-   "score": 1471,
-   "setting": "Arena sırası #43 · 21.417 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GLM-5.2 (Max)",
-   "organization": "zai",
-   "score": 1471,
-   "setting": "Arena sırası #44 · 18.365 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Qwen3.5-Max-Preview",
-   "organization": "alibaba",
-   "score": 1468,
-   "setting": "Arena sırası #45 · 7.269 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "MiMo-V2.5-Pro",
-   "organization": "xiaomi",
-   "score": 1468,
-   "setting": "Arena sırası #46 · 25.364 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Sonnet 5 (High)",
-   "organization": "anthropic",
-   "score": 1467,
-   "setting": "Arena sırası #47 · 18.418 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-6.1 Terra (Max)",
-   "organization": "openai",
-   "score": 1467,
-   "setting": "Arena sırası #48 · 5.248 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Qwen3.7-Max-Preview",
-   "organization": "alibaba",
-   "score": 1467,
-   "setting": "Arena sırası #49 · 1.350 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3.5 Flash (Medium)",
-   "organization": "google",
-   "score": 1466,
-   "setting": "Arena sırası #50 · 16.480 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Gemini 3.5 Flash (High)",
-   "organization": "google",
-   "score": 1465,
-   "setting": "Arena sırası #51 · 16.784 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Muse Spark",
-   "organization": "meta",
-   "score": 1465,
-   "setting": "Arena sırası #52 · 4.656 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
-   "organization": "anthropic",
-   "score": 1463,
-   "setting": "Arena sırası #53 · 24.339 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-5.6 Terra (xHigh)",
-   "organization": "openai",
-   "score": 1463,
-   "setting": "Arena sırası #54 · 17.139 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Grok 4.5",
-   "organization": "xai",
-   "score": 1462,
-   "setting": "Arena sırası #55 · 14.062 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Claude Sonnet 4.5 (20250929)",
-   "organization": "anthropic",
-   "score": 1462,
-   "setting": "Arena sırası #56 · 24.041 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GLM-5.1",
-   "organization": "zai",
-   "score": 1461,
-   "setting": "Arena sırası #57 · 23.155 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "DeepSeek-V4-Pro (High, 20260813)",
-   "organization": "deepseek",
-   "score": 1461,
-   "setting": "Arena sırası #58 · 3.365 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "GPT-5.4",
-   "organization": "openai",
-   "score": 1460,
-   "setting": "Arena sırası #59 · 22.916 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "benchmarkId": "lmarena-if",
-   "model": "Muse Ember 1.0 (Max)",
-   "organization": "meta",
-   "score": 1458,
-   "setting": "Arena sırası #60 · 5.604 oy",
-   "source": "LMArena",
-   "url": "https://lmarena.ai/leaderboard",
-   "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
    "benchmarkId": "lmarena-expert",
    "model": "GPT-6.3 Astra (Max)",
    "organization": "openai",
@@ -4467,6 +3867,606 @@
    "source": "SWE-bench",
    "url": "https://www.swebench.com",
    "date": "2025-09-29T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 4 Carbon (High)",
+   "organization": "google",
+   "score": 1537,
+   "setting": "Arena sırası #1 · 4.708 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-6.3 Astra (Max)",
+   "organization": "openai",
+   "score": 1534,
+   "setting": "Arena sırası #2 · 1.648 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 4 Argon (High)",
+   "organization": "google",
+   "score": 1529,
+   "setting": "Arena sırası #3 · 16.148 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 4 Neon (xHigh)",
+   "organization": "google",
+   "score": 1519,
+   "setting": "Arena sırası #4 · 5.604 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 5.5 (High)",
+   "organization": "anthropic",
+   "score": 1512,
+   "setting": "Arena sırası #5 · 8.785 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.6 (High)",
+   "organization": "anthropic",
+   "score": 1511,
+   "setting": "Arena sırası #6 · 26.939 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Fable 5 (High)",
+   "organization": "anthropic",
+   "score": 1509,
+   "setting": "Arena sırası #7 · 15.864 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.7 (High)",
+   "organization": "anthropic",
+   "score": 1503,
+   "setting": "Arena sırası #8 · 22.217 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Fable 5.2 (Max)",
+   "organization": "anthropic",
+   "score": 1501,
+   "setting": "Arena sırası #9 · 3.452 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Fable 5.1 (Max)",
+   "organization": "anthropic",
+   "score": 1500,
+   "setting": "Arena sırası #10 · 8.549 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Muse Wonder (Max)",
+   "organization": "meta",
+   "score": 1499,
+   "setting": "Arena sırası #11 · 9.443 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.6",
+   "organization": "anthropic",
+   "score": 1498,
+   "setting": "Arena sırası #12 · 29.572 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 5 (High)",
+   "organization": "anthropic",
+   "score": 1496,
+   "setting": "Arena sırası #13 · 25.637 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 4 Hydrogen (xHigh)",
+   "organization": "google",
+   "score": 1496,
+   "setting": "Arena sırası #14 · 5.403 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3.8 Flash (High)",
+   "organization": "google",
+   "score": 1495,
+   "setting": "Arena sırası #15 · 45.024 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.7",
+   "organization": "anthropic",
+   "score": 1493,
+   "setting": "Arena sırası #16 · 22.741 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 5 (Max)",
+   "organization": "anthropic",
+   "score": 1493,
+   "setting": "Arena sırası #17 · 12.247 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.8 (High)",
+   "organization": "anthropic",
+   "score": 1492,
+   "setting": "Arena sırası #18 · 22.044 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Kimi K3 (Max)",
+   "organization": "moonshot",
+   "score": 1491,
+   "setting": "Arena sırası #19 · 17.824 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-5.6 Sol (xHigh)",
+   "organization": "openai",
+   "score": 1490,
+   "setting": "Arena sırası #20 · 15.076 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3.7 Flash (High)",
+   "organization": "google",
+   "score": 1487,
+   "setting": "Arena sırası #21 · 11.714 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Muse Spark 1.3 (Max)",
+   "organization": "meta",
+   "score": 1486,
+   "setting": "Arena sırası #22 · 14.568 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini Helium (xHigh)",
+   "organization": "google",
+   "score": 1484,
+   "setting": "Arena sırası #23 · 2.059 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.5 (High, 32K, 20251101)",
+   "organization": "anthropic",
+   "score": 1483,
+   "setting": "Arena sırası #24 · 9.767 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Kimi K3.1 Pro (Max)",
+   "organization": "moonshot",
+   "score": 1483,
+   "setting": "Arena sırası #25 · 5.062 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Qwen3.8-Max",
+   "organization": "alibaba",
+   "score": 1481,
+   "setting": "Arena sırası #26 · 17.868 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3.1 Pro Preview",
+   "organization": "google",
+   "score": 1479,
+   "setting": "Arena sırası #27 · 44.752 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-6.1 Sol (Max)",
+   "organization": "openai",
+   "score": 1479,
+   "setting": "Arena sırası #28 · 7.061 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GLM-5.3 (Max)",
+   "organization": "zai",
+   "score": 1479,
+   "setting": "Arena sırası #29 · 14.884 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.8",
+   "organization": "anthropic",
+   "score": 1478,
+   "setting": "Arena sırası #30 · 22.623 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-5.5 (High)",
+   "organization": "openai",
+   "score": 1477,
+   "setting": "Arena sırası #31 · 23.371 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Sonnet 5.5 (xHigh)",
+   "organization": "anthropic",
+   "score": 1477,
+   "setting": "Arena sırası #32 · 8.243 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Muse Spark 1.2 (xHigh)",
+   "organization": "meta",
+   "score": 1475,
+   "setting": "Arena sırası #33 · 8.991 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-5.5",
+   "organization": "openai",
+   "score": 1475,
+   "setting": "Arena sırası #34 · 24.160 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-6 Astra (Max)",
+   "organization": "openai",
+   "score": 1474,
+   "setting": "Arena sırası #35 · 8.638 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Sonnet 4.6",
+   "organization": "anthropic",
+   "score": 1474,
+   "setting": "Arena sırası #36 · 23.140 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Opus 4.5 (20251101)",
+   "organization": "anthropic",
+   "score": 1474,
+   "setting": "Arena sırası #37 · 21.490 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "MiMo-V2.6-Pro",
+   "organization": "xiaomi",
+   "score": 1474,
+   "setting": "Arena sırası #38 · 1.374 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GLM-5.3-Flash",
+   "organization": "zai",
+   "score": 1474,
+   "setting": "Arena sırası #39 · 26.814 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3.6 Flash (High)",
+   "organization": "google",
+   "score": 1473,
+   "setting": "Arena sırası #40 · 12.662 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Muse Spark 1.1",
+   "organization": "meta",
+   "score": 1473,
+   "setting": "Arena sırası #41 · 16.136 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3 Pro",
+   "organization": "google",
+   "score": 1473,
+   "setting": "Arena sırası #42 · 11.577 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-5.4 (High)",
+   "organization": "openai",
+   "score": 1471,
+   "setting": "Arena sırası #43 · 21.417 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GLM-5.2 (Max)",
+   "organization": "zai",
+   "score": 1471,
+   "setting": "Arena sırası #44 · 18.365 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Qwen3.5-Max-Preview",
+   "organization": "alibaba",
+   "score": 1468,
+   "setting": "Arena sırası #45 · 7.269 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "MiMo-V2.5-Pro",
+   "organization": "xiaomi",
+   "score": 1468,
+   "setting": "Arena sırası #46 · 25.364 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Sonnet 5 (High)",
+   "organization": "anthropic",
+   "score": 1467,
+   "setting": "Arena sırası #47 · 18.418 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-6.1 Terra (Max)",
+   "organization": "openai",
+   "score": 1467,
+   "setting": "Arena sırası #48 · 5.248 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Qwen3.7-Max-Preview",
+   "organization": "alibaba",
+   "score": 1467,
+   "setting": "Arena sırası #49 · 1.350 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3.5 Flash (Medium)",
+   "organization": "google",
+   "score": 1466,
+   "setting": "Arena sırası #50 · 16.480 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Gemini 3.5 Flash (High)",
+   "organization": "google",
+   "score": 1465,
+   "setting": "Arena sırası #51 · 16.784 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Muse Spark",
+   "organization": "meta",
+   "score": 1465,
+   "setting": "Arena sırası #52 · 4.656 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
+   "organization": "anthropic",
+   "score": 1463,
+   "setting": "Arena sırası #53 · 24.339 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-5.6 Terra (xHigh)",
+   "organization": "openai",
+   "score": 1463,
+   "setting": "Arena sırası #54 · 17.139 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Grok 4.5",
+   "organization": "xai",
+   "score": 1462,
+   "setting": "Arena sırası #55 · 14.062 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Claude Sonnet 4.5 (20250929)",
+   "organization": "anthropic",
+   "score": 1462,
+   "setting": "Arena sırası #56 · 24.041 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GLM-5.1",
+   "organization": "zai",
+   "score": 1461,
+   "setting": "Arena sırası #57 · 23.155 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "DeepSeek-V4-Pro (High, 20260813)",
+   "organization": "deepseek",
+   "score": 1461,
+   "setting": "Arena sırası #58 · 3.365 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "GPT-5.4",
+   "organization": "openai",
+   "score": 1460,
+   "setting": "Arena sırası #59 · 22.916 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "benchmarkId": "lmarena-if",
+   "model": "Muse Ember 1.0 (Max)",
+   "organization": "meta",
+   "score": 1458,
+   "setting": "Arena sırası #60 · 5.604 oy",
+   "source": "LMArena",
+   "url": "https://lmarena.ai/leaderboard",
+   "date": "2026-12-23T00:00:00.000Z"
   },
   {
    "benchmarkId": "lmarena-vision",
