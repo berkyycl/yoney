@@ -1,0 +1,34 @@
+{
+  "baslik_tr": "Matematik İçin Altın Kütüphane Oluşturma Araçları",
+  "ozet_tr": "Anthropic mühendisleri ve kuantum topologisti David Jordan, Lean tabanlı bir \"golden library\" oluşturmak için dört bileşenli bir araç seti geliştirdi. Bu set, tanımları, teoremleri ve kanıtları otomatik olarak oluşturup denetleyerek yüksek kaliteli formal matematiğin ölçeklenebilir bir şekilde inşa edilmesini sağlıyor.",
+  "detayli_icerik_tr": "Anthropic araştırma ekibi, kuantum topolojisi alanındaki en önemli sonuçları Lean'e taşıyarak 421 \"pinnacle\" teorem ve hipotez, 1.819 kanıtlanmış teorem ve 58 ilgili varsayım, toplamda 24.957 tanım ve yaklaşık 77 milyon satır Lean kodu içeren bir kütüphane oluşturdu. Bu çaba, cobordism hipotezi gibi 15.661 satır kod gerektiren karmaşık sonuçların bile formalize edilmesini mümkün kıldı.\n\nKütüphane, dört basit ama birbirini tamamlayan araçtan oluşuyor: \"cataloger\" literatürü tarar, tanımları ve testleri otomatik olarak üretir; \"author\" Lean kodunu yazar ve kanıtları oluşturur; \"referee\" tanım ve teorem ifadelerinin kaynağa uygunluğunu hem semantik hem de mekanik olarak kontrol eder; \"auditor\" ise tüm modüllerde gizli hataları ve teknik Lean sorunlarını tespit eder. Bu süreç, tanım hatalarının zincirleme etkisini önlemek ve güvenilir bir formalizasyon altyapısı sağlamak amacıyla tasarlandı.\n\nAraştırmacılar, mevcut LLM'lerin doğal dil kanıtlarında sıkça gördüğü \"widen\" atıfları, gizli hatalar ve boşlukları vurguladı. Ancak Lean çekirdeği sayesinde, LLM tarafından üretilen kanıtlar mekanik olarak doğrulanabiliyor; model hatalı bir adımda \"sorry\" diyerek süreci sonlandırabiliyor. Tanım hataları ise daha tehlikeli, çünkü çelişkili hipotezler teoriyi teknik olarak doğru ama anlamsız kılıyor. Bu riskleri azaltmak için araç seti, tanımları testlerle kalibre eden bir \"laser beam\" metaforu kullanıyor.\n\nDenetim sonuçları, altı dış AI‑tabanlı kütüphanede %0.2‑%1.6 arasında kritik ya da büyük hatalar bulunduğunu gösteriyor; toplam 13.605 örnekten %1'inde ciddi bir sorun tespit edildi. Bu oran, matematikte bir tanım hatasının üstündeki tüm sonuçları etkileyebileceği gerçeğiyle birleşince, hatasız bir otomatik formalizasyonun ne kadar kritik olduğunu ortaya koyuyor. Anthropic'in sunduğu bu araç seti, tanım kalitesini sistematik olarak artırarak AI‑destekli kanıt üretiminin güvenilirliğini yükseltmeyi hedefliyor.",
+  "onemli_maddeler": [
+    "Kütüphane, 421 önemli teorem ve 36 yüksek profilli varsayım ile 24.957 tanım ve 77 milyon satır Lean kodu içeriyor.",
+    "Araç seti dört bileşenden oluşuyor: cataloger, author, referee ve auditor; her biri tanım ve kanıt kalitesini mekanik ve semantik olarak denetliyor.",
+    "Denetimlerde %0.2‑%1.6 arasında kritik/major hata oranı tespit edildi; bu, otomatik formalizasyonun hatasız olması gerektiğini gösteriyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Araç seti, büyük ölçekli formal matematik kütüphanelerinin otomatik inşasını mümkün kılarak AI destekli kanıtların güvenilirliğini artırıyor ve matematik topluluğu için kritik bir altyapı sunuyor.",
+  "etiketler": [
+    "formal mathematics",
+    "Lean",
+    "AI",
+    "toolkit",
+    "Anthropic"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.5",
+    "Claude Opus 5.6",
+    "Claude Fable 5.2"
+  ],
+  "yorum_tr": "Bu araç seti, formal matematikte tanım hatalarının zincirleme etkisini azaltarak AI‑tabanlı kanıtların güvenilirliğini artıracak; geliştiriciler ve araştırmacılar için daha sağlam bir temel sağlayacak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+  "source": "Anthropic Research",
+  "sourceTier": "resmi",
+  "date": "2026-12-23T00:00:00.000Z",
+  "slug": "tools-for-building-a-golden-library-for-all-of-mathematics"
+}
