@@ -1,0 +1,107 @@
+{
+  "baslik_tr": "Yeni metin modelleri AI dedektörlerini insan yazdı sanacak şekilde kandırmayı hedefliyor",
+  "ozet_tr": "Slashy Labs ve EcoGPT, AI tarafından üretilen metinleri insan yazısı gibi gösterecek yeni dil modelleri tanıttı. Prose, EcoHuman-1 ve EcoSlop-9B, metinleri yeniden yazarak dedektörleri yanıltmayı ve aynı zamanda bu tür manipülasyonları tespit etmeyi amaçlıyor. Şirketler, bu modellerin popüler dedektörlerde %90‑100 başarı sağladığını iddia ediyor, ancak testler küçük örneklem ve kendi iç değerlendirmeleriyle sınırlı.",
+  "detayli_icerik_tr": "Slashy Labs, Qwen3.8-27B tabanlı bir LoRA adaptörü olan Prose'i, 250.000 insan yazısı örneği ve pekiştirmeli öğrenme ile eğiterek AI‑taraflı klişeleri temizleyen bir yeniden yazma aracı sundu. Prose, İngilizce‑only API'si üzerinden milyon token başına 1 USD giriş ve 2,5 USD çıkış ücretiyle erişime açıldı.\n\nEcoGPT ise 122,6 milyar parametreli Mistral‑Large‑Instruct‑2411 modelini temel alarak EcoHuman-1 adlı bir yeniden yazma modeli geliştirdi. Model, 80 GB altında bir bellek izine sıkıştırıldı ve tek bir Nvidia B300 GPU bölümü üzerinde saniyede 486 token işleyebiliyor. EcoHuman-1'in ağırlıkları Hugging Face üzerinden indirilebilir, ancak ticari kullanım ayrı bir lisans gerektiriyor.\n\nHer iki şirket de modellerinin GPTZero, Pangram ve Morph Prism gibi popüler dedektörlerde yüksek geçiş oranları sağladığını iddia ediyor. Slashy Labs'in iç testlerinde Prose, 30 denemenin 27'sinde (%90) Pangram ve 28'inde (%93,3) GPTZero tarafından insan yazısı olarak sınıflandırıldı. EcoGPT ise EcoHuman-1'in aynı testlerde %100 başarı, iş yeri belgelerinde %81,5 ve öğrenci makalelerinde %80 geçiş oranı elde etti. Ancak bağımsız testler ve küçük örneklem büyüklükleri bu iddiaların güvenilirliğini sorguluyor.\n\nEcoGPT ayrıca, yeniden yazılmış metinleri tespit etmeye yönelik EcoSlop-9B adlı bir dedektör sundu. 257 belge üzerinde yapılan testlerde model, tamamen AI tarafından yazılmış denemelerin %97'sini tespit ederken insan yazılarını %0 yanlış pozitifle işaretlemedi. Yeniden yazılmış metinlerde tespit oranı %61,4'e düşse de, bu oran hâlâ diğer ticari hizmetlerin (%52,6‑%7) üzerindedir. EcoSlop-9B, yerel GPU’da belge başına sadece 16 ms işlem süresiyle rakip bulut API'lerine kıyasla büyük bir hız avantajı sağlıyor.",
+  "onemli_maddeler": [
+    "Slashy Labs'in Prose modeli, Qwen3.8-27B üzerine LoRA adaptörüyle AI metinlerini %90‑93 oranında insan yazısı gibi gösteriyor.",
+    "EcoGPT'nin EcoHuman-1 modeli, 122,6B parametreli Mistral tabanlı olup %100 dedektör geçişi ve %81‑80 oranında iş yeri ve öğrenci belgelerinde başarı sağlıyor.",
+    "EcoSlop-9B dedektörü, tamamen AI metinlerini %97 tespit ederken yeniden yazılmış metinlerde %61,4 başarı gösteriyor ve belge başına 16 ms işlem süresiyle öne çıkıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 4,
+  "onem_gerekce": "Yeni modeller, AI‑taraflı metin üretiminin tespiti ve manipülasyonu konusunda bir adım öne geçerek hem geliştiricileri hem de içerik denetleyicilerini etkiliyor; ancak testlerin sınırlı olması ve bağımsız doğrulama eksikliği nedeniyle etkisi henüz tam olarak ölçülemiyor.",
+  "etiketler": [
+    "AI dedektörleri",
+    "metin yeniden yazma",
+    "LoRA",
+    "Mistral",
+    "Qwen"
+  ],
+  "anilan_modeller": [
+    "Prose",
+    "EcoHuman-1",
+    "EcoSlop-9B"
+  ],
+  "yorum_tr": "Bu modeller, AI‑destekli içerik üretiminin tespitini zorlaştırarak sahte içerik riskini artırabilir; aynı zamanda EcoSlop-9B gibi dedektörler, yeniden yazılmış metinleri yakalama konusunda yeni bir savunma hattı sunuyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Prose",
+      "benchmark": "Pangram detection pass rate",
+      "skor": 90,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "30 doküman",
+      "kaynak_metinden_alinti": "Pangram classified 27 of the 30 drafts Prose rewrote (90 percent) as human-written."
+    },
+    {
+      "model": "EcoHuman-1",
+      "benchmark": "Overall detector pass rate (GPTZero, Pangram, Morph Prism)",
+      "skor": 100,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "internal test",
+      "kaynak_metinden_alinti": "EcoHuman-1 achieved a 100 percent pass rate on GPTZero, Pangram, and Morph Prism."
+    },
+    {
+      "model": "EcoHuman-1",
+      "benchmark": "GPTZero pass rate on workplace documents after rewrite",
+      "skor": 81.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "27 doküman",
+      "kaynak_metinden_alinti": "GPTZero classified 81.5 percent of 27 workplace documents ... as human-written after EcoHuman-1 rewrote them."
+    },
+    {
+      "model": "EcoHuman-1",
+      "benchmark": "GPTZero pass rate on student essays after rewrite",
+      "skor": 80,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "30 doküman",
+      "kaynak_metinden_alinti": "80 percent of 30 student essays as human-written after EcoHuman-1 rewrote them."
+    },
+    {
+      "model": "EcoHuman-1",
+      "benchmark": "Combined criteria success (detector pass, fact preservation, grammar)",
+      "skor": 63,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "internal benchmark",
+      "kaynak_metinden_alinti": "EcoHuman-1 met all three requirements 63 percent of the time, compared with 18.5 percent for Emulate-1."
+    },
+    {
+      "model": "EcoSlop-9B",
+      "benchmark": "Detection of fully AI-generated essays",
+      "skor": 97,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "257 documents",
+      "kaynak_metinden_alinti": "EcoSlop-9B caught 97 percent of essays written entirely by AI without flagging a single human-written text."
+    },
+    {
+      "model": "EcoSlop-9B",
+      "benchmark": "Detection rate after rewrite (1% false positive)",
+      "skor": 61.4,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "rewritten texts",
+      "kaynak_metinden_alinti": "Detection rate dropped to 61.4 percent at a 1 percent false positive rate."
+    },
+    {
+      "model": "EcoSlop-9B",
+      "benchmark": "Processing latency per document",
+      "skor": 16,
+      "birim": "ms",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "per document",
+      "kaynak_metinden_alinti": "Its detector takes just 16 milliseconds per document when running locally."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+  "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-25T09:20:41.000Z",
+  "slug": "new-text-models-aim-to-fool-ai-detectors-into-thinking-a-hum"
+}
