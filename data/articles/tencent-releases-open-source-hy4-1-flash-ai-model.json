@@ -1,0 +1,43 @@
+{
+  "baslik_tr": "Tencent, açık kaynak Hy4.1 flash AI modelini duyurdu",
+  "ozet_tr": "Tencent, Hy serisinin yeni nesli Hy4.1 flash'ı açık kaynak olarak yayınladı. 220 Milyar parametreli bir mixture‑of‑experts (MoE) modeli olan Hy4.1 flash, yalnızca 12 Milyar aktif parametreyle 1 M token bağlam penceresini destekliyor ve metin‑görüntü girişlerini işleyebiliyor.",
+  "detayli_icerik_tr": "Tencent Hy ekibi, Hy4 flash'ın ardından gelen Hy4.1 flash'ı duyurdu. Model, toplam 220 Milyar parametreye sahip bir MoE mimarisi kullanıyor; bu parametrelerin sadece 12 Milyar'ı her token üretiminde aktif hâle geliyor. 64 Milyar Engram parametresi ve INT4 sıkıştırmalı versiyonu sayesinde hem yüksek doğruluk hem de düşük maliyet hedefleniyor. Hy4.1 flash, 1 M token'a kadar uzanan bağlam penceresi ve metin‑görüntü çoklu giriş desteğiyle, uzun belgeler, kod ve görsel tasarım gibi yüksek bağlam gerektiren görevlerde avantaj sağlıyor.\n\nModel, günlük ofis işleri, ön‑uç kod üretimi ve genel bilgisayar kullanımını hızlandırmak üzere optimize edildi. OSWorld 2.1 benchmark'ında %74.9 görev başarı oranı yakalayan Hy4.1 flash, önceki Hy4 flash'tan %6.8 puan daha yüksek bir performans gösteriyor. Kullanıcı testlerinde ise token tüketiminde %30'dan fazla azalma ve yanıt hızında %25'lik bir iyileşme rapor edildi. Bu verimlilik, özellikle uzun‑bağlamlı sorgular ve çoklu adımlı otomasyon senaryolarında maliyetleri önemli ölçüde düşürüyor.\n\nHy4.1 flash, Tencent'in WorkBuddy AI asistanı içinde otomatik bilgisayar kullanım yetenekleriyle entegre edildi ve NIO, Huya, Winning Health gibi kurumsal müşteriler tarafından pilot uygulamalarda test ediliyor. Bu şirketler, modelin uzun bağlam, çok modallık ve araç çağrısı (tool‑calling) yeteneklerinin iş akışlarını hızlandırdığını ve token maliyetlerini azalttığını belirtti. Model, Tencent Cloud TokenHub, OpenRouter, OpenCode ve Hermes Agent üzerinden API erişimi sağlarken, vLLM ve SGLang gibi dağıtık sunucu çerçeveleriyle de uyumlu.\n\nAçık kaynak ağırlıklı bir strateji izleyen Tencent, Hy4.1 flash'ın ağırlıklarını Hugging Face, ModelScope ve AtomGit platformlarında INT4 formatı da dahil olmak üzere yayınladı. Model, Tencent Hy Lisansı altında dağıtılıyor ve ücretsiz kullanım süresi 31 Ocak 2027'ye kadar devam ediyor. Bu adım, Çin dışındaki araştırmacı ve geliştiricilerin büyük ölçekli MoE modellerine erişimini kolaylaştırarak, rekabetçi bir açık‑kaynak ekosistemi oluşturmayı hedefliyor.",
+  "onemli_maddeler": [
+    "Hy4.1 flash, 220 B toplam parametre ve 12 B aktif parametreyle 1 M token bağlam penceresini destekliyor.",
+    "OSWorld 2.1 benchmark'ında %74.9 görev başarı oranı elde ederek Hy4 flash'tan %6.8 puan fark yaratıyor.",
+    "Kullanıcı testlerinde %30'dan fazla token tasarrufu ve %25 daha hızlı yanıt süresi rapor edildi."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Büyük ölçekli, açık kaynak MoE modeli piyasaya sürülmesi ve hem teknik hem de maliyet avantajlarıyla sektördeki rekabeti etkileyen kritik bir gelişmedir.",
+  "etiketler": [
+    "Tencent",
+    "Hy4.1 flash",
+    "Açık kaynak",
+    "MoE",
+    "Üretken AI"
+  ],
+  "anilan_modeller": [
+    "Hy4 flash",
+    "Hy4.1 flash"
+  ],
+  "yorum_tr": "Hy4.1 flash, yüksek bağlam ve çok modallık gerektiren iş akışlarında maliyet etkin bir alternatif sunarak geliştiricilerin ve kurumsal kullanıcıların büyük dil modellerine erişimini genişletecek. Açık kaynak lisansı, araştırma topluluğunun inovasyon hızını artırma potansiyeli taşıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Hy4.1 flash",
+      "benchmark": "OSWorld 2.1",
+      "skor": 74.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "task success rate",
+      "kaynak_metinden_alinti": "Tencent reports a 74.9% task success rate on OSWorld 2.1, up 6.8 percentage points over Hy4 flash"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/hero.jpg",
+  "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-24T23:52:30.000Z",
+  "slug": "tencent-releases-open-source-hy4-1-flash-ai-model"
+}
