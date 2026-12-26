@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "Araştırmacılar Alibaba’nın Qwen modelinin %97'sini çıkardı, akıl yürütme çekirdeği hâlâ sağlam",
+  "ozet_tr": "Alibaba'nın 35 milyar parametreli Qwen modeli, Cale projesi tarafından %97 oranında küçültülerek sadece 2,99 milyar parametreye indirildi. Modelin akıl yürütme yeteneği korurken, gerçek bilgi tabanı zayıfladı ve bazı hatalar ortaya çıktı. Bu bulgu, güçlü LLM'leri yerel cihazlarda çalıştırma hedefi için yeni bir yol haritası sunuyor.",
+  "detayli_icerik_tr": "Alibaba'nın 35 milyar parametreli Qwen modeli, karma uzmanlık (Mixture‑of‑Experts, MoE) mimarisi sayesinde yüksek performans sağlıyor. Cale ekibi, bu modeli yeniden eğitmeden, MoE nöronlarının yaklaşık %97'sini sistematik olarak kaldırarak parametre sayısını 2,99 milyar seviyesine düşürdü ve ağırlıkları matematiksel olarak yeniden ayarlayarak yalnızca \"akıl yürütme çekirdeği\"ni korumayı başardı.\n\nKüçültülmüş model, başkenti şehir isimleri gibi faktüel bilgileri hatırlamada zorlanırken, bilinmeyen bir soruya cevap vermek yerine \"bilmiyorum\" demeyi tercih etti. Mantık bulmacaları çözme, tablo birleştirme ve kendi hatalarını bir hesap makinesiyle düzeltme gibi görevlerde hâlâ etkili oldu. Araştırmacılar, akıl yürütme nöronlarını daha özenli seçtikçe yeniden yapılandırma hatasının (reconstruction error) azaldığını ve modelin daha fazla görevi başarıyla yerine getirebildiğini gözlemledi.\n\nDeneysel sonuçlar, çok adımlı web arama senaryosunda modelin \"127 Celsius\" yerine \"127 - 68\" gibi bir hata yapması gibi sınırlamaları da ortaya koydu. Cale projesinin kodu GitHub'ta yayınlandı; kod, aynı zamanda Google'ın daha küçük Gemma 3n modellerini de destekliyor. Geliştiriciler, bu yaklaşımın gelecekte güçlü LLM'lerin dizüstü bilgisayar ve akıllı telefon gibi sınırlı donanımlı cihazlarda çalıştırılmasını mümkün kılacağını umuyor.",
+  "onemli_maddeler": [
+    "Qwen modelinin %97'si MoE nöronları kaldırılarak 2,99 M parametreye indirildi.",
+    "Modelin akıl yürütme yeteneği korundu, fakat faktüel bilgi kaybı yaşandı.",
+    "Akıl yürütme nöronlarının seçimi, yeniden yapılandırma hatasını düşürerek yeni görev yetenekleri kazandırdı.",
+    "Kod GitHub'ta açık kaynak olarak sunuldu ve Gemma 3n gibi diğer küçük modellerle birlikte çalışıyor."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Model sıkıştırma ve akıl yürütme çekirdeğinin izole edilmesi, büyük LLM'lerin yerel cihazlarda çalıştırılabilmesi yönündeki araştırmalara yeni bir perspektif kazandırdığı için sektörde önemli bir adım olarak değerlendiriliyor.",
+  "etiketler": [
+    "Qwen",
+    "MoE",
+    "model pruning",
+    "akıl yürütme",
+    "yerel AI"
+  ],
+  "anilan_modeller": [
+    "Qwen",
+    "Gemma 3n",
+    "Cale"
+  ],
+  "yorum_tr": "Bu çalışma, büyük dil modellerinin sadece akıl yürütme yeteneklerine odaklanarak boyutlarını önemli ölçüde küçültebileceğini gösteriyor; geliştiriciler için daha verimli dağıtım, kullanıcılar için ise daha güvenilir yanıtlar anlamına gelebilir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+  "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-26T08:00:06.000Z",
+  "slug": "researchers-strip-97-of-neurons-from-alibaba-s-qwen-model-an"
+}

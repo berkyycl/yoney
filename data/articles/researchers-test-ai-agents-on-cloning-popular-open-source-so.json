@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "Araştırmacılar, Kaynak Kodu Olmadan Popüler Açık Kaynak Yazılımları Kopyalamak İçin AI Ajanlarını Test Etti",
+  "ozet_tr": "Araştırmacılar, Claude Sonnet 5.5 başta olmak üzere 11 yapay zeka modelini, Audacity, Zotero ve Gitea gibi popüler açık kaynak uygulamalarını kaynak kodu olmadan sıfırdan yeniden inşa etmeleri için 8 saatlik bir sınavdan geçirdi. Yeni geliştirilen ProgramBench Pro benchmark'ı, modellerin gerçek dünyadaki kullanım senaryolarını ne kadar karşılayabildiğini ölçerek Claude Sonnet 5.5'in ortalama %69 başarı oranıyla öne çıktığını gösterdi.",
+  "detayli_icerik_tr": "The Decoder haberine göre, araştırmacılar 11 farklı AI modelini 37 popüler açık kaynak uygulama üzerinde test etti. Katılımcı ajanlar, Audacity, Zotero ve Gitea gibi programların orijinal sürümlerini deneyimleyebildiler ancak kaynak kodlarına, hatta özellik listelerine erişimleri yoktu; sadece uygulamaları çalıştırarak işlevselliği keşfetmeleri gerekiyordu. Her bir modelin görevi, sekiz saat içinde bu uygulamaları sıfırdan yeniden kodlayarak aynı kullanım senaryolarını karşılayabilmekti.\n\nTest sonuçları, Claude Sonnet 5.5'in ortalama %69 başarı oranıyla diğer modelleri geride bıraktığını ortaya koydu. Bu oran, test edilen kullanım senaryolarının yüzde 69'unun başarılı bir şekilde taklit edildiği anlamına geliyor. GPT-6 Astra, Claude Opus 5.5 ve GPT-6.1 Sol modelleri de Claude Sonnet'in hemen arkasında yer alarak benzer seviyelerde performans gösterdi, ancak kesin yüzde değerleri açıklanmadı. Geri kalan modeller ise %35'in altında bir başarı sergiledi.\n\nAraştırmacılar, bu benchmark'ı \"ProgramBench Pro\" adıyla tanımlıyor ve AI ajanlarının gerçek dünya yazılım geliştirme görevlerine ne kadar hazır olduğunu ölçmek için yeni bir ölçüt sunuyor. Testin sınırlı süresi (8 saat) ve kaynak kodu eksikliği, modellerin problem çözme, kod üretme ve adaptasyon yeteneklerini zorlayarak daha gerçekçi bir değerlendirme ortamı sağladı.\n\nSonuçlar, AI destekli kod üretiminde hâlâ büyük bir boşluk olduğunu, ancak Claude Sonnet 5.5 gibi yeni nesil modellerin bu alanda önemli bir ilerleme kaydettiğini gösteriyor. Araştırmacılar, gelecekte benchmark'ı genişleterek daha fazla uygulama ve daha uzun süreli testler eklemeyi planlıyor.",
+  "onemli_maddeler": [
+    "Claude Sonnet 5.5, 37 uygulama ve 8 saatlik sınavda ortalama %69 başarıyla ProgramBench Pro benchmark'ında birincilik elde etti.",
+    "GPT-6 Astra, Claude Opus 5.5 ve GPT-6.1 Sol da yüksek performans gösterdi, ancak kesin skorları açıklanmadı.",
+    "Diğer tüm test edilen modeller %35'in altında bir başarı oranına sahipti, bu da AI ajanlarının hâlâ sınırlı yeteneklere sahip olduğunu gösteriyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "AI kod üretimi ve yazılım mühendisliği alanında yeni bir benchmark sunulması, model performanslarını karşılaştırmak ve geliştirmek için kritik bir referans noktası oluşturuyor.",
+  "etiketler": [
+    "AI",
+    "benchmark",
+    "kod üretimi",
+    "açık kaynak",
+    "Claude Sonnet"
+  ],
+  "anilan_modeller": [
+    "Claude Sonnet 5.5",
+    "GPT-6 Astra",
+    "Claude Opus 5.5",
+    "GPT-6.1 Sol"
+  ],
+  "yorum_tr": "ProgramBench Pro sonuçları, AI ajanlarının karmaşık yazılım projelerini sınırlı bilgiyle yeniden yaratma yeteneğinin hâlâ gelişmekte olduğunu, ancak Claude Sonnet 5.5 gibi modellerin bu alanda öne çıktığını gösteriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "ProgramBench Pro",
+      "skor": 69,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "37 uygulama, 8 saatlik süre",
+      "kaynak_metinden_alinti": "Claude Sonnet 5.5 led the field. Its clones handled an average of 69 percent of the use cases researchers tested."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+  "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-26T08:12:33.000Z",
+  "slug": "researchers-test-ai-agents-on-cloning-popular-open-source-so"
+}
