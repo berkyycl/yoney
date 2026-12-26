@@ -1,0 +1,61 @@
+{
+  "baslik_tr": "Nvidia, Açık Kaynak nano-code2video Ajanıyla Kodu Düzenlenebilir 3D Sahnelere Dönüştürüyor",
+  "ozet_tr": "Nvidia, koddan doğrudan düzenlenebilir 3D sahneler üretebilen açık kaynaklı nano-code2video ajanını tanıttı. GPT-6.3 Astra modeliyle çalışan bu sistem, bir rally arabasını Blender'da sıfırdan inşa ederken token maliyetini %69, harcamayı %53 ve kod miktarını %51 oranında azalttı.",
+  "detayli_icerik_tr": "Nvidia'nın yeni nano-code2video ajanı, geliştiricilerin yalnızca kod yazarak tam düzenlenebilir 3D sahneler oluşturmasına olanak tanıyor. Takım lideri Yukang Chen, bu ajanı halka açık GPT-6.3 Astra modeliyle birleştirerek, bir rally yarış arabasını Blender'da şasi, lastik fiziği ve camdaki çamur gibi detaylarla inşa eden bir demo hazırladı. Oluşturulan video, OpenAI'nin henüz piyasaya sürmediği GPT-Ada modelinin gösterdiği sahneyle benzer kaliteye ulaştı.\n\nDemo, 515 ayrı AI ajanının 33 saat boyunca çalışmasıyla üretildi; bu süreçte toplam 6.28 milyar token tüketildi ve maliyet 4,518.60 ABD doları olarak kaydedildi. Nvidia, bu yüksek maliyeti azaltmak için \"nano-skill\" adı verilen yeni bir sürekli çalışan modül geliştirdi. Nano-skill, kodun ilk satırından itibaren token kullanımını optimize ederek, aynı sahneyi %69 daha az token, %53 daha az harcama ve %51 daha az kodla üretmeyi sağlıyor.\n\nNano-skill, Nvidia'nın önceki Nanolize çerçevesinin bir evrimi olarak ortaya çıktı. Nanolize, kod tabanlarını yeniden yazarak token tasarrufu sağlarken, nano-skill ise kodu baştan itibaren mümkün olduğunca yalın bir şekilde üretmeyi hedefliyor. Hem nano-skill hem de nano-code2video ajanının kaynak kodları GitHub üzerinden açık kaynak olarak paylaşıldı, bu da toplulukların aracı incelemesine ve kendi projelerinde kullanmasına imkan tanıyor.\n\nBu gelişme, AI destekli içerik üretiminde maliyet ve verimlilik sorunlarını azaltarak, özellikle oyun geliştirme, görsel efekt ve AR/VR gibi 3D yoğun sektörlerde yeni yaratıcı iş akışlarının önünü açıyor. Geliştiriciler, kod tabanlarını doğrudan görsel sahnelere dönüştürerek prototipleme süresini kısaltabilir ve üretim maliyetlerini kontrol altında tutabilir.",
+  "onemli_maddeler": [
+    "Nano-code2video ajanı, koddan doğrudan düzenlenebilir 3D sahneler üretiyor.",
+    "GPT-6.3 Astra ile çalışan yeni \"nano-skill\" token maliyetini %69, harcamayı %53 ve kod miktarını %51 azaltıyor.",
+    "Demo, 515 ajan ve 33 saatlik işlemle 6.28 Milyar token tüketerek 4,518.60 $ maliyetle tamamlandı.",
+    "Araç ve nano-skill açık kaynak olarak GitHub'da yayınlandı, topluluk katkısına açık."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Ajan, koddan 3D içerik üretimini otomatikleştirerek geliştirme maliyetlerini düşürüyor ve AI‑destekli üretim araçları ekosistemine önemli bir açık kaynak katkı sağlıyor.",
+  "etiketler": [
+    "Nvidia",
+    "nano-code2video",
+    "GPT-6.3 Astra",
+    "3D rendering",
+    "AI agents"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra"
+  ],
+  "yorum_tr": "Bu araç, 3D içerik üretiminde zaman ve maliyet tasarrufu sağlayarak geliştiricilerin yaratıcı süreçlerine odaklanmasını mümkün kılıyor; aynı zamanda açık kaynak yapısı sayesinde sektördeki inovasyonu hızlandırabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "nano-skill token cost reduction",
+      "skor": 69,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Chen says that with GPT-6.3 Astra, the skill cuts token costs by 69 percent"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "nano-skill spending reduction",
+      "skor": 53,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "the skill cuts ... actual spending by 53 percent"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "benchmark": "nano-skill code size reduction",
+      "skor": 51,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "the amount of code by 51 percent without sacrificing video quality"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+  "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-25T18:45:28.000Z",
+  "slug": "nvidia-s-open-source-nano-code2video-agent-turns-code-into-e"
+}

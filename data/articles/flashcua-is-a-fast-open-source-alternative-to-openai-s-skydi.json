@@ -1,0 +1,63 @@
+{
+  "baslik_tr": "FlashCUA, OpenAI Skydive'a Hızlı Açık Kaynak Alternatif",
+  "ozet_tr": "Carnegie Mellon Üniversitesi araştırmacıları, mevcut görsel-dil modellerinin özel eğitim gerektirmeden gerçek zamanlı bilgisayar kontrolü yapmasını sağlayan FlashCUA adlı açık kaynaklı bir araç seti geliştirdi. Tek bir Nvidia B300 GPU üzerinde Qwen4-35B-A3B modelini çalıştırarak adım başına yaklaşık 100 ms yanıt süresi elde eden sistem, OpenAI Skydive'dan iki kat daha hızlı.",
+  "detayli_icerik_tr": "FlashCUA, off‑the‑shelf (kutu dışı) yapay zeka modellerinin uzun XML ya da JSON komutları yerine kompakt bir komut formatı kullanarak, yalnızca ekran görüntüsünün değişen kısımlarını göndererek ve bir önceki adımın GPU işlenmesi sürerken bir sonraki çerçeveyi yakalayıp yükleyerek bilgisayarları kontrol etmelerini sağlıyor. Carnegie Mellon Üniversitesi'nden araştırmacılar, bu yaklaşım sayesinde Qwen4-35B-A3B modelinin tek bir B300 GPU üzerinde adım başına yaklaşık 100 ms yanıt süresi elde ettiğini ve bu sürenin Skydive'ın iki katı olduğunu rapor etti.\n\nOSWorld-50 benchmark testinde, FlashCUA kullanan Qwen4-35B-A3B tek bir B300 GPU ile %75.8 görev tamamlama oranına ulaştı. Aynı testte OpenAI Skydive varsayılan modda %87.6 oranla daha yüksek bir başarı gösterdi. Deepseek‑V4.1‑Flash modeli ise Skydive'ın puanını eşleştirdi ancak bu performansı elde etmek için dört B300 GPU'ya ihtiyaç duydu.\n\nAraştırmacılar, FlashCUA'nın hâlâ üretim ortamları için önerilmediğini, çünkü modellerin işletim sistemi gecikmelerini hata olarak algılayıp komutları tekrarlayabildiğini ve bazen düşünce zincirlerini uzun tutarak anında eyleme geçmek yerine metin üretmeye devam edebildiğini belirtiyor. Ayrıca sistemin çalıştırma maliyetinin yüksek olduğu vurgulanıyor.\n\nFlashCUA kodu Apache 2.0 lisansı altında GitHub'da yayınlandı ve geliştiricilere açık bir platform sunarak görsel‑dil modellerinin bilgisayar kontrol yeteneklerini daha erişilebilir ve hızlı bir şekilde test etmelerine olanak tanıyor.",
+  "onemli_maddeler": [
+    "FlashCUA, tek bir Nvidia B300 GPU üzerinde Qwen4-35B-A3B modelini adım başına ~100 ms sürede çalıştırarak Skydive'dan iki kat daha hızlı bir bilgisayar kontrolü sağlıyor.",
+    "OSWorld-50 benchmark testinde FlashCUA %75.8 görev tamamlama oranına ulaşırken, Skydive %87.6 oranla daha yüksek bir başarı gösterdi.",
+    "Deepseek‑V4.1‑Flash, Skydive'ın puanını eşleştirebilmek için dört B300 GPU gerektiriyor, bu da FlashCUA'nın donanım verimliliğini ortaya koyuyor.",
+    "Araç hâlâ üretim ortamları için önerilmiyor; modeller OS gecikmelerini hata sanıyor ve maliyet yüksek."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "FlashCUA, bilgisayar kontrolü için açık kaynaklı bir araç seti sunarak araştırmacıların ve geliştiricilerin mevcut büyük dil‑modellerini hızlı ve daha düşük donanım maliyetiyle test etmelerini mümkün kılıyor; bu, AI‑driven bilgisayar etkileşimi alanında önemli bir ilerleme.",
+  "etiketler": [
+    "FlashCUA",
+    "Skydive",
+    "computer-use agents",
+    "vision-language models",
+    "open-source"
+  ],
+  "anilan_modeller": [
+    "Qwen4-35B-A3B",
+    "Deepseek-V4.1-Flash",
+    "Skydive"
+  ],
+  "yorum_tr": "FlashCUA, açık kaynak topluluğu için düşük maliyetli ve yüksek hızlı bir bilgisayar‑kullanım aracı sunarak model geliştirme döngüsünü hızlandırabilir; ancak üretim ortamına geçmeden önce özel eğitim ve hata yönetimi konularının iyileştirilmesi şart.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Qwen4-35B-A3B",
+      "benchmark": "OSWorld-50",
+      "skor": 75.8,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "single Nvidia B300 GPU",
+      "kaynak_metinden_alinti": "On OSWorld-50, Qwen4-35B-A3B completes 75.8 percent of tasks on a single Nvidia B300 GPU"
+    },
+    {
+      "model": "Skydive",
+      "benchmark": "OSWorld-50",
+      "skor": 87.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "default mode",
+      "kaynak_metinden_alinti": "versus 87.6 percent for Skydive in default mode"
+    },
+    {
+      "model": "Deepseek-V4.1-Flash",
+      "benchmark": "OSWorld-50",
+      "skor": 87.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "four B300 GPUs",
+      "kaynak_metinden_alinti": "Deepseek-V4.1-Flash matches Skydive's score but needs four B300 GPUs"
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+  "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-25T19:35:47.000Z",
+  "slug": "flashcua-is-a-fast-open-source-alternative-to-openai-s-skydi"
+}
