@@ -1,0 +1,56 @@
+{
+  "baslik_tr": "Mistral 5 Nano, Vibe güncellemesi sonrası kodlama ajanı testinde 11 puan yükseldi",
+  "ozet_tr": "Mistral'ın yeni Vibe güncellemesi, kodlama ajanı testinde Mistral 5 Nano'nun puanını 31'den 42'ye çıkararak 11 puanlık bir sıçrama kaydetti. Aynı güncelleme, daha büyük Mistral 5 Flash modelinin de puanını 43'ten 47'ye yükseltti. Güncellenen harness, maliyet ve işlem süresi gibi metriklerde de iyileşmeler sağladı.",
+  "detayli_icerik_tr": "Mistral, kodlama ajanı Vibe için bir hafta önce yayınladığı yeni harness sayesinde, Mistral 5 Nano modelinin Artificial Analysis Coding Agent Index üzerindeki puanını 31'den 42'ye çıkardı. Daha büyük model Mistral 5 Flash ise 43'ten 47'ye yükseldi. Bu iyileşmeler, modelin performansını artırırken aynı zamanda maliyet ve işlem süresi gibi faktörlerde de olumlu etkiler yarattı.\n\nNano modelinin görev başına API maliyeti $0.35'tan $0.42'ye artarken, Flash modelinin maliyeti $0.67'den $0.63'e geriledi. Nano, yaklaşık yüzde 30 daha fazla token tüketiyor ancak her iki model de görev başına işlem süresinde yaklaşık yüzde 20 tasarruf sağlıyor. Token sayısına, önceden önbellekten çekilen bağlam da dahil edildiği için bu ek token tüketimi çok az hesaplama süresi alıyor.\n\nFlash modeli hâlâ test edilen kodlama ajanları arasında 52 puanlık medyanın altında kalıyor, ancak maliyet açısından $5.41'lik medyanın çok altında bir performans sergiliyor. Yeni harness ile Mistral 5 Nano, Grok 4.7 ile aynı puanı paylaşarak rekabetçi bir konuma geldi; Mistral 5 Flash ise Kimi K3.1 Pro ve Deepseek V4.1 Flash modellerine iki puan farkla yaklaştı.\n\nAraştırmacılar, harness'in etkisi konusunda farklı sonuçlar elde etti. Bir çalışma, model aynı kaldığında başarı oranında çok az fark bulurken, diğer çalışma sabit talimatların küçük modelleri desteklediğini, ancak en üst düzey modelleri sınırlayabileceğini gösterdi. Bu bulgular, model performansını optimize ederken harness tasarımının önemini vurguluyor.",
+  "onemli_maddeler": [
+    "Mistral 5 Nano, Vibe güncellemesi sonrası puanını 31'den 42'ye yükseltti.",
+    "Mistral 5 Flash, aynı güncelleme ile 43'ten 47'ye çıktı.",
+    "Nano'nun API maliyeti $0.35'tan $0.42'ye artarken, Flash'ın maliyeti $0.67'den $0.63'e düştü.",
+    "Her iki model de görev süresinde yaklaşık %20 tasarruf sağladı."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Kodlama ajanı performansında kayda değer bir iyileşme ve maliyet avantajı, özellikle geliştiriciler ve AI platformları için rekabetçi bir konum sağlıyor.",
+  "etiketler": [
+    "Mistral",
+    "Coding Agent",
+    "Benchmark",
+    "Vibe Update",
+    "Artificial Analysis"
+  ],
+  "anilan_modeller": [
+    "Mistral 5 Nano",
+    "Mistral 5 Flash",
+    "Grok 4.7",
+    "Kimi K3.1 Pro",
+    "Deepseek V4.1 Flash"
+  ],
+  "yorum_tr": "Vibe güncellemesi, Mistral'ın kodlama ajanı pazarındaki konumunu güçlendirirken, düşük maliyetli ve hızlı yanıt süreleri sayesinde geliştiricilerin tercih edeceği bir seçenek haline gelmesini sağlıyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Mistral 5 Nano",
+      "benchmark": "Artificial Analysis Coding Agent Index",
+      "skor": 42,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update ... from 31 to 42 points on the Artificial Analysis Coding Agent Index."
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "benchmark": "Artificial Analysis Coding Agent Index",
+      "skor": 47,
+      "birim": "points",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "The larger Mistral 5 Flash climbed from 43 to 47."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+  "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-26T09:34:13.000Z",
+  "slug": "mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vi"
+}
