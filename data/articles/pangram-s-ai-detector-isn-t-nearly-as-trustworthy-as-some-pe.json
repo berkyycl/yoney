@@ -1,0 +1,32 @@
+{
+  "baslik_tr": "Pangram'ın AI dedektörü yeni testlerde beklenenden çok daha az güvenilir çıktı",
+  "ozet_tr": "XDA Developers editörü Adam Conway, Pangram'ın AI metin dedektörünü haftalarca test ederek aracın basit noktalama işaretlerinden sürüm güncellemelerine kadar birçok unsurla yanılabildiğini ortaya koydu. Araç, tarihsel yazı stillerini insan, güncel stilleri ise tamamen AI olarak sınıflandırırken, sesli notlardan dönüştürülen metinleri %100 AI olarak işaretliyor.",
+  "detayli_icerik_tr": "Adam Conway, Pangram'ın AI dedektörünü farklı senaryolarla denedi ve sonuçların kullanılan kopyala‑yapıştır yöntemi, PDF dönüştürme aracı ve hatta tırnak işareti gibi basit karakterlere göre değiştiğini gösterdi. Özellikle Apple Voice Memos üzerinden sesli notları metne çeviren bir denemede, metin elle düzenlense bile araç %100 AI olarak işaretlemeye devam etti.\n\nConway, aynı promptu kullanarak ChatGPT'den 2001 yılı gazetecilik stilinde bir haber yazdırdığında, dedektör bu metni insan yazısı olarak sınıflandırdı. Ancak aynı içerik güncel bir stil ile üretildiğinde %100 AI olarak işaretlendi. Pangram CTO'su, bu \"zaman kayması\"nın şirketin odak alanlarından biri olduğunu belirtti.\n\nSürüm farkları da tutarsızlığı artırıyor: 4.1 sürümünde AI olarak işaretlenen bir metin, 4.2 sürümünde insan olarak sınıflandırıldı. Conway, aracın genel olarak doğru olduğunu kabul etse de, şirketin bu bulgulara yanıt vermediğini ve pazarlama iddialarının gerçek performansla örtüşmediğini vurguladı.\n\nBu bulgular, Pangram gibi AI dedektörlerinin yalnızca bir ön inceleme aracı olarak kullanılmasını, yüzde bazlı skorlara dayanarak kesin yargılara varılmamasını öneriyor. Ayrıca, AB'nin AI içeriği etiketleme politikalarının, bu tür araçların teknik sınırlamaları göz önüne alındığında ne kadar uygulanabilir olduğu sorusunu gündeme getiriyor.",
+  "onemli_maddeler": [
+    "Pangram dedektörü, tırnak işareti gibi basit noktalama işaretlerine göre sonuçları değiştiriyor.",
+    "Sesli notlardan dönüştürülen metinler %100 AI olarak işaretleniyor ve manuel düzenleme skoru etkilemiyor.",
+    "Tarihsel yazı stilleri AI metinlerini insan olarak sınıflandırırken, güncel stiller %100 AI olarak işaretleniyor.",
+    "Sürüm 4.1 ve 4.2 aynı metni farklı şekilde değerlendirerek tutarsızlık gösteriyor.",
+    "Şirket, bulgulara yanıt vermedi ve pazarlama iddiaları gerçek performansla uyuşmuyor."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 4,
+  "onem_gerekce": "Pangram'ın AI dedektörü, birçok kurum ve düzenleyicinin AI içeriği tespiti için güvenebileceği bir araç olarak tanıtılıyor; testlerdeki ciddi tutarsızlıklar, hem kullanıcıları hem de politika yapıcıları yanıltma riski taşıdığı için sektörel etkisi yüksek.",
+  "etiketler": [
+    "AI detektörü",
+    "Pangram",
+    "yanlış pozitif",
+    "AI etiketi",
+    "dijital politika"
+  ],
+  "anilan_modeller": [],
+  "yorum_tr": "Araç, hâlâ geliştirme aşamasında ve yalnızca bir gösterge niteliğinde kullanılmalı; geliştiriciler ve kullanıcılar, sonuçları tek başına güvenilir bir kanıt olarak kabul etmemeli ve ek doğrulama yöntemleriyle desteklemelidir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+  "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-27T09:50:42.000Z",
+  "slug": "pangram-s-ai-detector-isn-t-nearly-as-trustworthy-as-some-pe"
+}

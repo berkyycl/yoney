@@ -1,0 +1,180 @@
+{
+  "baslik_tr": "Grok 4.8 İçin Artificial Analysis Skorları Açıklandı",
+  "ozet_tr": "Elon Musk, Grok 4.8'in ön izleme benchmark sonuçlarını içeren bir grafik paylaştı. 1.8 trilyon parametreli döngülü model, Artificial Analysis v5.1.1 indeksinde 56.8 puan alarak Gemini ve Claude Opus 5.5 gibi rakiplerin önüne geçti. Musk, bu skorların önceki çalışmalara dayandığını ve modelin daha da iyileştirildiğini belirtti.",
+  "detayli_icerik_tr": "Elon Musk, X platformunda \"Artificial Analysis Intelligence Index v5.1.1\" başlıklı bir çubuk grafik yayınlayarak Grok serisinin yeni sürümlerine dair iç benchmark verilerini ortaya koydu. Grafiğe göre, 1.8 trilyon parametreli döngülü (looped) Grok 4.8 adayı 56.8 puanla #6 konumunda yer alıyor ve bu puan Grok 4.7'nin 34.4 puanlık skorundan 22.4 puan daha yüksek. Aynı zamanda bu skor, Gemini 4 Carbon (55.3), Gemini Helium (55.3) ve Claude Opus 5.5 (55.1) gibi büyük rakiplerin önünde bulunuyor.\n\nGrafikte ayrıca en üstte Claude Opus 5.6 (65.2), Claude Fable 5.2 (61.9), GPT-6.3 Astra (61.5), Gemini 4 Neon (59.4) ve Claude Sonnet 5.6 (59.3) gibi modellerin yer aldığı görülüyor. En düşük puanlı modeller arasında ise 1.7T SFT tabanı (32.6) ve 1.8T SFT tabanı (38.1) gibi temel sürümler bulunuyor. 500B ölçekli bir \"d47-500B front runner\" ise 46.7 puanla #13'te yer alıyor.\n\nMusk, 24 Aralık'ta yaptığı bir başka gönderide Grok 4.8'in beta sürümünün Noel sonrası kullanılabilir olacağını ve 1.8T döngülü modelin 1.7T döngüsüz modele göre çok daha iyi performans gösterdiğini vurguladı. Ayrıca 3.6 trilyon parametreli bir modelin çok daha geniş veri setiyle eğitildiği ve tamamlanmasının yaklaşık 20 gün süreceği bilgisini paylaştı. Ancak Grok 4.8'in resmi bir halka açık lansmanı henüz duyurulmadı.\n\nGrafikte yer alan \"Gemini 4 Neon 2\" skorları ise bir sızıntı olarak gösterilmiş, ancak notta bu sayıların projeksiyon olduğu ve Google tarafından resmi olarak doğrulanmadığı belirtiliyor. Musk da bu rakamların doğruluğu konusunda temkinli bir tutum sergileyerek, Neon 2'nin gerçek olup olmadığını sorguladı.",
+  "onemli_maddeler": [
+    "Grok 4.8'in 1.8T döngülü modeli, Artificial Analysis v5.1.1 indeksinde 56.8 puan alarak Gemini ve Claude Opus 5.5'in önüne geçti.",
+    "Grafiğin en üstünde Claude Opus 5.6 (65.2) yer alıyor, bu da Grok 4.8'in hâlâ lider model olmadığını gösteriyor.",
+    "Musk, 3.6T modelinin 20 gün içinde tamamlanacağını ve daha geniş veri setiyle eğitildiğini duyurdu.",
+    "Gemini 4 Neon 2 skorları projeksiyon olarak işaretlenmiş; resmi bir doğrulama yok."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Grok serisinin yeni sürümüne dair iç benchmark verileri, rekabetçi LLM pazarında model sıralamalarını ve geliştirme yönelimlerini doğrudan etkileyebilecek nitelikte.",
+  "etiketler": [
+    "Grok",
+    "Artificial Analysis",
+    "benchmark",
+    "AI",
+    "Elon Musk"
+  ],
+  "anilan_modeller": [
+    "Grok 4.8 (1.8T looped)",
+    "Grok 4.7",
+    "Claude Opus 5.6",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "Gemini 4 Neon",
+    "Gemini 4 Neon 2",
+    "Gemini 4 Carbon",
+    "Gemini Helium",
+    "Claude Sonnet 5.6",
+    "Grok Mini (500B)"
+  ],
+  "yorum_tr": "Bu skorlar, Grok 4.8'in mevcut rakiplerine kıyasla önemli bir sıçrama yaptığını gösteriyor; geliştiriciler yeni modelin potansiyelini test ederken, kullanıcılar da performans artışını yakından takip edecek.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Grok 4.8 (1.8T looped)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 56.8,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "1.8T looped frontrunner at 56.8 (#6)"
+    },
+    {
+      "model": "Grok 4.7",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 34.4,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Grok 4.7 (high), the latest released Grok model, sits at 34.4"
+    },
+    {
+      "model": "Claude Opus 5.6 (max)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 65.2,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Claude Opus 5.6 (max) leads at 65.2"
+    },
+    {
+      "model": "Claude Fable 5.2 (max)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 61.9,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Claude Fable 5.2 (max) at 61.9"
+    },
+    {
+      "model": "GPT-6.3 Astra (max)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 61.5,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "GPT-6.3 Astra (max) at 61.5"
+    },
+    {
+      "model": "Gemini 4 Neon (xhigh)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 59.4,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Neon (xhigh) at 59.4"
+    },
+    {
+      "model": "Claude Sonnet 5.6 (max)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 59.3,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Claude Sonnet 5.6 (max) at 59.3"
+    },
+    {
+      "model": "Gemini 4 Carbon (high)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 55.3,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini 4 Carbon (high) at 55.3"
+    },
+    {
+      "model": "Gemini Helium (xhigh)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 55.3,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini Helium (xhigh) at 55.3"
+    },
+    {
+      "model": "Claude Opus 5.5 (max)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 55.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Claude Opus 5.5 (max) at 55.1"
+    },
+    {
+      "model": "d47-500B front runner",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 46.7,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "d47-500B front runner scores 46.7 at #13"
+    },
+    {
+      "model": "1.8T SFT base",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 38.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "\"1.8T SFT base\" at 38.1"
+    },
+    {
+      "model": "1.7T SFT base",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 32.6,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "\"1.7T SFT base\" at 32.6"
+    },
+    {
+      "model": "d47-1224-soup (-a)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 43.1,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "\"d47-1224-soup (-a)\" entry at 43.1"
+    },
+    {
+      "model": "Gemini 4 Neon 2 (projeksiyon)",
+      "benchmark": "Artificial Analysis v5.1.1",
+      "skor": 67,
+      "birim": "",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Neon 2 at 67 on the AA Index v5.1 (projected, not official)"
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/default.png",
+  "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-27T08:31:14.000Z",
+  "slug": "grok-4-8-artificial-analysis-scores-revealed-before-launch"
+}
