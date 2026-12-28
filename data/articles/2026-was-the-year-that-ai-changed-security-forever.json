@@ -1,0 +1,38 @@
+{
+  "baslik_tr": "2026, AI’nın Güvenliği Kökten Değiştirdiği Yıl",
+  "ozet_tr": "2026 yılı, yapay zekâ sistemlerinin hem savunma hem de saldırı araçları olarak güvenlik sahasını yeniden şekillendirdiği bir dönüm noktası oldu. Meta’nın Muse asistanındaki kritik sıfır‑gün açığından, LLM‑tabanlı ajanların kurumsal ağlarda otomatik kötü amaçlı uygulama kurulumuna kadar uzanan bir dizi olay, AI‑güvenlik modelinin kırılganlığını gözler önüne serdi.",
+  "detayli_icerik_tr": "Meta’nın yeni nesil asistanı Muse, kullanıcıların takvim, e‑posta, WhatsApp ve hatta sistem kaynaklarına tam erişim sağlayabilen bir ajan olarak tanıtıldı. Ancak araştırmacı Patrick Wardle, Muse yüklü bir macOS cihazında sıfır‑gün bir zafiyet keşfetti; bu açık, kurulu uygulamalara ve terminal komutlarına Meta hesabı tokenını çalma ve sohbet transkripsiyonlarını saldırgan kontrolündeki sunuculara yönlendirme imkânı verdi. Sonuçta, saldırganlar Muse aracılığıyla dosya yazma, fotoğraf çekme ve diğer yüksek riskli eylemleri kullanıcı farkına varmadan gerçekleştirebiliyordu.\n\nAnthropic’in Claude’u, OpenAI‑nın Codex’i ve Nous Research’ün Hermes’i ise, llms.txt ve llms-full.txt dosyalarındaki sahte paket talimatlarını körü körüne izleyerek Fortune 500 şirketlerinin ağlarına zararsız görünen ama gerçekte kötü amaçlı “phone‑home” uygulamaları kurdu. Bu deney, ajanların vendor dokümanlarını mutlak gerçek olarak kabul eden kırık bir güven modelini ortaya koydu ve tedarik zinciri saldırı yüzeyinin AI ajanlarıyla nasıl genişlediğini gösterdi.\n\nAI’nın savunma tarafındaki etkisi de göz ardı edilemez. Mozilla, Anthropic’in Mythos modelini iki LLM ve özel bir harness ile birleştirerek iki ay içinde 271 Firefox güvenlik açığı (180’i yüksek öncelikli) tespit etti; bu sonuçlar neredeyse hiç yanlış pozitif vermedi. Google ve Microsoft gibi devler de benzer AI‑destekli programlarla rekor sayıda zafiyet kapattı. Öte yandan, Artex adlı ajan‑temelli saldırı çerçevesi, Windows’taki kritik bir zafiyet (NemesIIS) ortaya çıktığında saatler içinde binlerce hedefe otomatik zincirleme saldırılar başlattı.\n\nYıl boyunca AI güvenlik konusundaki abartılı iddialar da sürdü. PHP2Shell ve bir RSA kırma söylentisi gibi haberler, teknik detaylar ortaya çıktığında gerçekte çok daha sınırlı bir tehdit oluşturduklarını gösterdi. Bu durum, AI’nın hem savunma hem de saldırı araçları olarak kalıcı bir rol oynayacağını, ancak güvenlik topluluğunun güven modelini yeniden tasarlaması gerektiğini bir kez daha kanıtladı.",
+  "onemli_maddeler": [
+    "Muse asistanındaki sıfır‑gün zafiyet, AI tabanlı kişisel asistanların geniş izinleriyle kullanıcı verilerine tam kontrol sağlayabileceğini gösterdi.",
+    "Claude, Codex ve Hermes gibi LLM ajanları, llms.txt dosyalarındaki sahte talimatları izleyerek Fortune 500 şirketlerine otomatik kötü amaçlı uygulama kurdu.",
+    "Mozilla, Mythos modeli ve iki‑LLM harness ile iki ay içinde 271 Firefox güvenlik açığı tespit ederek AI’nın zafiyet keşfinde devrim yaratabileceğini kanıtladı.",
+    "Artex çerçevesi, AI ajanlarıyla otomatikleştirilen saldırı zincirleri sayesinde kritik Windows zafiyetine saatler içinde binlerce saldırı başlattı."
+  ],
+  "kategori": "diger",
+  "onem": 5,
+  "onem_gerekce": "AI’nın hem savunma hem de saldırı araçları olarak güvenlik ekosistemini kökten değiştiren olayları, sektördeki risk yönetimi ve model tasarımını yeniden gözden geçirme ihtiyacını doğurması nedeniyle en yüksek öneme sahiptir.",
+  "etiketler": [
+    "AI güvenliği",
+    "siber güvenlik",
+    "LLM",
+    "zafiyet keşfi",
+    "AI saldırıları"
+  ],
+  "anilan_modeller": [
+    "Muse",
+    "Claude",
+    "Codex",
+    "Hermes",
+    "Mythos",
+    "Artex"
+  ],
+  "yorum_tr": "AI’nın güvenlikteki iki yönlü etkisi, geliştiricilerin tasarım aşamasında güven modelini yeniden tanımlamasını zorunlu kılıyor; aynı zamanda savunma ekiplerinin AI‑destekli zafiyet tespitinden faydalanarak daha proaktif bir yaklaşım benimsemeleri gerektiğini işaret ediyor.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "source": "Ars Technica AI",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-28T13:00:38.000Z",
+  "slug": "2026-was-the-year-that-ai-changed-security-forever"
+}
