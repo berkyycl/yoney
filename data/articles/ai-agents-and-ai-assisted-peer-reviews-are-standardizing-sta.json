@@ -1,0 +1,35 @@
+{
+  "baslik_tr": "AI ajanları ve AI destekli hakemlik, bilimde istatistiksel yöntemleri standartlaştırıyor",
+  "ozet_tr": "Hasso Plattner Enstitüsü ve ortakları, 1,4 milyon preprint ve 512.000 açık hakem incelemesini analiz ederek, AI ajanlarının bilimsel araştırmalarda istatistiksel metodolojiyi yönlendirdiğini ortaya koydu. AI destekli hakemler, kendi analizlerinde tercih ettikleri testleri yazarların çalışmalarına da öneriyor ve bu durum metodolojik tekelleşmeye yol açabilir.",
+  "detayli_icerik_tr": "Araştırmacılar, 2022‑2026 döneminde arXiv, bioRxiv ve medRxiv üzerindeki 1,4 milyon preprint ile OpenReview’da yayınlanan 512.000'den fazla hakem incelemesini inceledi. Bu kapsamda, AI kullanımının artmasıyla birlikte, önceden kayıt (preregistration) iddialarının %16,2 oranında artması ve bootstrap güven aralıkları ile Holm düzeltmesi gibi istatistiksel yöntemlerin sırasıyla 5,72 ve 11,7 kat artması belirlendi. AI destekli metinlerde bu yöntemlerin daha sık önerildiği ve kullanılan bir geri besleme döngüsü oluşturduğu tespit edildi.\n\nAraştırma ekibi, 200 mevcut çalışmanın verilerini altı farklı AI modeline (Claude Opus 5.5, GPT-6 Astra vb.) sundu ve modellerin istatistiksel testleri insan yazarların %3'üne kıyasla ortalama %43,8 oranında kullandığını gösterdi. Özellikle, modellerin kendi analizlerinde tercih ettikleri testleri hakem raporlarında da talep ettiği gözlemlendi; örneğin Holm düzeltmesi, bir yıl öncesine göre 27,8 kat daha sık bahsedildi.\n\nBu eğilimlerin olumlu yanları da var: preprint'lerde çift yönlü veri analizinde eşlemenin doğru şekilde hesaba katılması %50'den %91'e yükseldi. Ancak preregistrasyonun şeffaflığı ciddi şekilde azaldı; 2024'te iddiaların %73'ü doğrulanabilirken, 2026'da bu oran %21'e düştü ve bulunan planların %81'i yalnızca yazarların GitHub depolarında, bağımsız bir arşivde yer almıyordu.\n\nAraştırmacılar, AI ajanları ve AI‑destekli hakemlerin metodolojik tercihlerde bir tutarlılık yaratmasının, bilimsel toplulukların sadece birkaç ticari modelin tercihlerini norm haline getirmesine yol açabileceği uyarısında bulundu. Bu durum, alanların metodolojik çeşitliliğini azaltarak yenilikçi yaklaşımların önüne geçebilir.",
+  "onemli_maddeler": [
+    "AI ajanları, preprint'lerde bootstrap güven aralıkları ve Holm düzeltmesi gibi istatistiksel yöntemlerin kullanımını 5‑12 kat artırdı.",
+    "AI destekli hakemler, kendi analizlerinde tercih ettikleri testleri yazarların çalışmalarına da önererek bir geri besleme döngüsü oluşturdu.",
+    "Preregistrasyon iddialarının doğrulanabilirliği 2024'te %73 iken, 2026'da %21'e geriledi; bulunan planların %81'i bağımsız bir arşivde yer almıyordu."
+  ],
+  "kategori": "arastirma",
+  "onem": 4,
+  "onem_gerekce": "Araştırma, AI'nın bilimsel metodolojiyi şekillendirmesinin geniş çaplı etkilerini nicel verilerle ortaya koyarak, akademik topluluk ve politika yapıcılar için kritik bir uyarı niteliği taşıyor.",
+  "etiketler": [
+    "AI",
+    "bilim",
+    "istatistik",
+    "peer review",
+    "preregistration"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5.5",
+    "GPT-6 Astra",
+    "Claude",
+    "Codex"
+  ],
+  "yorum_tr": "AI destekli araçların istatistiksel standartları belirlemesi, araştırma kalitesini artırma potansiyeli taşırken, metodolojik tekelleşme ve şeffaflık eksikliği risklerini de beraberinde getiriyor. Geliştiricilerin ve yayıncıların, bu etkileri dengelemek için denetim mekanizmaları oluşturması gerekecek.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg",
+  "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-28T10:24:36.000Z",
+  "slug": "ai-agents-and-ai-assisted-peer-reviews-are-standardizing-sta"
+}
