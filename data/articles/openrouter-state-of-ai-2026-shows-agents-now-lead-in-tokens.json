@@ -1,0 +1,37 @@
+{
+  "baslik_tr": "OpenRouter'ın 2026 AI Raporu: Ajanslar Token Kullanımında İnsanları Geride Bıraktı",
+  "ozet_tr": "OpenRouter, 2026 yılına dair en kapsamlı raporunu yayımlayarak, ajans (agentic) API anahtarlarının platformdaki token tüketiminde insan anahtarlarını geride bıraktığını ortaya koydu. Şubat 2026'da ajansların token kullanımı insanları geçti ve Kasım sonunda bu fark 8,3 katına ulaştı. Aynı dönemde token başına maliyet %84 düşerken, token hacmi 52 kat artış gösterdi.",
+  "detayli_icerik_tr": "OpenRouter, 1 Aralık 2025 - 30 Kasım 2026 tarihleri arasındaki 3,13 katrilyon token ve 209 milyar isteği kapsayan \"State of AI 2026\" raporunu yayınladı. Rapora göre, 6 Şubat 2026, platformda ajansların (agentic) kullandığı token sayısının insan anahtarlarını aşmasıyla bir dönüm noktasına işaret etti. Bu fark, ilkbaharda yavaşça büyüdü ve sonbaharda hız kazanarak, 23 Kasım haftasında ajans API anahtarları insan anahtarlarından 8,3 kat daha fazla token gönderdi.\n\nEkim ayında ajans anahtarları ortalama 112 tur (turn) ile bir sohbeti sürdürürken, insan anahtarları sadece 6 tur gerçekleştirdi ve isteklerin %80'inde bir araç (tool) çağrısı yapıldı; insan isteklerinde bu oran yalnızca %1 idi. Ortalama bir ajans isteği 86.200 token içeriyor; bu, insan ortalamasının yaklaşık 24 katı. Sonuç olarak, ajans anahtarları Kasım ayında token hacminin %79'unu ve harcamanın %54'ünü oluştururken, sadece %21'lik bir istek payına sahipti.\n\nToken başına maliyet de dramatik bir düşüş yaşadı. Milyon token başına fiyat, Ocak 5 haftasındaki 0,88 $'dan Kasım 9 haftasındaki 0,17 $'a %84 azaldı. Bu düşüşün büyük kısmı üç faktöre bağlandı: prompt önbellekleme (pay payda 33 puan), açık ağırlıklı (open-weight) modellere geçiş (28 puan) ve ajansların uzun bağlamları nedeniyle daha fazla girdi tüketimi (16,3 puan). Açık ağırlıklı modellerin token payı Ocak'ta %22 iken, Kasım sonunda %78'e yükseldi.\n\nÖte yandan, ödenen token sayısı 2026 boyunca 52 kat artarken, harcama sadece 8,4 kat büyüdü. Bu, daha ucuz ajans modellerinin ve bütçe disiplininin bir göstergesi olarak yorumlanıyor. Rapor ayrıca, Ekim ayındaki tokenların %82'sinin üç ayı geçmemiş modeller tarafından tüketildiğini, en üst on AI girişiminin ayda 19 modele yönlendirme yaptığını ve büyük işletmelerin %57'sinin Kasım'da Haziran'a göre daha fazla token kullandığını vurguluyor.",
+  "onemli_maddeler": [
+    "Ajans API anahtarları Kasım 2026'da insan anahtarlarından 8,3 kat daha fazla token göndererek token hacminin %79'unu oluşturdu.",
+    "Milyon token başına fiyat %84 düşerek 0,88 $'dan 0,17 $'a geriledi; bu düşüşün ana nedenleri prompt önbellekleme, açık‑ağırlıklı modellere geçiş ve uzun ajans bağlamlarıydı.",
+    "Ödenen token hacmi 52 kat artarken harcama sadece 8,4 kat büyüdü, bu da daha ucuz ajans modellerinin ve bütçe disiplininin etkisini gösteriyor.",
+    "Açık‑ağırlıklı modellerin token payı Ocak'ta %22 iken Kasım sonunda %78'e yükseldi, ancak harcamanın büyük kısmı hâlâ kapalı modellerde kalıyor.",
+    "Ortalama bir ajans isteği 86.200 token içeriyor; bu, insan isteğinin yaklaşık 24 katı ve 112 tur sohbet ortalamasıyla dikkat çekiyor."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Ajansların token tüketimindeki hakimiyeti ve fiyat düşüşleri, AI hizmet pazarının yapısını ve maliyet dinamiklerini köklü şekilde değiştirecek ölçekli bir trendi işaret ediyor.",
+  "etiketler": [
+    "agentic AI",
+    "token kullanım",
+    "OpenRouter",
+    "open-weight modeller",
+    "AI pazar trendleri"
+  ],
+  "anilan_modeller": [
+    "Haiku 5.5",
+    "Haiku 4.5",
+    "DeepSeek V4.1 Flash",
+    "Claude Opus 5.5"
+  ],
+  "yorum_tr": "Ajansların token tüketimindeki hızlı yükselişi, geliştiricilerin daha karmaşık ve uzun süren otomasyon senaryolarına yöneldiğini gösteriyor; aynı zamanda fiyatların düşmesi, daha geniş bir kullanıcı kitlesinin bu teknolojileri ekonomik olarak benimsemesini kolaylaştıracak.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/OpenRouter-AI-Chat-Leaks.webp",
+  "url": "https://www.testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-29T22:34:36.000Z",
+  "slug": "openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens"
+}

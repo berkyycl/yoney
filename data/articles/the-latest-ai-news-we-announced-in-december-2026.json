@@ -1,0 +1,64 @@
+{
+  "baslik_tr": "Google, Aralık 2026'da Gemini Helium, Titanium ve Nano Banana 3 gibi yeni AI modellerini duyurdu",
+  "ozet_tr": "Google, Aralık 2026'da Gemini serisinin yeni nesil modelleri Gemini Helium ve Gemini Titanium'ı, yaratıcı iş akışlarını genişleten Nano Banana 3'ü ve çoklu modal yetenekleriyle Gemini Decision 2'yi tanıttı. Yeni modeller, çıktı token sayısında %40'a varan tasarruf, güvenlikte 5 kat daha fazla tespit ve çoklu görevlerde %93 daha az halüsinasyon gibi performans iyileştirmeleri vaat ediyor.",
+  "detayli_icerik_tr": "Google, Aralık 2026'da bir dizi yeni yapay zeka modelini duyurarak hem verimlilik hem de güvenlik alanında önemli adımlar attı. Gemini Helium, Gemini Hydrogen'ın üst seviye zekâ puanını korurken çıktı token sayısını %40'dan fazla azaltıyor ve iç testlerde canlı kodlama maliyetlerini %20‑30 oranında düşürüyor. Model, Gemini API, Google AI Studio, Gemini for Business ve AI Mode in Search gibi hizmetlerde kullanılmaya başlandı.\n\nGüvenlik odaklı Gemini Titanium, Chrome ekibinin CodeMender ajanı ile yapılan testlerde rakip modellerin beş katı doğrulanmış güvenlik açığı tespit etti. Gerçek dünyada Wiz'in Red Agent testinde, 370 saatlik önceki çabayı geride bırakarak 15 dakikada kritik bir kimlik doğrulama açığını ortaya çıkardı. Titanium, şu anda onaylı ortaklara Fairwind Beacon katmanı üzerinden sunuluyor.\n\nYaratıcı üretim alanında Nano Banana 3, nesne seviyesinde görüntü düzenleme imkanı tanıyor; sahnedeki öğeleri katmanlara ayırarak 8K'ya kadar ölçeklendirme ve şeffaf arka plan üretme yeteneği sağlıyor. Lyria 4 ise çok parçalı, zaman damgalı müzik prodüksiyonlarını işbirlikçi bir şekilde oluşturabiliyor; şarkı yapısını önceden haritalayarak tek bir notadan çok parçalı bir stüdyo deneyimine geçişi kolaylaştırıyor. Her iki model de Gemini API, Google Flow Music ve ilgili platformlarda erişime açıldı.\n\nMultimodal ve konuşma yetenekleri de genişletildi. Gemini Live Duplex 1, aynı anda görme, işitme ve konuşma yapabilen ilk tam çift yönlü model olarak tanıtıldı ve Android/iOS'ta 70'ten fazla dilde ücretsiz olarak sunuluyor. Gemini Transcribe Live 1 gerçek zamanlı akışları 88 dilde desteklerken, Gemini Transcribe 1 önceden kaydedilmiş sesleri 93 dilde, 8 saate kadar uzunlukta ve çok konuşmacı ayrımıyla işliyor. Ayrıca Gemini Decision 2, metin, görsel, ses, video ve PDF gibi girdileri tek adımda olasılık skorlarıyla yanıtlayarak Artificial Analysis Decision Index'te 13 puanlık bir artış sağladı ve maliyeti milyon giriş tokeni başına 0,10 $ olarak sabit tuttu.",
+  "onemli_maddeler": [
+    "Gemini Helium, çıktı token sayısını %40 azaltarak aynı zekâ seviyesini koruyor ve canlı kodlama maliyetlerini %20‑30 düşürüyor.",
+    "Gemini Titanium, güvenlik testlerinde rakip modellerin 5 katı doğrulanmış zafiyet tespit ediyor ve kritik bir açığı 15 dakikada buluyor.",
+    "Nano Banana 3, nesne‑seviyesinde 8K görüntü düzenleme ve katman bazlı kontrol imkanı sunarak yaratıcı akışı hızlandırıyor.",
+    "Gemini Decision 2, Artificial Analysis Decision Index'te 13 puanlık artış ve düşük maliyetle çoklu modal soruları tek adımda yanıtlıyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Google'ın aynı anda birden fazla yeni modelle hem verimlilik hem güvenlik hem de yaratıcı üretim alanlarında sektöre yön veren iyileştirmeler sunması, AI ekosisteminde rekabeti ve uygulama çeşitliliğini önemli ölçüde etkileyen büyük bir gelişmedir.",
+  "etiketler": [
+    "Gemini",
+    "AI modelleri",
+    "güvenlik",
+    "yaratıcılık",
+    "multimodal"
+  ],
+  "anilan_modeller": [
+    "Gemini Helium",
+    "Gemini Titanium",
+    "Nano Banana 3",
+    "Lyria 4",
+    "Gemini Live Duplex 1",
+    "Gemini Live 1",
+    "Gemini Transcribe Live 1",
+    "Gemini Transcribe 1",
+    "Gemini Decision 2",
+    "Gemini Agent",
+    "Gemini Notebook (upgrade)",
+    "CellGemma",
+    "MedGemma 2"
+  ],
+  "yorum_tr": "Bu model çıkışları, geliştiricilere daha düşük maliyetli ve yüksek performanslı altyapı sunarken, güvenlik ekiplerinin AI destekli tehditleri daha hızlı tespit etmesini sağlayacak. Kullanıcılar ise yaratıcı ve çoklu modal uygulamalarda daha akıcı, düşük gecikmeli deneyimler yaşayacak.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Gemini Decision 2",
+      "benchmark": "Artificial Analysis Decision Index",
+      "skor": 13,
+      "birim": "point",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini Decision 2 jumps 13 points on the Artificial Analysis Decision Index, running faster than its predecessor at the same low cost of $0.10 per million input tokens with zero output-token fees."
+    },
+    {
+      "model": "Gemini Notebook",
+      "benchmark": "Hallucination Reduction",
+      "skor": 93,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": null,
+      "kaynak_metinden_alinti": "Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster."
+    }
+  ],
+  "gorsel_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "source": "Google Gemini",
+  "sourceTier": "resmi",
+  "date": "2026-12-29T15:00:00.000Z",
+  "slug": "the-latest-ai-news-we-announced-in-december-2026"
+}

@@ -1,0 +1,45 @@
+{
+  "baslik_tr": "Telegram'ın TinyASR Modeli Hugging Face'te En Çok Trend Olan Model Oldu",
+  "ozet_tr": "Telegram, 75 dili destekleyen ve yalnızca 30‑38 MB boyutundaki TinyASR ses tanıma modelini açık kaynak olarak yayınladı. Model, %12,3 ortalama kelime hata oranı (WER) ile Google ML Kit ve Apple Dictation gibi popüler çözümleri birçok testte geride bıraktı ve şu anda Hugging Face'te en çok trend olan model konumunda.",
+  "detayli_icerik_tr": "Telegram, kendi uygulamaları için geliştirdiği TinyASR modelini açık kaynak hâle getirerek geliştiricilere çevrim dışı ses transkripsiyonu imkanı sundu. 75 dil ve yazı sistemi varyantını kapsayan model, her dil paketi 30‑38 MB arasında değişiyor ve Hugging Face'te en çok trend olan model olarak öne çıkıyor.\n\nTinyASR, sıkıştırılmış 4‑bit Zipformer mimarisi üzerine inşa edilmiş olup, Rust tabanlı bir kütüphane aracılığıyla mobil cihazlar, masaüstü bilgisayarlar ve WebAssembly desteği sayesinde web tarayıcılarında da çalışabiliyor. Canlı transkripsiyon sırasında konuşma hâlâ sürerken metin güncelleniyor; ayrıca kaydedilmiş sesler için daha yüksek doğruluk sağlayan ikinci bir geçiş modu bulunuyor.\n\nTelegram tarafından yapılan benchmark testlerinde TinyASR, 73 dilde 209 test üzerinden ortalama %12,3 kelime hata oranı (WER) elde etti. Bu sonuç, aynı test setlerinde Google ML Kit'in 80 testten 74'ünde ve Apple Dictation'ın 114 testten 108'inde geride kalmasıyla karşılaştırıldı. Testler, FLEURS ve Common Voice gibi kamuya açık konuşma veri setlerini içeriyor.\n\nModel, Apache 2.0 lisansı altında ücretsiz olarak sunuluyor; daha önce GPL v3.0 lisansı ile dağıtılmıştı. Geliştiriciler, Hugging Face üzerindeki dil paketleri, checkpoint'ler ve ince ayar (fine‑tuning) script'leri sayesinde TinyASR'ı uygulamalarına entegre edebiliyor. Telegram Android örnek uygulaması, canlı dikte ve video altyazısı gibi senaryolarda modelin nasıl kullanılacağını gösteriyor. Ayrıca, model tarayıcı tabanlı bir demo ile de deneme imkanı sağlıyor.",
+  "onemli_maddeler": [
+    "TinyASR, 75 dili 30‑38 MB dil paketleriyle çevrim dışı çalıştırabiliyor.",
+    "4‑bit Zipformer mimarisi ve Rust/WebAssembly desteği sayesinde mobil, masaüstü ve tarayıcı platformlarında kullanılabiliyor.",
+    "Ortalama %12,3 WER ile Google ML Kit ve Apple Dictation gibi büyük çözümleri birçok testte geride bırakıyor.",
+    "Apache 2.0 lisansı altında ücretsiz sunulması, geliştiricilerin uygulamalarına kolayca entegre edebilmesini sağlıyor.",
+    "Hugging Face'te en çok trend olan model olarak geniş topluluk ilgisi çekiyor."
+  ],
+  "kategori": "model-cikisi",
+  "onem": 5,
+  "onem_gerekce": "Telegram'ın düşük boyutlu, çok dilli ve tamamen çevrim dışı çalışan TinyASR modeli, açık kaynak lisansı ve Google/Apple çözümlerini geride bırakmasıyla sektörde rekabeti artırıyor ve gizlilik odaklı uygulamalara yeni bir seçenek sunuyor.",
+  "etiketler": [
+    "speech recognition",
+    "TinyASR",
+    "Telegram",
+    "Hugging Face",
+    "offline AI"
+  ],
+  "anilan_modeller": [
+    "Google ML Kit",
+    "Apple Dictation"
+  ],
+  "yorum_tr": "TinyASR'ın açık kaynak ve çevrim dışı yapısı, veri gizliliği endişesi taşıyan uygulamalar için büyük bir fırsat sunuyor; aynı zamanda büyük platformların offline ses tanıma hizmetlerini iyileştirmesine de baskı oluşturabilir.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "TinyASR",
+      "benchmark": "Word Error Rate",
+      "skor": 12.3,
+      "birim": "%",
+      "yuksek_iyi_mi": false,
+      "degerlendirme_ayari": "209 tests in 73 languages",
+      "kaynak_metinden_alinti": "Telegram's benchmark puts TinyASR's average word error rate at 12.3%, based on 209 tests in 73 languages."
+    }
+  ],
+  "gorsel_url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/1_wFihz619ZQpIBjGXKasHkQ-2-1.png",
+  "url": "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/",
+  "source": "TestingCatalog",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-29T22:37:32.000Z",
+  "slug": "telegram-x27-s-tinyasr-is-now-trending-on-hugging-face"
+}

@@ -1,0 +1,37 @@
+{
+  "baslik_tr": "Datasette Video Advent Takvimi Retrospektifi: 2026’da 25 Günlük Demo ve AI Destekli Video Düzenleme",
+  "ozet_tr": "Simon Willison, 2026 yılı boyunca her gün bir video yayınlayarak Datasette ekosistemine eklediği on yeni özelliği tanıttı ve bu süreci yapay zeka destekli video düzenleme, otomatik transkript oluşturma ve kodlama ajanlarıyla iyileştirdi. Proje, hem dokümantasyon boşluğunu doldurdu hem de video üretiminde tekrarlayan bir iş akışı oluşturdu.",
+  "detayli_icerik_tr": "Simon Willison, 1-25 Aralık tarihleri arasında her gün kısa bir video çekerek Datasette ekosistemine eklediği yeni özellikleri tanıttı. Toplam 22 videoyu kendisi, 3 tanesini ise Alex Garcia kaydetti. Bu videolar, datasette-llama-server, sqlite-utils migrations‑record, datasette-graphql entegrasyonu, datasette-auth-atproto, datasette-extract‑columns, datasette-agent-sandbox-sprites, datasette-enrichments, datasette-import‑from‑url, datasette-open-data-search, <datasette-lite> web bileşeni ve Datasette Edit gibi on büyük özelliği kapsıyordu.\n\nVideoların kaydı ve düzenlemesi Descript ile yapıldı; ses temizliği için Blue Yeti mikrofonu ve Descript'in \"Studio Sound\" filtresi kullanıldı. İlk aşamalarda manuel düzenleme yapıldı, ancak son videolarda GPT‑6.3 Astra ve Claude Opus 5.6 gibi büyük dil modelleri, ffmpeg komutları ve görsel‑ses analiz yetenekleriyle otomatik video kesme, zoom ve altyazı senkronizasyonu sağladı. Model tabanlı akış, bir MP4 dosyasını ve SRT altyazı dosyasını vererek tek bir komutla düzenleme yapabilme yeteneğiyle üretkenliği %50’ye kadar artırdı.\n\nTranskriptlerin anotasyonlu sayfalara dönüştürülmesi de Claude Code ve Codex yardımıyla otomatikleştirildi. Model, yt‑dlp ile en iyi İngilizce altyazıyı çekti, video dosyasını indirdi ve hafif düzenlenmiş transkriptle birlikte kritik kareleri ekleyerek HTML sayfaları oluşturdu. Bu sayfalar, videoların hem izlenmesini hem de metin tabanlı aramayı kolaylaştırdı.\n\nProjenin sonunda 25 video toplam 2 saat 16 dakika sürede, 20.164 izlenme elde etti; ortalama 807, medyan 647 izlenme. Yedi video 1.000 izlenmenin üzerine çıktı. Willison, bu yoğun takvim formatının uzun vadeli izleyici ilgisini sürdüremeyeceğini, ancak yıl içinde daha kısa ve hedef odaklı videolar üretmenin daha etkili olacağını belirtti. Ayrıca, AI‑destekli düzenleme ve otomatik transkript oluşturma süreçlerinin gelecekteki dokümantasyon projeleri için bir şablon olabileceği vurgulandı.",
+  "onemli_maddeler": [
+    "Advent takvimi kapsamında 10 yeni Datasette özelliği (plugin ve web bileşeni) tanıtıldı.",
+    "GPT‑6.3 Astra ve Claude Opus 5.6, video düzenleme ve ffmpeg komutlarıyla %50’ye kadar zaman tasarrufu sağladı.",
+    "Claude Code ve Codex, otomatik transkript‑kare entegrasyonu ile anotasyonlu HTML sayfaları üretti.",
+    "Descript çökmesi sonrası Claude Code, kayıp video verilerini cache’den kurtararak projeyi tamamladı.",
+    "25 video toplam 20.164 izlenme elde etti; ortalama 807 izlenme, 7 video 1.000+ izlenme."
+  ],
+  "kategori": "arac-sdk",
+  "onem": 3,
+  "onem_gerekce": "Proje, açık kaynak veri araçları ve AI‑destekli içerik üretimi konularında yeni iş akışları gösteriyor, ancak sektörel çapta geniş bir etki yaratması henüz sınırlı.",
+  "etiketler": [
+    "datasette",
+    "video",
+    "coding-agents",
+    "llm",
+    "açık-kaynak"
+  ],
+  "anilan_modeller": [
+    "GPT-6.3 Astra",
+    "Claude Opus 5.6",
+    "Claude Code",
+    "Codex"
+  ],
+  "yorum_tr": "AI destekli video düzenleme ve otomatik transkript üretimi, açık kaynak dokümantasyon projelerinde üretkenliği artırarak geliştiricilerin içerik oluşturma sürecini hızlandırabilir; ancak bu yaklaşımların geniş çapta benimsenmesi için daha fazla araç entegrasyonu ve kullanıcı eğitimi gerekir.",
+  "gorseller": [],
+  "benchmarklar": [],
+  "gorsel_url": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+  "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+  "source": "Simon Willison",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-29T20:24:35.000Z",
+  "slug": "datasette-video-advent-calendar-retrospective"
+}
