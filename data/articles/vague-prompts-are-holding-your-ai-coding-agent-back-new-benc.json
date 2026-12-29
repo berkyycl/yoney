@@ -1,0 +1,111 @@
+{
+  "baslik_tr": "Belirsiz istemler AI kodlama ajanlarını geride tutuyor, yeni benchmark gösteriyor",
+  "ozet_tr": "Senior SWE-bench adlı yeni benchmark, gerçek dünya geliştiricilerinin karşılaştığı kısa ve belirsiz gereksinimlerle AI kodlama ajanlarını test etti. Sonuçlar, modellerin işlevsel doğrulukta büyük sıçramalar yakalasa da kod kalitesinin hâlâ düşük kaldığını ortaya koydu. Özellikle Claude Opus 5 işlevsel doğrulukta lider olurken, Claude Fable 5 kod kalitesinde öne çıktı.",
+  "detayli_icerik_tr": "The Decoder tarafından duyurulan Senior SWE-bench, geleneksel SWE-bench ve SWE-Bench Pro gibi testlerin aksine, geliştiricilerin sıkça karşılaştığı kısa ve belirsiz görev tanımlarını kullanıyor. Ortalama görev açıklaması, SWE-Bench Pro'nun sadece %26 uzunluğunda ve dosya adı, fonksiyon adı gibi ipuçları içermiyor. Araştırmacılar, 30 görev ve beş önde gelen model üzerinde iki deney yürüttü: birinde ek ipuçları verildi, diğerinde ise modelin hesaplama gücü artırıldı.\n\nİpuçları eklendiğinde işlevsel doğru çözümlerin oranı ortalama 24,6 yüzde puan artarken, kod kalitesi sadece 2,3 puan yükseldi. Daha fazla hesaplama gücü sağlayan modellerde ise işlevsel doğruluk ortalama 11,6 puan artarken, kod kalitesi %0,9 geriledi. Bu bulgular, kod kalitesinin büyük ölçüde modelin kendisine bağlı olduğunu, talimatların ise daha çok kodun çalışıp çalışmadığını etkilediğini gösteriyor.\n\nBenchmark sonuçları, 18 modelin 46 konfigürasyonunu 95 görevde üç bağımsız çalıştırma ile değerlendirdi. İşlevsel doğruluk açısından Claude Opus 5, yüksek (xhigh) akıl yürütme ayarında %60,7 oranıyla lider oldu. Ancak kod kalitesi sadece %52,1 idi. Claude Fable 5 ise %64,0 kod kalitesiyle en yüksek puanı alırken, işlevsel doğruluk %54,1 seviyesindeydi ve toplamda %34,6'lık bir genel skor elde etti. Diğer modeller arasında GPT‑5.6 Terra (yüksek ayar) %38,9 işlevsel doğruluk ve %64,0 kod kalitesiyle, Gemini 3.7 Flash (yüksek) ise %47,0 işlevsel doğruluk ve %41,5 kod kalitesiyle yer aldı.\n\nMaliyet açısından da farklılıklar ortaya çıktı: Claude Fable 5 bir görev başına ortalama 3,80 USD harcarken, GPT‑5.6 sadece 0,98 USD harcıyor. Tekrarlanabilirlik testinde, bir modelin aynı görevi üç kez üst üste çözmesi koşuluyla en yüksek genel skor %23,3'e düştü. Sonuçlar, AI kodlama ajanlarının hâlâ insan geliştiricilerin deneyim ve yargı yeteneklerine yetişemediğini, özellikle belirsiz gereksinimlerde ve kod kalitesinde önemli boşluklar olduğunu vurguluyor.",
+  "onemli_maddeler": [
+    "Senior SWE-bench, gerçek dünya geliştiricilerinin kullandığı kısa ve belirsiz görev tanımlarını test ederek mevcut benchmarkların eksikliğini ortaya koydu.",
+    "Claude Opus 5 işlevsel doğrulukta %60,7 ile lider olurken, Claude Fable 5 kod kalitesinde %64,0 ile en yüksek puanı aldı.",
+    "Ek ipuçları işlevsel doğruluğu artırsa da kod kalitesini sadece hafifçe iyileştirdi; modelin kendisi kod kalitesini belirlemede daha etkili.",
+    "Maliyet açısından GPT‑5.6 Terra çok daha ucuz (0,98 USD/görev) ancak performansı Claude modellerine göre daha düşük."
+  ],
+  "kategori": "benchmark",
+  "onem": 4,
+  "onem_gerekce": "Senior SWE-bench, AI kodlama ajanlarının gerçekçi geliştirici senaryolarındaki performansını ölçen yeni bir benchmark sunarak sektördeki değerlendirme standartlarını yükseltiyor.",
+  "etiketler": [
+    "AI coding",
+    "benchmark",
+    "Senior SWE-bench",
+    "Claude",
+    "GPT"
+  ],
+  "anilan_modeller": [
+    "Claude Opus 5",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Gemini 3.7 Flash",
+    "Claude Sonnet 4.6",
+    "GPT-5.4"
+  ],
+  "yorum_tr": "Bu benchmark, AI kodlama araçlarının hâlâ işlevsel doğrulukta ilerleme kaydettiğini, ancak kod kalitesi ve insan benzeri yargı gerektiren alanlarda önemli eksiklikler taşıdığını gösteriyor; geliştiriciler için otomasyonun sınırlarını netleştiriyor.",
+  "gorseller": [],
+  "benchmarklar": [
+    {
+      "model": "Claude Opus 5",
+      "benchmark": "Senior SWE-bench",
+      "skor": 60.7,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "functional correctness",
+      "kaynak_metinden_alinti": "Claude Opus 5 led the field at the xhigh reasoning setting, solving an average of 60.7 percent of tasks."
+    },
+    {
+      "model": "Claude Opus 5",
+      "benchmark": "Senior SWE-bench",
+      "skor": 52.1,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "code quality",
+      "kaynak_metinden_alinti": "Opus 5's lead on correctness at 60.7 percent came with a much lower quality score of 52.1 percent."
+    },
+    {
+      "model": "Claude Fable 5",
+      "benchmark": "Senior SWE-bench",
+      "skor": 34.6,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "overall score",
+      "kaynak_metinden_alinti": "Claude Fable 5 leads overall at 34.6 percent, while Claude Opus 5 tops the functional correctness rankings at 60.7 percent."
+    },
+    {
+      "model": "Claude Fable 5",
+      "benchmark": "Senior SWE-bench",
+      "skor": 64,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "code quality",
+      "kaynak_metinden_alinti": "Its quality score of 64.0 percent tied for the best in the field."
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "benchmark": "Senior SWE-bench",
+      "skor": 38.9,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "functional correctness",
+      "kaynak_metinden_alinti": "The tradeoff is even starker for GPT-5.6 Terra (high). It solved just 38.9 percent of tasks."
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "benchmark": "Senior SWE-bench",
+      "skor": 28.3,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "overall score",
+      "kaynak_metinden_alinti": "GPT-5.6 Sol (xhigh) earned an overall score of 28.3 percent for $0.98 per task."
+    },
+    {
+      "model": "Gemini 3.7 Flash",
+      "benchmark": "Senior SWE-bench",
+      "skor": 47,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "functional correctness",
+      "kaynak_metinden_alinti": "Gemini 3.7 Flash (high) did better on correctness at 47.0 percent."
+    },
+    {
+      "model": "Gemini 3.7 Flash",
+      "benchmark": "Senior SWE-bench",
+      "skor": 41.5,
+      "birim": "%",
+      "yuksek_iyi_mi": true,
+      "degerlendirme_ayari": "code quality",
+      "kaynak_metinden_alinti": "Gemini 3.7 Flash (high) ... considerably worse on quality at 41.5 percent."
+    }
+  ],
+  "gorsel_url": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
+  "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+  "source": "The Decoder",
+  "sourceTier": "bagimsiz",
+  "date": "2026-12-28T18:41:12.000Z",
+  "slug": "vague-prompts-are-holding-your-ai-coding-agent-back-new-benc"
+}
